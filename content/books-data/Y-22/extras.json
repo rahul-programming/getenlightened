@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "The Yoga Sutras of Patanjali",
+    "description": "Seen through open first-person awareness, Patañjali's 195 aphorisms trace how habitual egoic contraction arises when the unmoving knowing witness (puruṣa) mistakes fluctuating cognitive activity (citta-vṛtti) for its own essence. Through Edwin Bryant's synthesis of Vyāsa, Śaṅkara's Vivaraṇa, Vācaspati Miśra, Bhoja, and Vijñānabhikṣu, liberation (kaivalya) unfolds not as an advaitic dissolution of matter or modern postural wellness, but as the progressive cessation of all mental modifications until discriminative discernment separates immutable consciousness from insentient nature (prakṛti). Once every afflictive root and latent impression dissolves in seedless absorption, the knowing space in which phenomena formerly appeared abides autonomously in its own pure nature.",
+    "children": [
+      {
+        "label": "1. Pre-Classical Roots, Commentarial Matrix & Dualist Ontology",
+        "description": "Bryant situates Patañjali not as an isolated inventor of yoga, but as a systematic codifier inheriting Vedic asceticism, Upaniṣadic sense-restraint, and Mahābhārata contemplative praxis. Because the terse aphorisms presuppose oral transmission and inter-school polemics, their dualist Sāṅkhya metaphysics and soteriology become intelligible only through the multi-century Sanskrit commentarial lineage.",
+        "children": [
+          {
+            "label": "Pre-Classical Roots (Vedas, Upaniṣads & Mahābhārata)",
+            "description": "In Introduction Part I, Bryant traces yogic precursors from the ecstatic Vedic Keśin (RV 10.136) and Vrātya breath practices through the Kaṭha, Śvetāśvatara, and Maitrī Upaniṣads—where yoga appears as steady sensory restraint (sthirām indriya-dhāraṇām) and a six-limbed (ṣaḍaṅga) path—into the Mahābhārata's Mokṣadharma and Bhagavad Gītā. This historical stratum parallels early Buddhist indriya-saṁvara (sense-restraint) and dhyāna while displaying the Kaṭha chariot allegory's structural kinship with Plato's Phaedrus and Stoic hēgemonikon governance."
+          },
+          {
+            "label": "The Commentarial Lineage & Pātañjalayogaśāstra Debate",
+            "description": "Introduction Part II reconstructs the scholastic canon running from Vyāsa's foundational Yogabhāṣya through Śaṅkara's Vivaraṇa, Vācaspati Miśra's Tattvavaiśāradī, Bhoja Rāja's Rājamārtaṇḍa, Vijñānabhikṣu's Yogavārttika, Rāmānanda, Nāgeśa Bhaṭṭa, and Hariharānanda Āraṇya's Bhāsvatī. Bryant evaluates modern Indological arguments by Bronkhorst and Maas that Patañjali and Vyāsa may reflect a unified Pātañjalayogaśāstra, as well as contested authorship of the Vivaraṇa, underscoring a scholastic transmission parallel to Buddhist abhidharma commentaries and Stoic school exegesis."
+          },
+          {
+            "label": "Seśvara-Sāṅkhya vs. Nirīśvara-Sāṅkhya",
+            "description": "Classical Indian doxography pairs Yoga and Sāṅkhya as sister systems (samāna-tantra), yet Patañjali diverges from Īśvarakṛṣṇa's atheistic Sāṅkhya-Kārikā (nirīśvara-sāṅkhya) by introducing Īśvara as an eternally liberated puruṣa-viśeṣa (1.23–1.29) and consolidating the tripartite antaḥkaraṇa (buddhi, ahaṅkāra, manas) into one dynamic citta. Whereas classical Sāṅkhya relies chiefly on intellectual discernment of the twenty-four material tattvas, Patañjali constructs an empirical contemplative taxonomy culminating in non-cognitive cessation—contrasting both with Vedāntic monism and with non-theistic Pāli Buddhism."
+          },
+          {
+            "label": "Puruṣa–Prakṛti Dualism & the Twenty-Five Tattvas",
+            "description": "Introduction Part III and Sūtras 2.18–2.25 establish an uncompromising ontological dualism between an infinite plurality of immutable, pure witness selves (puruṣas) and a single insentient, active material matrix (prakṛti) constituted by sattva, rajas, and tamas. All twenty-four material evolutes—intellect, ego, mind, sense/action faculties, subtle elements (tanmātras), and gross elements—exist solely for puruṣa's experience (bhoga) and liberation (apavarga), sharply opposing Advaita Vedānta's māyā-illusionism, Kashmir Shaivism's dynamic Śiva–Śakti unity, and Buddhist anātman."
+          },
+          {
+            "label": "Pariṇāma Realism & Refutation of Vijñānavāda (4.12–4.17)",
+            "description": "Grounded in satkāryavāda—the pre-existence of effects within their material cause—Sūtras 3.13–3.15 and 4.12–4.14 affirm that past and future states subsist really as latent guṇa configurations within an enduring substratum (dharmin). In Sūtras 4.15–4.17, Patañjali and Vyāsa directly refute Yogācāra/Vijñānavāda idealism by showing that one identical external object (vastu-sāmya) triggers divergent reactions across independent minds (citta-bheda), echoing Stoic and Pratyabhijñā rejections of subjective solipsism while opposing Buddhist momentariness (kṣaṇikatva)."
+          }
+        ]
+      },
+      {
+        "label": "2. Samādhi Pāda — Cessation, Pillars, Īśvara & Absorption",
+        "description": "Samādhi Pāda (Sūtras 1.1–1.51) is structured for practitioners whose minds are already predisposed toward meditative absorption, opening with the canonical definition of yoga and charting every mental modification, stabilizer, obstacle, and contemplative tier. It traces the ascent from effortful cognitive absorption (samprajñāta) to truth-bearing wisdom and ultimately seedless cessation (nirbīja samādhi).",
+        "children": [
+          {
+            "label": "Citta-Vṛtti-Nirodha & the Seer's Two States (1.1–1.4)",
+            "description": "Following Vyāsa's explicit gloss of yuj samādhau rather than Vedāntic union, Sūtra 1.2 defines yoga as the cessation (nirodha) of the fluctuations of citta across kṣipta, mūḍha, vikṣipta, ekāgra, and niruddha states. When fluctuations subside, the Seer abides in its own nature (svarūpa, 1.3) rather than assuming the form of passing modifications (vṛtti-sārūpyam, 1.4), a cognitive error paralleling Stoic rash assent to phantasiai and Trika Shaiva contraction into vikalpa."
+          },
+          {
+            "label": "The Fivefold Vṛttis: Kliṣṭa & Akliṣṭa Modes (1.5–1.11)",
+            "description": "Patañjali classifies all mental modifications into five exhaustive types—valid cognition (pramāṇa), misperception (viparyaya), verbal conceptualization (vikalpa), deep sleep (nidrā), and memory (smṛti)—each operating in either afflictive (kliṣṭa) or non-afflictive (akliṣṭa) channels. Vyāsa and Vācaspati explain that even non-afflictive valid knowledge belongs to mutable prakṛti and generates saṁskāras, mirroring Buddhist analysis of skillful versus unskillful mental formations before total nirodha."
+          },
+          {
+            "label": "Abhyāsa, Aparā-Vairāgya & Parā-Vairāgya (1.12–1.16)",
+            "description": "Stilling the two-way river of the mind (Vyāsa's citta-nadī) requires pairing long, uninterrupted, reverent effort toward stillness (abhyāsa, 1.13–1.14) with dispassion (vairāgya). Lower dispassion culminates in sovereign mastery (vaśīkāra-saṁjñā) over both visible and scripturally promised desires (1.15), whereas supreme dispassion (parā-vairāgya, 1.16) arises from direct discernment of puruṣa and forfeits thirst even for the guṇas themselves—resonating with Buddhist virāga and Stoic indifference to externals."
+          },
+          {
+            "label": "Īśvara-Praṇidhāna, Puruṣa-Viśeṣa & Praṇava (1.23–1.29)",
+            "description": "Patañjali offers an expedited devotional path via surrender to Īśvara (1.23), defined strictly in 1.24 as a unique, eternally untouched puruṣa-viśeṣa who neither creates prakṛti nor metes out karma, yet holds the unsurpassed seed of omniscience (1.25) and teaches ancient sages through the sacred syllable Oṁ (1.26–1.28). While commentators from Vyāsa to Vijñānabhikṣu debate Īśvara's active governance, focused recitation and contemplation turn awareness inward (pratyak-cetanā, 1.29), functioning like Buddhist buddhānussati and Tantric mantra-bhāvanā."
+          },
+          {
+            "label": "Obstacles, Citta-Prasādana & Nirbīja Continuum (1.30–1.51)",
+            "description": "After diagnosing nine distractions (antarāyas) and their somatic accompaniments remedied by single-principle practice (1.30–1.32), Patañjali prescribes four relational attitudes—maitrī, karuṇā, muditā, and upekṣā (1.33, matching the Buddhist brahmavihāras)—and optional stabilizing anchors (1.34–1.39). Thus quieted like a flawless crystal (1.41), citta ascends through four sabīja samāpattis (savitarka, nirvitarka, savicāra, nirvicāra) to error-free ṛtambharā prajñā (1.48), before virāma-pratyaya dissolves even cognitive seeds into nirbīja samādhi (1.18, 1.51)."
+          }
+        ]
+      },
+      {
+        "label": "3. Sādhana Pāda — Kleśas, Karma, Suffering & External Limbs",
+        "description": "Sādhana Pāda (Sūtras 2.1–2.55) addresses practitioners whose minds remain turbulent and entangled in active afflictions, shifting from pure absorption to diagnostic etiology and actionable purification. Opening with kriyā-yoga and the five kleśas, it frames liberation through a fourfold medical model before establishing the five external limbs (bahiraṅga) of aṣṭāṅga yoga.",
+        "children": [
+          {
+            "label": "Kriyā-Yoga & the Five Root Kleśas (2.1–2.9)",
+            "description": "Because restless minds cannot leap straight into nirodha, Sūtra 2.1 prescribes kriyā-yoga—austerity (tapas), scriptural/mantric study (svādhyāya), and surrender to Īśvara—to induce samādhi and attenuate the five kleśas (2.2). Avidyā—positive misperception mistaking the impermanent, impure, painful, and non-self for eternal, pure, joyful, and Self (2.5)—acts as the field nurturing egoism (asmitā), attachment (rāga), aversion (dveṣa), and instinctive fear of death (abhiniveśa), paralleling the Buddhist triad of ignorance, craving, and aversion."
+          },
+          {
+            "label": "Subtle Kleśa Involution & Karmāśaya Mechanics (2.10–2.14)",
+            "description": "While meditation (prasaṅkhyāna) destroys active afflictive waves (2.11) and roasts latent seeds so they cannot sprout, Vyāsa notes on 2.10 that subtle kleśa potentials vanish totally only through pratiprasava—the involution of citta back into prakṛti. Rooted in active kleśas, the karmic reservoir (karmāśaya, 2.12–2.14) ripens across present or future births into specific species (jāti), lifespan (āyus), and pleasant or painful experiences (bhoga), echoing Pāli Buddhist kamma-vipāka dependent on craving."
+          },
+          {
+            "label": "Caturvyūha Medical Model & Tripartite Duḥkha (2.15–2.17)",
+            "description": "Vyāsa organizes Sūtras 2.15–2.26 upon classical Indian medicine (caturvyūha): disease (heya, conditioned duḥkha), cause (heya-hetu, draṣṭṛ-dṛśya-saṁyoga), health (hāna, kaivalya), and cure (hānopāya, unbroken viveka-khyāti). For the sensitive discerning yogi (vivekin), all conditioned pleasure is fraught with transformation-pain (pariṇāma), anxiety (tāpa), subliminal conditioning (saṁskāra), and guṇa conflict (2.15), yet future pain remains avoidable (2.16) because saṁyoga is purely cognitive rather than substantial, recalling the Four Noble Truths."
+          },
+          {
+            "label": "Yamas, Niyamas & Pratipakṣa-Bhāvana (2.29–2.45)",
+            "description": "Before meditation matures, Patañjali requires universal, exception-free ethical vows (mahāvrata, 2.31)—non-harming (ahiṁsā), truthfulness, non-stealing, celibacy/restraint, and non-possessiveness—paired with five personal observances (śauca, santoṣa, tapas, svādhyāya, īśvara-praṇidhāna). Whenever destructive impulses arise, Sūtras 2.33–2.34 command cognitive counter-cultivation (pratipakṣa-bhāvana) across Vyāsa's eighty-one-fold vitarka matrix, paralleling Stoic prosochē and Buddhist vitakkasaṇṭhāna before detailing the extraordinary fruits of perfected ethical vows (2.35–2.45)."
+          },
+          {
+            "label": "Āsana Minimalism, Prāṇāyāma & Pratyāhāra (2.46–2.55)",
+            "description": "Against modern postural hypertrophy, Bryant emphasizes that Patañjali devotes only three sūtras (2.46–2.48) to āsana, defining it solely as steady, comfortable seated posture (sthira-sukham) achieved by relaxing effort and meditating on infinity to transcend pairs of opposites (dvandvas). Regulated breath suspension (prāṇāyāma, 2.49–2.53) then thins the veil covering sattvic lucidity (prakāśāvaraṇa) and fits the mind for concentration, while pratyāhāra (2.54–2.55) withdraws senses from objects to mirror settled citta—anticipating both Haṭha respiratory mastery and Buddhist ānāpānasati."
+          }
+        ]
+      },
+      {
+        "label": "4. Vibhūti Pāda — Antaraṅga, Saṁyama & Siddhi Discernment",
+        "description": "Vibhūti Pāda (Sūtras 3.1–3.55) unites the three internal limbs—dhāraṇā, dhyāna, and samādhi—into the integrated contemplative instrument of saṁyama while grounding supernormal capacities in Sāṅkhya transformation theory. Even while cataloguing mastery over time, language, cosmology, elements, and senses, Patañjali insists that powers remain outward distractions unless renounced for pure discernment.",
+        "children": [
+          {
+            "label": "Antaraṅga Triad, Saṁyama & Relativity to Nirbīja (3.1–3.8)",
+            "description": "Binding attention to a single locus (dhāraṇā, 3.1), sustaining unbroken cognitive flow (dhyāna, 3.2), and dissolving self-awareness solely into the object's essence (samādhi, 3.3) coalesce on one support as saṁyama (3.4), igniting direct intuitive insight (prajñāloka, 3.5) applied across graduated stages (3.6). Crucially, Sūtras 3.7–3.8 declare that while saṁyama is internal (antaraṅga) compared to the five external limbs, it remains external (bahiraṅga) to seedless nirbīja samādhi because it still leans on a cognitive object."
+          },
+          {
+            "label": "Dharma-, Lakṣaṇa- & Avasthā-Pariṇāma in Mind & Matter (3.9–3.15)",
+            "description": "Sūtras 3.9–3.12 describe the mind's real contemplative transformations through nirodha-pariṇāma (cultivating tranquil flow, praśānta-vāhitā), samādhi-pariṇāma, and ekāgratā-pariṇāma. Extending this to senses and physical elements, Sūtras 3.13–3.15 formulate Sāṅkhya-Yoga's unified transformation theory across characteristic (dharma), temporal phase (lakṣaṇa), and intensity state (avasthā) within an enduring substratum (dharmin) governed by sequence (krama)—contrasting Buddhist flux (anitya) without substrate."
+          },
+          {
+            "label": "Sphoṭa, Karmic Traces & Somatic-Center Saṁyamas (3.16–3.34)",
+            "description": "Applying saṁyama to threefold transformations unlocks temporal knowledge (3.16), dissolving mutual superimposition between word, object, and cognition (3.17—invoking Vyāsa's sphoṭa-like semantic unity alongside Tantric and Nāgeśa's grammatical parallels), direct perception of saṁskāras (3.18), telepathy (3.19–3.20), and invisibility (3.21, where Bryant notes the 196-sūtra variant etena śabdādyantardhānam uktam in Bhoja). Subsequent sūtras direct saṁyama onto death omens, ethical strengths, sun/moon/pole-star cosmology, navel, throat, chest kūrma-nāḍī, crown light, and the heart seat of citta (3.22–3.34)."
+          },
+          {
+            "label": "Bhūta-Jaya, Indriya-Jaya & Mahā-Videhā (3.38–3.48)",
+            "description": "Through saṁyama on the bond between body and mind, vital winds (udāna and samāna), space-body lightness (laghu-tūla-samāpatti), and unimagined extra-somatic cognition (mahā-videhā, 3.43), the yogi dissolves the veil covering inner light. Fivefold saṁyama on gross form, inherent essence, subtle tanmātra, guṇa-conjunction, and teleological purpose confers mastery over the five elements (bhūta-jaya, yielding the eight classic siddhis like aṇimā and bodily perfection, 3.44–3.46) and over the senses (indriya-jaya, 3.47–3.48), resonating with Tantric bhūta-śuddhi."
+          },
+          {
+            "label": "Siddhi Obstacles, Moment-Sequence Wisdom & Parity (3.35–3.37, 3.49–3.55)",
+            "description": "Sūtra 3.35 distinguishes puruṣa from buddhi-sattva, yet 3.37 warns that supernormal intuitive senses (prātibha, 3.36) are attainments in worldly emergence (vyutthāna) that act as obstructions (upasargas) to samādhi. Even upon attaining sorrowless omniscience (viśokā, 3.49) and celestial invitations (3.51), the yogi must renounce attachment to powers (3.50) and focus saṁyama on temporal moments and their sequence (kṣaṇa-tat-krama, 3.52) to birth saving vivekaja-jñāna (3.53–3.54)—reaching kaivalya only when purified sattva equals puruṣa in clarity (3.55), echoing Marcus Aurelius's reduction of experience to the mathematical instant."
+          }
+        ]
+      },
+      {
+        "label": "5. Kaivalya Pāda — Created Minds, Witness Mechanics & Liberation",
+        "description": "Kaivalya Pāda (Sūtras 4.1–4.34) resolves remaining ontological and epistemological puzzles—from non-meditative siddhis and karmic vāsanās to the refutation of Buddhist idealism—before revealing how a non-self-luminous mind reflects immutable puruṣa. Its climax in Dharmamegha-samādhi and guṇa involution completes Patañjali's dualist soteriology, reinforced by Bryant's Concluding Reflections.",
+        "children": [
+          {
+            "label": "Five Origins of Siddhis, Prakṛtyāpūra & Nirmāṇa-Citta (4.1–4.6)",
+            "description": "Sūtra 4.1 classifies siddhis arising from birth, herbs (rasāyana), mantra, austerity, and samādhi, explaining radical metamorphosis (4.2) via prakṛtyāpūra—the surging overflow of latent capacities already pre-existing in prakṛti once obstacles are pierced like a farmer breaching a dike (kṣetrikavat, 4.3). Multiple created minds (nirmāṇa-cittas) emerge solely from bare ego-sense (asmitā-mātra, 4.4) directed by one original mind (4.5), yet only a meditation-born mind remains devoid of binding karmic residue (anāśaya, 4.6), recalling Mahāyāna nirmāṇakāya projections."
+          },
+          {
+            "label": "Yogi Karma, Latent Vāsanās & Beginningless Will-to-Live (4.7–4.11)",
+            "description": "Unlike ordinary actions—white, black, or mixed—a realized yogi's action is neither white nor black (aśuklākṛṣṇa, 4.7), producing no fresh rebirth-bearing residue (comparable to Bhagavad Gītā niṣkāma karma). Because memory and subliminal imprints share one identical form (4.9) across vast temporal gaps, beginningless latent tendencies (vāsanās) persist driven by the primal wish for self-continuation (āśiṣ, 4.10), yet collapse altogether when their four supports—cause, fruit, mind-substratum, and sensory object—are severed (4.11)."
+          },
+          {
+            "label": "Unchanging Puruṣa, Non-Self-Luminous Citta & Reflection (4.18–4.23)",
+            "description": "Because the fluctuations of citta are constantly known by an unchanging master (apariṇāmitvāt, 4.18), Sūtra 4.19 argues against Buddhist svasaṁvedana that the mind cannot be self-luminous (na tat svābhāsam), as it is an object of perception (dṛśya) incapable of knowing both object and self simultaneously (4.20) without incurring infinite regress and memory confusion (4.21). Pure awareness (citi), though non-migrating (apratisaṅkramā), perceives cognitions when reflected into dual-colored buddhi (4.22–4.23)—igniting the famed single- versus double-reflection debate between Vācaspati Miśra and Vijñānabhikṣu."
+          },
+          {
+            "label": "Gravitation Toward Kaivalya & Dharmamegha-Samādhi (4.24–4.31)",
+            "description": "Though variegated by countless vāsanās, the composite mind exists solely for another—puruṣa (parārtham, 4.24). Direct discernment silences existential brooding over self-identity (4.25) and slopes the mind steeply toward kaivalya (4.26), while stray impressions erupting in unguarded intervals (chidras, 4.27) are dismantled by the same method as the kleśas (4.28) until utter disinterest even in omniscience (akusīda) ushers in dharmamegha-samādhi (4.29), extinguishing all afflictions and karma (4.30–4.31) in sharp contrast to the Mahāyāna Bodhisattva's world-engaged dharmameghā-bhūmi."
+          },
+          {
+            "label": "Guṇa Involution, Citi-Śakti Autonomy & Bryant's Apparatus (4.32–4.34)",
+            "description": "Once purpose-fulfilled guṇas terminate their sequential mutations (krama-samāpti, 4.32–4.33), Sūtra 4.34 defines kaivalya as both the involution (pratiprasava) of the guṇas devoid of any purpose for puruṣa and the eternal abidance of pure consciousness (citi-śakti) in its own autonomous nature. Bryant's Concluding Reflections, Chapter Summaries, Devanāgarī appendix, and Word Index underscore that this dualist cessation of mental constructs—while echoing Stoic freedom from passion and Buddhist cessation—resists both Advaitic monism and modern fitness reductionism."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "Caturvyūha: The Fourfold Medical Architecture (2.15–2.26)",
+      "content": "Vyāsa organizes Sūtras 2.15 through 2.26 upon the classical Indian medical paradigm (cikitsā-śāstra), treating liberation not as mythic reward but as systematic clinical therapy. The four stages map cleanly onto Patañjali's sequence: the disease to be removed (heya) is future conditioned suffering (2.15–2.16); the cause of the disease (heya-hetu) is cognitive conjunction (saṁyoga) between Seer and Seen (2.17); health or cessation (hāna) is the permanent dissolution of ignorance and entanglement (2.25); and the curative regimen (hānopāya) is unbroken discriminative discernment (viveka-khyāti, 2.26). Crucially, Sūtra 2.16 specifies that only future suffering (heyaṁ duḥkham anāgatam) can be avoided, because past pain is spent and present pain is already unfolding—freeing contemplative effort from futile regret. Just as Vyāsa's sensitive eyeball analogy (akṣipātrakalpa) shows why only the refined vivekin detects discomfort in ordinary pleasures, the diagnostic model treats subtle restlessness as a curable symptom rather than a permanent flaw in awareness."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Pratipakṣa-Bhāvana and the 81-Fold Vitarka Matrix (2.33–2.34)",
+      "content": "When unwholesome impulses (vitarkas)—such as violence, deceit, theft, greed, or hostility—invade open awareness, Sūtra 2.33 prescribes pratipakṣa-bhāvana: actively cultivating their opposite cognitive perspective rather than merely repressing the impulse by brute willpower. In Sūtra 2.34, Patañjali and Vyāsa dissect every destructive vitarka along an exhaustive eighty-one-fold analytical grid: whether enacted directly, instigated through others, or silently approved; whether propelled by greed (lobha), anger (krodha), or delusion (moha); and whether mild, moderate, or intense. By holding clearly in mind that every entry in this matrix yields an endless harvest of suffering (duḥkha) and ignorance (ajñāna), the practitioner dismantles self-justifying rationalizations before action solidifies into fresh karmāśaya. Cultivating the opposite does not mean forcing sentimental cheerfulness, but repeatedly illuminating the causal chain connecting reactive contraction to future pain."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Vṛtti–Saṁskāra Wheel and Nirodhaja Disarmament (1.5, 1.50–1.51)",
+      "content": "Patañjali diagnoses mental turbulence as a self-perpetuating recursive wheel rather than isolated stray thoughts: every cognitive modification (vṛtti) deposits a latent subliminal impression (saṁskāra) in citta, and those latent impressions ripen back into fresh vṛttis along Vyāsa's two-way river (citta-nadī). Rather than attacking individual worldly thoughts piecemeal, Yoga intervenes at the level of saṁskāra-competition through Sūtras 1.50 and 1.51. The truth-bearing wisdom (ṛtambharā prajñā) generated in purified absorption produces potent cessation-oriented impressions (taj-jaḥ saṁskāraḥ) that systematically inhibit and crowd out ordinary outgoing conditioning (vyutthāna-saṁskāras). Finally, when supreme dispassion arrests even that pure cognitive impression (tasyāpi nirodhe, 1.51), the entire wheel ceases spinning and awareness rests in seedless absorption (nirbīja samādhi)."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Citta-Prasādana: Four Relational Antidotes Before Absorption (1.33)",
+      "content": "Before prescribing respiratory or subtle-sensory concentration anchors (1.34–1.39), Patañjali establishes Sūtra 1.33 as an essential relational hygiene (citta-prasādana or parikarma) for pacifying comparative reactivity. The practitioner intentionally meets four social conditions with four calibrated attitudes: friendliness (maitrī) toward the happy to neutralize envy; compassion (karuṇā) toward the afflicted to uproot indifference and hostility; sympathetic joy (muditā) toward the virtuous to dissolve competitive resentment; and equanimity (upekṣā) toward the wicked to forestall righteous anger. Vyāsa, Vācaspati Miśra, and Hariharānanda Āraṇya emphasize that unaddressed interpersonal envy, spite, and moral agitation inject chronic rajas and tamas into the mind-field, sabotaging any attempt at one-pointedness. By systematically clearing these four relational triggers, the knowing space of awareness becomes translucent enough for dhyāna and samāpatti to take root."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "Varaṇa-Bheda: Removing Barriers Instead of Coercing Nature (4.2–4.3)",
+      "content": "Sūtras 4.2 and 4.3 articulate a foundational causal principle for Sāṅkhya-Yoga practice: instrumental causes (nimitta)—such as ethical merit, austerity, herbs, or contemplative discipline—do not act as efficient forces coercing passive matter into inventing novel states (nimittam aprayojakaṁ prakṛtīnām). Under satkāryavāda, all subtle capacities, sattvic clarity, and psycho-physical possibilities already reside latently within omnipresent prakṛti; what appears as miraculous creation is simply the surging overflow (prakṛtyāpūra) of latent nature once obstruction is cleared. Patañjali calls this mechanism varaṇa-bheda—piercing the confining barrier—modeled on Vyāsa's farmer who cuts an irrigation dike rather than hauling water uphill. Applied across the text, ethical discipline, prāṇāyāma (2.52), and Mahā-videhā (3.43) all operate negatively by removing the veil (āvaraṇa-kṣaya) that blocks inherent sattvic lucidity from shining forth."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Citta-Vṛtti-Nirodha and the Fivefold Vṛtti Taxonomy (1.2–1.11)",
+      "content": "Patañjali defines yoga in Sūtra 1.2 not as cosmic merging, but as citta-vṛtti-nirodhaḥ—the deliberate cessation of the modifications of the material mind-field across Vyāsa's five mental grounds (kṣipta, mūḍha, vikṣipta, ekāgra, niruddha). Exhaustively catalogued in 1.5–1.11, every fluctuation falls into valid cognition (pramāṇa: perception, inference, reliable testimony), misperception (viparyaya, positive error such as mistaking rope for snake), verbal conceptualization without referent (vikalpa, such as 'consciousness of puruṣa' spoken as if separate), deep sleep resting on tamasic absence (nidrā), or retention of prior experience (smṛti). Each of the five operates in afflictive (kliṣṭa, kleśa-driven) or non-afflictive (akliṣṭa, discernment-oriented) modes, showing that even accurate reasoning must first become akliṣṭa and eventually fall silent. Only when all five cease does the optical confusion of vṛtti-sārūpyam (1.4) dissolve so the Seer abides in its own pure nature (1.3)."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Avidyā as Field, the Five Kleśas, and Karmāśaya (2.3–2.14)",
+      "content": "Sādhana Pāda traces empirical bondage to five root afflictions (kleśas): fundamental ignorance (avidyā), ego-identification (asmitā), attachment to pleasure (rāga), aversion to pain (dveṣa), and instinctive terror of annihilation (abhiniveśa, persisting even in the learned). Far from being a mere intellectual lack, Sūtra 2.5 defines avidyā as positive misapprehension—treating the impermanent as eternal, the impure body-mind as pure, painful existence as blissful, and non-self prakṛti as the true Self—acting as the generative soil (kṣetra, 2.4) in which the other four afflictions reside in dormant (prasupta), attenuated (tanu), interrupted (vicchinna), or active (udāra) states. Fueled by these kleśas, actions accumulate into the karmic reservoir (karmāśaya, 2.12), which as long as its afflictive root remains intact ripens into birth-species (jāti), lifespan (āyus), and hedonic pleasure or pain (bhoga, 2.13–2.14). Consequently, liberation requires drying up the kleśa-husk through prasaṅkhyāna and pratiprasava so karmic seeds lose their power to germinate."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Samāpatti, Ṛtambharā Prajñā, and Sabīja vs. Nirbīja Samādhi (1.41–1.51)",
+      "content": "Once coarse fluctuations subside, the transparent mind enters samāpatti (1.41)—crystal-like absorption that mirrors perceiver (grahītṛ), instrument (grahaṇa), or object (grāhya) across four ascending tiers of cognitive (samprajñāta/sabīja) samādhi. In savitarka samāpatti (1.42), a gross object remains mixed with word, conceptual meaning, and memory; in nirvitarka (1.43), verbal overlay drops away so the gross thing shines directly as pure present form; savicāra and nirvicāra (1.44–1.45) repeat this purification upon subtle tanmātras extending up to unmanifest prakṛti (aliṅga). Mature nirvicāra yields serene internal lucidity (adhyātma-prasāda, 1.47) and truth-bearing wisdom (ṛtambharā prajñā, 1.48), which grasps unique particulars beyond scriptural or inferential generalities (1.49). Because even this sublime wisdom depends on an objective seed (sabīja, 1.46), final release requires arresting cognitive impressions entirely in seedless nirbīja samādhi (1.51)."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Saṁyama, Structural Relativity, and the Siddhi Warning (3.1–3.8, 3.37, 3.50–3.55)",
+      "content": "Vibhūti Pāda integrates concentration (dhāraṇā, binding mind to one locus), meditation (dhyāna, uninterrupted flow of cognition), and absorption (samādhi, shining solely as the object devoid of self-reflection) into the unified triad called saṁyama (3.1–3.4). Directed progressively across meditative levels (3.6), saṁyama reveals temporal transformations, sphoṭa-like linguistic meaning, bodily invisibility, subtle physiological centers, elemental mastery (bhūta-jaya), and sensory conquest (indriya-jaya). Yet Patañjali enforces two sharp guardrails: Sūtras 3.7–3.8 clarify that although saṁyama is internal (antaraṅga) relative to the five outer limbs, it remains external (bahiraṅga) to seedless nirbīja samādhi; and Sūtras 3.37 and 3.50–3.51 warn that supernormal powers (siddhis) are distractions (upasargas) to absorption and temptations of pride like celestial invitations. Liberation demands non-attachment even to sorrowless omniscience (viśokā, 3.49–3.50) until moment-sequence insight yields purified sattva equal in clarity to puruṣa (3.55)."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Dharmamegha-Samādhi, Krama Cessation, and Final Kaivalya (4.29–4.34)",
+      "content": "In Sūtras 4.29 through 4.34, Patañjali completes the trajectory from discriminative insight to absolute ontological isolation. When unbroken viveka-khyāti is held with total indifference even toward its own sublime fruits or spiritual status (prasaṅkhyāne ’py akusīda, 4.29), the absorption called dharmamegha-samādhi ('raincloud of dharma') descends, permanently annihilating kleśas and karma (4.30) and clearing away all obscurations so infinite knowledge stands unobstructed (4.31). With both worldly experience (bhoga) and liberation (apavarga) accomplished, the sequence (krama) of guṇa transformations reaches its boundary (4.32–4.33) and no longer drives future moments for that liberated individual. Sūtra 4.34 defines kaivalya simultaneously from both poles of Yoga dualism: the involution (pratiprasava) of the guṇas back into unmanifest prakṛti and the timeless abidance of pure consciousness (citi-śakti) in its own autonomous nature."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Patañjali and Vyāsa: Separate Authors or One Pātañjalayogaśāstra?",
+      "content": "In Introduction Part II and the Concluding Reflections, Bryant highlights a pivotal philological debate dividing traditional Hindu exegesis from contemporary Indology. Classical scholastic tradition distinguishes the sūtrakāra Patañjali (often hagiographically conflated with the earlier Sanskrit grammarian of the Mahābhāṣya) from Vyāsa, the author of the canonical fourth- or fifth-century CE Yogabhāṣya without which Patañjali's cryptic threads remain nearly unintelligible. Drawing on manuscript colophons, cross-referential syntax, and philosophical consistency, scholars such as Johannes Bronkhorst and Philipp Maas argue instead that 'Patañjali' and 'Vyāsa' represent a single integrated treatise—the Pātañjalayogaśāstra—whose sūtras were selected or composed alongside their auto-commentary. Bryant similarly notes modern scholarly skepticism regarding whether the sub-commentary Pātañjalayogaśāstrabhāṣyavivaraṇa was authored by the Advaita master Ādi Śaṅkara or an eighth-to-ninth-century Vedāntin with deep Yoga sympathies."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Single vs. Double Reflection Theory (Pratibimba-Vāda) in 1.4, 2.20, 4.22",
+      "content": "Because Sāṅkhya-Yoga posits an absolute ontological gulf between inactive, unchanging puruṣa and insentient, mutable citta, commentators clash intensely over how empirical awareness actually occurs. Vācaspati Miśra (Tattvavaiśāradī) champions a single-reflection theory: immutable puruṣa casts its luminosity onto transparent buddhi-sattva just as an unmoving moon reflects on still water, allowing the intellect to appear conscious while puruṣa remains untouched. Vijñānabhikṣu (Yogavārttika) attacks Vācaspati's model as incoherently leaving puruṣa oblivious to experience—since an unreflected mirror cannot know the reflected image—and counters with a mutual double-reflection theory (bimba-pratibimba-vāda). For Vijñānabhikṣu, not only does puruṣa's light illuminate buddhi, but buddhi's object-shaped cognition reflects back into puruṣa without altering puruṣa's immutable essence, much as a red flower tints a crystal only in appearance."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "The Minimalist vs. Active Cosmic Theology of Īśvara (1.23–1.29)",
+      "content": "Sūtras 1.23–1.29 introduce Īśvara as the doctrinal hallmark separating theistic Yoga (seśvara-sāṅkhya) from atheistic Sāṅkhya, yet classical exegetes diverge sharply over the scope of Īśvara's agency. Strictly read, Sūtra 1.24 defines Īśvara minimally as a unique puruṣa (puruṣa-viśeṣa) eternally untouched by kleśas, karma, fruition, or latent traces—neither creating prakṛti nor governing karma—who acts solely through an assumed pure sattvic instrument (prakṛṣṭa-sattva) as primordial teacher of ancient sages (1.26) and meditative anchor symbolized by Oṁ (1.27–1.28). While Vācaspati Miśra remains relatively restrained within Sāṅkhya dualism, Śaṅkara's Vivaraṇa and especially the later devotional scholar Vijñānabhikṣu expand Īśvara into an active cosmic lord who guides prakṛti and bestows liberating grace (anugraha). Bryant shows that this exegetical spectrum fueled enduring debates over whether Īśvara-praṇidhāna is an optional contemplative aid or the supreme unifying engine of liberation."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "The 195 vs. 196 Sūtra Variant at Vibhūti Pāda 3.21–3.22",
+      "content": "In translating Vibhūti Pāda, Bryant calls explicit philological attention to the textual bifurcation around Sūtra 3.21 that generates two competing sūtra totals across classical and modern editions. After Sūtra 3.21 (kāya-rūpa-saṁyamāt...) explains bodily invisibility through arresting the perceptible light-form (grāhya-śakti-stambha), Vyāsa's Yogabhāṣya includes the sentence etena śabdādyantardhānam uktam ('by this, the disappearance of sound and the other sensory qualities is also explained'). Vyāsa, Śaṅkara's Vivaraṇa, Vācaspati Miśra, Vijñānabhikṣu, and Hariharānanda Āraṇya read that clause as part of Vyāsa's prose gloss, yielding 55 sūtras in Vibhūti Pāda and 195 sūtras across the whole text. By contrast, Bhoja Rāja's eleventh-century Rājamārtaṇḍa—followed by modern lineages such as B.K.S. Iyengar—counts the clause as an independent Sūtra 3.22, yielding 196 sūtras and demonstrating how porous the oral boundary between aphorism and bhāṣya remained in early Sanskrit transmission."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Taxonomy of Samprajñāta Stages & Bhava-Pratyaya (1.17–1.19)",
+      "content": "Classical commentators divide over the exact internal structure of cognitive absorption (samprajñāta samādhi) in Sūtra 1.17—vitarka, vicāra, ānanda, and asmitā—and its border with objectless asamprajñāta samādhi (1.18). Vācaspati Miśra proposes an inclusive descending cascade in which savitarka encompasses all four factors (gross object, subtle cause, sattvic bliss, and ego-sense), gradually shedding coarser layers until sāsmita retains only pure I-ness. Vijñānabhikṣu rejects Vācaspati's inclusive scheme, arguing that subtle objects cannot co-occupy coarse vitarka focus and treating ānanda and asmitā as distinct successive objects culminating in reflection upon pure awareness. Turning to Sūtra 1.19, Vyāsa and his successors highlight the grave soteriological warning regarding bhava-pratyaya: disembodied deities (videhas) and prakṛti-dissolved yogis (prakṛti-layas) enter long-lasting objectless stasis without viveka-khyāti, inevitably falling back into rebirth unlike deliberate upāya-pratyaya practitioners propelled by faith, vigor, mindfulness, samādhi, and wisdom (1.20)."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Buddhism: Shared Contemplative Lexicon vs. Refutation of Vijñānavāda",
+      "content": "Throughout the commentary, Bryant underscores Patañjali's striking terminological overlap with Buddhist abhidharma and meditation manuals alongside sharp metaphysical antagonism. Shared doctrinal structures include nirodha, samādhi, prajñā, smṛti, the five spiritual faculties of faith, energy, mindfulness, absorption, and wisdom (1.20), the four brahmavihāras of friendliness, compassion, joy, and equanimity (1.33), the fourfold medical caturvyūha (2.15–2.26), and the Mahāyāna-resonant term dharmamegha-samādhi (4.29). Yet Patañjali explicitly rejects Buddhist impermanence without substrate (kṣaṇikatva) and non-self (anātman) by positing both an enduring material substratum (dharmin, 3.14) and an eternal witness consciousness (puruṣa, 4.18). Most decisively, Sūtras 4.14–4.17 attack Yogācāra/Vijñānavāda idealism (citta-mātra / eka-citta-tantra), arguing that one identical public object produces conflicting emotional reactions across independent minds and thus exists objectively in prakṛti."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Kashmir Shaivism: Svarūpa-Avasthāna vs. Dynamic Svātantrya",
+      "content": "Trika, Spanda, and Pratyabhijñā Shaivism share Patañjali's core phenomenological insight that ordinary suffering arises when pure awareness mistakes restless conceptual constructs (vṛttis/vikalpas) for its identity, and that quieting thought reveals an unconstructed knowing space (svarūpa, 1.3). Both traditions also deploy reflection analogies (ābhāsa/pratibimba) and recognize sudden non-sequential intuition (pratibhā/tāraka, 3.33, 3.54) beyond discursive mind. At the ontological root, however, Abhinavagupta and Kashmir Shaiva masters explicitly critique Sāṅkhya-Yoga dualism as partial and dry: whereas Patañjali's puruṣa is strictly inactive (akartṛ), non-creator, and eternally divorced from insentient prakṛti (4.19, 4.34), Kashmir Shaivism holds that consciousness (Paramaśiva) is dynamically creative (svātantrya-śakti), manifesting the cosmos as its own vibration. Consequently, while Yoga culminates in isolating witness consciousness from matter (kaivalya), Pratyabhijñā culminates in recognizing every sensory appearance as joyful non-dual consciousness itself."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Tantra: Mantra, Subtle-Body Centers & Transmutation vs. Renunciation",
+      "content": "Patañjali's Yoga Sūtras share substantial contemplative terrain with Śākta, Kaula, and Vajrayāna Tantra, particularly across Chapters 1 and 3. Both traditions treat sacred sound as ontologically grounded rather than arbitrary convention, reflected in Patañjali's contemplation on Praṇava or Oṁ (1.27–1.28), Vyāsa's sphoṭa-like account of unified linguistic meaning (3.17), and mantra-born siddhis (4.1). Likewise, Vibhūti Pāda maps subtle-body physiology—including the prāṇic winds udāna and samāna (3.39–3.40), navel wheel (nābhi-cakra), throat pit, chest kūrma-nāḍī, crown light (mūrdha-jyotis), and heart seat (3.29–3.34)—alongside systematic mastery of the five elements (bhūta-jaya, 3.44). Nevertheless, their soteriological trajectories diverge sharply at the level of valuation. Where Tantra consecrates sensory potency, embodied energy, and śakti as sacred vehicles for non-dual transmutation, Patañjali views all transformations of prakṛti as inherently tethered to duḥkha (2.15) and directs prāṇāyāma, pratyāhāra, and saṁyama toward dispassion and nature's final involution (pratiprasava)."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Stoicism: Vṛtti-Sārūpyam, Phantasia Assent & Pratipakṣa Framing",
+      "content": "Classical Pātañjala Yoga exhibits deep practical parallels with Roman Stoicism—Epictetus, Marcus Aurelius, and Seneca—as a cognitive-therapeutic discipline for dismantling emotional bondage. Patañjali's diagnosis of vṛtti-sārūpyam (1.4) and positive error (avidyā, 2.5) closely mirrors the Stoic account of how an involuntary impression (phantasia) turns into destructive passion (pathos) only when the ruling faculty (hēgemonikon) grants rash assent (synkatathesis). Similarly, pratipakṣa-bhāvana (2.33–2.34) and vaśīkāra dispassion (1.15) function like Stoic prosochē, cognitive counter-framing, and indifference toward externals (adiaphora), while Patañjali's moment-sequence insight (kṣaṇa-tat-krama, 3.52) recalls Marcus Aurelius's reduction of experience to the bare mathematical instant. Ontologically, however, Stoicism grounds virtue in a monistic, material, providential Logos calling for civic engagement (oikeiōsis), whereas Yoga rejects cosmic entanglement as duḥkha and pursues transcendent cessation in kaivalya."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Classical Rāja Yoga vs. Modern Postural Culture & Advaita Vedānta",
+      "content": "In Introduction Part I–III and the Concluding Reflections, Bryant dismantles two widespread contemporary distortions of Patañjali's system: reducing yoga to modern postural aerobics and conflating dualistic kaivalya with Advaita Vedānta monism. Quantitatively, out of 195 sūtras, Patañjali devotes only three terse aphorisms (2.46–2.48) to āsana—defining it minimally as steady, comfortable seated posture (sthira-sukham) attained by relaxing effort and contemplating infinity so pairs of opposites no longer disturb breath regulation—in marked contrast to medieval Haṭha Yoga manuals and modern studio culture. Philosophically, although Śaṅkara's Vivaraṇa and later Neo-Vedāntic interpreters lean toward non-dual Brahman-Ātman identity, Patañjali explicitly proves an infinite plurality of witness selves (puruṣa-bahutva, 2.22) and defends an eternally real, non-illusory prakṛti (4.12–4.16). Preserving this distinction honors classical Rāja Yoga as a rigorous science of mental cessation rather than generic relaxation or pantheistic union."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Clear Crystal Beside a Hibiscus Blossom (Abhijāta Maṇi / Sphaṭika-Japā, Sūtras 1.41 & 4.22–4.23)",
+      "explanation": "In Sūtra 1.41, Patañjali compares a mind whose turbulent fluctuations have subsided to a flawless, transparent crystal (abhijāta maṇi) that completely takes on the hue and contours of whatever object sits near it (tat-stha-tad-añjanatā)—whether perceiver, instrument of perception, or perceived object. Classical commentators (Vyāsa, Vācaspati Miśra, and Vijñānabhikṣu) illustrate this with a clear quartz crystal (sphaṭika) resting beside a crimson hibiscus flower (japā): the crystal appears entirely red to an observer without absorbing redness into its own essence, illuminating both how purified citta mirrors meditative objects in samāpatti and how immutable puruṣa appears tinged by buddhi's states without undergoing real change."
+    },
+    {
+      "title": "The Two-Way River of the Mind (Citta-Nadī Ubhayato-Vāhinī, Vyāsa on Sūtra 1.12)",
+      "explanation": "Commenting on Sūtra 1.12, Vyāsa likens the mind-stream (citta-nadī) to a single river capable of flowing in two opposite directions (ubhayato-vāhinī): downward along the channel of worldly entanglement and sorrow (saṁsāra-prāgbhāra) when driven by afflictive desires, or upward toward discriminative knowledge and ultimate freedom (kaivalya-prāgbhāra, echoed in 4.26) when guided by discernment. In this hydrological simile, dispassion (vairāgya) erects dams that block off the tempting tributary streams rushing toward sensory objects, while sustained practice (abhyāsa) carves and deepens the channel carrying awareness steadily toward peace and liberation."
+    },
+    {
+      "title": "The Sensitive Eyeball and Poison-Laced Honey (Akṣipātrakalpa & Madhu-Viṣa, Vyāsa on Sūtra 2.15)",
+      "explanation": "To explain why only the discerning yogi (vivekin) experiences all conditioned existence as suffering (2.15) while ordinary people relish worldly pleasures, Vyāsa compares the discriminating intellect to an exquisitely sensitive eyeball (akṣipātrakalpa). A fine filament of wool or cobweb falling across the forearm or chest goes completely unnoticed, yet the exact same thread landing on the eyeball causes immediate, sharp distress; likewise, rajasic and tamasic habit numbs ordinary minds to subtle existential friction that a sattva-purified yogi registers immediately. Vyāsa pairs this with the metaphor of food or honey mixed with poison (madhu-viṣa-sampṛkta): however sweet on the tongue, a discerning person rejects it because its inevitable consequence is fatal harm."
+    },
+    {
+      "title": "The Dancer Retiring from the Stage (Nartakī, Commentaries on Sūtra 2.22)",
+      "explanation": "In Sūtra 2.22 (kṛtārthaṁ prati naṣṭam apy anaṣṭaṁ tad-anya-sādhāraṇatvāt), Patañjali states that although prakṛti ceases for one whose purpose has been fulfilled, it is not annihilated because it remains common to all other selves. Illuminating this verse through classical Sāṅkhya-Yoga imagery, Vācaspati Miśra compares prakṛti to a dancer (nartakī) performing on stage: once a particular spectator recognizes her display completely and loses all curiosity, she bows and withdraws from his field of experience, yet continues dancing effortlessly before all other members of the audience—preserving both personal liberation and an infinite plurality of puruṣas."
+    },
+    {
+      "title": "The Lodestone and Iron (Ayaskānta-Maṇi, Vyāsa on Sūtras 1.4 & 4.17)",
+      "explanation": "Vyāsa deploys the classical magnet analogy (ayaskānta-maṇi) at two decisive junctures to preserve Sāṅkhya-Yoga's strict dualist mechanics without attributing physical action to consciousness. At 1.4 and 2.20, immutable puruṣa moves and illuminates insentient citta solely through passive proximity (sannidhi), just as a stationary lodestone induces movement in adjacent iron filings without altering its own substance or exerting effort. At 4.17, Vyāsa turns the same image outward against Buddhist idealism: external objects (vastu) act like a magnet pulling and coloring the iron-like mind (ayas-sadharmakaṁ cittam) whenever epistemic contact occurs, proving that objects exist independently of cognition."
+    },
+    {
+      "title": "The Farmer Breaching the Irrigation Dike (Kṣetrikavat, Sūtra 4.3 & Vyāsa)",
+      "explanation": "Clarifying how moral merit, asceticism, or yogic practice triggers radical transformation in Sūtra 4.3 (varaṇa-bhedas tu tataḥ kṣetrikavat), Patañjali compares instrumental causes to a farmer (kṣetrika) irrigating farmland. As Vyāsa details, when a farmer wishes to water a lower paddy plot from an elevated canal or reservoir, he neither manufactures water out of dry soil nor lifts it bucket by bucket; he simply cuts an opening in the earthen embankment blocking the flow (varaṇa-bheda), and gravity allows the abundant water to flood the field spontaneously. Similarly, yogic discipline never coerces or invents new properties in passive matter, but merely removes obstructing barriers so omnipresent prakṛti pours naturally into higher alignment."
+    }
+  ]
+}

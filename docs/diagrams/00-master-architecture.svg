@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 690" width="1180" height="690" role="img" aria-label="00 · Master Synthesis Architecture (Level 0 Macro Blueprint)">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1180" height="690" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">00 · Master Synthesis Architecture (Level 0 Macro Blueprint)</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">From 4 lay obstacles through 5 streams &amp; 5 operating layers into daily liberation execution. Drill down into 01A–04A.</text>
+<line x1="28" y1="66" x2="1152" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<rect x="25" y="195" width="1130" height="145" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#3F3A34" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="37" y="214" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#3F3A34">FIVE CANONICAL STREAMS (SUB-NODES 01A–01E)</text>
+<rect x="25" y="365" width="1130" height="145" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#533E85" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="37" y="384" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#533E85">UNIFIED 5-LAYER LAY OPERATING SYSTEM (SEE 02 &amp; 03)</text>
+<rect x="40" y="530" width="825" height="130" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#236455" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="52" y="549" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#236455">DAILY OPERATIONAL CADENCE (SEE 04 &amp; 04A)</text>
+<path d="M 155.0 155.0 C 155.0 190.0, 140.0 190.0, 140.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 435.0 170.0 C 435.0 197.5, 360.0 197.5, 360.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 715.0 155.0 C 715.0 190.0, 580.0 190.0, 580.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1005.0 155.0 C 1005.0 190.0, 800.0 190.0, 800.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1005.0 155.0 C 1005.0 190.0, 1030.0 190.0, 1030.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 140.0 313.0 C 140.0 354.0, 142.5 354.0, 142.5 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 360.0 313.0 C 360.0 354.0, 367.5 354.0, 367.5 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 580.0 313.0 C 580.0 354.0, 592.5 354.0, 592.5 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 800.0 313.0 C 800.0 354.0, 817.5 354.0, 817.5 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1030.0 329.0 C 1030.0 362.0, 817.5 362.0, 817.5 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 360.0 313.0 C 360.0 354.0, 1040.0 354.0, 1040.0 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 580.0 313.0 C 580.0 354.0, 1040.0 354.0, 1040.0 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 800.0 313.0 C 800.0 354.0, 1040.0 354.0, 1040.0 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 1030.0 329.0 C 1030.0 362.0, 1040.0 362.0, 1040.0 395.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 142.5 499.0 C 142.5 529.5, 455.0 529.5, 455.0 560.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 367.5 499.0 C 367.5 529.5, 180.0 529.5, 180.0 560.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 592.5 499.0 C 592.5 529.5, 455.0 529.5, 455.0 560.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 817.5 484.0 C 817.5 522.0, 180.0 522.0, 180.0 560.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1040.0 499.0 C 1040.0 529.5, 730.0 529.5, 730.0 560.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 300.0 596.5 C 317.5 596.5, 317.5 596.5, 335.0 596.5" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 575.0 596.5 C 592.5 596.5, 592.5 596.5, 610.0 596.5" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 850.0 596.5 C 867.5 596.5, 867.5 599.0, 885.0 599.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="40" y="82" width="230" height="73" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="40" y="82" width="230" height="4" rx="2" fill="#9A3412"/>
+<text x="51" y="100" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">LAY OBSTACLE</text>
+<text x="51" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stress &amp; Hyper-Control</text>
+<text x="51" y="137" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">External obsession, reactivity</text>
+</g>
+<g filter="url(#shadow)"><rect x="320" y="82" width="230" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="320" y="82" width="230" height="4" rx="2" fill="#9A3412"/>
+<text x="331" y="100" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">LAY OBSTACLE</text>
+<text x="331" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Nervous Overload</text>
+<text x="331" y="137" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Shallow breath, tension,</text>
+<text x="331" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">distraction</text>
+</g>
+<g filter="url(#shadow)"><rect x="600" y="82" width="230" height="73" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="600" y="82" width="230" height="4" rx="2" fill="#9A3412"/>
+<text x="611" y="100" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">LAY OBSTACLE</text>
+<text x="611" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Craving &amp; Ego-Clinging</text>
+<text x="611" y="137" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">2nd arrow, story attachment</text>
+</g>
+<g filter="url(#shadow)"><rect x="880" y="82" width="250" height="73" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="880" y="82" width="250" height="4" rx="2" fill="#9A3412"/>
+<text x="891" y="100" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">LAY OBSTACLE</text>
+<text x="891" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Contraction &amp; Dryness</text>
+<text x="891" y="137" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anava-mala, joyless routine</text>
+</g>
+<g filter="url(#shadow)"><rect x="40" y="225" width="200" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="40" y="225" width="200" height="4" rx="2" fill="#2E5274"/>
+<text x="51" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">SUB-NODE 01E</text>
+<text x="51" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">5. Stoicism (S-01..60)</text>
+<text x="51" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Assent, dichotomy of</text>
+<text x="51" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">control, virtue</text>
+</g>
+<g filter="url(#shadow)"><rect x="260" y="225" width="200" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="260" y="225" width="200" height="4" rx="2" fill="#B85D19"/>
+<text x="271" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">SUB-NODE 01A</text>
+<text x="271" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">1. Yoga (Y-01..68)</text>
+<text x="271" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Witness, karma, prana,</text>
+<text x="271" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">inquiry</text>
+</g>
+<g filter="url(#shadow)"><rect x="480" y="225" width="200" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="480" y="225" width="200" height="4" rx="2" fill="#236455"/>
+<text x="491" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">SUB-NODE 01D</text>
+<text x="491" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">4. Buddhism (B-01..72)</text>
+<text x="491" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Satipatthana, anatta,</text>
+<text x="491" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">compassion</text>
+</g>
+<g filter="url(#shadow)"><rect x="700" y="225" width="200" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="700" y="225" width="200" height="4" rx="2" fill="#9E2A4B"/>
+<text x="711" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">SUB-NODE 01B</text>
+<text x="711" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">2. Tantra (T-01..64)</text>
+<text x="711" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Mantra, energy, desire</text>
+<text x="711" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">alchemy</text>
+</g>
+<g filter="url(#shadow)"><rect x="920" y="225" width="220" height="104" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="920" y="225" width="220" height="4" rx="2" fill="#533E85"/>
+<text x="931" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">SUB-NODE 01C</text>
+<text x="931" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">3. Kashmir Shaivism</text>
+<text x="931" y="276" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">(KS-01..60)</text>
+<text x="931" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Spanda, 112 portals,</text>
+<text x="931" y="311" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Recognition</text>
+</g>
+<g filter="url(#shadow)"><rect x="40" y="395" width="205" height="104" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="40" y="395" width="205" height="4" rx="2" fill="#2E5274"/>
+<text x="51" y="413" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">FOUNDATION</text>
+<text x="51" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Layer 1: Cognitive &amp;</text>
+<text x="51" y="446" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Ethical OS</text>
+<text x="51" y="466" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Prohairesis, Sila,</text>
+<text x="51" y="481" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Yama/Niyama</text>
+</g>
+<g filter="url(#shadow)"><rect x="265" y="395" width="205" height="104" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="265" y="395" width="205" height="4" rx="2" fill="#B85D19"/>
+<text x="276" y="413" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PHYSIOLOGY</text>
+<text x="276" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Layer 2: Somatic Breath</text>
+<text x="276" y="446" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Base</text>
+<text x="276" y="466" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Nadi sodhana, Anapanasati,</text>
+<text x="276" y="481" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">bandha</text>
+</g>
+<g filter="url(#shadow)"><rect x="490" y="395" width="205" height="104" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="490" y="395" width="205" height="4" rx="2" fill="#236455"/>
+<text x="501" y="413" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">AWARENESS</text>
+<text x="501" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Layer 3: Insight</text>
+<text x="501" y="446" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Microscope</text>
+<text x="501" y="466" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Contact -&gt; Vedana -&gt; Non-</text>
+<text x="501" y="481" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">clinging</text>
+</g>
+<g filter="url(#shadow)"><rect x="715" y="395" width="205" height="89" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="715" y="395" width="205" height="4" rx="2" fill="#533E85"/>
+<text x="726" y="413" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">TRANSMUTATION</text>
+<text x="726" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Layer 4: Energetic</text>
+<text x="726" y="446" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Recognition</text>
+<text x="726" y="466" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Bhavana, Spanda, Camatkara</text>
+</g>
+<g filter="url(#shadow)"><rect x="940" y="395" width="200" height="104" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="940" y="395" width="200" height="4" rx="2" fill="#9E2A4B"/>
+<text x="951" y="413" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">DISSOLUTION</text>
+<text x="951" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Layer 5: Non-Dual</text>
+<text x="951" y="446" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Compassion</text>
+<text x="951" y="466" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Atma-vicara, Sunyata,</text>
+<text x="951" y="481" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Bodhicitta</text>
+</g>
+<g filter="url(#shadow)"><rect x="60" y="560" width="240" height="73" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="60" y="560" width="240" height="4" rx="2" fill="#B85D19"/>
+<text x="71" y="578" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">TIME SLOT</text>
+<text x="71" y="595" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Dawn Cushion (15-20m)</text>
+<text x="71" y="615" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Regulate prana &amp; set intention</text>
+</g>
+<g filter="url(#shadow)"><rect x="335" y="560" width="240" height="73" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="335" y="560" width="240" height="4" rx="2" fill="#2E5274"/>
+<text x="346" y="578" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">TIME SLOT</text>
+<text x="346" y="595" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Workday &amp; Triggers</text>
+<text x="346" y="615" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Assent check + Spanda pauses</text>
+</g>
+<g filter="url(#shadow)"><rect x="610" y="560" width="240" height="73" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="610" y="560" width="240" height="4" rx="2" fill="#236455"/>
+<text x="621" y="578" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">TIME SLOT</text>
+<text x="621" y="595" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Evening Audit (10m)</text>
+<text x="621" y="615" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Marcus/Seneca review + release</text>
+</g>
+<g filter="url(#shadow)"><rect x="885" y="555" width="255" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="885" y="555" width="255" height="4" rx="2" fill="#3F3A34"/>
+<text x="896" y="573" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">CONVERGENCE</text>
+<text x="896" y="590" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Sahaja Lay Liberation</text>
+<text x="896" y="610" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Jivanmukti, Nirvana, Apatheia in</text>
+<text x="896" y="625" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">daily life</text>
+</g>
+</svg>

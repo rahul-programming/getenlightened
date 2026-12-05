@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "framing": "neutral_first_person_awareness",
+  "schedule": {
+    "weekday_hours": 2,
+    "weekend_hours": 6
+  },
+  "protocols": [
+    {
+      "id": "weekday-weekend-schedule",
+      "slug": "weekday-weekend-schedule",
+      "title": "2h Weekday & 6h Weekend Lay Schedule",
+      "badge": "TIME ARCHITECTURE",
+      "summary": "A sustainable daily and weekend execution cadence combining somatic breathwork, neutral first-person awareness, cognitive assent audits, and deep canon study without burnout.",
+      "canonRefs": ["Y-32", "Y-62", "Y-66", "B-12", "B-13", "B-40", "B-51", "KS-01", "KS-16", "KS-32", "S-01", "S-04", "S-29", "T-55"],
+      "steps": [
+        {
+          "phase": "Weekday Block 1 · Morning Sanctuary (45 min)",
+          "timing": "Before phone, email, or news",
+          "actions": [
+            "5 min · Stoic Premeditation & Karma Intention: Rehearse probable friction calmly ('delays and difficult voices may arise; my moral agency remains intact') and dedicate the day's work without outcome obsession (S-04, Y-32).",
+            "12 min · Somatic Breath Reset: Practice smooth, unforced Nadi Sodhana (4s in / 4s out) followed by prolonged 4:6 nasal exhalations to settle vagal tone (Y-62, Y-66).",
+            "18 min · Anapanasati + Satipatthana Tracking: Rest attention at nostril/belly sensations, then open into neutral tracking of body sensations, pleasant/unpleasant/neutral feeling-tones (vedana), and passing thoughts (B-12, B-13).",
+            "10 min · Neutral First-Person Awareness & Gap Rest: Notice the quiet breath-turn pause (KS-01) and rest simply as the open knowing space in which sounds, sensations, and thoughts appear."
+          ]
+        },
+        {
+          "phase": "Weekday Block 2 · Workday & Family Transition Pauses (15 min aggregate)",
+          "timing": "30–60 seconds between meetings, commutes, and domestic shifts",
+          "actions": [
+            "Take two slow physiological exhales at physical doorways or before clicking 'Join Meeting'.",
+            "Run U Tejaniya's attitude check (B-40): 'Is craving, resistance, or haste driving me right now?'",
+            "On sharp triggers, deploy the 60-second Interception Protocol (Propatheia -> Control Check -> Vedana/Spanda -> Deliberate Action)."
+          ]
+        },
+        {
+          "phase": "Weekday Block 3 · Focused Canon Study (35–40 min)",
+          "timing": "Lunch break or early evening",
+          "actions": [
+            "Study 1 chapter of your active Tiered book alongside its chapter synthesis & diagram.",
+            "Write 3 concrete first-person takeaways translating philosophy into an experiment for tomorrow's workday."
+          ]
+        },
+        {
+          "phase": "Weekday Block 4 · Nightly Audit & Release (15–20 min)",
+          "timing": "Last screen-free window before sleep",
+          "actions": [
+            "Run Seneca/Marcus 3-question review (S-09, S-29): Where did I give rash assent? Where did I act with integrity? What was outside my control?",
+            "Soften ego-tension via brief Self-Inquiry ('To whom did today's stress appear?', Y-49) or Heart Sutra release (B-52), closing with 3 minutes of quiet gratitude/metta (B-26, KS-32)."
+          ]
+        },
+        {
+          "phase": "Weekend Deep Immersion (5–6 Hours / Day)",
+          "timing": "Alternating Stillness <-> Movement <-> Study <-> Service (Never 6h motionless sitting)",
+          "actions": [
+            "Block 1 (90 min) · Extended Morning Practice: 15m gentle yoga mobility + 20m Pranayama + 35m Satipatthana + 20m neutral open awareness.",
+            "Block 2 (60 min) · Mindful Walking / Nature Immersion: Slow walking meditation (cankama) or silent outdoor hike keeping eyes open on horizon and soles grounded (prevents dissociation).",
+            "Block 3 (90 min) · Deep Canon Synthesis: Cross-compare primary texts and commentaries from the 324-work library; update personal margin notes.",
+            "Block 4 (60 min) · Karma Action / Voluntary Discomfort: Unhurried domestic chores as Zen (Layman P'ang, B-68), compassionate service, or moderate Stoic simplicity (cold shower, fasting skip, tech-free silence).",
+            "Block 5 (60 min) · Afternoon Sit (30m) + Weekly 5-Stream Balance Audit (30m) checking for near enemies or blind spots."
+          ]
+        }
+      ],
+      "whyItWorks": [
+        "Consistency beats sporadic intensity: 45m daily morning priming + micro-pauses rewires reactive habit loops (DMN & autonomic baseline) far faster than irregular binges.",
+        "Alternating stillness with walking, study, and domestic action on weekends fulfills Vimalakirti (B-51) and Kashmir Shaivism (KS-36) non-division while protecting against VCE dissociative overload.",
+        "Embedding 35–40m weekday study and 90m weekend synthesis connects direct experience to sharp conceptual precision (Saktopaya)."
+      ],
+      "precautions": [
+        "Do NOT attempt 6 continuous hours of eyes-closed motionless sitting on weekends; alternate sitting with walking, physical movement, and ordinary social engagement.",
+        "Never sacrifice minimum healthy sleep (< 7 hours) to squeeze in early morning hours—sleep deprivation destabilizes emotional regulation and mimics spiritual crises.",
+        "Keep morning practice screen-free so reactive dopamine loops do not hijack attentional steadiness before sitting."
+      ],
+      "diagram": {
+        "type": "timeline",
+        "title": "2h Weekday & 6h Weekend Cadence",
+        "caption": "Balanced alternation between formal stillness, workday integration, movement, and reflection",
+        "nodes": [
+          { "id": "w1", "label": "06:30 · 45m Sanctuary", "sublabel": "Premeditation + Pranayama + Satipatthana + Open Awareness", "color": "amber" },
+          { "id": "w2", "label": "Daytime · 15m Micro-Pauses", "sublabel": "Doorway exhales, U Tejaniya checks & 60s trigger resets", "color": "blue" },
+          { "id": "w3", "label": "Evening · 40m Canon Study", "sublabel": "Chapter deep dive + first-person experiment notes", "color": "emerald" },
+          { "id": "w4", "label": "21:30 · 20m Night Audit", "sublabel": "Seneca/Marcus 3-Q audit + Metta/Atma-Vicara release", "color": "purple" },
+          { "id": "wk", "label": "Weekend · 6h Balanced Spiral", "sublabel": "90m Sit -> 60m Walk -> 90m Study -> 60m Karma -> 60m Review", "color": "emerald" }
+        ]
+      }
+    },
+    {
+      "id": "somatic-breathwork",
+      "slug": "somatic-breathwork",
+      "title": "Somatic & Breath Regulation Protocol",
+      "badge": "PHYSIOLOGY & PRĀṆA",
+      "summary": "Step-by-step autonomic nervous system regulation uniting Hatha Yoga Nadi Sodhana, Anapanasati, and bodily grounding with full clinical contraindications.",
+      "canonRefs": ["Y-62", "Y-63", "Y-64", "Y-66", "B-13", "B-14", "T-30", "T-44", "KS-01"],
+      "steps": [
+        {
+          "phase": "Step 1 · Unforced Spinal & Jaw Release (2 min)",
+          "timing": "Start of every session",
+          "actions": [
+            "Sit on a firm cushion or chair with hips slightly higher than knees; let the spine stack effortlessly rather than forcing military rigidity.",
+            "Drop the shoulders, unclamp back molars, let the tongue rest softly, and soften the lower belly so the diaphragm moves freely."
+          ]
+        },
+        {
+          "phase": "Step 2 · Smooth Nadi Sodhana (5–8 min)",
+          "timing": "Alternate Nostril Balance",
+          "actions": [
+            "Use right thumb to gently close the right nostril and ring finger for the left; keep elbow relaxed.",
+            "Inhale smoothly through left nostril (4s) -> exhale gently through right nostril (4s) -> inhale right (4s) -> exhale left (4s).",
+            "Maintain silent, silky airflow (no audible snorting or strain); omit breath holds (kumbhaka) completely if hypertensive, anxious, or glaucomatous."
+          ]
+        },
+        {
+          "phase": "Step 3 · Extended Passive Exhale (4–6 min)",
+          "timing": "Vagal Down-Regulation",
+          "actions": [
+            "Release hand mudra and breathe naturally through both nostrils: 4s smooth inhale -> 6s or 8s unforced passive exhale.",
+            "Optionally practice 5 rounds of gentle Bhramari (low humming exhale) to lengthen exhalation and soothe cranial tension.",
+            "Notice the natural quarter-second hush at the end of exhalation without clamping the throat."
+          ]
+        },
+        {
+          "phase": "Step 4 · Kayagatasati Gravity Anchor (3 min)",
+          "timing": "Pre-Insight Grounding",
+          "actions": [
+            "Sweep neutral first-person awareness down from scalp through chest, belly, pelvis, thighs, into the soles of the feet touching floor/mat (B-14).",
+            "Confirm physical weight and temperature before opening into subtle insight or inquiry."
+          ]
+        }
+      ],
+      "whyItWorks": [
+        "Vagal Afferent & Baroreflex Signaling: Slow breathing and lengthened exhalations stimulate pulmonary stretch receptors and the baroreflex arc, routing vagal (CN X) signals to the brainstem nucleus tractus solitarius (NTS), lowering sympathetic catecholamines, resting heart rate, and blood pressure while boosting HRV.",
+        "Controlled CO2 Tolerance & Bohr Effect: Calm nasal breathing without over-breathing trains medullary chemoreceptors to tolerate normal arterial CO2, supporting cerebral vasodilation and oxygen unloading to neural tissue (Bohr effect).",
+        "Nasal Cycle & Cortical Coherence: Alternate nostril pacing correlates with balanced autonomic arousal and increased frontal EEG alpha activity (calm alertness).",
+        "Prana–Citta Coupling: Hatha Yoga Pradipika (Y-62) and Anapanasati Sutta (B-13) establish that tranquilizing bodily breathing formations is the prerequisite stabilizer for stable non-reactive attention."
+      ],
+      "precautions": [
+        "Hypertension (High Blood Pressure): Strictly AVOID forceful breath retentions (Antar/Bahya Kumbhaka), rapid Bhastrika/Kapalabhati, and straining bandhas, which raise intrathoracic pressure and transiently spike systemic blood pressure. Use unforced 4:6 exhalations only.",
+        "Glaucoma / Elevated Intraocular Pressure (IOP): Strictly AVOID Valsalva breath-holds and intense throat/abdominal locks (Jalandhara/Uddiyana Bandha), which restrict episcleral venous outflow and spike IOP.",
+        "Panic Disorder & Interoceptive Anxiety: Forced CO2 accumulation mimics air hunger and triggers sympathetic panic loops. Never push retention counts; keep airflow continuous and easy.",
+        "Pregnancy & Abdominal Issues: Omit abdominal locks (Uddiyana Bandha) and vigorous pumping breaths."
+      ],
+      "diagram": {
+        "type": "cycle",
+        "title": "Breath-to-Mind Autonomic Loop",
+        "caption": "How unforced nasal exhalations regulate brainstem vagal tone and calm cognitive turbulence",
+        "nodes": [
+          { "id": "b1", "label": "1. Slow 4:6 Nasal Breath", "sublabel": "Smooth diaphragmatic sweep without forced breath-holds", "color": "amber" },
+          { "id": "b2", "label": "2. Baroreflex & Vagus (CN X)", "sublabel": "Pulmonary stretch receptors signal NTS in brainstem", "color": "blue" },
+          { "id": "b3", "label": "3. Catecholamine Drop & HRV", "sublabel": "Sympathetic fight-or-flight quiets; cerebral perfusion stabilizes", "color": "emerald" },
+          { "id": "b4", "label": "4. Citta Poise Ready", "sublabel": "Attention settles cleanly for Satipatthana & open awareness", "color": "purple" }
+        ]
+      }
+    },
+    {
+      "id": "awareness-insight",
+      "slug": "awareness-insight",
+      "title": "Neutral First-Person Awareness, Insight & Inquiry",
+      "badge": "INSIGHT & NON-DUALITY",
+      "summary": "Graduated progression from breath focus -> Satipatthana 4 Foundations -> Vijñāna Bhairava breath-turn gaps -> neutral non-dual awareness, with VCE clinical safeguards.",
+      "canonRefs": ["B-12", "B-13", "B-16", "B-19", "B-32", "B-38", "B-40", "B-46", "B-52", "B-59", "KS-01", "KS-16", "KS-28", "Y-12", "Y-45", "Y-49", "T-55"],
+      "steps": [
+        {
+          "phase": "Stage 1 · Focused Attention Stabilizer (5–8 min)",
+          "timing": "Single sensory anchor",
+          "actions": [
+            "Place neutral awareness on the cool/warm touch of breath at the upper lip or rising/falling abdomen (B-13).",
+            "Each time narrative wandering occurs, note 'thinking' gently without frustration and return cleanly—training attentional return muscles."
+          ]
+        },
+        {
+          "phase": "Stage 2 · Satipatthana 4-Foundation Sweep (10–15 min)",
+          "timing": "Empirical phenomenology",
+          "actions": [
+            "Body: Feel raw physical sensations (pressure, warmth, vibration) without picturing an anatomical cartoon.",
+            "Feeling-Tone (Vedana): Instantaneously recognize whether any contact registers as pleasant, unpleasant, or neutral—catching the exact junction before craving or aversion attaches (B-12, B-32).",
+            "Mind-State (Citta): Notice mood quality ('tight', 'hurried', 'spacious', 'dull') as weather passing through the room rather than 'my flaw'.",
+            "Patterns (Dhammas): Watch thoughts and urges arise from silence, shift shape, and vanish without permanent owner (anicca / anatta, B-16)."
+          ]
+        },
+        {
+          "phase": "Stage 3 · Vijñāna Bhairava Gap & Neutral First-Person Awareness (8–12 min)",
+          "timing": "Open non-dual rest",
+          "actions": [
+            "Pause subtly at the natural turnaround between inhale and exhale, or between two thoughts (KS-01): notice the bright, silent awareness already present before the next thought starts.",
+            "Release the effort of 'someone trying to watch something'. Ask softly: 'What is aware of these sounds, sensations, and even the sense of being a meditator?' (Y-12, Y-49).",
+            "Rest directly as neutral first-person knowing space—neither chasing ecstatic bliss nor pushing away ordinary street sounds (Mahamudra / Shikantaza, T-55, B-70)."
+          ]
+        }
+      ],
+      "whyItWorks": [
+        "Default Mode Network (DMN) Downregulation: Neuroimaging research (e.g., Judson Brewer & colleagues) associates experienced meditation with decreased BOLD activity and altered connectivity in core DMN hubs (posterior cingulate cortex [PCC] and medial prefrontal cortex [mPFC]), quieting repetitive self-referential narration.",
+        "Predictive Processing & Subject–Object Relaxation: Cognitive scientists like Ruben Laukkonen model the 'separate self' as a high-level predictive prior sustained by deep counterfactual mental time-travel. Shifting from Focused Attention -> Open Monitoring -> Non-Dual Awareness relaxes top-down categorical priors, pruning counterfactual loops and collapsing the artificial predictive boundary between 'me inside' and 'experience now'.",
+        "Breaking the Vedana->Tanha Link: Recognizing feeling-tone (vedana) raw before story-proliferation removes fuel from the 2nd arrow of suffering (B-19)."
+      ],
+      "precautions": [
+        "Varieties of Contemplative Experience (Britton & Lindahl): Monitor for 7 adverse risk domains—somatic tremors/insomnia, affective panic/dread, cognitive fragmentation, sensory hypersensitivity, motivation drop, distressing depersonalization/derealization ('robot/unreal'), and social alienation.",
+        "Dukkha Nanas vs Trauma/Dissociation: Classic Vipassana maps note temporary existential dread as impermanence deepens; however, clinical dissociation or trauma flooding is NOT spiritual progress and should never be 'pushed through' blindly.",
+        "Screening Contraindications: Personal or family history of psychosis, bipolar mania, or unintegrated severe PTSD warrants gradual, open-eyed, grounded practice and avoidance of silent multi-hour/10-day isolated retreats without clinical oversight.",
+        "Mandatory Grounding Pivot: If spacey, terrified, or unreal—STOP eyes-closed sitting immediately; stand up, feel feet on cold floor, do vigorous physical movement, eat grounding food, and talk with a trusted friend about everyday life."
+      ],
+      "diagram": {
+        "type": "flow",
+        "title": "Predictive Mind Deconstruction Spectrum",
+        "caption": "Safe progression from Focused Anchor -> Open Monitoring -> Neutral First-Person Non-Dual Awareness",
+        "nodes": [
+          { "id": "a1", "label": "1. Focused Anchor (FA)", "sublabel": "Breath sensation precision calms DMN mind-wandering", "color": "amber" },
+          { "id": "a2", "label": "2. Open Monitoring (OM)", "sublabel": "Track Vedana & thoughts rising/passing without clinging", "color": "emerald" },
+          { "id": "a3", "label": "3. Gap & Inquiry", "sublabel": "Notice breath turn & question the separate observer", "color": "purple" },
+          { "id": "a4", "label": "4. Neutral 1st-Person Awareness", "sublabel": "Subject-object predictive boundary relaxes seamlessly", "color": "blue" }
+        ]
+      }
+    },
+    {
+      "id": "cognitive-emotional-alchemy",
+      "slug": "cognitive-emotional-alchemy",
+      "title": "Cognitive Assent, Ethics & Emotional Alchemy",
+      "badge": "STOIC + BODHICITTA + TANTRA",
+      "summary": "Real-time cognitive reappraisal and energetic transmutation uniting Stoic propatheia/assent discipline, Santideva patience, and Tantric 5-poison alchemy without emotional suppression.",
+      "canonRefs": ["S-01", "S-04", "S-09", "S-12", "S-21", "S-23", "S-29", "S-35", "S-39", "S-51", "S-52", "B-19", "B-24", "B-64", "B-72", "T-51", "T-63", "KS-01", "Y-32"],
+      "steps": [
+        {
+          "phase": "Practice 1 · Morning Premeditation & Dichotomy Calibration (3 min)",
+          "timing": "Dawn intention",
+          "actions": [
+            "Visualize 2–3 likely daily irritations (traffic, sharp feedback, tech delays) and affirm calm moral choice (prohairesis, S-01).",
+            "Draw Hierocles' concentric circles outward (S-21)—bringing household, colleagues, and difficult people into shared goodwill."
+          ]
+        },
+        {
+          "phase": "Practice 2 · 60-Second Trigger Interception (Whenever Reactivity Hits)",
+          "timing": "Real-time crisis protocol",
+          "actions": [
+            "0–3s: Two slow exhales. Recognize physical heat/adrenaline as involuntary propatheia (proto-passion, S-39)—zero self-blame.",
+            "3–15s: Strip drama into Marcus Aurelius's bare factual description (S-04): 'My colleague raised their voice; my chest tightened.' Ask Epictetus's filter: what is up to me?",
+            "15–40s: Sense the raw energy of anger/anxiety inside the torso without feeding revenge/panic storylines (T-51, KS-01). Let heat exist inside spacious open awareness.",
+            "40–60s: Apply Santideva's patience (B-64) or Karma Yoga duty (Y-32)—respond calmly, set clean boundaries if needed, and drop attachment to winning."
+          ]
+        },
+        {
+          "phase": "Practice 3 · Nightly Seneca/Marcus Audit (10 min)",
+          "timing": "Before sleep",
+          "actions": [
+            "Write 3 honest bullets: (1) Where did I give rash assent to a story? (2) What emotional energy did I transmute vs suppress? (3) How will I act cleanly tomorrow?"
+          ]
+        }
+      ],
+      "whyItWorks": [
+        "Cognitive Reappraisal vs Costly Suppression: Margaret Graver (S-35) and Donald Robertson (S-51, S-52) clarify that Stoicism operates via antecedent-focused cognitive reappraisal (the foundation of CBT/REBT), NOT response-focused emotional suppression. Empirical affective science shows suppression spikes physiological stress and hurts relationships, whereas modifying underlying value-judgments dissolves distress at the root.",
+        "De-Shaming Automatic Reflexes (Propatheia): Understanding that sudden startle, irritation, or adrenaline jolts are non-moral biological reflexes removes guilt and preserves executive pause before assent.",
+        "Energetic Transmutation (Tantra & KS): When story-fuel is cut off via Stoic fact-stripping and Buddhist vedana observation, intense raw emotion turns back into clear, vibrant wakefulness rather than dead numbness."
+      ],
+      "precautions": [
+        "Suppression Trap ('Lowercase Stoicism'): Tight-jawed endurance, pretending 'nothing hurts', or forcing a smile is harmful suppression—always pair cognitive reappraisal with bodily exhale and honest acknowledgment of feeling-tone.",
+        "Spiritual Bypassing & Near Enemies (KS-60): Never misuse 'indifferents', 'emptiness', or 'it is all consciousness' to dodge genuine apologies, accountability, grief, or ethical responsibilities in family/work.",
+        "Righteous Perfectionism: Seneca's nightly audit (S-09) is gentle self-coaching, not harsh self-prosecution."
+      ],
+      "diagram": {
+        "type": "comparison",
+        "title": "Emotional Suppression vs Stoic-Tantric Reappraisal",
+        "caption": "Why genuine Stoicism + Tantra differs sharply from toxic emotional numbing",
+        "comparison": {
+          "sideA": {
+            "title": "Fragile Suppression (Near Enemy)",
+            "badge": "Sympathetic Strain",
+            "subtitle": "Inhibiting expression after emotion flares",
+            "items": [
+              "Clinically spikes blood pressure & sympathetic load",
+              "Shames natural involuntary reflexes (propatheia)",
+              "Leaks sideways as cold withdrawal or sudden outbursts",
+              "Uses 'non-attachment' to dodge intimate repair"
+            ]
+          },
+          "sideB": {
+            "title": "Integrated Reappraisal & Alchemy",
+            "badge": "Cognitive + Somatic Freedom",
+            "subtitle": "Intercepting judgment + holding raw energy openly",
+            "items": [
+              "Accepts 1st physical jolt without panic or guilt",
+              "Strips story to bare facts + checks dichotomy of control",
+              "Holds raw heat inside neutral open awareness (Tantra/KS)",
+              "Produces rational goodwill (eupatheiai) & clear boundaries"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "safety-grounding-manual",
+      "slug": "safety-grounding-manual",
+      "title": "Master Safety, Contraindications & Grounding Manual",
+      "badge": "CLINICAL & TRADITIONAL SAFEGUARDS",
+      "summary": "Comprehensive triage system protecting against breathwork strain, Kundalini destabilization, VCE adverse effects, dark-night overwhelm, and spiritual bypassing.",
+      "canonRefs": ["KS-60", "T-34", "T-43", "T-44", "B-24", "B-38", "B-40", "B-46", "Y-22", "Y-62", "Y-66", "S-35", "S-39"],
+      "steps": [
+        {
+          "phase": "Rule 1 · Pre-Practice Health & Psychological Screening",
+          "timing": "Before starting intensive breath or weekend retreats",
+          "actions": [
+            "Cardiovascular / Eye Check: Omit breath-holds (kumbhaka) and heavy bandhas if you have hypertension, glaucoma, cardiac issues, or acute panic.",
+            "Mental Health Screen: If experiencing active mania, psychosis, severe depression, or unintegrated PTSD flashbacks, consult a trauma-informed clinician before silent multi-hour retreats."
+          ]
+        },
+        {
+          "phase": "Rule 2 · Green / Yellow / Red Traffic-Light Monitoring",
+          "timing": "Weekly self-check",
+          "actions": [
+            "Green: Better sleep, warmer patience with family, quicker recovery from anger, steady work engagement -> continue cadence.",
+            "Yellow: Persistent head pressure, insomnia, irritability after sitting, or spacey detachment -> drop breath holds, open eyes during sitting, cut formal time by 50%, add daily brisk walking.",
+            "Red: Terrifying derealization/depersonalization, uncontrollable somatic surges with distress, grandiosity ('I am uniquely enlightened'), or functional decline -> STOP formal meditation and execute Emergency Grounding immediately."
+          ]
+        },
+        {
+          "phase": "Rule 3 · Emergency 5-Step Grounding Protocol",
+          "timing": "Use whenever ungrounded or dissociated",
+          "actions": [
+            "1. Cease eyes-closed meditation and subtle-body/cakra focus completely.",
+            "2. Engage heavy physical grounding: brisk walk outdoors, resistance exercise, barefoot contact on floor/earth, or cold splash.",
+            "3. Eat warm, hearty, nourishing food and hydrate well; restore 8h sleep hygiene.",
+            "4. Reconnect socially with grounded friends or family on ordinary, non-spiritual topics.",
+            "5. If distress persists beyond days, work with a meditation-aware clinical specialist (e.g., Cheetah House resources)."
+          ]
+        }
+      ],
+      "whyItWorks": [
+        "Honoring the Container: As classical Tantric lineages warn (T-34, T-44), high-intensity energy/attention without nervous-system stability cracks the vessel; somatic grounding routes arousal downward (apana) and re-engages sensorimotor reality.",
+        "Kalama Empirical Verification (B-24): Authentic liberation measurably decreases greed, anger, delusion, and cruelty in daily relationships—if a practice increases alienation or grandiosity, the dosage or method is miscalibrated."
+      ],
+      "precautions": [
+        "Never mistake sleep deprivation, hypomanic euphoria, or emotional numbness for awakening.",
+        "Never attempt unsupervised intense Kundalini retention techniques drawn from historical manuals without progressive foundation.",
+        "Always check weekly against the 5-Stream Near-Enemy Matrix (SYNTHESIS_STRATEGY.md)."
+      ],
+      "diagram": {
+        "type": "matrix",
+        "title": "Practice Triage & Grounding Response Matrix",
+        "caption": "Match dosage and grounding actions to physiological and psychological stability signals",
+        "quadrants": [
+          { "title": "Green Zone (Regulated & Warm)", "description": "Steady sleep, relational kindness, relaxed breath. Maintain 2h weekday / 6h balanced weekend cadence.", "color": "emerald" },
+          { "title": "Yellow Zone (Over-Heated / Spacey)", "description": "Head pressure, insomnia, irritability, floating feeling. Drop breath holds, open eyes, walk outdoors.", "color": "amber" },
+          { "title": "Red Zone (Dissociated / Destabilized)", "description": "Derealization, panic surges, mania, trauma floods. Stop formal sitting immediately; eat, move, socialize, seek clinician.", "color": "rose" },
+          { "title": "Bypass Zone (Armchair Ego)", "description": "Feeling 'above' family chores or emotional repair. Apply Stoic evening audit, Vimalakirti chores, & honest accountability.", "color": "blue" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 859" width="1040" height="859" role="img" aria-label="04A · Sub-Node: Real-Time 60-Second Trigger Interception Protocol">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1040" height="859" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">04A · Sub-Node: Real-Time 60-Second Trigger Interception Protocol</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Multi-stream emergency protocol uniting physiology, Stoic assent, Satipaṭṭhāna, Spanda, and Bodhicitta.</text>
+<line x1="28" y1="66" x2="1012" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<path d="M 520.0 174.0 C 520.0 186.0, 520.0 186.0, 520.0 198.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 301.0 C 520.0 313.0, 185.0 313.0, 185.0 325.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 301.0 C 520.0 313.0, 520.0 313.0, 520.0 325.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 301.0 C 520.0 313.0, 855.0 313.0, 855.0 325.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 185.0 413.0 C 185.0 441.5, 185.0 441.5, 185.0 470.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 413.0 C 520.0 441.5, 520.0 441.5, 520.0 470.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 855.0 428.0 C 855.0 449.0, 855.0 449.0, 855.0 470.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 185.0 574.0 C 185.0 589.5, 520.0 589.5, 520.0 605.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 573.0 C 520.0 589.0, 520.0 589.0, 520.0 605.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 855.0 558.0 C 855.0 581.5, 520.0 581.5, 520.0 605.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 520.0 693.0 C 520.0 709.0, 520.0 709.0, 520.0 725.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="380" y="86" width="280" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="380" y="86" width="280" height="4" rx="2" fill="#9A3412"/>
+<text x="391" y="104" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">PHASSA / PHANTASIA</text>
+<text x="391" y="121" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">0s · Trigger Event Strikes</text>
+<text x="391" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Criticism, deadline panic, anger</text>
+<text x="391" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">spike, craving, or envy</text>
+</g>
+<g filter="url(#shadow)"><rect x="380" y="198" width="280" height="103" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="380" y="198" width="280" height="4" rx="2" fill="#B85D19"/>
+<text x="391" y="216" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">STOP AUTO-PILOT</text>
+<text x="391" y="233" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">2s · Physiological Pause</text>
+<text x="391" y="253" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">2 slow extended exhales; drop</text>
+<text x="391" y="268" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">shoulders &amp; unclench jaw (Yoga +</text>
+<text x="391" y="283" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anapanasati)</text>
+</g>
+<g filter="url(#shadow)"><rect x="45" y="325" width="280" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="45" y="325" width="280" height="4" rx="2" fill="#2E5274"/>
+<text x="56" y="343" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">BRANCH A · COGNITIVE</text>
+<text x="56" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">10s · Stoic Fact vs Story</text>
+<text x="56" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Strip evaluative adjectives; check</text>
+<text x="56" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">dichotomy of control (S-01, S-04)</text>
+</g>
+<g filter="url(#shadow)"><rect x="380" y="325" width="280" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="380" y="325" width="280" height="4" rx="2" fill="#533E85"/>
+<text x="391" y="343" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">BRANCH B · SOMATIC-SPANDA</text>
+<text x="391" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">10s · Somatic Vedana Scan</text>
+<text x="391" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Locate raw heat/tightness in chest/gut</text>
+<text x="391" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">without blaming (B-12, KS-01)</text>
+</g>
+<g filter="url(#shadow)"><rect x="715" y="325" width="280" height="103" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="715" y="325" width="280" height="4" rx="2" fill="#236455"/>
+<text x="726" y="343" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">BRANCH C · DECONSTRUCTION</text>
+<text x="726" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">10s · Ego &amp; Emptiness Probe</text>
+<text x="726" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">&#x27;Who feels threatened?&#x27; See</text>
+<text x="726" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">impermanence &amp; empty label (Y-49,</text>
+<text x="726" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">B-52)</text>
+</g>
+<g filter="url(#shadow)"><rect x="45" y="470" width="280" height="104" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="45" y="470" width="280" height="4" rx="2" fill="#2E5274"/>
+<text x="56" y="488" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">RELEASE</text>
+<text x="56" y="505" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">30s · Option 1: External? (Not Up To</text>
+<text x="56" y="521" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Me)</text>
+<text x="56" y="541" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Practice Amor Fati, release grip,</text>
+<text x="56" y="556" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">redirect to character (S-29)</text>
+</g>
+<g filter="url(#shadow)"><rect x="380" y="470" width="280" height="103" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="380" y="470" width="280" height="4" rx="2" fill="#9E2A4B"/>
+<text x="391" y="488" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">TRANSMUTE</text>
+<text x="391" y="505" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">30s · Option 2: Strong Energy Surge</text>
+<text x="391" y="525" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Hold raw Sakti without acting out;</text>
+<text x="391" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">dissolve story in awareness (T-51,</text>
+<text x="391" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">KS-01)</text>
+</g>
+<g filter="url(#shadow)"><rect x="715" y="470" width="280" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="715" y="470" width="280" height="4" rx="2" fill="#236455"/>
+<text x="726" y="488" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">COMPASSION</text>
+<text x="726" y="505" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">30s · Option 3: Relational Friction</text>
+<text x="726" y="525" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Apply Santideva Ch. 6 patience &amp;</text>
+<text x="726" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Niskama duty (B-64, Y-32)</text>
+</g>
+<g filter="url(#shadow)"><rect x="340" y="605" width="360" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="340" y="605" width="360" height="4" rx="2" fill="#3F3A34"/>
+<text x="351" y="623" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">LIBERATED ACTION</text>
+<text x="351" y="640" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">60s · Wise Deliberate Response</text>
+<text x="351" y="660" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Speak or act calmly from Prohairesis + Non-</text>
+<text x="351" y="675" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Attachment</text>
+</g>
+<g filter="url(#shadow)"><rect x="360" y="725" width="320" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="360" y="725" width="320" height="4" rx="2" fill="#3F3A34"/>
+<text x="371" y="743" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">EVENING AUDIT</text>
+<text x="371" y="760" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">21:30 · Log Pattern in Journal</text>
+<text x="371" y="780" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Record trigger, stream used, &amp; insight for</text>
+<text x="371" y="795" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">self-knowledge</text>
+</g>
+</svg>

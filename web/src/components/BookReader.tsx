@@ -1,0 +1,473 @@
+import { useEffect, useMemo, useState } from "react";
+import {
+  ArrowLeft,
+  ChevronLeft,
+  ChevronRight,
+  Database,
+  Layers,
+  ListTree,
+  RefreshCw,
+  ShieldCheck,
+} from "lucide-react";
+import { loadCachedJson } from "../lib/cache";
+import type { BookDetail, CatalogBook, MindMapNode } from "../types";
+import { DiagramRenderer } from "./DiagramRenderer";
+
+interface Props {
+  catalogBook: CatalogBook;
+  remoteHash?: string;
+  onBack: () => void;
+  onBookCached: (bookId: string) => void;
+  onActiveChapterProgress: (pct: number) => void;
+}
+
+type ReaderTab = "chapters" | "overview" | "audit" | "mindmap" | "cards";
+
+function MindMapBranch({ node, depth = 0 }: { node: MindMapNode; depth?: number }) {
+  return (
+    <div style={{ marginLeft: depth * 16, borderLeft: depth > 0 ? "2px solid var(--border)" : "none", paddingLeft: depth > 0 ? 12 : 0, marginBottom: 10 }}>
+      <div style={{ fontWeight: depth === 0 ? 700 : 600, fontSize: depth === 0 ? "1.02rem" : "0.9rem" }}>{node.label}</div>
+      {node.description && (
+        <div style={{ fontSize: "0.84rem", color: "var(--muted)", marginTop: 2 }}>{node.description}</div>
+      )}
+      {node.children?.map((child, idx) => (
+        <MindMapBranch key={idx} node={child} depth={depth + 1} />
+      ))}
+    </div>
+  );
+}
+
+export function BookReader({
+  catalogBook,
+  remoteHash,
+  onBack,
+  onBookCached,
+  onActiveChapterProgress,
+}: Props) {
+  const [book, setBook] = useState<BookDetail | null>(null);
+  const [fromCache, setFromCache] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  const [tab, setTab] = useState<ReaderTab>("chapters");
+  const [chIndex, setChIndex] = useState<number>(() => {
+    const saved = Number(localStorage.getItem(`ge_last_ch_${catalogBook.id}`) || "0");
+    return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+  });
+  const [cardFilter, setCardFilter] = useState<string>("all");
+  const [mobileChaptersOpen, setMobileChaptersOpen] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setError("");
+    const targetHash = remoteHash || catalogBook.contentHash || undefined;
+    loadCachedJson<BookDetail>(`book:${catalogBook.id}`, `books/${catalogBook.id}.json`, targetHash)
+      .then((res) => {
+        if (!active) return;
+        setBook(res.data);
+        setFromCache(res.fromCache);
+        setLoading(false);
+        onBookCached(catalogBook.id);
+      })
+      .catch((err) => {
+        if (!active) return;
+        setError(String(err));
+        setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [catalogBook.id, catalogBook.contentHash, remoteHash, onBookCached]);
+
+  const chapters = book?.blinks || [];
+  const safeIdx = Math.min(chIndex, Math.max(0, chapters.length - 1));
+  const activeChapter = chapters[safeIdx];
+
+  useEffect(() => {
+    if (!chapters.length) return;
+    localStorage.setItem(`ge_last_ch_${catalogBook.id}`, String(safeIdx));
+    onActiveChapterProgress(Math.round(((safeIdx + 1) / chapters.length) * 100));
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [safeIdx, chapters.length, catalogBook.id, onActiveChapterProgress]);
+
+  const filteredCards = useMemo(() => {
+    const cards = book?.ideaCards || [];
+    if (cardFilter === "all") return cards;
+    return cards.filter((c) => c.type === cardFilter);
+  }, [book, cardFilter]);
+
+  if (loading) {
+    return (
+      <div className="reader-measure">
+        <div className="card">Loading {catalogBook.title}...</div>
+      </div>
+    );
+  }
+
+  if (error || !book) {
+    return (
+      <div className="reader-measure">
+        <div className="card">
+          <p>Could not load book data ({error}).</p>
+          <button className="icon-btn" onClick={onBack}>
+            <ArrowLeft size={14} /> Back to Library
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  const tabs: { id: ReaderTab; label: string }[] = [
+    { id: "chapters", label: `Chapters (${chapters.length})` },
+    { id: "overview", label: "Overview & Parallels" },
+    { id: "audit", label: "Length Audit (≥30%)" },
+    { id: "mindmap", label: "Mind Map" },
+    { id: "cards", label: `Idea Cards (${book.ideaCards?.length || 0})` },
+  ];
+
+  return (
+    <>
+      <div className="reader-measure">
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
+          <button className="icon-btn" onClick={onBack}>
+            <ArrowLeft size={14} /> All Books
+          </button>
+          <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+            <span className={`badge ${fromCache ? "badge-ok" : ""}`}>
+              {fromCache ? <Database size={12} /> : <RefreshCw size={12} />}
+              {fromCache ? "Loaded from Local Cache" : "Synced Fresh from GitHub"}
+            </span>
+            <span className="badge badge-ok mono">
+              {book.contentChars.toLocaleString()} prose chars ({book.pctOfOriginal}%)
+            </span>
+          </div>
+        </div>
+
+        <div className="card">
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 6 }}>
+            <span className={`badge stream-${book.stream}`}>{book.streamName}</span>
+            <span className="badge mono">{book.id} · Tier {book.tier}</span>
+            <span className="badge">
+              <ShieldCheck size={12} /> {book.sourceMode === "web_source" ? "Web Full-Text" : "Memory + Web Verified"}
+            </span>
+          </div>
+          <h1 style={{ margin: "4px 0", fontSize: "1.5rem" }}>{book.title}</h1>
+          <div style={{ color: "var(--muted)", fontSize: "0.88rem" }}>
+            {book.author} · {book.subtheme}
+          </div>
+        </div>
+
+        <div className="pill-tabs">
+          {tabs.map((t) => (
+            <button key={t.id} className={`icon-btn ${tab === t.id ? "active" : ""}`} onClick={() => setTab(t.id)}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        {tab === "chapters" && activeChapter && (
+          <article className="card">
+            <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8, marginBottom: 8 }}>
+              <div className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)" }}>
+                CHAPTER {activeChapter.order} OF {chapters.length}
+                {activeChapter.sectionScope ? ` · ${activeChapter.sectionScope}` : ""}
+              </div>
+              <span className="badge badge-ok mono">
+                {(activeChapter.generatedContentChars || activeChapter.content.length).toLocaleString()} /{" "}
+                {(activeChapter.origChars || 0).toLocaleString()} ({activeChapter.pctOfOriginal || 30}%)
+              </span>
+            </div>
+
+            <h2 style={{ margin: "4px 0 14px", fontSize: "1.35rem" }}>{activeChapter.headline}</h2>
+
+            <div className="reader-prose">
+              {activeChapter.content
+                .split("\n\n")
+                .filter((p) => p.trim())
+                .map((para, i) => (
+                  <p key={i}>{para}</p>
+                ))}
+            </div>
+
+            {activeChapter.keyTerms && activeChapter.keyTerms.length > 0 && (
+              <div style={{ marginTop: 22 }}>
+                <h3 style={{ fontSize: "1rem", marginBottom: 8 }}>Key Terms</h3>
+                <div className="grid-2">
+                  {activeChapter.keyTerms.map((kt, idx) => (
+                    <div key={idx} className="card-alt">
+                      <strong className="mono" style={{ fontSize: "0.84rem" }}>
+                        {kt.term}
+                      </strong>
+                      <div style={{ fontSize: "0.84rem", color: "var(--muted)", marginTop: 4 }}>{kt.meaning}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {activeChapter.crossStreamParallels && activeChapter.crossStreamParallels.length > 0 && (
+              <div style={{ marginTop: 22 }}>
+                <h3 style={{ fontSize: "1rem", marginBottom: 8 }}>Cross-Stream Parallels &amp; Contrasts</h3>
+                {activeChapter.crossStreamParallels.map((pr, idx) => (
+                  <div key={idx} className="card-alt" style={{ marginBottom: 8 }}>
+                    <strong>
+                      {pr.stream} · {pr.concept}:
+                    </strong>{" "}
+                    <span style={{ fontSize: "0.88rem" }}>{pr.relation}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {activeChapter.keyTakeaway && (
+              <div className="card-alt" style={{ marginTop: 18, borderLeft: "3px solid var(--accent)" }}>
+                <strong>Core Takeaway:</strong> <em>{activeChapter.keyTakeaway}</em>
+              </div>
+            )}
+
+            <DiagramRenderer diagram={activeChapter.diagram} />
+
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 10,
+                marginTop: 22,
+                paddingTop: 14,
+                borderTop: "1px solid var(--border)",
+              }}
+            >
+              <button
+                className="icon-btn"
+                disabled={safeIdx === 0}
+                onClick={() => setChIndex(Math.max(0, safeIdx - 1))}
+              >
+                <ChevronLeft size={15} /> Previous Chapter
+              </button>
+              <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
+                {safeIdx + 1} / {chapters.length}
+              </span>
+              <button
+                className="icon-btn active"
+                disabled={safeIdx >= chapters.length - 1}
+                onClick={() => setChIndex(Math.min(chapters.length - 1, safeIdx + 1))}
+              >
+                Next Chapter <ChevronRight size={15} />
+              </button>
+            </div>
+          </article>
+        )}
+
+        {tab === "overview" && (
+          <div className="card">
+            <h2 style={{ marginTop: 0 }}>Master Summary</h2>
+            <p>
+              <strong>Thesis:</strong> {book.onePageSummary?.coreThesis}
+            </p>
+            {book.neutralAwarenessFraming && (
+              <div className="card-alt" style={{ marginBottom: 14, borderLeft: "3px solid var(--accent)" }}>
+                <strong>Neutral First-Person Awareness Framing:</strong> {book.neutralAwarenessFraming}
+              </div>
+            )}
+            <div className="reader-prose">
+              {String(book.onePageSummary?.executiveSummary || "")
+                .split("\n\n")
+                .filter((p) => p.trim())
+                .map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+            </div>
+            {book.crossStreamSynthesis && (
+              <>
+                <h3>Cross-Stream Synthesis</h3>
+                <div className="grid-2">
+                  {Object.entries(book.crossStreamSynthesis).map(([k, v]) => (
+                    <div key={k} className="card-alt">
+                      <strong style={{ textTransform: "capitalize" }}>
+                        {k.replace("kashmirShaivism", "Kashmir Shaivism")}
+                      </strong>
+                      <p style={{ fontSize: "0.85rem", margin: "4px 0 0" }}>{v}</p>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+            {book.verifiedUrls && book.verifiedUrls.length > 0 && (
+              <div className="card-alt" style={{ marginTop: 14, fontSize: "0.82rem" }}>
+                <strong>Verified Reference Sources:</strong>
+                <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
+                  {book.verifiedUrls.map((u) => (
+                    <li key={u}>
+                      <a href={u} target="_blank" rel="noopener noreferrer">
+                        {u}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        )}
+
+        {tab === "audit" && (
+          <div className="card">
+            <h2 style={{ marginTop: 0 }}>Per-Chapter Length Audit (≥30% Target)</h2>
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Ch</th>
+                    <th>Title &amp; Scope</th>
+                    <th>Orig Chars</th>
+                    <th>30% Floor</th>
+                    <th>Prose Chars</th>
+                    <th>Ratio</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {chapters.map((c, idx) => (
+                    <tr key={c.id}>
+                      <td className="mono">Ch.{c.order}</td>
+                      <td>
+                        <button
+                          style={{ background: "none", border: "none", padding: 0, color: "var(--accent)", cursor: "pointer", textAlign: "left", fontWeight: 600 }}
+                          onClick={() => {
+                            setChIndex(idx);
+                            setTab("chapters");
+                          }}
+                        >
+                          {c.headline}
+                        </button>
+                        <div style={{ fontSize: "0.76rem", color: "var(--muted)" }}>{c.sectionScope}</div>
+                      </td>
+                      <td className="mono">{(c.origChars || 0).toLocaleString()}</td>
+                      <td className="mono">{(c.minTargetChars || 0).toLocaleString()}</td>
+                      <td className="mono">
+                        <strong>{(c.generatedContentChars || c.content.length).toLocaleString()}</strong>
+                      </td>
+                      <td className="mono">
+                        <span className="badge badge-ok">{c.pctOfOriginal || 30}%</span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
+        {tab === "mindmap" && book.mindMap && (
+          <div className="card">
+            <h2 style={{ marginTop: 0 }}>Concept Mind Map</h2>
+            <MindMapBranch node={book.mindMap} />
+          </div>
+        )}
+
+        {tab === "cards" && (
+          <div className="card">
+            <h2 style={{ marginTop: 0 }}>Atomic Idea Cards ({filteredCards.length})</h2>
+            <div className="pill-tabs">
+              {["all", "mental-model", "concept", "commentary-debate", "cross-stream"].map((f) => (
+                <button
+                  key={f}
+                  className={`icon-btn ${cardFilter === f ? "active" : ""}`}
+                  onClick={() => setCardFilter(f)}
+                >
+                  {f}
+                </button>
+              ))}
+            </div>
+            <div className="grid-2">
+              {filteredCards.map((c) => (
+                <div key={c.id} className="card-alt">
+                  <div className="badge" style={{ marginBottom: 6 }}>
+                    {c.type}
+                  </div>
+                  <div style={{ fontWeight: 700, marginBottom: 4 }}>{c.title}</div>
+                  <div style={{ fontSize: "0.86rem", color: "var(--text)" }}>{c.content}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* Desktop Right Context Rail: Fast Chapter Jumper */}
+      <aside className="right-rail" aria-label="Chapter Table of Contents">
+        <div style={{ display: "flex", alignItems: "center", gap: 6, fontWeight: 700, marginBottom: 10, fontSize: "0.86rem" }}>
+          <ListTree size={15} /> Chapters ({chapters.length})
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
+          {chapters.map((c, idx) => (
+            <button
+              key={c.id}
+              className={`nav-item ${idx === safeIdx && tab === "chapters" ? "active" : ""}`}
+              onClick={() => {
+                setChIndex(idx);
+                setTab("chapters");
+              }}
+            >
+              <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                <span className="mono" style={{ fontSize: "0.75rem", marginRight: 6 }}>
+                  {c.order}.
+                </span>
+                {c.headline}
+              </span>
+            </button>
+          ))}
+        </div>
+      </aside>
+
+      {/* Mobile Thumb-Zone Bottom Bar */}
+      <div className="mobile-bottom-bar">
+        <button
+          className="icon-btn"
+          disabled={safeIdx === 0}
+          onClick={() => {
+            setChIndex(Math.max(0, safeIdx - 1));
+            setTab("chapters");
+          }}
+        >
+          <ChevronLeft size={15} />
+        </button>
+        <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
+          <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
+        </button>
+        <button
+          className="icon-btn"
+          disabled={safeIdx >= chapters.length - 1}
+          onClick={() => {
+            setChIndex(Math.min(chapters.length - 1, safeIdx + 1));
+            setTab("chapters");
+          }}
+        >
+          <ChevronRight size={15} />
+        </button>
+      </div>
+
+      {mobileChaptersOpen && (
+        <div className="drawer-backdrop" onClick={() => setMobileChaptersOpen(false)}>
+          <div className="drawer-sheet" onClick={(e) => e.stopPropagation()}>
+            <h3 style={{ marginTop: 0 }}>Jump to Chapter</h3>
+            {chapters.map((c, idx) => (
+              <button
+                key={c.id}
+                className={`nav-item ${idx === safeIdx ? "active" : ""}`}
+                onClick={() => {
+                  setChIndex(idx);
+                  setTab("chapters");
+                  setMobileChaptersOpen(false);
+                }}
+              >
+                <span>
+                  {c.order}. {c.headline}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

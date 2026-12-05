@@ -1,0 +1,8 @@
+.DS_Store
+.ruff_cache/
+__pycache__/
+*.pyc
+web/node_modules/
+web/dist/
+content/sources/
+site/

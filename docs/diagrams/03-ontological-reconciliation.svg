@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1188 639" width="1188" height="639" role="img" aria-label="03 · Ontological Reconciliation Map (Finger vs Moon)">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1188" height="639" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">03 · Ontological Reconciliation Map (Finger vs Moon)</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Resolving Self vs No-Self vs Cosmic Consciousness by separating ontological metaphors from first-person practice operations.</text>
+<line x1="28" y1="66" x2="1160" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<path d="M 590.0 159.0 C 590.0 187.0, 140.0 187.0, 140.0 215.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 159.0 C 590.0 187.0, 367.0 187.0, 367.0 215.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 159.0 C 590.0 187.0, 594.0 187.0, 594.0 215.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 159.0 C 590.0 187.0, 821.0 187.0, 821.0 215.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 159.0 C 590.0 187.0, 1048.0 187.0, 1048.0 215.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 140.0 303.0 C 140.0 329.0, 217.5 329.0, 217.5 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 367.0 303.0 C 367.0 329.0, 217.5 329.0, 217.5 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 594.0 303.0 C 594.0 329.0, 600.0 329.0, 600.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 821.0 303.0 C 821.0 329.0, 600.0 329.0, 600.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1048.0 303.0 C 1048.0 329.0, 977.5 329.0, 977.5 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 821.0 303.0 C 821.0 329.0, 217.5 329.0, 217.5 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 140.0 303.0 C 140.0 329.0, 600.0 329.0, 600.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 367.0 303.0 C 367.0 329.0, 600.0 329.0, 600.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 217.5 443.0 C 217.5 474.0, 205.0 474.0, 205.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 600.0 458.0 C 600.0 481.5, 460.0 481.5, 460.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 600.0 458.0 C 600.0 481.5, 715.0 481.5, 715.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 977.5 443.0 C 977.5 474.0, 970.0 474.0, 970.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 217.5 443.0 C 217.5 474.0, 460.0 474.0, 460.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 977.5 443.0 C 977.5 474.0, 715.0 474.0, 715.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="160" y="86" width="860" height="73" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="160" y="86" width="860" height="4" rx="2" fill="#9A3412"/>
+<text x="171" y="104" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">CORE PHILOSOPHICAL QUESTION</text>
+<text x="171" y="121" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Apparent Doctrinal Collision</text>
+<text x="171" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">How can Purusa/Atman (Yoga), Anatta/Sunyata (Buddhism), Siva-Sakti (KS/Tantra), and Logos (Stoicism) form one practice?</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="215" width="210" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="35" y="215" width="210" height="4" rx="2" fill="#B85D19"/>
+<text x="46" y="233" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">METAPHYSICAL MAP</text>
+<text x="46" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga / Advaita</text>
+<text x="46" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Unchanging Witness</text>
+<text x="46" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Atman/Purusa)</text>
+</g>
+<g filter="url(#shadow)"><rect x="262" y="215" width="210" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="262" y="215" width="210" height="4" rx="2" fill="#9E2A4B"/>
+<text x="273" y="233" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">METAPHYSICAL MAP</text>
+<text x="273" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra</text>
+<text x="273" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Non-dual Bliss &amp; Emptiness</text>
+<text x="273" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Siva-Sakti)</text>
+</g>
+<g filter="url(#shadow)"><rect x="489" y="215" width="210" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="489" y="215" width="210" height="4" rx="2" fill="#533E85"/>
+<text x="500" y="233" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">METAPHYSICAL MAP</text>
+<text x="500" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Kashmir Shaivism</text>
+<text x="500" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Dynamic Self-Aware</text>
+<text x="500" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Consciousness (Cit)</text>
+</g>
+<g filter="url(#shadow)"><rect x="716" y="215" width="210" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="716" y="215" width="210" height="4" rx="2" fill="#236455"/>
+<text x="727" y="233" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">METAPHYSICAL MAP</text>
+<text x="727" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism</text>
+<text x="727" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Dependent Origination &amp;</text>
+<text x="727" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Emptiness (Anatta)</text>
+</g>
+<g filter="url(#shadow)"><rect x="943" y="215" width="210" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="943" y="215" width="210" height="4" rx="2" fill="#2E5274"/>
+<text x="954" y="233" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">METAPHYSICAL MAP</text>
+<text x="954" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism</text>
+<text x="954" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Rational Cosmic Logos &amp;</text>
+<text x="954" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Prohairesis</text>
+</g>
+<g filter="url(#shadow)"><rect x="45" y="355" width="345" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="45" y="355" width="345" height="4" rx="2" fill="#3F3A34"/>
+<text x="56" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">WHAT ALL REJECT</text>
+<text x="56" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Level 1: Shared Negation</text>
+<text x="56" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">All 5 dismantle identifying with the narrow,</text>
+<text x="56" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">reactive, story-bound ego-self</text>
+</g>
+<g filter="url(#shadow)"><rect x="420" y="355" width="360" height="103" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="420" y="355" width="360" height="4" rx="2" fill="#3F3A34"/>
+<text x="431" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">PHENOMENOLOGICAL BRIDGE</text>
+<text x="431" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Level 2: Functional Practice Rule</text>
+<text x="431" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Adopt each map as an Upaya (raft, B-21): Anatta to</text>
+<text x="431" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">drop pride; Witness to unhook emotion; Prohairesis</text>
+<text x="431" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">to act; Spanda to inhabit senses</text>
+</g>
+<g filter="url(#shadow)"><rect x="810" y="355" width="335" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="810" y="355" width="335" height="4" rx="2" fill="#236455"/>
+<text x="821" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">VALIDATION RULE</text>
+<text x="821" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Level 3: Kalama Empirical Test</text>
+<text x="821" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Does this lens reduce greed, hatred, delusion,</text>
+<text x="821" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">and contraction today? (B-24)</text>
+</g>
+<g filter="url(#shadow)"><rect x="95" y="505" width="220" height="73" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="95" y="505" width="220" height="4" rx="2" fill="#B85D19"/>
+<text x="106" y="523" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">SHARED FRUIT</text>
+<text x="106" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Calm Observer</text>
+<text x="106" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Untangled from mental vrttis</text>
+</g>
+<g filter="url(#shadow)"><rect x="350" y="505" width="220" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="350" y="505" width="220" height="4" rx="2" fill="#236455"/>
+<text x="361" y="523" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">SHARED FRUIT</text>
+<text x="361" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Zero Clinging</text>
+<text x="361" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Free from craving &amp; fixed</text>
+<text x="361" y="575" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">views</text>
+</g>
+<g filter="url(#shadow)"><rect x="605" y="505" width="220" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="605" y="505" width="220" height="4" rx="2" fill="#2E5274"/>
+<text x="616" y="523" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">SHARED FRUIT</text>
+<text x="616" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Moral Autonomy</text>
+<text x="616" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Unshakeable character in</text>
+<text x="616" y="575" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">crisis</text>
+</g>
+<g filter="url(#shadow)"><rect x="860" y="505" width="220" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="860" y="505" width="220" height="4" rx="2" fill="#533E85"/>
+<text x="871" y="523" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">SHARED FRUIT</text>
+<text x="871" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Wholehearted Presence</text>
+<text x="871" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Radiant joy inside ordinary</text>
+<text x="871" y="575" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">life</text>
+</g>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1085 610" width="1085" height="610" role="img" aria-label="01A · Sub-Node: Yoga Causal &amp; 4-Path Liberation Circuit">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1085" height="610" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">01A · Sub-Node: Yoga Causal &amp; 4-Path Liberation Circuit</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Detailed sub-architecture connecting Sāṃkhya-Pātañjala Kleśas (Y-15..26), Gītā (Y-32..40), Haṭha (Y-57..66), and Advaita (Y-09..50).</text>
+<line x1="28" y1="66" x2="1057" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<rect x="20" y="75" width="232" height="505" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#9A3412" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="32" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#9A3412">KLEŚA–VṚTTI BONDAGE CYCLE</text>
+<rect x="278" y="75" width="250" height="505" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#B85D19" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="290" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#B85D19">FOUR TEMPERAMENT PATHS</text>
+<rect x="548" y="75" width="254" height="445" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#B85D19" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="560" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#B85D19">WITNESS &amp; INQUIRY BRIDGE</text>
+<rect x="818" y="115" width="250" height="415" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#3F3A34" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="830" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#3F3A34">LIBERATION SUMMIT</text>
+<path d="M 135.0 188.0 C 135.0 204.0, 135.0 204.0, 135.0 220.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 135.0 308.0 C 135.0 324.0, 135.0 324.0, 135.0 340.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 135.0 428.0 C 135.0 446.5, 135.0 446.5, 135.0 465.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 35.0 509.0 C 13.0 509.0, 13.0 144.0, 35.0 144.0" fill="none" stroke="#9A3412" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow-warn)"/>
+<rect x="-8.0" y="309.5" width="42.0" height="16" rx="4" fill="#FAF7F2" fill-opacity="0.93"/>
+<text x="13.0" y="321.5" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#57534E">feeds</text>
+<path d="M 235.0 509.0 C 265.0 509.0, 265.0 144.0, 295.0 144.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 235.0 509.0 C 265.0 509.0, 265.0 277.0, 295.0 277.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 235.0 509.0 C 265.0 509.0, 265.0 402.0, 295.0 402.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 235.0 509.0 C 265.0 509.0, 265.0 519.0, 295.0 519.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 510.0 144.0 C 537.5 144.0, 537.5 174.0, 565.0 174.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 510.0 277.0 C 537.5 277.0, 537.5 174.0, 565.0 174.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 510.0 402.0 C 537.5 402.0, 537.5 449.0, 565.0 449.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 510.0 519.0 C 537.5 519.0, 537.5 309.0, 565.0 309.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 785.0 174.0 C 810.0 174.0, 810.0 189.0, 835.0 189.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 785.0 309.0 C 810.0 309.0, 810.0 189.0, 835.0 189.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 785.0 449.0 C 810.0 449.0, 810.0 324.0, 835.0 324.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 942.5 233.0 C 942.5 256.5, 942.5 256.5, 942.5 280.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 942.5 368.0 C 942.5 391.5, 942.5 391.5, 942.5 415.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="35" y="100" width="200" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="100" width="200" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">KLESA 1</text>
+<text x="46" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Avidya (Root Confusion)</text>
+<text x="46" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Consciousness fused with</text>
+<text x="46" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">mind-body (Y-16)</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="220" width="200" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="220" width="200" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="238" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">KLESA 2</text>
+<text x="46" y="255" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Asmita (Ego-Sense)</text>
+<text x="46" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">False &#x27;I-maker&#x27; claiming</text>
+<text x="46" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">experience</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="340" width="200" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="340" width="200" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="358" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">KLESAS 3-5</text>
+<text x="46" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Raga, Dvesa &amp; Abhinivesa</text>
+<text x="46" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Craving, aversion, survival</text>
+<text x="46" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">fear</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="465" width="200" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="465" width="200" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="483" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">BONDAGE LOOP</text>
+<text x="46" y="500" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Citta-Vrtti &amp; Vasana Loop</text>
+<text x="46" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Restless thought waves &amp;</text>
+<text x="46" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">habit grooves</text>
+</g>
+<g filter="url(#shadow)"><rect x="295" y="100" width="215" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="295" y="100" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="306" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PATH 1 · ACTION</text>
+<text x="306" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Karma Yoga (Y-32, Y-40)</text>
+<text x="306" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Act fully without fruit-</text>
+<text x="306" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">clinging (Gita)</text>
+</g>
+<g filter="url(#shadow)"><rect x="295" y="225" width="215" height="104" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="295" y="225" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="306" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PATH 2 · HEART</text>
+<text x="306" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Bhakti Yoga (Y-34,</text>
+<text x="306" y="276" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Y-52..55)</text>
+<text x="306" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Channel emotion into</text>
+<text x="306" y="311" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">surrender &amp; love</text>
+</g>
+<g filter="url(#shadow)"><rect x="295" y="350" width="215" height="104" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="295" y="350" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="306" y="368" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PATH 3 · ENERGY</text>
+<text x="306" y="385" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Hatha &amp; Pranayama</text>
+<text x="306" y="401" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">(Y-57..66)</text>
+<text x="306" y="421" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Purify nadis &amp; calm vagal</text>
+<text x="306" y="436" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">tone</text>
+</g>
+<g filter="url(#shadow)"><rect x="295" y="475" width="215" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="295" y="475" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="306" y="493" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PATH 4 · MIND</text>
+<text x="306" y="510" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Raja Yoga (Y-16..26)</text>
+<text x="306" y="530" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Yama/Niyama, Abhyasa,</text>
+<text x="306" y="545" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Vairagya</text>
+</g>
+<g filter="url(#shadow)"><rect x="565" y="130" width="220" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="565" y="130" width="220" height="4" rx="2" fill="#B85D19"/>
+<text x="576" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">DISCRIMINATION</text>
+<text x="576" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Drg-Drsya Witnessing (Y-12)</text>
+<text x="576" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Separate pure Seer from mental</text>
+<text x="576" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">objects</text>
+</g>
+<g filter="url(#shadow)"><rect x="565" y="265" width="220" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="565" y="265" width="220" height="4" rx="2" fill="#B85D19"/>
+<text x="576" y="283" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">SELF-INQUIRY</text>
+<text x="576" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Atma-Vicara (Y-49, Y-45)</text>
+<text x="576" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">&#x27;To whom do thoughts arise?&#x27;</text>
+<text x="576" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Ramana/Ashtavakra)</text>
+</g>
+<g filter="url(#shadow)"><rect x="565" y="405" width="220" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="565" y="405" width="220" height="4" rx="2" fill="#B85D19"/>
+<text x="576" y="423" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">ABSORPTION</text>
+<text x="576" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Amanaska Stillness (Y-59)</text>
+<text x="576" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">No-mind poise beneath</text>
+<text x="576" y="475" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">conceptual effort</text>
+</g>
+<g filter="url(#shadow)"><rect x="835" y="145" width="215" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="835" y="145" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="846" y="163" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">TURNING POINT</text>
+<text x="846" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Viveka-Khyati</text>
+<text x="846" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Unbroken discernment</text>
+<text x="846" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">dissolves avidya (Y-22)</text>
+</g>
+<g filter="url(#shadow)"><rect x="835" y="280" width="215" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="835" y="280" width="215" height="4" rx="2" fill="#B85D19"/>
+<text x="846" y="298" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">COMPLETION</text>
+<text x="846" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Dharmamegha Samadhi</text>
+<text x="846" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Cloud of dharma: vasanas lose</text>
+<text x="846" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">grip (Y-18)</text>
+</g>
+<g filter="url(#shadow)"><rect x="835" y="415" width="215" height="103" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="835" y="415" width="215" height="4" rx="2" fill="#3F3A34"/>
+<text x="846" y="433" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">LIBERATION</text>
+<text x="846" y="450" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Kaivalya / Jivanmukti</text>
+<text x="846" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Free witness acting as</text>
+<text x="846" y="485" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">householder (Y-32, Y-50,</text>
+<text x="846" y="500" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Y-64)</text>
+</g>
+</svg>

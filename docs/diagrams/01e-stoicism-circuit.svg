@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1145 645" width="1145" height="645" role="img" aria-label="01E · Sub-Node: Stoic Assent, Topoi &amp; Virtue Liberation Circuit">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1145" height="645" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">01E · Sub-Node: Stoic Assent, Topoi &amp; Virtue Liberation Circuit</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Breaking the Propatheia -&gt; Rash Assent loop via Epictetus (S-01), Marcus/Hadot&#x27;s 3 Topoi (S-29), and Seneca (S-08..14).</text>
+<line x1="28" y1="66" x2="1117" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<rect x="20" y="75" width="245" height="520" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#9A3412" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="32" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#9A3412">IMPRESSION -&gt; PASSION CYCLE</text>
+<rect x="288" y="75" width="270" height="540" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#2E5274" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="300" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#2E5274">HADOT&#x27;S 3 STOIC DISCIPLINES</text>
+<rect x="578" y="100" width="270" height="420" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#2E5274" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="590" y="119" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#2E5274">VIRTUE &amp; PERSPECTIVE EXERCISES</text>
+<rect x="868" y="120" width="255" height="415" rx="12" fill="#F3EDE2" fill-opacity="0.52" stroke="#3F3A34" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="880" y="139" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="0.4" fill="#3F3A34">STOIC FREEDOM</text>
+<path d="M 142.5 188.0 C 142.5 206.5, 142.5 206.5, 142.5 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 142.5 313.0 C 142.5 331.5, 142.5 331.5, 142.5 350.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 142.5 438.0 C 142.5 459.0, 142.5 459.0, 142.5 480.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="95.9" y="443.0" width="93.2" height="16" rx="4" fill="#FAF7F2" fill-opacity="0.93"/>
+<text x="142.5" y="455.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#57534E">if unexamined</text>
+<path d="M 250.0 394.0 C 277.5 394.0, 277.5 144.0, 305.0 144.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="224.5" y="252.0" width="106.0" height="16" rx="4" fill="#FAF7F2" fill-opacity="0.93"/>
+<text x="277.5" y="264.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#57534E">intercepted via</text>
+<path d="M 422.5 188.0 C 422.5 209.0, 422.5 209.0, 422.5 230.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 422.5 318.0 C 422.5 339.0, 422.5 339.0, 422.5 360.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 422.5 448.0 C 422.5 469.0, 422.5 469.0, 422.5 490.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 540.0 274.0 C 567.5 274.0, 567.5 174.0, 595.0 174.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 540.0 404.0 C 567.5 404.0, 567.5 314.0, 595.0 314.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 540.0 542.0 C 567.5 542.0, 567.5 454.0, 595.0 454.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 830.0 174.0 C 857.5 174.0, 857.5 194.0, 885.0 194.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 830.0 314.0 C 857.5 314.0, 857.5 329.0, 885.0 329.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 830.0 454.0 C 857.5 454.0, 857.5 464.0, 885.0 464.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 997.5 238.0 C 997.5 261.5, 997.5 261.5, 997.5 285.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 997.5 373.0 C 997.5 396.5, 997.5 396.5, 997.5 420.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="35" y="100" width="215" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="35" y="100" width="215" height="4" rx="2" fill="#2E5274"/>
+<text x="46" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">EXTERNAL</text>
+<text x="46" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">External Event</text>
+<text x="46" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Traffic, criticism, illness,</text>
+<text x="46" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">loss (not up to us)</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="225" width="215" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="35" y="225" width="215" height="4" rx="2" fill="#2E5274"/>
+<text x="46" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">APPEARANCE</text>
+<text x="46" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Phantasia (Impression)</text>
+<text x="46" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Initial mental appearance</text>
+<text x="46" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">enters hēgemonikon</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="350" width="215" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="350" width="215" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="368" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">REFLEX (NORMAL)</text>
+<text x="46" y="385" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Propatheia (First Movement)</text>
+<text x="46" y="405" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Involuntary physiological</text>
+<text x="46" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">surge (S-39)</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="480" width="215" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="35" y="480" width="215" height="4" rx="2" fill="#9A3412"/>
+<text x="46" y="498" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">MORAL ERROR</text>
+<text x="46" y="515" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Rash Assent -&gt; Pathos</text>
+<text x="46" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Judging external as good/evil</text>
+<text x="46" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">creates passion (S-35)</text>
+</g>
+<g filter="url(#shadow)"><rect x="305" y="100" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="305" y="100" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="316" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">TOPOS 1 · ASSENT</text>
+<text x="316" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Pause &amp; Impression Strip</text>
+<text x="316" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Describe bare objective facts</text>
+<text x="316" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">without drama (S-04)</text>
+</g>
+<g filter="url(#shadow)"><rect x="305" y="230" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="305" y="230" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="316" y="248" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">MORAL BOUNDARY</text>
+<text x="316" y="265" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Dichotomy of Control (S-01)</text>
+<text x="316" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Prohairesis (up to us) vs</text>
+<text x="316" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Preferred Indifferents</text>
+</g>
+<g filter="url(#shadow)"><rect x="305" y="360" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="305" y="360" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="316" y="378" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">TOPOS 2 · DESIRE</text>
+<text x="316" y="395" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Discipline of Desire (S-29)</text>
+<text x="316" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Amor fati &amp; premeditation of</text>
+<text x="316" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">adversity (S-56)</text>
+</g>
+<g filter="url(#shadow)"><rect x="305" y="490" width="235" height="104" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="305" y="490" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="316" y="508" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">TOPOS 3 · ACTION</text>
+<text x="316" y="525" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Discipline of Action (S-21,</text>
+<text x="316" y="541" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">S-23)</text>
+<text x="316" y="561" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Duties (kathekonta) &amp; Hierocles</text>
+<text x="316" y="576" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">social circles</text>
+</g>
+<g filter="url(#shadow)"><rect x="595" y="130" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="595" y="130" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="606" y="148" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">CHARACTER</text>
+<text x="606" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">4 Cardinal Virtues</text>
+<text x="606" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Wisdom, Courage, Justice,</text>
+<text x="606" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Temperance as sole good</text>
+</g>
+<g filter="url(#shadow)"><rect x="595" y="270" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="595" y="270" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="606" y="288" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">PERSPECTIVE</text>
+<text x="606" y="305" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">View from Above (S-04, S-14)</text>
+<text x="606" y="325" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Zoom out to cosmic time &amp;</text>
+<text x="606" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">interconnected Logos</text>
+</g>
+<g filter="url(#shadow)"><rect x="595" y="410" width="235" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="595" y="410" width="235" height="4" rx="2" fill="#2E5274"/>
+<text x="606" y="428" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">HYPOMNEMATA</text>
+<text x="606" y="445" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Evening Audit (S-09, S-46)</text>
+<text x="606" y="465" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Seneca/Marcus nightly review of</text>
+<text x="606" y="480" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">character &amp; habits</text>
+</g>
+<g filter="url(#shadow)"><rect x="885" y="150" width="225" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="885" y="150" width="225" height="4" rx="2" fill="#2E5274"/>
+<text x="896" y="168" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">HEALTHY AFFECT</text>
+<text x="896" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Eupatheiai (Good Emotions)</text>
+<text x="896" y="205" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Rational joy, caution, and</text>
+<text x="896" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">wishing-well (S-35)</text>
+</g>
+<g filter="url(#shadow)"><rect x="885" y="285" width="225" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="885" y="285" width="225" height="4" rx="2" fill="#2E5274"/>
+<text x="896" y="303" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">EQUANIMITY</text>
+<text x="896" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Apatheia (Passion-Freedom)</text>
+<text x="896" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Invulnerable to irrational</text>
+<text x="896" y="355" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">anger, panic, or envy</text>
+</g>
+<g filter="url(#shadow)"><rect x="885" y="420" width="225" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="885" y="420" width="225" height="4" rx="2" fill="#3F3A34"/>
+<text x="896" y="438" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">LIBERATION</text>
+<text x="896" y="455" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Eudaimonia in Cosmopolis</text>
+<text x="896" y="475" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Flourishing civic &amp; family</text>
+<text x="896" y="490" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">stewardship (S-47, S-59)</text>
+</g>
+</svg>

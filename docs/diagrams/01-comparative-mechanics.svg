@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1188 744" width="1188" height="744" role="img" aria-label="01 · Comparative Liberation Mechanics (5-Stage Structural Matrix)">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1188" height="744" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">01 · Comparative Liberation Mechanics (5-Stage Structural Matrix)</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Side-by-side logic from Bondage Diagnosis -&gt; Lay Entry -&gt; Core Lever -&gt; Turning Point -&gt; Liberated Fruit.</text>
+<line x1="28" y1="66" x2="1160" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<path d="M 134.0 188.0 C 134.0 206.5, 134.0 206.5, 134.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 134.0 313.0 C 134.0 334.0, 134.0 334.0, 134.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 134.0 443.0 C 134.0 464.0, 134.0 464.0, 134.0 485.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 134.0 573.0 C 134.0 591.5, 134.0 591.5, 134.0 610.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 364.0 188.0 C 364.0 206.5, 364.0 206.5, 364.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 364.0 313.0 C 364.0 334.0, 364.0 334.0, 364.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 364.0 443.0 C 364.0 464.0, 364.0 464.0, 364.0 485.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 364.0 573.0 C 364.0 591.5, 364.0 591.5, 364.0 610.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 594.0 188.0 C 594.0 206.5, 594.0 206.5, 594.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 594.0 313.0 C 594.0 334.0, 594.0 334.0, 594.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 594.0 443.0 C 594.0 464.0, 594.0 464.0, 594.0 485.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 594.0 573.0 C 594.0 591.5, 594.0 591.5, 594.0 610.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 824.0 188.0 C 824.0 206.5, 824.0 206.5, 824.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 824.0 313.0 C 824.0 334.0, 824.0 334.0, 824.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 824.0 443.0 C 824.0 464.0, 824.0 464.0, 824.0 485.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 824.0 573.0 C 824.0 591.5, 824.0 591.5, 824.0 610.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1054.0 188.0 C 1054.0 206.5, 1054.0 206.5, 1054.0 225.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1054.0 313.0 C 1054.0 334.0, 1054.0 334.0, 1054.0 355.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1054.0 443.0 C 1054.0 464.0, 1054.0 464.0, 1054.0 485.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1054.0 573.0 C 1054.0 591.5, 1054.0 591.5, 1054.0 610.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="28" y="100" width="212" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="28" y="100" width="212" height="4" rx="2" fill="#B85D19"/>
+<text x="39" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">DIAGNOSIS</text>
+<text x="39" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga: Bondage</text>
+<text x="39" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Avidya: Purusa fused with</text>
+<text x="39" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">vrttis (Y-16)</text>
+</g>
+<g filter="url(#shadow)"><rect x="28" y="225" width="212" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="28" y="225" width="212" height="4" rx="2" fill="#B85D19"/>
+<text x="39" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">LAY ENTRY</text>
+<text x="39" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga: Lay Entry</text>
+<text x="39" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Yama/Niyama &amp; Niskama Karma</text>
+<text x="39" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Y-22, Y-32)</text>
+</g>
+<g filter="url(#shadow)"><rect x="28" y="355" width="212" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="28" y="355" width="212" height="4" rx="2" fill="#B85D19"/>
+<text x="39" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">MECHANISM</text>
+<text x="39" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga: Core Lever</text>
+<text x="39" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Pranayama, Abhyasa,</text>
+<text x="39" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Witnessing (Y-12, Y-62)</text>
+</g>
+<g filter="url(#shadow)"><rect x="28" y="485" width="212" height="88" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="28" y="485" width="212" height="4" rx="2" fill="#B85D19"/>
+<text x="39" y="503" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">TURNING POINT</text>
+<text x="39" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga: Pivot</text>
+<text x="39" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Viveka-khyati &amp; Atma-vicara</text>
+<text x="39" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Y-49)</text>
+</g>
+<g filter="url(#shadow)"><rect x="28" y="610" width="212" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="28" y="610" width="212" height="4" rx="2" fill="#3F3A34"/>
+<text x="39" y="628" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">OUTCOME</text>
+<text x="39" y="645" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga: Liberation</text>
+<text x="39" y="665" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Kaivalya / Sahaja Moksa</text>
+<text x="39" y="680" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(Y-45, Y-50)</text>
+</g>
+<g filter="url(#shadow)"><rect x="258" y="100" width="212" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="258" y="100" width="212" height="4" rx="2" fill="#9E2A4B"/>
+<text x="269" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">DIAGNOSIS</text>
+<text x="269" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra: Bondage</text>
+<text x="269" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Pure/impure split &amp; repressed</text>
+<text x="269" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">sakti</text>
+</g>
+<g filter="url(#shadow)"><rect x="258" y="225" width="212" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="258" y="225" width="212" height="4" rx="2" fill="#9E2A4B"/>
+<text x="269" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">LAY ENTRY</text>
+<text x="269" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra: Lay Entry</text>
+<text x="269" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Grhastha ethics &amp; sacred</text>
+<text x="269" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">sankalpa (T-13)</text>
+</g>
+<g filter="url(#shadow)"><rect x="258" y="355" width="212" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="258" y="355" width="212" height="4" rx="2" fill="#9E2A4B"/>
+<text x="269" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">MECHANISM</text>
+<text x="269" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra: Core Lever</text>
+<text x="269" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Mantra, Cakra/Tummo, Bhavana</text>
+<text x="269" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(T-34, T-53)</text>
+</g>
+<g filter="url(#shadow)"><rect x="258" y="485" width="212" height="88" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="258" y="485" width="212" height="4" rx="2" fill="#9E2A4B"/>
+<text x="269" y="503" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">TURNING POINT</text>
+<text x="269" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra: Pivot</text>
+<text x="269" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Poison transmuted into wisdom</text>
+<text x="269" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(T-51, T-63)</text>
+</g>
+<g filter="url(#shadow)"><rect x="258" y="610" width="212" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="258" y="610" width="212" height="4" rx="2" fill="#3F3A34"/>
+<text x="269" y="628" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">OUTCOME</text>
+<text x="269" y="645" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra: Liberation</text>
+<text x="269" y="665" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Mahamudra / Siva-Sakti union</text>
+<text x="269" y="680" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(T-55, T-58)</text>
+</g>
+<g filter="url(#shadow)"><rect x="488" y="100" width="212" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="488" y="100" width="212" height="4" rx="2" fill="#533E85"/>
+<text x="499" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">DIAGNOSIS</text>
+<text x="499" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">KS: Bondage</text>
+<text x="499" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anava-mala: sense of</text>
+<text x="499" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">smallness (KS-28)</text>
+</g>
+<g filter="url(#shadow)"><rect x="488" y="225" width="212" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="488" y="225" width="212" height="4" rx="2" fill="#533E85"/>
+<text x="499" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">LAY ENTRY</text>
+<text x="499" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">KS: Lay Entry</text>
+<text x="499" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">World affirmed; householder</text>
+<text x="499" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">life sacred</text>
+</g>
+<g filter="url(#shadow)"><rect x="488" y="355" width="212" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="488" y="355" width="212" height="4" rx="2" fill="#533E85"/>
+<text x="499" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">MECHANISM</text>
+<text x="499" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">KS: Core Lever</text>
+<text x="499" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">112 Vijnana Bhairava portals</text>
+<text x="499" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">&amp; Spanda (KS-01)</text>
+</g>
+<g filter="url(#shadow)"><rect x="488" y="485" width="212" height="88" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="488" y="485" width="212" height="4" rx="2" fill="#533E85"/>
+<text x="499" y="503" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">TURNING POINT</text>
+<text x="499" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">KS: Pivot</text>
+<text x="499" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Sudden Pratyabhijna</text>
+<text x="499" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Recognition (KS-24)</text>
+</g>
+<g filter="url(#shadow)"><rect x="488" y="610" width="212" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="488" y="610" width="212" height="4" rx="2" fill="#3F3A34"/>
+<text x="499" y="628" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">OUTCOME</text>
+<text x="499" y="645" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">KS: Liberation</text>
+<text x="499" y="665" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Jivanmukti &amp; Camatkara</text>
+<text x="499" y="680" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">delight (KS-36, KS-40)</text>
+</g>
+<g filter="url(#shadow)"><rect x="718" y="100" width="212" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="718" y="100" width="212" height="4" rx="2" fill="#236455"/>
+<text x="729" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">DIAGNOSIS</text>
+<text x="729" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism: Bondage</text>
+<text x="729" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Tanha &amp; reified selfhood</text>
+<text x="729" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(B-15, B-16)</text>
+</g>
+<g filter="url(#shadow)"><rect x="718" y="225" width="212" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="718" y="225" width="212" height="4" rx="2" fill="#236455"/>
+<text x="729" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">LAY ENTRY</text>
+<text x="729" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism: Lay Entry</text>
+<text x="729" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Sila, Sigalovada, Vimalakirti</text>
+<text x="729" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(B-23, B-51)</text>
+</g>
+<g filter="url(#shadow)"><rect x="718" y="355" width="212" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="718" y="355" width="212" height="4" rx="2" fill="#236455"/>
+<text x="729" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">MECHANISM</text>
+<text x="729" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism: Core Lever</text>
+<text x="729" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anapanasati &amp; Satipatthana</text>
+<text x="729" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(B-12, B-13)</text>
+</g>
+<g filter="url(#shadow)"><rect x="718" y="485" width="212" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="718" y="485" width="212" height="4" rx="2" fill="#236455"/>
+<text x="729" y="503" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">TURNING POINT</text>
+<text x="729" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism: Pivot</text>
+<text x="729" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anicca/Anatta &amp; Sunyata</text>
+<text x="729" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">insight (B-46, B-59)</text>
+</g>
+<g filter="url(#shadow)"><rect x="718" y="610" width="212" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="718" y="610" width="212" height="4" rx="2" fill="#3F3A34"/>
+<text x="729" y="628" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">OUTCOME</text>
+<text x="729" y="645" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism: Liberation</text>
+<text x="729" y="665" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Nibbana &amp; Bodhicitta action</text>
+<text x="729" y="680" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(B-01, B-64)</text>
+</g>
+<g filter="url(#shadow)"><rect x="948" y="100" width="212" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="948" y="100" width="212" height="4" rx="2" fill="#2E5274"/>
+<text x="959" y="118" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">DIAGNOSIS</text>
+<text x="959" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism: Bondage</text>
+<text x="959" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">False assent to externals &amp;</text>
+<text x="959" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">passions</text>
+</g>
+<g filter="url(#shadow)"><rect x="948" y="225" width="212" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="948" y="225" width="212" height="4" rx="2" fill="#2E5274"/>
+<text x="959" y="243" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">LAY ENTRY</text>
+<text x="959" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism: Lay Entry</text>
+<text x="959" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Civic, family &amp; work roles</text>
+<text x="959" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(S-15, S-23)</text>
+</g>
+<g filter="url(#shadow)"><rect x="948" y="355" width="212" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="948" y="355" width="212" height="4" rx="2" fill="#2E5274"/>
+<text x="959" y="373" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">MECHANISM</text>
+<text x="959" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism: Core Lever</text>
+<text x="959" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Control check &amp; 3 topoi</text>
+<text x="959" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">(S-01, S-29)</text>
+</g>
+<g filter="url(#shadow)"><rect x="948" y="485" width="212" height="88" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="948" y="485" width="212" height="4" rx="2" fill="#2E5274"/>
+<text x="959" y="503" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">TURNING POINT</text>
+<text x="959" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism: Pivot</text>
+<text x="959" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Prohairesis autonomy &amp; cosmic</text>
+<text x="959" y="555" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">view (S-04)</text>
+</g>
+<g filter="url(#shadow)"><rect x="948" y="610" width="212" height="88" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="948" y="610" width="212" height="4" rx="2" fill="#3F3A34"/>
+<text x="959" y="628" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">OUTCOME</text>
+<text x="959" y="645" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism: Liberation</text>
+<text x="959" y="665" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Apatheia, Eupatheiai,</text>
+<text x="959" y="680" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Eudaimonia (S-35)</text>
+</g>
+</svg>

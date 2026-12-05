@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 654" width="1200" height="654" role="img" aria-label="02 · Complementarity &amp; Shadow Guardrails (&#x27;Near Enemies&#x27; Cross-Check)">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="654" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">02 · Complementarity &amp; Shadow Guardrails (&#x27;Near Enemies&#x27; Cross-Check)</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">Preventing distortion (KS-60 Near Enemies, T-43 critique, B-46 clarity) through cross-stream error correction.</text>
+<line x1="28" y1="66" x2="1172" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<path d="M 136.0 183.0 C 136.0 214.0, 136.0 214.0, 136.0 245.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 368.0 183.0 C 368.0 214.0, 368.0 214.0, 368.0 245.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 600.0 183.0 C 600.0 214.0, 600.0 214.0, 600.0 245.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 832.0 183.0 C 832.0 214.0, 832.0 214.0, 832.0 245.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1064.0 183.0 C 1064.0 214.0, 1064.0 214.0, 1064.0 245.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 136.0 348.0 C 136.0 376.5, 995.0 376.5, 995.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 368.0 349.0 C 368.0 377.0, 200.0 377.0, 200.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 600.0 349.0 C 600.0 377.0, 730.0 377.0, 730.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 832.0 349.0 C 832.0 377.0, 995.0 377.0, 995.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1064.0 349.0 C 1064.0 377.0, 465.0 377.0, 465.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 368.0 349.0 C 368.0 377.0, 730.0 377.0, 730.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 1064.0 349.0 C 1064.0 377.0, 730.0 377.0, 730.0 405.0" fill="none" stroke="#6B645C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 200.0 478.0 C 200.0 506.5, 600.0 506.5, 600.0 535.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 465.0 478.0 C 465.0 506.5, 600.0 506.5, 600.0 535.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 730.0 493.0 C 730.0 514.0, 600.0 514.0, 600.0 535.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 995.0 478.0 C 995.0 506.5, 600.0 506.5, 600.0 535.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="30" y="95" width="212" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="30" y="95" width="212" height="4" rx="2" fill="#9A3412"/>
+<text x="41" y="113" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">NEAR ENEMY</text>
+<text x="41" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Yoga Shadow</text>
+<text x="41" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Ascetic rigidity, world-</text>
+<text x="41" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">avoidance, bypassing emotion</text>
+</g>
+<g filter="url(#shadow)"><rect x="262" y="95" width="212" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="262" y="95" width="212" height="4" rx="2" fill="#9A3412"/>
+<text x="273" y="113" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">NEAR ENEMY</text>
+<text x="273" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Tantra Shadow</text>
+<text x="273" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Spiritualized indulgence,</text>
+<text x="273" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">guru/power fantasy</text>
+</g>
+<g filter="url(#shadow)"><rect x="494" y="95" width="212" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="494" y="95" width="212" height="4" rx="2" fill="#9A3412"/>
+<text x="505" y="113" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">NEAR ENEMY</text>
+<text x="505" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Kashmir Shaiva Shadow</text>
+<text x="505" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Armchair &#x27;All is Shiva&#x27;</text>
+<text x="505" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">without daily steadiness</text>
+</g>
+<g filter="url(#shadow)"><rect x="726" y="95" width="212" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="726" y="95" width="212" height="4" rx="2" fill="#9A3412"/>
+<text x="737" y="113" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">NEAR ENEMY</text>
+<text x="737" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism Shadow</text>
+<text x="737" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Dry nihilistic emptiness,</text>
+<text x="737" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">emotional flatness</text>
+</g>
+<g filter="url(#shadow)"><rect x="958" y="95" width="212" height="88" rx="9" fill="#FFF1EB" stroke="#9A3412" stroke-width="1.6"/><rect x="958" y="95" width="212" height="4" rx="2" fill="#9A3412"/>
+<text x="969" y="113" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9A3412">NEAR ENEMY</text>
+<text x="969" y="130" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoic Shadow</text>
+<text x="969" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Jaw-clenching suppression,</text>
+<text x="969" y="165" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">hyper-control</text>
+</g>
+<g filter="url(#shadow)"><rect x="30" y="245" width="212" height="103" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="30" y="245" width="212" height="4" rx="2" fill="#533E85"/>
+<text x="41" y="263" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">CORRECTION</text>
+<text x="41" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Healed By KS + Stoicism</text>
+<text x="41" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Camatkara affirms sensory</text>
+<text x="41" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">life; Stoic duty engages</text>
+<text x="41" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">world</text>
+</g>
+<g filter="url(#shadow)"><rect x="262" y="245" width="212" height="104" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="262" y="245" width="212" height="4" rx="2" fill="#236455"/>
+<text x="273" y="263" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">CORRECTION</text>
+<text x="273" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Healed By Buddhism +</text>
+<text x="273" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism</text>
+<text x="273" y="316" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Sila, Satipatthana &amp;</text>
+<text x="273" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Prohairesis enforce ethics</text>
+</g>
+<g filter="url(#shadow)"><rect x="494" y="245" width="212" height="104" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="494" y="245" width="212" height="4" rx="2" fill="#2E5274"/>
+<text x="505" y="263" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">CORRECTION</text>
+<text x="505" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Healed By Buddhism +</text>
+<text x="505" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Stoicism</text>
+<text x="505" y="316" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Vipassana precision &amp; evening</text>
+<text x="505" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">audit prevent delusion</text>
+</g>
+<g filter="url(#shadow)"><rect x="726" y="245" width="212" height="104" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="726" y="245" width="212" height="4" rx="2" fill="#9E2A4B"/>
+<text x="737" y="263" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">CORRECTION</text>
+<text x="737" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Healed By KS + Tantra +</text>
+<text x="737" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Bhakti</text>
+<text x="737" y="316" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Spanda, Sivastotravali &amp;</text>
+<text x="737" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Mahasukha restore warmth</text>
+</g>
+<g filter="url(#shadow)"><rect x="958" y="245" width="212" height="104" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="958" y="245" width="212" height="4" rx="2" fill="#B85D19"/>
+<text x="969" y="263" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">CORRECTION</text>
+<text x="969" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Healed By Yoga + KS +</text>
+<text x="969" y="296" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Buddhism</text>
+<text x="969" y="316" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Pranayama &amp; Vijnana Bhairava</text>
+<text x="969" y="331" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">soften somatic armor</text>
+</g>
+<g filter="url(#shadow)"><rect x="85" y="405" width="230" height="73" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="85" y="405" width="230" height="4" rx="2" fill="#2E5274"/>
+<text x="96" y="423" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">PILLAR 1</text>
+<text x="96" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Moral Integrity</text>
+<text x="96" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Stoic Virtue + Sila + Yama</text>
+</g>
+<g filter="url(#shadow)"><rect x="350" y="405" width="230" height="73" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="350" y="405" width="230" height="4" rx="2" fill="#B85D19"/>
+<text x="361" y="423" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PILLAR 2</text>
+<text x="361" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Somatic Softness</text>
+<text x="361" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Pranayama + Subtle Body + Ease</text>
+</g>
+<g filter="url(#shadow)"><rect x="615" y="405" width="230" height="88" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="615" y="405" width="230" height="4" rx="2" fill="#236455"/>
+<text x="626" y="423" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">PILLAR 3</text>
+<text x="626" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Empirical Insight</text>
+<text x="626" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Vedana + Anatta + Impression</text>
+<text x="626" y="475" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Test</text>
+</g>
+<g filter="url(#shadow)"><rect x="880" y="405" width="230" height="73" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="880" y="405" width="230" height="4" rx="2" fill="#533E85"/>
+<text x="891" y="423" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">PILLAR 4</text>
+<text x="891" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Radiant Engagement</text>
+<text x="891" y="460" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Spanda + Camatkara + Bodhicitta</text>
+</g>
+<g filter="url(#shadow)"><rect x="250" y="535" width="700" height="73" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="250" y="535" width="700" height="4" rx="2" fill="#3F3A34"/>
+<text x="261" y="553" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">SYSTEM STABILITY</text>
+<text x="261" y="570" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Balanced Lay Synthesis</text>
+<text x="261" y="590" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Each tradition acts as a live error-correction loop preventing the blind spots of the other four</text>
+</g>
+</svg>

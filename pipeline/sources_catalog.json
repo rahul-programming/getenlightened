@@ -1,0 +1,1873 @@
+{
+  "updated_at": "2026-12-05T05:52:18.182967+00:00",
+  "books": {
+    "Y-22": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Edwin Bryant 2009 copyrighted 500-800p volume; Memory-Only Mode (1.2M -> 360k across 38 chapters) + search_web verification"
+    },
+    "T-26": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "tripurarahasyaramanandasaraswathi_202004_485_z",
+      "title": "Tripura Rahasya Ramananda Saraswathi",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 536579,
+      "download_url": "https://archive.org/download/tripurarahasyaramanandasaraswathi_202004_485_z/Tripura%20Rahasya%20Ramananda%20Saraswathi_djvu.txt",
+      "note": "Tripura Rahasya Sri Ramanasramam"
+    },
+    "KS-01": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "VijnanaBhairavaOrDivineConsciousnessJaidevaSingh",
+      "title": "Vijnana Bhairava Or Divine Consciousness Jaideva Singh",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 514184,
+      "download_url": "https://archive.org/download/VijnanaBhairavaOrDivineConsciousnessJaidevaSingh/Vijnana%20Bhairava%20Or%20Divine%20Consciousness%20-%20Jaideva%20Singh_djvu.txt",
+      "note": "Jaideva Singh Vijnana Bhairava"
+    },
+    "B-01": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-01": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Robin Hard Oxford 500p+ copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-32": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Eknath Easwaran copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "T-34": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "est_real_chars": 780000,
+      "target_chapters": 16,
+      "note": "Christopher Wallis 2013 Tantra Illuminated (copyrighted; use memory_only)"
+    },
+    "KS-28": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "pratyabhijnahridayajaidevsingh",
+      "title": "Pratyabhijna Hridaya Jaidev Singh",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 573819,
+      "download_url": "https://archive.org/download/pratyabhijnahridayajaidevsingh/Pratyabhijna%20Hridaya%20-%20Jaidev%20Singh_djvu.txt",
+      "note": "Jaideva Singh Pratyabhijnahrdayam"
+    },
+    "B-07": {
+      "provider": "suttacentral",
+      "nikaya": "dhp",
+      "note": "Dhammapada complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-04": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Robin Waterfield Annotated copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-45": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "ashtavakra-gita-by-swami-nityaswarupananda",
+      "title": "Ashtavakra Gita By Swami Nityaswarupananda",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 492195,
+      "download_url": "https://archive.org/download/ashtavakra-gita-by-swami-nityaswarupananda/Ashtavakra%20Gita%20by%20Swami%20Nityaswarupananda_djvu.txt",
+      "note": "Swami Nityaswarupananda Ashtavakra Gita"
+    },
+    "T-63": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "est_real_chars": 360000,
+      "target_chapters": 12,
+      "note": "Modern Vajrayana lay guides (Lama Yeshe / Trungpa / Mingyur — copyrighted)"
+    },
+    "KS-29": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Christopher Wallis 2017 Recognition Sutras (copyrighted; Memory-Only Mode + search_web verification)"
+    },
+    "B-12": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn10",
+        "dn22"
+      ],
+      "note": "Satipatthana Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-09": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "adluciliumepistu01seneuoft",
+      "title": "Ad Lucilium epistulae morales. With an English translation by Richard M. Gummere",
+      "year": "1917",
+      "format": "txt",
+      "size_bytes": 864139,
+      "download_url": "https://archive.org/download/adluciliumepistu01seneuoft/adluciliumepistu01seneuoft_djvu.txt",
+      "note": "Seneca Epistles Gummere Loeb PD"
+    },
+    "Y-49": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-51": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-55": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-64": {
+      "sourceMode": "memory_only",
+      "provider": "memory_only",
+      "verify_with_search_web": true,
+      "note": "thuvienhoasen 403; use memory_only + search_web"
+    },
+    "Y-02": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-12": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-13": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-03": {
+      "provider": "suttacentral",
+      "nikaya": "mn",
+      "note": "Majjhima Nikaya complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-08": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Graver & Long Letters on Ethics Univ. Chicago copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-03": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-13": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "in.ernet.dli.2015.65843",
+      "title": "The Great Liberation (mahanirvana Tantra)",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 924479,
+      "download_url": "https://archive.org/download/in.ernet.dli.2015.65843/2015.65843.The-Great-Liberation-mahanirvana-Tantra_djvu.txt"
+    },
+    "KS-21": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "MarkDyczkowskiTheStanzasOnVibration",
+      "title": "Mark Dyczkowski - The Stanzas On Vibration",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 1925445,
+      "download_url": "https://archive.org/download/MarkDyczkowskiTheStanzasOnVibration/Mark%20Dyczkowski%20-%20The%20Stanzas%20on%20Vibration_djvu.txt"
+    },
+    "B-46": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-15": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-09": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-15": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-32": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-52": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-23": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-48": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-51": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-35": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-53": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-29": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-50": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "i-am-that-by-sri-nisargadatta-maharaj",
+      "title": "I Am That By Sri Nisargadatta Maharaj",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 1039609,
+      "download_url": "https://archive.org/download/i-am-that-by-sri-nisargadatta-maharaj/I-Am-That-by-Sri-Nisargadatta-Maharaj_djvu.txt"
+    },
+    "T-55": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-36": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-59": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-30": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-62": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-60": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-66": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-51": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-70": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-72": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-01": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-01": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-02": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-02": {
+      "provider": "suttacentral",
+      "nikaya": "dn",
+      "note": "Digha Nikaya complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-02": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Robin Waterfield complete works copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-04": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-02": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-03": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-04": {
+      "provider": "suttacentral",
+      "nikaya": "sn",
+      "note": "Samyutta Nikaya complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-03": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Robert Dobbin Penguin copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-05": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-03": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-04": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-05": {
+      "provider": "suttacentral",
+      "nikaya": "an",
+      "note": "Anguttara Nikaya complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-05": {
+      "sourceMode": "memory_only",
+      "provider": "copyrighted_modern_work",
+      "verify_with_search_web": true,
+      "note": "Gregory Hays Modern Library copyrighted; Memory-Only Mode + search_web verification"
+    },
+    "Y-06": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-04": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-05": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-06": {
+      "provider": "suttacentral",
+      "nikaya": "snp",
+      "note": "Suttanipata complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-06": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-07": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "TheYogaUpanishads",
+      "title": "The Yoga Upanishads",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 744333,
+      "download_url": "https://archive.org/download/TheYogaUpanishads/TheYogaUpanisadsSanskritEngish1938_djvu.txt",
+      "note": "T.R. Srinivasa Ayyangar Adyar Library"
+    },
+    "T-05": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-06": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-08": {
+      "provider": "suttacentral",
+      "nikaya": "ud",
+      "note": "Udana complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-07": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-08": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-06": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-07": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-09": {
+      "provider": "suttacentral",
+      "nikaya": "thag",
+      "note": "Theragatha complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-10": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "minordialoguesto00seneuoft",
+      "title": "Minor dialogues, together with the dialogue On clemency. Translated by Aubrey Stewart",
+      "year": "1889",
+      "format": "txt",
+      "size_bytes": 1074360,
+      "download_url": "https://archive.org/download/minordialoguesto00seneuoft/minordialoguesto00seneuoft_djvu.txt",
+      "note": "Aubrey Stewart 1889 Minor Dialogues PD"
+    },
+    "Y-10": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-07": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-08": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-10": {
+      "provider": "suttacentral",
+      "nikaya": "thig",
+      "note": "Therigatha complete CC0 Bhikkhu Sujato",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_nikaya",
+      "format": "sc_json"
+    },
+    "S-11": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-11": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-08": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-09": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-11": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-12": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-12": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-09": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-10": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-13": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn118"
+      ],
+      "note": "Anapanasati Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-13": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-13": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-10": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-11": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-14": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn119"
+      ],
+      "note": "Kayagatasati Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-14": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-14": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-11": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-12": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-15": {
+      "provider": "suttacentral",
+      "uids": [
+        "sn56.11"
+      ],
+      "note": "Dhammacakkappavattana Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-16": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-15": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-14": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-14": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-16": {
+      "provider": "suttacentral",
+      "uids": [
+        "sn22.59"
+      ],
+      "note": "Anattalakkhana Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-17": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-16": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "PatanjalisYogaSutraswithTheCommentaryOfVyasaAndTheGlossOfVachaspatiMisraRamaPrasadTranslation",
+      "title": "Patanjali's Yoga Sutras with The Commentary Of Vyasa And The Gloss Of Vachaspati Misra Rama Prasad Translation",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 967774,
+      "download_url": "https://archive.org/download/PatanjalisYogaSutraswithTheCommentaryOfVyasaAndTheGlossOfVachaspatiMisraRamaPrasadTranslation/Patanjali%27s%20Yoga%20Sutraswith%20the%20commentary%20of%20Vyasa%20and%20the%20gloss%20of%20Vachaspati%20Misra%20Rama%20Prasad%20translation_djvu.txt",
+      "note": "Rama Prasada 1912 Vyasa + Vacaspati"
+    },
+    "T-16": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-15": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-17": {
+      "provider": "suttacentral",
+      "uids": [
+        "sn35.28"
+      ],
+      "note": "Adittapariyaya Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-18": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-17": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "PatanjalisYogaSutraswithTheCommentaryOfVyasaAndTheGlossOfVachaspatiMisraRamaPrasadTranslation",
+      "title": "Patanjali's Yoga Sutras with The Commentary Of Vyasa And The Gloss Of Vachaspati Misra Rama Prasad Translation",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 967774,
+      "download_url": "https://archive.org/download/PatanjalisYogaSutraswithTheCommentaryOfVyasaAndTheGlossOfVachaspatiMisraRamaPrasadTranslation/Patanjali%27s%20Yoga%20Sutraswith%20the%20commentary%20of%20Vyasa%20and%20the%20gloss%20of%20Vachaspati%20Misra%20Rama%20Prasad%20translation_djvu.txt",
+      "note": "Rama Prasada 1912 Tattvavaisaradi"
+    },
+    "T-17": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-16": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-18": {
+      "provider": "suttacentral",
+      "uids": [
+        "sn12.15"
+      ],
+      "note": "Kaccanagotta Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-19": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "livesofeminentph02diog",
+      "title": "Lives of eminent philosophers",
+      "year": "1925",
+      "format": "txt",
+      "size_bytes": 1185198,
+      "download_url": "https://archive.org/download/livesofeminentph02diog/livesofeminentph02diog_djvu.txt",
+      "note": "Diogenes Laertius Loeb Vol 2 (Book VII)"
+    },
+    "Y-18": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-18": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-17": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-19": {
+      "provider": "suttacentral",
+      "uids": [
+        "sn36.6"
+      ],
+      "note": "Sallatha Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-20": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-19": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "yogasutrasofpantanjalicommentarybhojarajendralalmitraasiaticsociety1883_202003_875_a",
+      "title": "Yoga Sutras Of Pantanjali Commentary Bhoja Rajendralal Mitra Asiatic Society 1883",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 1337040,
+      "download_url": "https://archive.org/download/yogasutrasofpantanjalicommentarybhojarajendralalmitraasiaticsociety1883_202003_875_a/Yoga%20Sutras%20of%20Pantanjali%20Commentary%20Bhoja%20Rajendralal%20Mitra%20Asiatic%20Society%201883_djvu.txt",
+      "note": "Rajendralal Mitra 1883 Bhoja Rajamartanda"
+    },
+    "T-19": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-18": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-20": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn63"
+      ],
+      "note": "Culamalukya Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-21": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-20": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-20": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-19": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-21": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn22"
+      ],
+      "note": "Alagaddupama Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-22": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-21": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "yogasystemofpata00wooduoft",
+      "title": "The yoga-system of Patañjali; or, The ancient Hindu doctrine of concentration of mind, embracing the mnemonic rules, called Yoga-sutras, of Patañjali, and the comment, called Yoga-bhashya",
+      "year": "1914",
+      "format": "txt",
+      "size_bytes": 1336083,
+      "download_url": "https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt",
+      "note": "J.H. Woods 1914 Harvard Oriental Series"
+    },
+    "T-21": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-20": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-22": {
+      "provider": "suttacentral",
+      "uids": [
+        "mn2"
+      ],
+      "note": "Sabbasava Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-24": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-23": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-22": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-22": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-23": {
+      "provider": "suttacentral",
+      "uids": [
+        "dn31"
+      ],
+      "note": "Sigalovada Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-25": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "tusculandisputat00ciceuoft",
+      "title": "Tusculan disputations;",
+      "year": "1851",
+      "format": "txt",
+      "size_bytes": 879095,
+      "download_url": "https://archive.org/download/tusculandisputat00ciceuoft/tusculandisputat00ciceuoft_djvu.txt",
+      "note": "Cicero Tusculan Disputations J.E. King Loeb PD"
+    },
+    "Y-24": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-23": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-23": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-24": {
+      "provider": "suttacentral",
+      "uids": [
+        "an3.65"
+      ],
+      "note": "Kalama Sutta CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-26": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "denaturadeorumac00ciceuoft",
+      "title": "De natura deorum; Academica; with an English translation by H. Rackham",
+      "year": "1933",
+      "format": "txt",
+      "size_bytes": 1307031,
+      "download_url": "https://archive.org/download/denaturadeorumac00ciceuoft/denaturadeorumac00ciceuoft_djvu.txt",
+      "note": "Cicero De Natura Deorum Rackham Loeb PD"
+    },
+    "Y-25": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-24": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-24": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-25": {
+      "provider": "suttacentral",
+      "uids": [
+        "an8.54",
+        "mn143"
+      ],
+      "note": "Dighajanu & Anathapindikovada Suttas CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-27": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-26": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-25": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-25": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-26": {
+      "provider": "suttacentral",
+      "uids": [
+        "kp5",
+        "kp9"
+      ],
+      "note": "Mangala & Karaniyametta Suttas CC0",
+      "sourceMode": "web_source",
+      "sc_kind": "suttacentral_uid",
+      "format": "sc_json"
+    },
+    "S-28": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-27": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "wcqh_raja-yoga-patanjali-yoga-aphorisms-by-swami-vivekananda-english-and-sanskri",
+      "title": "Raja Yoga Patanjali Yoga Aphorisms By Swami Vivekananda English And Sanskrit In Devanagari Script Yoga Illustrated Almora 1980 Advaita Ashrama",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 342435,
+      "download_url": "https://archive.org/download/wcqh_raja-yoga-patanjali-yoga-aphorisms-by-swami-vivekananda-english-and-sanskri/Raja%20Yoga%20Patanjali%20Yoga%20Aphorisms%20By%20Swami%20Vivekananda%20English%20and%20Sanskrit%20in%20Devanagari%20Script%20Yoga%20Illustrated%20Almora%201980%20-%20Advaita%20Ashrama_djvu.txt",
+      "note": "Swami Vivekananda Raja Yoga Advaita Ashrama"
+    },
+    "T-27": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-26": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-27": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "Visuddhimagga-ThePathOfPurification",
+      "title": "Visuddhimagga - The Path of Purification",
+      "year": "",
+      "format": "txt",
+      "size_bytes": 2650902,
+      "download_url": "https://archive.org/download/Visuddhimagga-ThePathOfPurification/PathofPurification2011_djvu.txt",
+      "note": "Nanamoli Visuddhimagga check"
+    },
+    "S-31": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-28": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-28": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-27": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-28": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-32": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-29": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-29": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-30": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-29": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-33": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-30": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-30": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-31": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-30": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-34": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-31": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-31": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-33": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-31": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-35": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-33": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "in.ernet.dli.2015.188915",
+      "title": "The Bhagavad Gita Alladi Mahadeva Shastry",
+      "year": "1897",
+      "format": "txt",
+      "size_bytes": 811678,
+      "download_url": "https://archive.org/download/in.ernet.dli.2015.188915/2015.188915.The-Bhagavad-Gita-Alladi-Mahadeva-Shastry_djvu.txt",
+      "note": "Alladi Mahadeva Sastry 1897 Adi Sankara Bhagavad Gita Bhashya complete English PD"
+    },
+    "T-32": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-34": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-32": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-36": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-34": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-33": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-37": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-33": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-37": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-35": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-35": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-38": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-34": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-38": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-36": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-36": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-39": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-35": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-39": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-37": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-37": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-40": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-36": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-40": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-38": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-38": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-41": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-37": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-41": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-39": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-39": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-42": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-38": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-42": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-40": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-40": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-43": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-39": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-43": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-41": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-41": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-44": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-40": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-44": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-42": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-42": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-45": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-41": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-45": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-43": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-43": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-46": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-42": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-46": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-44": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-44": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-47": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-43": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-47": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-46": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-45": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-48": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-44": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-48": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-47": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-46": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-49": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-45": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-49": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "romanstoicismbei00arnouoft",
+      "title": "Roman Stoicism : being lectures on the history of the Stoic philosophy with special reference to its development within the Roman Empire",
+      "year": "1911",
+      "format": "txt",
+      "size_bytes": 1215519,
+      "download_url": "https://archive.org/download/romanstoicismbei00arnouoft/romanstoicismbei00arnouoft_djvu.txt",
+      "note": "E.V. Arnold Roman Stoicism 1911 PD"
+    },
+    "Y-51": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive",
+      "identifier": "dli.bengal.10689.15997",
+      "title": "KARMA-YOGA ED. 1ST",
+      "year": "1901",
+      "format": "txt",
+      "size_bytes": 202046,
+      "download_url": "https://archive.org/download/dli.bengal.10689.15997/10689.15997_djvu.txt",
+      "note": "Swami Vivekananda Karma-Yoga 1st ed PD"
+    },
+    "T-47": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-50": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-47": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-50": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-52": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-48": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-51": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-48": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-52": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-53": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-49": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-52": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-49": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-53": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-54": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-50": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-53": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-50": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-54": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-55": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-52": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-54": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-54": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-56": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-56": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-53": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-55": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-55": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-57": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-57": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-54": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-56": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-56": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-58": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-58": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-56": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-57": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-57": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-59": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-59": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-57": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-58": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-58": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "S-60": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-60": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-58": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-59": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-60": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-61": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-59": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "KS-60": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-61": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-63": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-61": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-62": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-64": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-62": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-63": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-65": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "T-64": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-65": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-66": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-67": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-67": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-68": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "Y-68": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-69": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-71": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    }
+  }
+}

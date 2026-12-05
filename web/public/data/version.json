@@ -1,0 +1,13 @@
+{
+  "buildVersion": "9c0c4a4889e8cfe1",
+  "generatedAt": "2026-12-05T10:59:57.610510+00:00",
+  "verifiedBooks": 1,
+  "totalBooks": 324,
+  "files": {
+    "books/Y-22.json": "a1734958b5fb",
+    "catalog.json": "ca281a6a0cfb",
+    "protocols.json": "9f15758df90a",
+    "strategy.json": "34749c3defe9",
+    "diagrams": "9101f0bc9a59"
+  }
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1185 624" width="1185" height="624" role="img" aria-label="05 · Strategy-to-App Architecture Bridge (Next Build Blueprint)">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#57534E"/>
+  </marker>
+  <marker id="arrow-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#9A3412"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1C1917" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1185" height="624" rx="14" fill="#FAF7F2" stroke="#D6CFC2" stroke-width="1.5"/>
+<text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1C1917">05 · Strategy-to-App Architecture Bridge (Next Build Blueprint)</text>
+<text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#57534E">How the 324-text canon and synthesis strategy directly power all 4 interactive GitHub Pages app modules.</text>
+<line x1="28" y1="66" x2="1157" y2="66" stroke="#D6CFC2" stroke-width="1"/>
+<path d="M 590.0 159.0 C 590.0 179.5, 590.0 179.5, 590.0 200.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 273.0 C 590.0 309.0, 165.0 309.0, 165.0 345.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 273.0 C 590.0 309.0, 450.0 309.0, 450.0 345.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 273.0 C 590.0 309.0, 735.0 309.0, 735.0 345.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 590.0 273.0 C 590.0 309.0, 1020.0 309.0, 1020.0 345.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 165.0 448.0 C 165.0 476.5, 590.0 476.5, 590.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 450.0 448.0 C 450.0 476.5, 590.0 476.5, 590.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 735.0 448.0 C 735.0 476.5, 590.0 476.5, 590.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1020.0 448.0 C 1020.0 476.5, 590.0 476.5, 590.0 505.0" fill="none" stroke="#6B645C" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)"><rect x="250" y="86" width="680" height="73" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="250" y="86" width="680" height="4" rx="2" fill="#3F3A34"/>
+<text x="261" y="104" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">TEXTS_AND_COMMENTARIES.MD</text>
+<text x="261" y="121" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">324-Work Verified Canon</text>
+<text x="261" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Yoga (68) · Tantra (64) · KS (60) · Buddhism (72) · Stoicism (60)</text>
+</g>
+<g filter="url(#shadow)"><rect x="250" y="200" width="680" height="73" rx="9" fill="#F2EFFA" stroke="#533E85" stroke-width="1.6"/><rect x="250" y="200" width="680" height="4" rx="2" fill="#533E85"/>
+<text x="261" y="218" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#533E85">SYNTHESIS_STRATEGY.MD</text>
+<text x="261" y="235" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Unified 5-Layer Strategy</text>
+<text x="261" y="255" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Operating rules, ontological bridge, shadow guardrails, &amp; daily slots</text>
+</g>
+<g filter="url(#shadow)"><rect x="35" y="345" width="260" height="103" rx="9" fill="#FDF2E9" stroke="#B85D19" stroke-width="1.6"/><rect x="35" y="345" width="260" height="4" rx="2" fill="#B85D19"/>
+<text x="46" y="363" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#B85D19">PRACTICE EXECUTION</text>
+<text x="46" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Module 1: Daily Sadhana Timer</text>
+<text x="46" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Dawn/Midday/Evening presets, breath</text>
+<text x="46" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">pacer, Vijnana Bhairava prompts,</text>
+<text x="46" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">offline chime</text>
+</g>
+<g filter="url(#shadow)"><rect x="320" y="345" width="260" height="103" rx="9" fill="#FCEEF2" stroke="#9E2A4B" stroke-width="1.6"/><rect x="320" y="345" width="260" height="4" rx="2" fill="#9E2A4B"/>
+<text x="331" y="363" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9E2A4B">REAL-TIME TRIAGE</text>
+<text x="331" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Module 2: Mind-State Antidotes</text>
+<text x="331" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">60s trigger flowchart mapped to</text>
+<text x="331" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Anger, Anxiety, Craving, Pride,</text>
+<text x="331" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Grief, Burnout</text>
+</g>
+<g filter="url(#shadow)"><rect x="605" y="345" width="260" height="103" rx="9" fill="#ECF7F4" stroke="#236455" stroke-width="1.6"/><rect x="605" y="345" width="260" height="4" rx="2" fill="#236455"/>
+<text x="616" y="363" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#236455">STUDY &amp; NOTES</text>
+<text x="616" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Module 3: Canon Explorer</text>
+<text x="616" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Search/filter all 324 books by</text>
+<text x="616" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">stream, Tier 1-3, status, &amp; personal</text>
+<text x="616" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">margin notes</text>
+</g>
+<g filter="url(#shadow)"><rect x="890" y="345" width="260" height="103" rx="9" fill="#EDF3F9" stroke="#2E5274" stroke-width="1.6"/><rect x="890" y="345" width="260" height="4" rx="2" fill="#2E5274"/>
+<text x="901" y="363" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#2E5274">FEEDBACK &amp; STREAKS</text>
+<text x="901" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Module 4: Audit &amp; Insights Journal</text>
+<text x="901" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Stoic/KS/Buddhist check-in</text>
+<text x="901" y="415" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">templates, 5-stream balance radar,</text>
+<text x="901" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">JSON/MD export</text>
+</g>
+<g filter="url(#shadow)"><rect x="220" y="505" width="740" height="73" rx="9" fill="#EFEAE1" stroke="#3F3A34" stroke-width="1.6"/><rect x="220" y="505" width="740" height="4" rx="2" fill="#3F3A34"/>
+<text x="231" y="523" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#3F3A34">TARGET DEPLOYMENT</text>
+<text x="231" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1917">Static GitHub Pages PWA/App</text>
+<text x="231" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534E">Vite + React + TypeScript + Tailwind CSS · LocalStorage offline privacy · Desktop + Mobile responsive</text>
+</g>
+</svg>
