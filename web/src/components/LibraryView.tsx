@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Bookmark, BookOpen, CheckCircle2, Clock, Database, Grid3X3, List, Search, X } from "lucide-react";
+import { Bookmark, BookOpen, Grid3X3, List, Search, X } from "lucide-react";
 import type { CatalogBook, StreamSlug } from "../types";
 
 export interface BookMarker {
@@ -40,7 +40,7 @@ export function LibraryView({
   activeStream,
   activeSubtheme,
   searchQuery,
-  cachedBookIds,
+  cachedBookIds: _cachedBookIds,
   onSearchChange,
   onOpenBook,
   onClearSubtheme,
@@ -152,7 +152,7 @@ export function LibraryView({
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", marginBottom: 12 }}>
           <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
-            Showing <strong>{filtered.length}</strong> of {books.length} books · {readyCount} ready · {cachedBookIds.size} cached
+            {filtered.length} of {books.length} books ({readyCount} ready)
           </span>
           {activeSubtheme && (
             <button className="icon-btn active" onClick={onClearSubtheme} title="Clear sub-category">
@@ -165,7 +165,6 @@ export function LibraryView({
           <div className="grid-2">
             {filtered.map((b) => {
               const isReady = b.status === "verified";
-              const isCached = cachedBookIds.has(b.id);
               const marker = getBookMarker(b.id);
               return (
                 <div
@@ -184,7 +183,7 @@ export function LibraryView({
                     display: "flex",
                     flexDirection: "column",
                     justifyContent: "space-between",
-                    gap: 10,
+                    gap: 8,
                     opacity: isReady ? 1 : 0.78,
                     cursor: isReady ? "pointer" : "default",
                   }}
@@ -192,28 +191,12 @@ export function LibraryView({
                   <div>
                     <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 6 }}>
                       <span className={`badge stream-${b.stream}`}>{b.streamName}</span>
-                      <span className="badge mono">
-                        {b.id} · T{b.tier}
-                      </span>
-                      {isReady ? (
-                        <span className="badge badge-ok">
-                          <CheckCircle2 size={12} /> Ready
-                        </span>
-                      ) : (
-                        <span className="badge">
-                          <Clock size={12} /> Queued
-                        </span>
-                      )}
-                      {isCached && (
-                        <span className="badge badge-ok">
-                          <Database size={12} /> Cached
-                        </span>
-                      )}
                       {marker && (
-                        <span className="badge">
-                          <Bookmark size={12} /> Marker: Ch.{marker.chIndex + 1}/{b.targetChapters}
+                        <span className="badge badge-ok">
+                          <Bookmark size={12} /> Ch.{marker.chIndex + 1}/{b.targetChapters}
                         </span>
                       )}
+                      {!isReady && <span className="badge">Queued</span>}
                     </div>
                     <div style={{ fontWeight: 700, fontSize: "1rem", marginBottom: 2 }}>{b.title}</div>
                     <div style={{ fontSize: "0.82rem", color: "var(--muted)", marginBottom: 6 }}>
@@ -229,13 +212,11 @@ export function LibraryView({
                       alignItems: "center",
                       borderTop: "1px solid var(--border)",
                       paddingTop: 8,
-                      marginTop: 4,
+                      marginTop: 2,
                     }}
                   >
                     <span className="mono" style={{ fontSize: "0.75rem", color: "var(--muted)" }}>
-                      {isReady
-                        ? `${b.contentChars.toLocaleString()} prose chars · ${b.targetChapters} ch`
-                        : `${b.targetChapters} ch · min ${b.minTargetChars.toLocaleString()} ch`}
+                      {b.targetChapters} chapters
                     </span>
                     {isReady ? (
                       <button
@@ -249,7 +230,7 @@ export function LibraryView({
                       </button>
                     ) : (
                       <span className="mono" style={{ fontSize: "0.75rem", color: "var(--muted)" }}>
-                        Not yet generated
+                        Queued
                       </span>
                     )}
                   </div>

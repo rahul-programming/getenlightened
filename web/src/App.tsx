@@ -285,52 +285,16 @@ export function App() {
 
           {STREAM_LABELS.map(([slug, label]) => {
             const isStreamActive = route.view === "library" && route.stream === slug;
-            const subs = subthemesByStream[slug] || [];
-            const streamCount = books.filter((b) => b.stream === slug).length;
             return (
-              <div key={slug} className="menu-group">
-                <button
-                  className={`menu-btn ${isStreamActive ? "active" : ""}`}
-                  onClick={() => setOpenMenu((cur) => (cur === slug ? null : slug))}
-                  aria-expanded={openMenu === slug}
-                >
-                  <span>{label}</span>
-                  <ChevronDown size={13} />
-                </button>
-
-                {openMenu === slug && (
-                  <div className="submenu-panel">
-                    <button
-                      className={`submenu-item ${
-                        isStreamActive && !route.subtheme ? "active" : ""
-                      }`}
-                      onClick={() => navigate({ view: "library", stream: slug, subtheme: "" })}
-                    >
-                      <span>All {label}</span>
-                      <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
-                        {streamCount}
-                      </span>
-                    </button>
-                    <div style={{ height: 1, background: "var(--border)", margin: "4px 0" }} />
-                    {subs.map((sub) => (
-                      <button
-                        key={sub.name}
-                        className={`submenu-item ${
-                          isStreamActive && route.subtheme === sub.name ? "active" : ""
-                        }`}
-                        onClick={() =>
-                          navigate({ view: "library", stream: slug, subtheme: sub.name })
-                        }
-                      >
-                        <span>{sub.name}</span>
-                        <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
-                          {sub.count}
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
+              <button
+                key={slug}
+                className={`menu-btn ${isStreamActive ? "active" : ""}`}
+                onClick={() => setOpenMenu((cur) => (cur === slug ? null : slug))}
+                aria-expanded={openMenu === slug}
+              >
+                <span>{label}</span>
+                <ChevronDown size={13} />
+              </button>
             );
           })}
 
@@ -410,7 +374,7 @@ export function App() {
           <button
             className="icon-btn"
             onClick={() => syncWithGithub(true)}
-            title={`Sync with GitHub (${cachedIds.size} cached)`}
+            title={`Check GitHub Updates (${cachedIds.size} cached)`}
           >
             <RefreshCw size={13} />
             <span className="mono" style={{ fontSize: "0.72rem" }}>
@@ -418,6 +382,48 @@ export function App() {
             </span>
           </button>
         </div>
+
+        {/* Unclipped Sub-Menu Panel rendered directly under top bar */}
+        {openMenu && (
+          <div className="submenu-panel" style={{ left: 16, top: "calc(100% + 2px)" }}>
+            {(() => {
+              const label = STREAM_LABELS.find(([s]) => s === openMenu)?.[1] || openMenu;
+              const isStreamActive = route.view === "library" && route.stream === openMenu;
+              const subs = subthemesByStream[openMenu] || [];
+              const streamCount = books.filter((b) => b.stream === openMenu).length;
+              return (
+                <>
+                  <button
+                    className={`submenu-item ${isStreamActive && !route.subtheme ? "active" : ""}`}
+                    onClick={() => navigate({ view: "library", stream: openMenu, subtheme: "" })}
+                  >
+                    <span>All {label}</span>
+                    <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
+                      {streamCount}
+                    </span>
+                  </button>
+                  <div style={{ height: 1, background: "var(--border)", margin: "4px 0" }} />
+                  {subs.map((sub) => (
+                    <button
+                      key={sub.name}
+                      className={`submenu-item ${
+                        isStreamActive && route.subtheme === sub.name ? "active" : ""
+                      }`}
+                      onClick={() =>
+                        navigate({ view: "library", stream: openMenu, subtheme: sub.name })
+                      }
+                    >
+                      <span>{sub.name}</span>
+                      <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
+                        {sub.count}
+                      </span>
+                    </button>
+                  ))}
+                </>
+              );
+            })()}
+          </div>
+        )}
       </header>
 
       <div className="workspace">

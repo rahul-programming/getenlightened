@@ -5,13 +5,10 @@ import {
   Bookmark,
   ChevronLeft,
   ChevronRight,
-  Database,
   Highlighter,
   Layers,
   ListTree,
   NotebookPen,
-  RefreshCw,
-  ShieldCheck,
   Trash2,
   X,
 } from "lucide-react";
@@ -124,7 +121,6 @@ export function BookReader({
 }: Props) {
   const initialMarker = getBookMarker(catalogBook.id);
   const [book, setBook] = useState<BookDetail | null>(null);
-  const [fromCache, setFromCache] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [tab, setTab] = useState<ReaderTab>((initialMarker?.tab as ReaderTab) || "chapters");
@@ -144,6 +140,7 @@ export function BookReader({
   const [showNoteComposer, setShowNoteComposer] = useState(false);
 
   const restoredScrollRef = useRef(false);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     const m = getBookMarker(catalogBook.id);
@@ -165,7 +162,6 @@ export function BookReader({
       .then((res) => {
         if (!active) return;
         setBook(res.data);
-        setFromCache(res.fromCache);
         setLoading(false);
         onBookCached(catalogBook.id);
       })
@@ -307,6 +303,51 @@ export function BookReader({
     });
   };
 
+  // Desktop ArrowLeft / ArrowRight navigation between chapters
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (tab !== "chapters" || !chapters.length) return;
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable)) {
+        return;
+      }
+      if (e.key === "ArrowLeft" && safeIdx > 0) {
+        e.preventDefault();
+        jumpToChapter(safeIdx - 1);
+      } else if (e.key === "ArrowRight" && safeIdx < chapters.length - 1) {
+        e.preventDefault();
+        jumpToChapter(safeIdx + 1);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [tab, safeIdx, chapters.length]);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    if (t) touchStartRef.current = { x: t.clientX, y: t.clientY };
+  };
+
+  const handleArticleTouchEnd = (e: React.TouchEvent) => {
+    handleTextSelection();
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || tab !== "chapters") return;
+    // Do not turn page if user just dragged to select text
+    if ((window.getSelection()?.toString().trim() || "").length > 0) return;
+    const t = e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      if (dx < 0 && safeIdx < chapters.length - 1) {
+        jumpToChapter(safeIdx + 1);
+      } else if (dx > 0 && safeIdx > 0) {
+        jumpToChapter(safeIdx - 1);
+      }
+    }
+  };
+
   const jumpToChapter = (nextIdx: number) => {
     setChIndex(nextIdx);
     setTab("chapters");
@@ -444,39 +485,23 @@ export function BookReader({
               alignItems: "center",
               flexWrap: "wrap",
               gap: 8,
-              marginBottom: 12,
+              marginBottom: 10,
             }}
           >
             <button className="icon-btn" onClick={onBack}>
               <ArrowLeft size={14} /> All Books
             </button>
-            <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
-              <span className="badge">
-                <Bookmark size={12} /> Marker: Ch.{safeIdx + 1}/{chapters.length}
-              </span>
-              <span className={`badge ${fromCache ? "badge-ok" : ""}`}>
-                {fromCache ? <Database size={12} /> : <RefreshCw size={12} />}
-                {fromCache ? "Local Cache" : "Synced from GitHub"}
-              </span>
-              <span className="badge badge-ok mono">
-                {book.contentChars.toLocaleString()} prose chars ({book.pctOfOriginal}%)
-              </span>
-            </div>
+            <span className="badge">
+              <Bookmark size={12} /> Ch.{safeIdx + 1}/{chapters.length}
+            </span>
           </div>
 
-          <div className="card">
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 6 }}>
+          <div className="card" style={{ padding: "12px 16px" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 4 }}>
               <span className={`badge stream-${book.stream}`}>{book.streamName}</span>
-              <span className="badge mono">
-                {book.id} · Tier {book.tier}
-              </span>
-              <span className="badge">
-                <ShieldCheck size={12} />{" "}
-                {book.sourceMode === "web_source" ? "Web Full-Text" : "Memory + Web Verified"}
-              </span>
             </div>
-            <h1 style={{ margin: "4px 0", fontSize: "1.45rem" }}>{book.title}</h1>
-            <div style={{ color: "var(--muted)", fontSize: "0.88rem" }}>
+            <h1 style={{ margin: "2px 0", fontSize: "1.35rem" }}>{book.title}</h1>
+            <div style={{ color: "var(--muted)", fontSize: "0.85rem" }}>
               {book.author} · {book.subtheme}
             </div>
           </div>
@@ -595,28 +620,27 @@ export function BookReader({
           )}
 
           {tab === "chapters" && activeChapter && (
-            <article className="card" onMouseUp={handleTextSelection} onTouchEnd={handleTextSelection}>
+            <article
+              className="card"
+              onMouseUp={handleTextSelection}
+              onTouchStart={handleTouchStart}
+              onTouchEnd={handleArticleTouchEnd}
+            >
               <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8, marginBottom: 8 }}>
                 <div className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)" }}>
                   CHAPTER {activeChapter.order} OF {chapters.length}
                   {activeChapter.sectionScope ? ` · ${activeChapter.sectionScope}` : ""}
                 </div>
-                <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
-                  <button
-                    className="icon-btn"
-                    onClick={() => {
-                      setNoteQuote("");
-                      setShowNoteComposer(true);
-                    }}
-                    title="Add note to this chapter"
-                  >
-                    <NotebookPen size={13} /> Note
-                  </button>
-                  <span className="badge badge-ok mono">
-                    {(activeChapter.generatedContentChars || activeChapter.content.length).toLocaleString()} /{" "}
-                    {(activeChapter.origChars || 0).toLocaleString()} ({activeChapter.pctOfOriginal || 30}%)
-                  </span>
-                </div>
+                <button
+                  className="icon-btn"
+                  onClick={() => {
+                    setNoteQuote("");
+                    setShowNoteComposer(true);
+                  }}
+                  title="Add note to this chapter"
+                >
+                  <NotebookPen size={13} /> Note
+                </button>
               </div>
 
               <h2 style={{ margin: "4px 0 14px", fontSize: "1.35rem" }}>{activeChapter.headline}</h2>

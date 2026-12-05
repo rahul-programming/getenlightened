@@ -566,7 +566,28 @@ th {
 
 @media (max-width: 900px) {
   .top-chrome {
-    padding: 6px 10px;
+    padding: 5px 10px;
+    gap: 5px;
+  }
+  .top-nav-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    padding-bottom: 2px;
+  }
+  .top-nav-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .settings-strip {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: 100%;
+  }
+  .settings-strip::-webkit-scrollbar {
+    display: none;
   }
   .main-canvas {
     padding: 12px 10px 84px;
