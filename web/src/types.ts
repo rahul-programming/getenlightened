@@ -39,14 +39,41 @@ export interface CatalogPayload {
   books: CatalogBook[];
 }
 
+export interface DiagramNode {
+  id?: string;
+  label?: string;
+  title?: string;
+  sublabel?: string;
+  detail?: string;
+  description?: string;
+  color?: string;
+}
+
+export interface DiagramQuadrant {
+  label?: string;
+  title?: string;
+  detail?: string;
+  description?: string;
+  color?: string;
+}
+
+export interface ComparisonSide {
+  title: string;
+  badge?: string;
+  subtitle?: string;
+  items?: string[];
+  points?: string[];
+}
+
 export interface BookDiagram {
   type: "cycle" | "flow" | "matrix" | "comparison" | "timeline";
   title: string;
-  nodes?: { label: string; detail?: string }[];
-  quadrants?: { label: string; detail?: string }[];
+  caption?: string;
+  nodes?: DiagramNode[];
+  quadrants?: DiagramQuadrant[];
   comparison?: {
-    sideA: { title: string; points: string[] };
-    sideB: { title: string; points: string[] };
+    sideA: ComparisonSide;
+    sideB: ComparisonSide;
   };
 }
 
@@ -102,8 +129,10 @@ export interface BookDetail {
     frameworkName?: string;
     frameworkSummary?: string;
     frameworkSteps?: { step: number; name: string; summary: string }[];
+    readingRoadmap?: { goalOrAudience: string; recommendedChapters: string; rationale: string }[];
     strengths?: string[];
     internalTensionsAndDebates?: string[];
+    blindSpotsAndCounterarguments?: string[];
   };
   blinks: BookChapter[];
   ideaCards?: { id: string; type: string; title: string; content: string }[];

@@ -337,15 +337,41 @@ export function BookReader({
 
         {tab === "overview" && (
           <div className="card">
-            <h2 style={{ marginTop: 0 }}>Master Summary</h2>
+            <h2 style={{ marginTop: 0 }}>Master Textual Briefing</h2>
+
+            {book.onePageSummary?.elevatorPitch && (
+              <p>
+                <strong>Synopsis:</strong> {book.onePageSummary.elevatorPitch}
+              </p>
+            )}
             <p>
-              <strong>Thesis:</strong> {book.onePageSummary?.coreThesis}
+              <strong>Core Thesis:</strong> {book.onePageSummary?.coreThesis}
             </p>
+
             {book.neutralAwarenessFraming && (
               <div className="card-alt" style={{ marginBottom: 14, borderLeft: "3px solid var(--accent)" }}>
                 <strong>Neutral First-Person Awareness Framing:</strong> {book.neutralAwarenessFraming}
               </div>
             )}
+
+            {(book.webVerificationSummary || (book.verifiedUrls && book.verifiedUrls.length > 0)) && (
+              <div className="card-alt" style={{ marginBottom: 16, fontSize: "0.84rem" }}>
+                <strong>Source &amp; Verification Audit:</strong>{" "}
+                {book.webVerificationSummary || book.sourceNote}
+                {book.verifiedUrls && book.verifiedUrls.length > 0 && (
+                  <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
+                    {book.verifiedUrls.map((u) => (
+                      <li key={u}>
+                        <a href={u} target="_blank" rel="noopener noreferrer">
+                          {u}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )}
+
             <div className="reader-prose">
               {String(book.onePageSummary?.executiveSummary || "")
                 .split("\n\n")
@@ -354,9 +380,53 @@ export function BookReader({
                   <p key={i}>{p}</p>
                 ))}
             </div>
+
+            {book.onePageSummary?.keyPillars && book.onePageSummary.keyPillars.length > 0 && (
+              <div style={{ marginTop: 22 }}>
+                <h3>Foundational Pillars</h3>
+                <div className="grid-2">
+                  {book.onePageSummary.keyPillars.map((p, idx) => (
+                    <div key={idx} className="card-alt">
+                      <strong>{p.title}</strong>
+                      <p style={{ margin: "6px 0 0", fontSize: "0.86rem", color: "var(--muted)" }}>
+                        {p.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {(book.onePageSummary?.frameworkName ||
+              book.onePageSummary?.frameworkSummary ||
+              (book.onePageSummary?.frameworkSteps && book.onePageSummary.frameworkSteps.length > 0)) && (
+              <div style={{ marginTop: 22 }}>
+                <h3>Internal Structure ({book.onePageSummary?.frameworkName || "Architecture"})</h3>
+                {book.onePageSummary?.frameworkSummary && (
+                  <p style={{ fontSize: "0.92rem" }}>{book.onePageSummary.frameworkSummary}</p>
+                )}
+                {book.onePageSummary?.frameworkSteps && book.onePageSummary.frameworkSteps.length > 0 && (
+                  <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                    {book.onePageSummary.frameworkSteps.map((st, idx) => (
+                      <div
+                        key={idx}
+                        className="card-alt"
+                        style={{ borderLeft: "3px solid var(--accent)" }}
+                      >
+                        <strong>
+                          Stage {st.step}: {st.name}
+                        </strong>
+                        <p style={{ margin: "4px 0 0", fontSize: "0.86rem" }}>{st.summary}</p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+
             {book.crossStreamSynthesis && (
-              <>
-                <h3>Cross-Stream Synthesis</h3>
+              <div style={{ marginTop: 22 }}>
+                <h3>Cross-Stream Synthesis Matrix</h3>
                 <div className="grid-2">
                   {Object.entries(book.crossStreamSynthesis).map(([k, v]) => (
                     <div key={k} className="card-alt">
@@ -367,20 +437,77 @@ export function BookReader({
                     </div>
                   ))}
                 </div>
-              </>
+              </div>
             )}
-            {book.verifiedUrls && book.verifiedUrls.length > 0 && (
-              <div className="card-alt" style={{ marginTop: 14, fontSize: "0.82rem" }}>
-                <strong>Verified Reference Sources:</strong>
-                <ul style={{ margin: "6px 0 0", paddingLeft: 18 }}>
-                  {book.verifiedUrls.map((u) => (
-                    <li key={u}>
-                      <a href={u} target="_blank" rel="noopener noreferrer">
-                        {u}
-                      </a>
-                    </li>
+
+            {book.onePageSummary?.readingRoadmap && book.onePageSummary.readingRoadmap.length > 0 && (
+              <div style={{ marginTop: 22 }}>
+                <h3>Reading Roadmap</h3>
+                <div className="grid-2">
+                  {book.onePageSummary.readingRoadmap.map((rm, idx) => (
+                    <div key={idx} className="card-alt">
+                      <strong>{rm.goalOrAudience}</strong>
+                      <div className="mono" style={{ fontSize: "0.76rem", color: "var(--accent)", marginTop: 3 }}>
+                        {rm.recommendedChapters}
+                      </div>
+                      <p style={{ fontSize: "0.84rem", color: "var(--muted)", margin: "6px 0 0" }}>
+                        {rm.rationale}
+                      </p>
+                    </div>
                   ))}
-                </ul>
+                </div>
+              </div>
+            )}
+
+            {((book.onePageSummary?.strengths && book.onePageSummary.strengths.length > 0) ||
+              (book.onePageSummary?.internalTensionsAndDebates &&
+                book.onePageSummary.internalTensionsAndDebates.length > 0)) && (
+              <div className="grid-2" style={{ marginTop: 22 }}>
+                {book.onePageSummary?.strengths && book.onePageSummary.strengths.length > 0 && (
+                  <div className="card-alt">
+                    <strong>Textual &amp; Commentarial Strengths</strong>
+                    <ul style={{ margin: "8px 0 0", paddingLeft: 18, fontSize: "0.85rem" }}>
+                      {book.onePageSummary.strengths.map((s, i) => (
+                        <li key={i} style={{ marginBottom: 4 }}>
+                          {s}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {(book.onePageSummary?.internalTensionsAndDebates ||
+                  book.onePageSummary?.blindSpotsAndCounterarguments) && (
+                  <div className="card-alt">
+                    <strong>Internal Debates &amp; Philosophical Tensions</strong>
+                    <ul style={{ margin: "8px 0 0", paddingLeft: 18, fontSize: "0.85rem" }}>
+                      {(
+                        book.onePageSummary.internalTensionsAndDebates ||
+                        book.onePageSummary.blindSpotsAndCounterarguments ||
+                        []
+                      ).map((d, i) => (
+                        <li key={i} style={{ marginBottom: 4 }}>
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {book.textualAnalogies && book.textualAnalogies.length > 0 && (
+              <div style={{ marginTop: 22 }}>
+                <h3>Authentic Analogies from the Text</h3>
+                <div className="grid-2">
+                  {book.textualAnalogies.map((an, idx) => (
+                    <div key={idx} className="card-alt">
+                      <strong>{an.title}</strong>
+                      <p style={{ margin: "6px 0 0", fontSize: "0.85rem", color: "var(--muted)" }}>
+                        {an.explanation}
+                      </p>
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
           </div>
