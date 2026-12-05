@@ -127,6 +127,8 @@ export function BookReader({
   const [tab, setTab] = useState<ReaderTab>((initialMarker?.tab as ReaderTab) || "chapters");
   const [chIndex, setChIndex] = useState<number>(initialMarker?.chIndex || 0);
   const [cardFilter, setCardFilter] = useState<string>("all");
+  const [cardIndex, setCardIndex] = useState<number>(0);
+  const [cardsMode, setCardsMode] = useState<"deck" | "grid">("deck");
   const [mobileChaptersOpen, setMobileChaptersOpen] = useState(false);
   const [railMode, setRailMode] = useState<"toc" | "study">("toc");
 
@@ -354,29 +356,64 @@ export function BookReader({
     });
   };
 
-  // Desktop ArrowLeft / ArrowRight navigation between chapters
+  const filteredCards = useMemo(() => {
+    const cards = book?.ideaCards || [];
+    if (cardFilter === "all") return cards;
+    return cards.filter((c) => c.type === cardFilter);
+  }, [book, cardFilter]);
+
+  const safeCardIdx = Math.min(cardIndex, Math.max(0, filteredCards.length - 1));
+  const activeCard = filteredCards[safeCardIdx];
+
+  // Desktop ArrowLeft / ArrowRight navigation between chapters or idea cards
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (tab !== "chapters" || !chapters.length) return;
       const target = e.target as HTMLElement | null;
       if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable)) {
         return;
       }
-      if (e.key === "ArrowLeft" && safeIdx > 0) {
-        e.preventDefault();
-        jumpToChapter(safeIdx - 1);
-      } else if (e.key === "ArrowRight" && safeIdx < chapters.length - 1) {
-        e.preventDefault();
-        jumpToChapter(safeIdx + 1);
+      if (tab === "chapters" && chapters.length) {
+        if (e.key === "ArrowLeft" && safeIdx > 0) {
+          e.preventDefault();
+          jumpToChapter(safeIdx - 1);
+        } else if (e.key === "ArrowRight" && safeIdx < chapters.length - 1) {
+          e.preventDefault();
+          jumpToChapter(safeIdx + 1);
+        }
+      } else if (tab === "cards" && cardsMode === "deck" && filteredCards.length) {
+        if (e.key === "ArrowLeft" && safeCardIdx > 0) {
+          e.preventDefault();
+          setCardIndex(safeCardIdx - 1);
+        } else if (e.key === "ArrowRight" && safeCardIdx < filteredCards.length - 1) {
+          e.preventDefault();
+          setCardIndex(safeCardIdx + 1);
+        }
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [tab, safeIdx, chapters.length]);
+  }, [tab, safeIdx, chapters.length, cardsMode, safeCardIdx, filteredCards.length]);
 
   const handleTouchStart = (e: React.TouchEvent) => {
     const t = e.touches[0];
     if (t) touchStartRef.current = { x: t.clientX, y: t.clientY };
+  };
+
+  const handleCardTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || !filteredCards.length) return;
+    const t = e.changedTouches[0];
+    if (!t) return;
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0 && safeCardIdx < filteredCards.length - 1) {
+        setCardIndex(safeCardIdx + 1);
+      } else if (dx > 0 && safeCardIdx > 0) {
+        setCardIndex(safeCardIdx - 1);
+      }
+    }
   };
 
   const handleArticleTouchEnd = (e: React.TouchEvent) => {
@@ -413,12 +450,6 @@ export function BookReader({
         : [],
     [study.highlights, activeChapter]
   );
-
-  const filteredCards = useMemo(() => {
-    const cards = book?.ideaCards || [];
-    if (cardFilter === "all") return cards;
-    return cards.filter((c) => c.type === cardFilter);
-  }, [book, cardFilter]);
 
   if (loading) {
     return (
@@ -1028,29 +1059,91 @@ export function BookReader({
 
           {tab === "cards" && (
             <div className="card">
-              <h2 style={{ marginTop: 0 }}>Atomic Idea Cards ({filteredCards.length})</h2>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 10 }}>
+                <h2 style={{ margin: 0 }}>Atomic Idea Cards ({filteredCards.length})</h2>
+                <div style={{ display: "flex", gap: 6 }}>
+                  <button
+                    className={`icon-btn ${cardsMode === "deck" ? "active" : ""}`}
+                    onClick={() => setCardsMode("deck")}
+                  >
+                    Swipe Deck
+                  </button>
+                  <button
+                    className={`icon-btn ${cardsMode === "grid" ? "active" : ""}`}
+                    onClick={() => setCardsMode("grid")}
+                  >
+                    All Grid
+                  </button>
+                </div>
+              </div>
+
               <div className="pill-tabs">
                 {["all", "mental-model", "concept", "commentary-debate", "cross-stream"].map((f) => (
                   <button
                     key={f}
                     className={`icon-btn ${cardFilter === f ? "active" : ""}`}
-                    onClick={() => setCardFilter(f)}
+                    onClick={() => {
+                      setCardFilter(f);
+                      setCardIndex(0);
+                    }}
                   >
                     {f}
                   </button>
                 ))}
               </div>
-              <div className="grid-2">
-                {filteredCards.map((c) => (
-                  <div key={c.id} className="card-alt">
-                    <div className="badge" style={{ marginBottom: 6 }}>
-                      {c.type}
+
+              {cardsMode === "deck" && activeCard ? (
+                <div
+                  className="card-alt"
+                  onTouchStart={handleTouchStart}
+                  onTouchEnd={handleCardTouchEnd}
+                  style={{ minHeight: 200, display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 14 }}
+                >
+                  <div>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
+                      <span className="badge">{activeCard.type}</span>
+                      <span className="mono" style={{ fontSize: "0.76rem", color: "var(--muted)" }}>
+                        Card {safeCardIdx + 1} / {filteredCards.length}
+                      </span>
                     </div>
-                    <div style={{ fontWeight: 700, marginBottom: 4 }}>{c.title}</div>
-                    <div style={{ fontSize: "0.86rem", color: "var(--text)" }}>{c.content}</div>
+                    <h3 style={{ margin: "4px 0 8px" }}>{activeCard.title}</h3>
+                    <div className="reader-prose" style={{ fontSize: "1rem" }}>
+                      {activeCard.content}
+                    </div>
                   </div>
-                ))}
-              </div>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderTop: "1px solid var(--border)", paddingTop: 10 }}>
+                    <button
+                      className="icon-btn"
+                      disabled={safeCardIdx === 0}
+                      onClick={() => setCardIndex(Math.max(0, safeCardIdx - 1))}
+                    >
+                      <ChevronLeft size={15} /> Prev Idea
+                    </button>
+                    <span className="mono" style={{ fontSize: "0.75rem", color: "var(--muted)" }}>
+                      Swipe or use ← →
+                    </span>
+                    <button
+                      className="icon-btn active"
+                      disabled={safeCardIdx >= filteredCards.length - 1}
+                      onClick={() => setCardIndex(Math.min(filteredCards.length - 1, safeCardIdx + 1))}
+                    >
+                      Next Idea <ChevronRight size={15} />
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <div className="grid-2">
+                  {filteredCards.map((c) => (
+                    <div key={c.id} className="card-alt">
+                      <div className="badge" style={{ marginBottom: 6 }}>
+                        {c.type}
+                      </div>
+                      <div style={{ fontWeight: 700, marginBottom: 4 }}>{c.title}</div>
+                      <div style={{ fontSize: "0.86rem", color: "var(--text)" }}>{c.content}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           )}
 
@@ -1184,29 +1277,53 @@ export function BookReader({
         </aside>
       </div>
 
-      {/* Mobile Thumb-Zone Bottom Bar */}
-      <div className="mobile-bottom-bar">
-        <button
-          className="icon-btn"
-          disabled={safeIdx === 0}
-          onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
-        >
-          <ChevronLeft size={15} />
-        </button>
-        <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
-          <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
-        </button>
-        <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
-          <NotebookPen size={14} />
-        </button>
-        <button
-          className="icon-btn"
-          disabled={safeIdx >= chapters.length - 1}
-          onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
-        >
-          <ChevronRight size={15} />
-        </button>
-      </div>
+      {/* Mobile Thumb-Zone Bottom Bar — shown only for Chapters or Idea Cards Deck */}
+      {tab === "chapters" && (
+        <div className="mobile-bottom-bar">
+          <button
+            className="icon-btn"
+            disabled={safeIdx === 0}
+            onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
+          >
+            <ChevronLeft size={15} />
+          </button>
+          <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
+            <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
+          </button>
+          <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
+            <NotebookPen size={14} />
+          </button>
+          <button
+            className="icon-btn"
+            disabled={safeIdx >= chapters.length - 1}
+            onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
+          >
+            <ChevronRight size={15} />
+          </button>
+        </div>
+      )}
+
+      {tab === "cards" && cardsMode === "deck" && filteredCards.length > 0 && (
+        <div className="mobile-bottom-bar">
+          <button
+            className="icon-btn"
+            disabled={safeCardIdx === 0}
+            onClick={() => setCardIndex(Math.max(0, safeCardIdx - 1))}
+          >
+            <ChevronLeft size={15} />
+          </button>
+          <span className="mono" style={{ fontSize: "0.8rem", padding: "0 6px" }}>
+            Idea {safeCardIdx + 1}/{filteredCards.length}
+          </span>
+          <button
+            className="icon-btn"
+            disabled={safeCardIdx >= filteredCards.length - 1}
+            onClick={() => setCardIndex(Math.min(filteredCards.length - 1, safeCardIdx + 1))}
+          >
+            <ChevronRight size={15} />
+          </button>
+        </div>
+      )}
 
       {mobileChaptersOpen && (
         <div className="drawer-backdrop" onClick={() => setMobileChaptersOpen(false)}>
