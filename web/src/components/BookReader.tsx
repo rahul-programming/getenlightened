@@ -20,6 +20,7 @@ import {
   type DictResult,
   type HighlightColor,
   loadBookStudy,
+  loadBookStudyAsync,
   lookupWordMeaning,
   saveBookStudy,
 } from "../lib/study";
@@ -143,14 +144,21 @@ export function BookReader({
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
+    let active = true;
     const m = getBookMarker(catalogBook.id);
     setChIndex(m?.chIndex || 0);
     setTab((m?.tab as ReaderTab) || "chapters");
     setStudy(loadBookStudy(catalogBook.id));
+    loadBookStudyAsync(catalogBook.id).then((persisted) => {
+      if (active) setStudy(persisted);
+    });
     setSelectedText("");
     setDictResult(null);
     setShowNoteComposer(false);
     restoredScrollRef.current = false;
+    return () => {
+      active = false;
+    };
   }, [catalogBook.id]);
 
   useEffect(() => {
@@ -221,7 +229,7 @@ export function BookReader({
 
   const updateStudy = (next: BookStudyData) => {
     setStudy(next);
-    saveBookStudy(catalogBook.id, next);
+    void saveBookStudy(catalogBook.id, next);
   };
 
   const handleTextSelection = () => {

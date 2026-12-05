@@ -566,8 +566,12 @@ th {
 
 @media (max-width: 900px) {
   .top-chrome {
+    position: static;
     padding: 5px 10px;
     gap: 5px;
+  }
+  .selection-bar {
+    top: 8px;
   }
   .top-nav-bar {
     flex-wrap: nowrap;

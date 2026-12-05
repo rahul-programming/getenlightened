@@ -33,6 +33,32 @@ export interface DictResult {
 }
 
 const DICT_CACHE_KEY = "ge_dict_cache_v1";
+const STUDY_DB_NAME = "getenlightened_study_v1";
+const STUDY_STORE_NAME = "book_study";
+
+let studyDbPromise: Promise<IDBDatabase | null> | null = null;
+
+function openStudyDb(): Promise<IDBDatabase | null> {
+  if (typeof indexedDB === "undefined") return Promise.resolve(null);
+  if (!studyDbPromise) {
+    studyDbPromise = new Promise((resolve) => {
+      try {
+        const req = indexedDB.open(STUDY_DB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(STUDY_STORE_NAME)) {
+            db.createObjectStore(STUDY_STORE_NAME, { keyPath: "bookId" });
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => resolve(null);
+      } catch {
+        resolve(null);
+      }
+    });
+  }
+  return studyDbPromise;
+}
 
 export function loadBookStudy(bookId: string): BookStudyData {
   try {
@@ -50,8 +76,66 @@ export function loadBookStudy(bookId: string): BookStudyData {
   return { highlights: [], notes: [] };
 }
 
-export function saveBookStudy(bookId: string, data: BookStudyData): void {
-  localStorage.setItem(`ge_book_study_${bookId}`, JSON.stringify(data));
+/**
+ * Loads Highlights & Notes from dedicated IndexedDB (`getenlightened_study_v1`),
+ * completely separate from `getenlightened_cache_v1` so GitHub book refreshes never erase user study data.
+ */
+export async function loadBookStudyAsync(bookId: string): Promise<BookStudyData> {
+  const localData = loadBookStudy(bookId);
+  const db = await openStudyDb();
+  if (!db) return localData;
+
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STUDY_STORE_NAME, "readonly");
+      const req = tx.objectStore(STUDY_STORE_NAME).get(bookId);
+      req.onsuccess = () => {
+        const rec = req.result as { bookId: string; data: BookStudyData } | undefined;
+        if (rec?.data) {
+          const normalized: BookStudyData = {
+            highlights: Array.isArray(rec.data.highlights) ? rec.data.highlights : [],
+            notes: Array.isArray(rec.data.notes) ? rec.data.notes : [],
+          };
+          // Keep localStorage mirror in sync
+          try {
+            localStorage.setItem(`ge_book_study_${bookId}`, JSON.stringify(normalized));
+          } catch {
+            // ignore quota
+          }
+          resolve(normalized);
+        } else {
+          // Migrate any existing localStorage highlights/notes into IndexedDB
+          if (localData.highlights.length > 0 || localData.notes.length > 0) {
+            void saveBookStudy(bookId, localData);
+          }
+          resolve(localData);
+        }
+      };
+      req.onerror = () => resolve(localData);
+    } catch {
+      resolve(localData);
+    }
+  });
+}
+
+export async function saveBookStudy(bookId: string, data: BookStudyData): Promise<void> {
+  try {
+    localStorage.setItem(`ge_book_study_${bookId}`, JSON.stringify(data));
+  } catch {
+    // ignore quota
+  }
+  const db = await openStudyDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(STUDY_STORE_NAME, "readwrite");
+      tx.objectStore(STUDY_STORE_NAME).put({ bookId, data, updatedAt: Date.now() });
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    } catch {
+      resolve();
+    }
+  });
 }
 
 function normalizeWord(raw: string): string {
