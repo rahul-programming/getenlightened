@@ -170,13 +170,23 @@ export function LibraryView({
               return (
                 <div
                   key={b.id}
-                  className="card-alt"
+                  className={`card-alt ${isReady ? "book-card-clickable" : ""}`}
+                  onClick={() => isReady && onOpenBook(b.id)}
+                  role={isReady ? "button" : undefined}
+                  tabIndex={isReady ? 0 : undefined}
+                  onKeyDown={(e) => {
+                    if (isReady && (e.key === "Enter" || e.key === " ")) {
+                      e.preventDefault();
+                      onOpenBook(b.id);
+                    }
+                  }}
                   style={{
                     display: "flex",
                     flexDirection: "column",
                     justifyContent: "space-between",
                     gap: 10,
                     opacity: isReady ? 1 : 0.78,
+                    cursor: isReady ? "pointer" : "default",
                   }}
                 >
                   <div>
@@ -228,7 +238,13 @@ export function LibraryView({
                         : `${b.targetChapters} ch · min ${b.minTargetChars.toLocaleString()} ch`}
                     </span>
                     {isReady ? (
-                      <button className="icon-btn active" onClick={() => onOpenBook(b.id)}>
+                      <button
+                        className="icon-btn active"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onOpenBook(b.id);
+                        }}
+                      >
                         <BookOpen size={14} /> {marker ? `Resume Ch.${marker.chIndex + 1}` : "Read"}
                       </button>
                     ) : (
@@ -258,7 +274,12 @@ export function LibraryView({
                   const isReady = b.status === "verified";
                   const marker = getBookMarker(b.id);
                   return (
-                    <tr key={b.id}>
+                    <tr
+                      key={b.id}
+                      className={isReady ? "book-row-clickable" : ""}
+                      onClick={() => isReady && onOpenBook(b.id)}
+                      style={{ cursor: isReady ? "pointer" : "default" }}
+                    >
                       <td className="mono">
                         <strong>{b.id}</strong>
                         <div style={{ fontSize: "0.72rem", color: "var(--muted)" }}>T{b.tier}</div>

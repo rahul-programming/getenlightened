@@ -485,6 +485,66 @@ th {
   overflow-y: auto;
 }
 
+.book-card-clickable {
+  transition: border-color 140ms ease, transform 140ms ease;
+}
+.book-card-clickable:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.book-row-clickable:hover {
+  background: var(--surface-alt);
+}
+
+.hl-amber {
+  background: rgba(245, 158, 11, 0.3);
+  color: inherit;
+  padding: 1px 2px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.hl-green {
+  background: rgba(16, 185, 129, 0.25);
+  color: inherit;
+  padding: 1px 2px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.hl-blue {
+  background: rgba(59, 130, 246, 0.24);
+  color: inherit;
+  padding: 1px 2px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.selection-bar {
+  position: sticky;
+  top: 62px;
+  z-index: 42;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.hl-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+.hl-dot.amber { background: #f59e0b; }
+.hl-dot.green { background: #10b981; }
+.hl-dot.blue { background: #3b82f6; }
+
 .toast-pill {
   position: fixed;
   bottom: 72px;
