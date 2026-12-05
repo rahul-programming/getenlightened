@@ -185,7 +185,10 @@ STRICT FIDELITY, PLAIN-ENGLISH READABILITY & LENGTH RULES FOR EVERY CHAPTER:
 5. Neutral first-person awareness phrasing when explaining inner experience (`open first-person awareness`, `noticing thoughts come and go without identifying with them`).
 6. `keyTerms`: array of 4-6 exact technical terms from this chapter (`{{"term": "...", "meaning": "Clear, 1-2 short-sentence explanation in plain English"}}`).
 7. `crossStreamParallels`: array of 3-5 clear comparisons relating ideas in this chapter to specific concepts in the other streams (`{{"stream": "Buddhism|Stoicism|Kashmir Shaivism|Tantra|Yoga", "concept": "...", "relation": "Clear, simple-English comparison explaining how the two ideas agree or differ"}}`).
-8. `diagram`: one valid visual object (`type` in `["cycle", "flow", "matrix", "comparison", "timeline"]`) mapping the chapter's actual steps or logic in short, plain labels.
+8. `diagram`: one valid visual object (`type` in `["cycle", "flow", "matrix", "comparison", "timeline"]`) mapping the chapter's actual steps or logic in short, plain labels, strictly matching one of these exact key shapes:
+   - For `"flow"`, `"cycle"`, or `"timeline"`: `{{"type": "flow", "title": "...", "nodes": [{{"label": "...", "sublabel": "..."}}]}}` (>= 3 items in `nodes`)
+   - For `"matrix"`: `{{"type": "matrix", "title": "...", "quadrants": [{{"title": "...", "description": "..."}}]}}` (exactly 4 items in `quadrants`)
+   - For `"comparison"`: `{{"type": "comparison", "title": "...", "comparison": {{"sideA": {{"title": "...", "items": ["..."]}}, "sideB": {{"title": "...", "items": ["..."]}}}}}}`
 
 Exact schema per `ch-XX.json`:
 {{

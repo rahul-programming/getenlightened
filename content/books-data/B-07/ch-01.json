@@ -1,0 +1,88 @@
+{
+  "id": "ch-01",
+  "order": 1,
+  "headline": "Intention, Heedfulness, and Guarding the Mind",
+  "sectionScope": "Vaggas 1–3: Pairs (Yamakavagga, Dhp 1–20), Diligence (Appamādavagga, Dhp 21–32), The Mind (Cittavagga, Dhp 33–43)",
+  "content": "The Dhammapada opens with a direct claim about how human life works. Mind, or intention, comes first in every experience and shapes what follows. If you speak or act with a corrupt intention, suffering follows you like a cartwheel follows the foot of the ox pulling it. If you speak or act with a pure intention, happiness follows you like a shadow that never leaves.\n\nThe first chapter, called Pairs, sets these contrasts side by side. Holding onto a grudge—repeating that others abused, hit, beat, or robbed you—keeps hatred alive. Letting go of that grudge puts hatred to rest. Hatred never ends through more hate; it ends only through love and non-hatred. When people remember that everyone is passing away, they restrain themselves and stop fighting.\n\nDesire and restraint form the next pair. Someone who chases pleasant appearances, leaves their senses unguarded, overeats, and stays lazy falls easily to Māra, the Buddhist figure of temptation and spiritual ruin, like a weak tree blown down by wind. Someone who looks at what is unlovely, guards their senses, eats moderately, and stays steady and energetic stands firm like a rocky mountain. In the same way, wearing a monk's ocher robe without truth or self-control means nothing, while purging inner stains makes a person truly worthy of the robe.\n\nClear judgment matters just as much as outer conduct. People who mistake trivial things for what is essential, and ignore what truly matters, stay trapped in wrong thoughts. Those who know what is essential and what is not find what is real through right thoughts. Just as rain leaks through a poorly built roof, lust leaks into an untrained mind, while a well-developed mind keeps it out.\n\nActions also carry their fruit across time. Those who do harm grieve and suffer torment both in this life and in the next when they see their own corrupt deeds. Those who do good rejoice and delight in both places when they see their pure deeds. Even reciting many sacred texts brings no real gain if you do not live by them; you are like a cowherd counting someone else's cattle. Reciting little while giving up greed, hate, and delusion frees the heart and brings the true blessings of spiritual life.\n\nThe second chapter turns to heedfulness, or appamāda, which means watchful care and steady diligence. Heedfulness is the path to the deathless, while carelessness is the path of death. The heedful never truly die, whereas the careless are already like the dead. Steady meditators who stay vigorous reach nibbāna, called extinguishment here, which is total freedom from suffering.\n\nHard work, mindfulness, pure deeds, and self-control build a person's good name and create an inner island that no flood can wash away. Fools give themselves over to carelessness and sensual indulgence, while the wise guard diligence as their finest treasure. By climbing the palace of wisdom, a diligent person looks down without sorrow on grieving crowds, like someone on a mountaintop looking down on the valley below.\n\nAwake while others sleep, the sage leaves careless people behind like a swift horse passing a weak one. Even Maghavā, ruler of the gods, reached his high place through diligence. A mendicant who fears carelessness and loves diligence advances like fire, burning up inner fetters large and small, and cannot fall back from freedom.\n\nThe third chapter focuses directly on training the mind. Left alone, the mind quivers, wanders far, and hides unseen in the heart. It flounders like a fish pulled from the sea onto dry land, struggling to escape Māra's grip. Just as an arrow-maker straightens a crooked shaft, a discerning person straightens, tames, and protects the mind, because a guarded mind leads to lasting happiness.\n\nAn unsteady mind that lacks trust and understanding cannot mature in wisdom. Yet a mind free of festering anger, undamaged, and alert—having gone beyond ordinary clinging to right and wrong—has nothing to fear. Knowing the body breaks easily like a clay pot, a wise person fortifies the mind like a walled city, fights Māra with wisdom, and protects every gain. Soon the body will lie lifeless on the ground like a useless log, and in that brief life, a wrongly directed mind harms you more than any enemy, while a rightly directed mind helps you more than any parent.",
+  "keyTerms": [
+    {
+      "term": "Intention (Mano)",
+      "meaning": "The mind or purposeful aim that leads every word and deed. Pure intention brings happiness, while corrupt intention brings suffering."
+    },
+    {
+      "term": "Māra",
+      "meaning": "The Buddhist symbol of temptation, delusion, and spiritual death. Māra represents every inner pull that keeps a person bound to craving."
+    },
+    {
+      "term": "Heedfulness (Appamāda)",
+      "meaning": "Watchful care, diligence, and steady attention to one's mind and actions. The text calls it the path to the deathless."
+    },
+    {
+      "term": "Extinguishment (Nibbāna)",
+      "meaning": "The blowing out of greed, hatred, and delusion. It is described as the supreme sanctuary and freedom from all bonds."
+    },
+    {
+      "term": "Guarded Mind (Citta)",
+      "meaning": "A mind that is tamed, straightened, and protected from straying into harm. It brings peace and safety."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prohairesis (Moral Choice)",
+      "relation": "Both traditions place the root of suffering or peace inside our own intention and judgment, not in external events or fate."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Abhyāsa and Vairāgya (Practice and Non-attachment)",
+      "relation": "Just as the Dhammapada compares the mind to a quivering fish that must be tamed, Patañjali teaches steady practice and detachment to quiet mental fluctuations."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Vigilant Self-Awareness",
+      "relation": "Both value alert, open first-person awareness over empty outer ritual, though Kashmir Shaivism sees the world as divine play rather than a snare of Māra."
+    }
+  ],
+  "keyTakeaway": "Every joy or sorrow grows out of intention, so guarding and taming the mind with steady diligence is the true path to freedom.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Two Paths of the Mind (Dhp 1–43)",
+    "leftLabel": "Careless & Corrupt Mind",
+    "rightLabel": "Heedful & Guarded Mind",
+    "rows": [
+      {
+        "aspect": "Starting Point",
+        "left": "Corrupt intent, grudges, unrestrained senses",
+        "right": "Pure intent, non-hatred, sense restraint"
+      },
+      {
+        "aspect": "Mental State",
+        "left": "Leaks lust like a bad roof; flounders like a beached fish",
+        "right": "Keeps out lust like a solid roof; straightens like an arrow"
+      },
+      {
+        "aspect": "Outcome",
+        "left": "Grief now and later; ruled by Māra and spiritual death",
+        "right": "Joy now and later; unshakable peace and extinguishment"
+      }
+    ],
+    "comparison": {
+      "sideA": {
+        "title": "Careless & Corrupt Mind",
+        "items": [
+          "Starting Point: Corrupt intent, grudges, unrestrained senses",
+          "Mental State: Leaks lust like a bad roof; flounders like a beached fish",
+          "Outcome: Grief now and later; ruled by Māra and spiritual death"
+        ]
+      },
+      "sideB": {
+        "title": "Heedful & Guarded Mind",
+        "items": [
+          "Starting Point: Pure intent, non-hatred, sense restraint",
+          "Mental State: Keeps out lust like a solid roof; straightens like an arrow",
+          "Outcome: Joy now and later; unshakable peace and extinguishment"
+        ]
+      }
+    }
+  }
+}
