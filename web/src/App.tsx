@@ -99,6 +99,7 @@ export function App() {
   const [strategy, setStrategy] = useState<StrategyPayload | null>(null);
   const [cachedIds, setCachedIds] = useState<Set<string>>(new Set());
   const [openMenu, setOpenMenu] = useState<StreamSlug | null>(null);
+  const [menuPos, setMenuPos] = useState<{ left: number; top: number }>({ left: 12, top: 44 });
   const [searchQuery, setSearchQuery] = useState("");
   const [progressPct, setProgressPct] = useState(0);
   const [toast, setToast] = useState("");
@@ -289,7 +290,23 @@ export function App() {
               <button
                 key={slug}
                 className={`menu-btn ${isStreamActive ? "active" : ""}`}
-                onClick={() => setOpenMenu((cur) => (cur === slug ? null : slug))}
+                onClick={(e) => {
+                  if (openMenu === slug) {
+                    setOpenMenu(null);
+                    return;
+                  }
+                  const btnRect = e.currentTarget.getBoundingClientRect();
+                  const chromeRect = navBarRef.current?.getBoundingClientRect();
+                  if (chromeRect) {
+                    const relTop = btnRect.bottom - chromeRect.top + 4;
+                    const relLeft = Math.min(
+                      Math.max(btnRect.left - chromeRect.left, 8),
+                      Math.max(8, chromeRect.width - 310)
+                    );
+                    setMenuPos({ left: relLeft, top: relTop });
+                  }
+                  setOpenMenu(slug);
+                }}
                 aria-expanded={openMenu === slug}
               >
                 <span>{label}</span>
@@ -383,9 +400,9 @@ export function App() {
           </button>
         </div>
 
-        {/* Unclipped Sub-Menu Panel rendered directly under top bar */}
+        {/* Unclipped Sub-Menu Panel anchored directly below the clicked menu item */}
         {openMenu && (
-          <div className="submenu-panel" style={{ left: 16, top: "calc(100% + 2px)" }}>
+          <div className="submenu-panel" style={{ left: `${menuPos.left}px`, top: `${menuPos.top}px` }}>
             {(() => {
               const label = STREAM_LABELS.find(([s]) => s === openMenu)?.[1] || openMenu;
               const isStreamActive = route.view === "library" && route.stream === openMenu;
