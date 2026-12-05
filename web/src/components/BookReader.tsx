@@ -241,7 +241,17 @@ export function BookReader({
       const rect = selection.getRangeAt(0).getBoundingClientRect();
       if (rect.width > 0 || rect.height > 0) {
         const cx = Math.min(Math.max(rect.left + rect.width / 2, 130), window.innerWidth - 130);
-        const y = rect.top > 72 ? rect.top - 54 : Math.min(rect.bottom + 10, window.innerHeight - 64);
+        const isMobile = window.innerWidth <= 900;
+        let y: number;
+        if (isMobile) {
+          // Keep clear of Chrome/Safari native Copy/Search popup (~55-65px above/below selection)
+          y =
+            rect.bottom + 135 < window.innerHeight
+              ? rect.bottom + 74
+              : Math.max(16, rect.top - 124);
+        } else {
+          y = rect.top > 72 ? rect.top - 56 : Math.min(rect.bottom + 12, window.innerHeight - 64);
+        }
         setSelectedText(sel);
         setSelPos({ x: cx, y });
         return;
