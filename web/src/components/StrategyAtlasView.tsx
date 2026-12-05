@@ -16,15 +16,6 @@ export function StrategyAtlasView({ strategy }: { strategy: StrategyPayload | nu
 
   return (
     <div className="wide-measure">
-      <div className="card">
-        <div className="badge">12 MODULAR SVG ARCHITECTURES · UNIFIED SYNTHESIS</div>
-        <h1 style={{ margin: "8px 0 6px", fontSize: "1.55rem" }}>{strategy.title}</h1>
-        <p style={{ color: "var(--muted)", margin: 0, fontSize: "0.92rem" }}>
-          Interactive explorer for all 12 modular diagrams comparing Yoga, Tantra, Kashmir Shaivism, Buddhism,
-          and Stoicism—cached locally for instant switching.
-        </p>
-      </div>
-
       {activeDiagram && (
         <div className="card">
           <div className="pill-tabs">

@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Bookmark, BookOpen, CheckCircle2, Clock, Database, Grid3X3, List, X } from "lucide-react";
+import { Bookmark, BookOpen, CheckCircle2, Clock, Database, Grid3X3, List, Search, X } from "lucide-react";
 import type { CatalogBook, StreamSlug } from "../types";
 
 export interface BookMarker {
@@ -29,6 +29,7 @@ interface Props {
   activeSubtheme: string;
   searchQuery: string;
   cachedBookIds: Set<string>;
+  onSearchChange: (value: string) => void;
   onOpenBook: (bookId: string) => void;
   onClearSubtheme: () => void;
   onClearSearch: () => void;
@@ -40,6 +41,7 @@ export function LibraryView({
   activeSubtheme,
   searchQuery,
   cachedBookIds,
+  onSearchChange,
   onOpenBook,
   onClearSubtheme,
   onClearSearch,
@@ -47,17 +49,6 @@ export function LibraryView({
   const [tierFilter, setTierFilter] = useState<number>(0);
   const [statusFilter, setStatusFilter] = useState<string>("all");
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
-
-  const stats = useMemo(() => {
-    const verified = books.filter((b) => b.status === "verified");
-    const totalProse = verified.reduce((acc, b) => acc + (b.contentChars || 0), 0);
-    return {
-      total: books.length,
-      verified: verified.length,
-      cached: cachedBookIds.size,
-      totalProse,
-    };
-  }, [books, cachedBookIds]);
 
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -80,106 +71,94 @@ export function LibraryView({
       });
   }, [books, activeStream, activeSubtheme, tierFilter, statusFilter, searchQuery]);
 
+  const readyCount = useMemo(() => books.filter((b) => b.status === "verified").length, [books]);
+
   return (
     <div className="wide-measure">
       <div className="card">
-        <div className="badge">UNIFIED CONTEMPLATIVE CANON · GITHUB PAGES EDITION</div>
-        <h1 style={{ margin: "8px 0 6px", fontSize: "1.55rem" }}>
-          All Books &amp; Cross-Stream Library
-        </h1>
-        <p style={{ color: "var(--muted)", margin: "0 0 14px", fontSize: "0.92rem" }}>
-          Browse by tradition and sub-category from the top menu, search inline, and resume any book right at
-          your last chapter marker.
-        </p>
-        <div className="grid-4">
-          <div className="card-alt">
-            <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)" }}>
-              VERIFIED BOOKS
-            </div>
-            <strong style={{ fontSize: "1.15rem" }}>
-              {stats.verified} / {stats.total}
-            </strong>
+        {/* Search Box Alongside Filters — Zero Hero Clutter */}
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", marginBottom: 10 }}>
+          <div className="inline-search-wrap">
+            <Search
+              size={15}
+              style={{
+                position: "absolute",
+                left: 10,
+                top: "50%",
+                transform: "translateY(-50%)",
+                color: "var(--muted)",
+                pointerEvents: "none",
+              }}
+            />
+            <input
+              className="inline-search-input"
+              value={searchQuery}
+              onChange={(e) => onSearchChange(e.target.value)}
+              placeholder="Search books by title, author, ID (e.g. Y-22)..."
+              aria-label="Search books"
+            />
+            {searchQuery && (
+              <button
+                className="inline-search-clear"
+                onClick={onClearSearch}
+                aria-label="Clear search"
+                title="Clear search"
+              >
+                <X size={13} />
+              </button>
+            )}
           </div>
-          <div className="card-alt">
-            <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)" }}>
-              LOCAL CACHE
-            </div>
-            <strong style={{ fontSize: "1.15rem" }}>{stats.cached} Book(s)</strong>
-          </div>
-          <div className="card-alt">
-            <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)" }}>
-              VERIFIED PROSE
-            </div>
-            <strong style={{ fontSize: "1.15rem" }}>{stats.totalProse.toLocaleString()} ch</strong>
-          </div>
-          <div className="card-alt">
-            <div className="mono" style={{ fontSize: "0.72rem", color: "var(--muted)" }}>
-              DEPTH STANDARD
-            </div>
-            <strong style={{ fontSize: "1.15rem" }}>≥30% / Chapter</strong>
+
+          <select
+            value={tierFilter}
+            onChange={(e) => setTierFilter(Number(e.target.value))}
+            aria-label="Filter by tier"
+            className="icon-btn"
+          >
+            <option value={0}>All Tiers</option>
+            <option value={1}>Tier 1 (Core)</option>
+            <option value={2}>Tier 2 (Deep)</option>
+            <option value={3}>Tier 3 (Breadth)</option>
+          </select>
+
+          <select
+            value={statusFilter}
+            onChange={(e) => setStatusFilter(e.target.value)}
+            aria-label="Filter by status"
+            className="icon-btn"
+          >
+            <option value="all">All Statuses</option>
+            <option value="verified">Ready to Read ({readyCount})</option>
+            <option value="pending">Queued</option>
+          </select>
+
+          <div style={{ display: "flex", gap: 4 }}>
+            <button
+              className={`icon-btn ${viewMode === "grid" ? "active" : ""}`}
+              onClick={() => setViewMode("grid")}
+              title="Grid View"
+            >
+              <Grid3X3 size={15} />
+            </button>
+            <button
+              className={`icon-btn ${viewMode === "list" ? "active" : ""}`}
+              onClick={() => setViewMode("list")}
+              title="List View"
+            >
+              <List size={15} />
+            </button>
           </div>
         </div>
-      </div>
 
-      <div className="card">
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
-            <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
-              Showing <strong>{filtered.length}</strong> of {books.length} works
-            </span>
-            {activeSubtheme && (
-              <button className="icon-btn active" onClick={onClearSubtheme} title="Clear sub-category">
-                {activeSubtheme} <X size={13} />
-              </button>
-            )}
-            {searchQuery.trim() && (
-              <button className="icon-btn active" onClick={onClearSearch} title="Clear search">
-                Search: &ldquo;{searchQuery.trim()}&rdquo; <X size={13} />
-              </button>
-            )}
-          </div>
-
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
-            <select
-              value={tierFilter}
-              onChange={(e) => setTierFilter(Number(e.target.value))}
-              aria-label="Filter by tier"
-              className="icon-btn"
-            >
-              <option value={0}>All Tiers</option>
-              <option value={1}>Tier 1 (Core)</option>
-              <option value={2}>Tier 2 (Deep)</option>
-              <option value={3}>Tier 3 (Breadth)</option>
-            </select>
-
-            <select
-              value={statusFilter}
-              onChange={(e) => setStatusFilter(e.target.value)}
-              aria-label="Filter by status"
-              className="icon-btn"
-            >
-              <option value="all">All Statuses</option>
-              <option value="verified">Ready to Read</option>
-              <option value="pending">Queued</option>
-            </select>
-
-            <div style={{ display: "flex", gap: 4 }}>
-              <button
-                className={`icon-btn ${viewMode === "grid" ? "active" : ""}`}
-                onClick={() => setViewMode("grid")}
-                title="Grid View"
-              >
-                <Grid3X3 size={15} />
-              </button>
-              <button
-                className={`icon-btn ${viewMode === "list" ? "active" : ""}`}
-                onClick={() => setViewMode("list")}
-                title="List View"
-              >
-                <List size={15} />
-              </button>
-            </div>
-          </div>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center", marginBottom: 12 }}>
+          <span className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
+            Showing <strong>{filtered.length}</strong> of {books.length} books · {readyCount} ready · {cachedBookIds.size} cached
+          </span>
+          {activeSubtheme && (
+            <button className="icon-btn active" onClick={onClearSubtheme} title="Clear sub-category">
+              {activeSubtheme} <X size={13} />
+            </button>
+          )}
         </div>
 
         {viewMode === "grid" ? (

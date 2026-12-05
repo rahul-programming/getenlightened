@@ -1,14 +1,5 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import {
-  BookMarked,
-  ChevronDown,
-  Compass,
-  RefreshCw,
-  Search,
-  Shield,
-  Sparkles,
-  X,
-} from "lucide-react";
+import { BookMarked, ChevronDown, Compass, RefreshCw, Shield, Sparkles } from "lucide-react";
 import { LibraryView } from "./components/LibraryView";
 import {
   fetchVersionManifest,
@@ -88,7 +79,7 @@ function routeToHash(route: RouteState): string {
 const DEFAULT_SETTINGS: ReaderSettings = {
   theme: "paper",
   fontFamily: "serif",
-  fontSize: 18,
+  fontSize: 16,
   lineHeight: 1.72,
 };
 
@@ -125,13 +116,13 @@ export function App() {
   useEffect(() => {
     const root = document.documentElement;
     root.setAttribute("data-theme", settings.theme);
+    root.style.fontSize = `${settings.fontSize}px`;
     root.style.setProperty(
       "--reader-font",
       settings.fontFamily === "serif"
         ? '"Charter", "Iowan Old Style", "Georgia", serif'
         : '-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif'
     );
-    root.style.setProperty("--reader-size", `${settings.fontSize}px`);
     root.style.setProperty("--reader-lh", String(settings.lineHeight));
     localStorage.setItem("ge_reader_settings", JSON.stringify(settings));
   }, [settings]);
@@ -268,134 +259,21 @@ export function App() {
 
   const activeBook = route.view === "book" ? books.find((b) => b.id === route.bookId) : undefined;
 
-  const handleInlineSearch = (val: string) => {
-    setSearchQuery(val);
-    if (val.trim() && route.view !== "library") {
-      navigate({ view: "library", stream: "all", subtheme: "" });
-    }
-  };
-
   return (
     <div>
       {progressPct > 0 && <div className="top-progress" style={{ width: `${progressPct}%` }} />}
 
-      <div className="top-chrome" ref={navBarRef}>
-        {/* Row 1: Brand + In-Place Search with 'X' + Visible Top Settings */}
-        <header className="app-header">
-          <div className="header-group" style={{ flex: "1 1 320px", minWidth: 0 }}>
-            <button
-              className="brand-btn"
-              onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
-            >
-              <Sparkles size={17} color="var(--accent)" />
-              <span>GetEnlightened</span>
-            </button>
-
-            <div className="inline-search-wrap">
-              <Search
-                size={15}
-                style={{
-                  position: "absolute",
-                  left: 10,
-                  top: "50%",
-                  transform: "translateY(-50%)",
-                  color: "var(--muted)",
-                  pointerEvents: "none",
-                }}
-              />
-              <input
-                className="inline-search-input"
-                value={searchQuery}
-                onChange={(e) => handleInlineSearch(e.target.value)}
-                placeholder="Search books by title, author, ID (e.g. Y-22)..."
-                aria-label="Search books"
-              />
-              {searchQuery && (
-                <button
-                  className="inline-search-clear"
-                  onClick={() => setSearchQuery("")}
-                  aria-label="Clear search"
-                  title="Clear search"
-                >
-                  <X size={13} />
-                </button>
-              )}
-            </div>
-          </div>
-
-          <div className="settings-strip" aria-label="Reader & Cache Settings">
-            <div className="seg-group" role="group" aria-label="Theme">
-              {(
-                [
-                  ["paper", "Paper"],
-                  ["light", "Light"],
-                  ["dark", "Dark"],
-                ] as [ReaderTheme, string][]
-              ).map(([t, label]) => (
-                <button
-                  key={t}
-                  className={`seg-btn ${settings.theme === t ? "active" : ""}`}
-                  onClick={() => setSettings({ ...settings, theme: t })}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-
-            <div className="seg-group" role="group" aria-label="Font Family">
-              <button
-                className={`seg-btn ${settings.fontFamily === "serif" ? "active" : ""}`}
-                onClick={() => setSettings({ ...settings, fontFamily: "serif" })}
-              >
-                Serif
-              </button>
-              <button
-                className={`seg-btn ${settings.fontFamily === "sans" ? "active" : ""}`}
-                onClick={() => setSettings({ ...settings, fontFamily: "sans" })}
-              >
-                Sans
-              </button>
-            </div>
-
-            <div className="seg-group" role="group" aria-label="Font Size">
-              <button
-                className="seg-btn"
-                onClick={() =>
-                  setSettings({ ...settings, fontSize: Math.max(15, settings.fontSize - 1) })
-                }
-                title="Decrease font size"
-              >
-                A-
-              </button>
-              <span className="mono" style={{ fontSize: "0.72rem", padding: "0 4px", color: "var(--muted)" }}>
-                {settings.fontSize}px
-              </span>
-              <button
-                className="seg-btn"
-                onClick={() =>
-                  setSettings({ ...settings, fontSize: Math.min(23, settings.fontSize + 1) })
-                }
-                title="Increase font size"
-              >
-                A+
-              </button>
-            </div>
-
-            <button
-              className="icon-btn"
-              onClick={() => syncWithGithub(true)}
-              title={`Check GitHub Updates (${cachedIds.size} cached)`}
-            >
-              <RefreshCw size={13} />
-              <span className="mono" style={{ fontSize: "0.72rem" }}>
-                Sync
-              </span>
-            </button>
-          </div>
-        </header>
-
-        {/* Row 2: Main Menu + Sub-Menus on Top */}
+      {/* Compact Single Top Bar: Brand + Main Menu + Sub-Menus + Visible Settings */}
+      <header className="top-chrome" ref={navBarRef}>
         <nav className="top-nav-bar" aria-label="Main Menu">
+          <button
+            className="brand-btn"
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+          >
+            <Sparkles size={16} color="var(--accent)" />
+            <span>GetEnlightened</span>
+          </button>
+
           <button
             className={`menu-btn ${
               route.view === "library" && route.stream === "all" ? "active" : ""
@@ -470,7 +348,77 @@ export function App() {
             <Shield size={14} /> Practice Protocols
           </button>
         </nav>
-      </div>
+
+        <div className="settings-strip" aria-label="Reader & Site Settings">
+          <div className="seg-group" role="group" aria-label="Theme">
+            {(
+              [
+                ["paper", "Paper"],
+                ["light", "Light"],
+                ["dark", "Dark"],
+              ] as [ReaderTheme, string][]
+            ).map(([t, label]) => (
+              <button
+                key={t}
+                className={`seg-btn ${settings.theme === t ? "active" : ""}`}
+                onClick={() => setSettings({ ...settings, theme: t })}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="seg-group" role="group" aria-label="Font Family">
+            <button
+              className={`seg-btn ${settings.fontFamily === "serif" ? "active" : ""}`}
+              onClick={() => setSettings({ ...settings, fontFamily: "serif" })}
+            >
+              Serif
+            </button>
+            <button
+              className={`seg-btn ${settings.fontFamily === "sans" ? "active" : ""}`}
+              onClick={() => setSettings({ ...settings, fontFamily: "sans" })}
+            >
+              Sans
+            </button>
+          </div>
+
+          <div className="seg-group" role="group" aria-label="Font Size">
+            <button
+              className="seg-btn"
+              onClick={() =>
+                setSettings({ ...settings, fontSize: Math.max(13, settings.fontSize - 1) })
+              }
+              title="Decrease site font size"
+            >
+              A-
+            </button>
+            <span className="mono" style={{ fontSize: "0.72rem", padding: "0 4px", color: "var(--muted)" }}>
+              {settings.fontSize}px
+            </span>
+            <button
+              className="seg-btn"
+              onClick={() =>
+                setSettings({ ...settings, fontSize: Math.min(22, settings.fontSize + 1) })
+              }
+              title="Increase site font size"
+            >
+              A+
+            </button>
+          </div>
+
+          <button
+            className="icon-btn"
+            onClick={() => syncWithGithub(true)}
+            title={`Sync with GitHub (${cachedIds.size} cached)`}
+          >
+            <RefreshCw size={13} />
+            <span className="mono" style={{ fontSize: "0.72rem" }}>
+              Sync
+            </span>
+          </button>
+        </div>
+      </header>
 
       <div className="workspace">
         <main className="main-canvas">
@@ -482,6 +430,7 @@ export function App() {
                 activeSubtheme={route.subtheme}
                 searchQuery={searchQuery}
                 cachedBookIds={cachedIds}
+                onSearchChange={setSearchQuery}
                 onOpenBook={(bookId) => navigate({ view: "book", bookId })}
                 onClearSubtheme={() =>
                   navigate({ view: "library", stream: route.stream, subtheme: "" })

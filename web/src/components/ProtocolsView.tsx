@@ -16,17 +16,6 @@ export function ProtocolsView({ protocols }: { protocols: ProtocolItem[] }) {
 
   return (
     <div className="wide-measure">
-      <div className="card">
-        <div className="badge">PRACTICAL EXECUTION &amp; SAFETY DOSSIERS</div>
-        <h1 style={{ margin: "8px 0 6px", fontSize: "1.55rem" }}>
-          Lay Practice Protocols &amp; Safeguards
-        </h1>
-        <p style={{ color: "var(--muted)", margin: 0, fontSize: "0.92rem" }}>
-          Grounded in classical sources and modern physiology, designed around 2h weekday / 6h weekend blocks
-          using neutral first-person awareness phrasing.
-        </p>
-      </div>
-
       <div className="pill-tabs">
         {protocols.map((p) => (
           <button
