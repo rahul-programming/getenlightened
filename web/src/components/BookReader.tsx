@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
+  Bookmark,
   ChevronLeft,
   ChevronRight,
   Database,
@@ -12,6 +13,7 @@ import {
 import { loadCachedJson } from "../lib/cache";
 import type { BookDetail, CatalogBook, MindMapNode } from "../types";
 import { DiagramRenderer } from "./DiagramRenderer";
+import { getBookMarker } from "./LibraryView";
 
 interface Props {
   catalogBook: CatalogBook;
@@ -25,8 +27,17 @@ type ReaderTab = "chapters" | "overview" | "audit" | "mindmap" | "cards";
 
 function MindMapBranch({ node, depth = 0 }: { node: MindMapNode; depth?: number }) {
   return (
-    <div style={{ marginLeft: depth * 16, borderLeft: depth > 0 ? "2px solid var(--border)" : "none", paddingLeft: depth > 0 ? 12 : 0, marginBottom: 10 }}>
-      <div style={{ fontWeight: depth === 0 ? 700 : 600, fontSize: depth === 0 ? "1.02rem" : "0.9rem" }}>{node.label}</div>
+    <div
+      style={{
+        marginLeft: depth * 16,
+        borderLeft: depth > 0 ? "2px solid var(--border)" : "none",
+        paddingLeft: depth > 0 ? 12 : 0,
+        marginBottom: 10,
+      }}
+    >
+      <div style={{ fontWeight: depth === 0 ? 700 : 600, fontSize: depth === 0 ? "1.02rem" : "0.9rem" }}>
+        {node.label}
+      </div>
       {node.description && (
         <div style={{ fontSize: "0.84rem", color: "var(--muted)", marginTop: 2 }}>{node.description}</div>
       )}
@@ -44,17 +55,24 @@ export function BookReader({
   onBookCached,
   onActiveChapterProgress,
 }: Props) {
+  const initialMarker = getBookMarker(catalogBook.id);
   const [book, setBook] = useState<BookDetail | null>(null);
   const [fromCache, setFromCache] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [tab, setTab] = useState<ReaderTab>("chapters");
-  const [chIndex, setChIndex] = useState<number>(() => {
-    const saved = Number(localStorage.getItem(`ge_last_ch_${catalogBook.id}`) || "0");
-    return Number.isFinite(saved) && saved >= 0 ? saved : 0;
-  });
+  const [tab, setTab] = useState<ReaderTab>((initialMarker?.tab as ReaderTab) || "chapters");
+  const [chIndex, setChIndex] = useState<number>(initialMarker?.chIndex || 0);
   const [cardFilter, setCardFilter] = useState<string>("all");
   const [mobileChaptersOpen, setMobileChaptersOpen] = useState(false);
+  const restoredScrollRef = useRef(false);
+
+  // Reload saved marker when switching between books
+  useEffect(() => {
+    const m = getBookMarker(catalogBook.id);
+    setChIndex(m?.chIndex || 0);
+    setTab((m?.tab as ReaderTab) || "chapters");
+    restoredScrollRef.current = false;
+  }, [catalogBook.id]);
 
   useEffect(() => {
     let active = true;
@@ -83,12 +101,54 @@ export function BookReader({
   const safeIdx = Math.min(chIndex, Math.max(0, chapters.length - 1));
   const activeChapter = chapters[safeIdx];
 
+  const saveMarker = (nextIdx: number, nextTab: ReaderTab, nextScrollY: number) => {
+    localStorage.setItem(
+      `ge_book_marker_${catalogBook.id}`,
+      JSON.stringify({
+        chIndex: nextIdx,
+        tab: nextTab,
+        scrollY: Math.round(nextScrollY),
+        updatedAt: Date.now(),
+      })
+    );
+  };
+
+  // Restore saved scroll position once on book load, then scroll top on explicit chapter changes
   useEffect(() => {
     if (!chapters.length) return;
-    localStorage.setItem(`ge_last_ch_${catalogBook.id}`, String(safeIdx));
     onActiveChapterProgress(Math.round(((safeIdx + 1) / chapters.length) * 100));
+    if (!restoredScrollRef.current) {
+      restoredScrollRef.current = true;
+      const savedScroll = getBookMarker(catalogBook.id)?.scrollY || 0;
+      if (savedScroll > 40) {
+        requestAnimationFrame(() => window.scrollTo({ top: savedScroll }));
+      }
+    }
+    saveMarker(safeIdx, tab, window.scrollY);
+  }, [safeIdx, tab, chapters.length, catalogBook.id, onActiveChapterProgress]);
+
+  // Save scroll position while reading (debounced)
+  useEffect(() => {
+    let timer: number | undefined;
+    const onScroll = () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        saveMarker(safeIdx, tab, window.scrollY);
+      }, 250);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [safeIdx, tab, catalogBook.id]);
+
+  const jumpToChapter = (nextIdx: number) => {
+    setChIndex(nextIdx);
+    setTab("chapters");
+    saveMarker(nextIdx, "chapters", 0);
     window.scrollTo({ top: 0, behavior: "smooth" });
-  }, [safeIdx, chapters.length, catalogBook.id, onActiveChapterProgress]);
+  };
 
   const filteredCards = useMemo(() => {
     const cards = book?.ideaCards || [];
@@ -110,7 +170,7 @@ export function BookReader({
         <div className="card">
           <p>Could not load book data ({error}).</p>
           <button className="icon-btn" onClick={onBack}>
-            <ArrowLeft size={14} /> Back to Library
+            <ArrowLeft size={14} /> Back to All Books
           </button>
         </div>
       </div>
@@ -127,15 +187,28 @@ export function BookReader({
 
   return (
     <>
-      <div className="reader-measure">
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
+      <div className="book-layout">
+      <div className="reader-measure" style={{ flex: "1 1 680px", margin: 0 }}>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            flexWrap: "wrap",
+            gap: 8,
+            marginBottom: 12,
+          }}
+        >
           <button className="icon-btn" onClick={onBack}>
             <ArrowLeft size={14} /> All Books
           </button>
           <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+            <span className="badge">
+              <Bookmark size={12} /> Marker: Ch.{safeIdx + 1}/{chapters.length}
+            </span>
             <span className={`badge ${fromCache ? "badge-ok" : ""}`}>
               {fromCache ? <Database size={12} /> : <RefreshCw size={12} />}
-              {fromCache ? "Loaded from Local Cache" : "Synced Fresh from GitHub"}
+              {fromCache ? "Local Cache" : "Synced from GitHub"}
             </span>
             <span className="badge badge-ok mono">
               {book.contentChars.toLocaleString()} prose chars ({book.pctOfOriginal}%)
@@ -146,12 +219,15 @@ export function BookReader({
         <div className="card">
           <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 6 }}>
             <span className={`badge stream-${book.stream}`}>{book.streamName}</span>
-            <span className="badge mono">{book.id} · Tier {book.tier}</span>
+            <span className="badge mono">
+              {book.id} · Tier {book.tier}
+            </span>
             <span className="badge">
-              <ShieldCheck size={12} /> {book.sourceMode === "web_source" ? "Web Full-Text" : "Memory + Web Verified"}
+              <ShieldCheck size={12} />{" "}
+              {book.sourceMode === "web_source" ? "Web Full-Text" : "Memory + Web Verified"}
             </span>
           </div>
-          <h1 style={{ margin: "4px 0", fontSize: "1.5rem" }}>{book.title}</h1>
+          <h1 style={{ margin: "4px 0", fontSize: "1.45rem" }}>{book.title}</h1>
           <div style={{ color: "var(--muted)", fontSize: "0.88rem" }}>
             {book.author} · {book.subtheme}
           </div>
@@ -241,7 +317,7 @@ export function BookReader({
               <button
                 className="icon-btn"
                 disabled={safeIdx === 0}
-                onClick={() => setChIndex(Math.max(0, safeIdx - 1))}
+                onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
               >
                 <ChevronLeft size={15} /> Previous Chapter
               </button>
@@ -251,7 +327,7 @@ export function BookReader({
               <button
                 className="icon-btn active"
                 disabled={safeIdx >= chapters.length - 1}
-                onClick={() => setChIndex(Math.min(chapters.length - 1, safeIdx + 1))}
+                onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
               >
                 Next Chapter <ChevronRight size={15} />
               </button>
@@ -331,11 +407,16 @@ export function BookReader({
                       <td className="mono">Ch.{c.order}</td>
                       <td>
                         <button
-                          style={{ background: "none", border: "none", padding: 0, color: "var(--accent)", cursor: "pointer", textAlign: "left", fontWeight: 600 }}
-                          onClick={() => {
-                            setChIndex(idx);
-                            setTab("chapters");
+                          style={{
+                            background: "none",
+                            border: "none",
+                            padding: 0,
+                            color: "var(--accent)",
+                            cursor: "pointer",
+                            textAlign: "left",
+                            fontWeight: 600,
                           }}
+                          onClick={() => jumpToChapter(idx)}
                         >
                           {c.headline}
                         </button>
@@ -393,9 +474,18 @@ export function BookReader({
         )}
       </div>
 
-      {/* Desktop Right Context Rail: Fast Chapter Jumper */}
+      {/* Right Context Rail: Chapter Jumper */}
       <aside className="right-rail" aria-label="Chapter Table of Contents">
-        <div style={{ display: "flex", alignItems: "center", gap: 6, fontWeight: 700, marginBottom: 10, fontSize: "0.86rem" }}>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 6,
+            fontWeight: 700,
+            marginBottom: 10,
+            fontSize: "0.86rem",
+          }}
+        >
           <ListTree size={15} /> Chapters ({chapters.length})
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
@@ -403,10 +493,7 @@ export function BookReader({
             <button
               key={c.id}
               className={`nav-item ${idx === safeIdx && tab === "chapters" ? "active" : ""}`}
-              onClick={() => {
-                setChIndex(idx);
-                setTab("chapters");
-              }}
+              onClick={() => jumpToChapter(idx)}
             >
               <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                 <span className="mono" style={{ fontSize: "0.75rem", marginRight: 6 }}>
@@ -418,16 +505,14 @@ export function BookReader({
           ))}
         </div>
       </aside>
+      </div>
 
       {/* Mobile Thumb-Zone Bottom Bar */}
       <div className="mobile-bottom-bar">
         <button
           className="icon-btn"
           disabled={safeIdx === 0}
-          onClick={() => {
-            setChIndex(Math.max(0, safeIdx - 1));
-            setTab("chapters");
-          }}
+          onClick={() => jumpToChapter(Math.max(0, safeIdx - 1))}
         >
           <ChevronLeft size={15} />
         </button>
@@ -437,10 +522,7 @@ export function BookReader({
         <button
           className="icon-btn"
           disabled={safeIdx >= chapters.length - 1}
-          onClick={() => {
-            setChIndex(Math.min(chapters.length - 1, safeIdx + 1));
-            setTab("chapters");
-          }}
+          onClick={() => jumpToChapter(Math.min(chapters.length - 1, safeIdx + 1))}
         >
           <ChevronRight size={15} />
         </button>
@@ -455,8 +537,7 @@ export function BookReader({
                 key={c.id}
                 className={`nav-item ${idx === safeIdx ? "active" : ""}`}
                 onClick={() => {
-                  setChIndex(idx);
-                  setTab("chapters");
+                  jumpToChapter(idx);
                   setMobileChaptersOpen(false);
                 }}
               >

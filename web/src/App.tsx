@@ -1,21 +1,16 @@
-import { Suspense, lazy, useCallback, useEffect, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   BookMarked,
+  ChevronDown,
   Compass,
-  Menu,
-  PanelLeftClose,
-  PanelLeftOpen,
   RefreshCw,
   Search,
-  Settings,
   Shield,
   Sparkles,
+  X,
 } from "lucide-react";
-import { CommandSearch } from "./components/CommandSearch";
 import { LibraryView } from "./components/LibraryView";
-import { ReaderSettingsModal } from "./components/ReaderSettingsModal";
 import {
-  clearAllCache,
   fetchVersionManifest,
   idbListKeys,
   loadCachedJson,
@@ -25,12 +20,15 @@ import type {
   CatalogPayload,
   ProtocolsPayload,
   ReaderSettings,
+  ReaderTheme,
   StrategyPayload,
   StreamSlug,
   VersionManifest,
 } from "./types";
 
-const BookReader = lazy(() => import("./components/BookReader").then((m) => ({ default: m.BookReader })));
+const BookReader = lazy(() =>
+  import("./components/BookReader").then((m) => ({ default: m.BookReader }))
+);
 const ProtocolsView = lazy(() =>
   import("./components/ProtocolsView").then((m) => ({ default: m.ProtocolsView }))
 );
@@ -39,29 +37,52 @@ const StrategyAtlasView = lazy(() =>
 );
 
 type RouteState =
-  | { view: "library"; stream: StreamSlug | "all" }
+  | { view: "library"; stream: StreamSlug | "all"; subtheme: string }
   | { view: "book"; bookId: string }
   | { view: "protocols" }
   | { view: "strategy" };
 
-function parseHash(): RouteState {
-  const h = window.location.hash.replace(/^#\/?/, "");
-  if (h.startsWith("book/")) return { view: "book", bookId: h.slice(5).toUpperCase() };
+const LAST_ROUTE_KEY = "ge_last_route";
+
+function parseRouteString(rawHash: string): RouteState {
+  const h = rawHash.replace(/^#\/?/, "");
+  if (h.startsWith("book/")) {
+    return { view: "book", bookId: h.slice(5).toUpperCase() };
+  }
   if (h.startsWith("stream/")) {
-    const s = h.slice(7) as StreamSlug;
-    return { view: "library", stream: s || "all" };
+    const rest = h.slice(7);
+    const [streamPart, subEncoded] = rest.split("/sub/");
+    const stream = (streamPart || "all") as StreamSlug | "all";
+    const subtheme = subEncoded ? decodeURIComponent(subEncoded) : "";
+    return { view: "library", stream, subtheme };
   }
   if (h === "protocols") return { view: "protocols" };
   if (h === "strategy") return { view: "strategy" };
-  return { view: "library", stream: "all" };
+  return { view: "library", stream: "all", subtheme: "" };
 }
 
-function writeHash(route: RouteState): void {
-  if (route.view === "book") window.location.hash = `#/book/${route.bookId}`;
-  else if (route.view === "protocols") window.location.hash = "#/protocols";
-  else if (route.view === "strategy") window.location.hash = "#/strategy";
-  else if (route.stream !== "all") window.location.hash = `#/stream/${route.stream}`;
-  else window.location.hash = "#/library";
+function getInitialRoute(): RouteState {
+  if (window.location.hash && window.location.hash !== "#") {
+    return parseRouteString(window.location.hash);
+  }
+  const saved = localStorage.getItem(LAST_ROUTE_KEY);
+  if (saved) {
+    window.location.hash = saved;
+    return parseRouteString(saved);
+  }
+  return { view: "library", stream: "all", subtheme: "" };
+}
+
+function routeToHash(route: RouteState): string {
+  if (route.view === "book") return `#/book/${route.bookId}`;
+  if (route.view === "protocols") return "#/protocols";
+  if (route.view === "strategy") return "#/strategy";
+  if (route.stream !== "all") {
+    return route.subtheme
+      ? `#/stream/${route.stream}/sub/${encodeURIComponent(route.subtheme)}`
+      : `#/stream/${route.stream}`;
+  }
+  return "#/library";
 }
 
 const DEFAULT_SETTINGS: ReaderSettings = {
@@ -71,19 +92,27 @@ const DEFAULT_SETTINGS: ReaderSettings = {
   lineHeight: 1.72,
 };
 
+const STREAM_LABELS: [StreamSlug, string][] = [
+  ["yoga", "Yoga"],
+  ["tantra", "Tantra"],
+  ["kashmir-shaivism", "Kashmir Shaivism"],
+  ["buddhism", "Buddhism"],
+  ["stoicism", "Stoicism"],
+];
+
 export function App() {
-  const [route, setRoute] = useState<RouteState>(parseHash);
+  const [route, setRoute] = useState<RouteState>(getInitialRoute);
   const [version, setVersion] = useState<VersionManifest | null>(null);
   const [catalog, setCatalog] = useState<CatalogPayload | null>(null);
   const [protocols, setProtocols] = useState<ProtocolsPayload | null>(null);
   const [strategy, setStrategy] = useState<StrategyPayload | null>(null);
   const [cachedIds, setCachedIds] = useState<Set<string>>(new Set());
-  const [sidebarOpen, setSidebarOpen] = useState(true);
-  const [mobileNavOpen, setMobileNavOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<StreamSlug | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
   const [progressPct, setProgressPct] = useState(0);
   const [toast, setToast] = useState("");
+  const navBarRef = useRef<HTMLDivElement>(null);
+
   const [settings, setSettings] = useState<ReaderSettings>(() => {
     try {
       const raw = localStorage.getItem("ge_reader_settings");
@@ -177,189 +206,287 @@ export function App() {
   }, [syncWithGithub]);
 
   useEffect(() => {
-    const onHashChange = () => setRoute(parseHash());
-    const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        setSearchOpen((v) => !v);
-      } else if ((e.metaKey || e.ctrlKey) && e.key === "\\") {
-        e.preventDefault();
-        setSidebarOpen((v) => !v);
-      } else if (e.key === "Escape") {
-        setSearchOpen(false);
-        setSettingsOpen(false);
-        setMobileNavOpen(false);
+    const onHashChange = () => {
+      const next = parseRouteString(window.location.hash);
+      setRoute(next);
+      localStorage.setItem(LAST_ROUTE_KEY, routeToHash(next));
+    };
+    const onDocClick = (e: MouseEvent) => {
+      if (navBarRef.current && !navBarRef.current.contains(e.target as Node)) {
+        setOpenMenu(null);
       }
     };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpenMenu(null);
+    };
     window.addEventListener("hashchange", onHashChange);
+    document.addEventListener("mousedown", onDocClick);
     window.addEventListener("keydown", onKeyDown);
     return () => {
       window.removeEventListener("hashchange", onHashChange);
+      document.removeEventListener("mousedown", onDocClick);
       window.removeEventListener("keydown", onKeyDown);
     };
   }, []);
 
   const navigate = (next: RouteState) => {
+    const hash = routeToHash(next);
     setRoute(next);
-    writeHash(next);
-    setMobileNavOpen(false);
+    window.location.hash = hash;
+    localStorage.setItem(LAST_ROUTE_KEY, hash);
+    setOpenMenu(null);
     if (next.view !== "book") setProgressPct(0);
   };
 
-  const handleBookCached = useCallback(
-    (bid: string) => {
-      setCachedIds((prev) => new Set(prev).add(bid));
-    },
-    []
-  );
+  const handleBookCached = useCallback((bid: string) => {
+    setCachedIds((prev) => new Set(prev).add(bid));
+  }, []);
 
   const books = catalog?.books || [];
+
+  const subthemesByStream = useMemo(() => {
+    const map: Record<StreamSlug, { name: string; count: number }[]> = {
+      yoga: [],
+      tantra: [],
+      "kashmir-shaivism": [],
+      buddhism: [],
+      stoicism: [],
+    };
+    const counts: Record<string, Map<string, number>> = {};
+    for (const b of books) {
+      if (!counts[b.stream]) counts[b.stream] = new Map();
+      counts[b.stream].set(b.subtheme, (counts[b.stream].get(b.subtheme) || 0) + 1);
+    }
+    for (const [slug] of STREAM_LABELS) {
+      const m = counts[slug];
+      if (m) {
+        map[slug] = Array.from(m.entries()).map(([name, count]) => ({ name, count }));
+      }
+    }
+    return map;
+  }, [books]);
+
   const activeBook = route.view === "book" ? books.find((b) => b.id === route.bookId) : undefined;
 
-  const sidebarContent = (
-    <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-      <div className="mono" style={{ fontSize: "0.7rem", color: "var(--muted)", padding: "4px 8px" }}>
-        WORKSPACE
-      </div>
-      <button
-        className={`nav-item ${route.view === "library" && route.stream === "all" ? "active" : ""}`}
-        onClick={() => navigate({ view: "library", stream: "all" })}
-      >
-        <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <BookMarked size={15} /> All 324 Books
-        </span>
-        <span className="mono" style={{ fontSize: "0.75rem" }}>
-          {catalog?.verifiedBooks ?? 0}
-        </span>
-      </button>
-      <button
-        className={`nav-item ${route.view === "strategy" ? "active" : ""}`}
-        onClick={() => navigate({ view: "strategy" })}
-      >
-        <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <Compass size={15} /> 12-SVG Strategy Atlas
-        </span>
-      </button>
-      <button
-        className={`nav-item ${route.view === "protocols" ? "active" : ""}`}
-        onClick={() => navigate({ view: "protocols" })}
-      >
-        <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <Shield size={15} /> Practice Protocols
-        </span>
-        <span className="mono" style={{ fontSize: "0.75rem" }}>
-          {protocols?.protocols.length ?? 5}
-        </span>
-      </button>
-
-      <div className="mono" style={{ fontSize: "0.7rem", color: "var(--muted)", padding: "12px 8px 4px" }}>
-        TRADITION STREAMS
-      </div>
-      {(
-        [
-          ["yoga", "Yoga"],
-          ["tantra", "Tantra"],
-          ["kashmir-shaivism", "Kashmir Shaivism"],
-          ["buddhism", "Buddhism"],
-          ["stoicism", "Stoicism"],
-        ] as [StreamSlug, string][]
-      ).map(([slug, label]) => (
-        <button
-          key={slug}
-          className={`nav-item ${route.view === "library" && route.stream === slug ? "active" : ""}`}
-          onClick={() => navigate({ view: "library", stream: slug })}
-        >
-          <span>{label}</span>
-          <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
-            {books.filter((b) => b.stream === slug).length}
-          </span>
-        </button>
-      ))}
-
-      {books.some((b) => b.status === "verified") && (
-        <>
-          <div className="mono" style={{ fontSize: "0.7rem", color: "var(--muted)", padding: "12px 8px 4px" }}>
-            READY TO READ
-          </div>
-          {books
-            .filter((b) => b.status === "verified")
-            .map((b) => (
-              <button
-                key={b.id}
-                className={`nav-item ${route.view === "book" && route.bookId === b.id ? "active" : ""}`}
-                onClick={() => navigate({ view: "book", bookId: b.id })}
-              >
-                <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                  <span className="mono" style={{ fontSize: "0.74rem", marginRight: 5 }}>
-                    {b.id}
-                  </span>
-                  {b.title}
-                </span>
-              </button>
-            ))}
-        </>
-      )}
-    </div>
-  );
+  const handleInlineSearch = (val: string) => {
+    setSearchQuery(val);
+    if (val.trim() && route.view !== "library") {
+      navigate({ view: "library", stream: "all", subtheme: "" });
+    }
+  };
 
   return (
     <div>
       {progressPct > 0 && <div className="top-progress" style={{ width: `${progressPct}%` }} />}
 
-      <header className="app-header">
-        <div className="header-group">
+      <div className="top-chrome" ref={navBarRef}>
+        {/* Row 1: Brand + In-Place Search with 'X' + Visible Top Settings */}
+        <header className="app-header">
+          <div className="header-group" style={{ flex: "1 1 320px", minWidth: 0 }}>
+            <button
+              className="brand-btn"
+              onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+            >
+              <Sparkles size={17} color="var(--accent)" />
+              <span>GetEnlightened</span>
+            </button>
+
+            <div className="inline-search-wrap">
+              <Search
+                size={15}
+                style={{
+                  position: "absolute",
+                  left: 10,
+                  top: "50%",
+                  transform: "translateY(-50%)",
+                  color: "var(--muted)",
+                  pointerEvents: "none",
+                }}
+              />
+              <input
+                className="inline-search-input"
+                value={searchQuery}
+                onChange={(e) => handleInlineSearch(e.target.value)}
+                placeholder="Search books by title, author, ID (e.g. Y-22)..."
+                aria-label="Search books"
+              />
+              {searchQuery && (
+                <button
+                  className="inline-search-clear"
+                  onClick={() => setSearchQuery("")}
+                  aria-label="Clear search"
+                  title="Clear search"
+                >
+                  <X size={13} />
+                </button>
+              )}
+            </div>
+          </div>
+
+          <div className="settings-strip" aria-label="Reader & Cache Settings">
+            <div className="seg-group" role="group" aria-label="Theme">
+              {(
+                [
+                  ["paper", "Paper"],
+                  ["light", "Light"],
+                  ["dark", "Dark"],
+                ] as [ReaderTheme, string][]
+              ).map(([t, label]) => (
+                <button
+                  key={t}
+                  className={`seg-btn ${settings.theme === t ? "active" : ""}`}
+                  onClick={() => setSettings({ ...settings, theme: t })}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+
+            <div className="seg-group" role="group" aria-label="Font Family">
+              <button
+                className={`seg-btn ${settings.fontFamily === "serif" ? "active" : ""}`}
+                onClick={() => setSettings({ ...settings, fontFamily: "serif" })}
+              >
+                Serif
+              </button>
+              <button
+                className={`seg-btn ${settings.fontFamily === "sans" ? "active" : ""}`}
+                onClick={() => setSettings({ ...settings, fontFamily: "sans" })}
+              >
+                Sans
+              </button>
+            </div>
+
+            <div className="seg-group" role="group" aria-label="Font Size">
+              <button
+                className="seg-btn"
+                onClick={() =>
+                  setSettings({ ...settings, fontSize: Math.max(15, settings.fontSize - 1) })
+                }
+                title="Decrease font size"
+              >
+                A-
+              </button>
+              <span className="mono" style={{ fontSize: "0.72rem", padding: "0 4px", color: "var(--muted)" }}>
+                {settings.fontSize}px
+              </span>
+              <button
+                className="seg-btn"
+                onClick={() =>
+                  setSettings({ ...settings, fontSize: Math.min(23, settings.fontSize + 1) })
+                }
+                title="Increase font size"
+              >
+                A+
+              </button>
+            </div>
+
+            <button
+              className="icon-btn"
+              onClick={() => syncWithGithub(true)}
+              title={`Check GitHub Updates (${cachedIds.size} cached)`}
+            >
+              <RefreshCw size={13} />
+              <span className="mono" style={{ fontSize: "0.72rem" }}>
+                Sync
+              </span>
+            </button>
+          </div>
+        </header>
+
+        {/* Row 2: Main Menu + Sub-Menus on Top */}
+        <nav className="top-nav-bar" aria-label="Main Menu">
           <button
-            className="icon-btn"
-            onClick={() => {
-              if (window.innerWidth <= 900) setMobileNavOpen(true);
-              else setSidebarOpen((v) => !v);
-            }}
-            aria-label="Toggle navigation"
+            className={`menu-btn ${
+              route.view === "library" && route.stream === "all" ? "active" : ""
+            }`}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
           >
-            {window.innerWidth <= 900 ? (
-              <Menu size={16} />
-            ) : sidebarOpen ? (
-              <PanelLeftClose size={16} />
-            ) : (
-              <PanelLeftOpen size={16} />
-            )}
+            <BookMarked size={14} /> All Books
           </button>
 
-          <button className="brand-btn" onClick={() => navigate({ view: "library", stream: "all" })}>
-            <Sparkles size={17} color="var(--accent)" />
-            <span>GetEnlightened</span>
-          </button>
-        </div>
+          {STREAM_LABELS.map(([slug, label]) => {
+            const isStreamActive = route.view === "library" && route.stream === slug;
+            const subs = subthemesByStream[slug] || [];
+            const streamCount = books.filter((b) => b.stream === slug).length;
+            return (
+              <div key={slug} className="menu-group">
+                <button
+                  className={`menu-btn ${isStreamActive ? "active" : ""}`}
+                  onClick={() => setOpenMenu((cur) => (cur === slug ? null : slug))}
+                  aria-expanded={openMenu === slug}
+                >
+                  <span>{label}</span>
+                  <ChevronDown size={13} />
+                </button>
 
-        <div className="header-group">
-          <button className="icon-btn" onClick={() => setSearchOpen(true)} title="Command Search (Cmd/Ctrl+K)">
-            <Search size={14} />
-            <span>Search</span>
-            <span className="mono" style={{ fontSize: "0.7rem", color: "var(--muted)" }}>
-              ⌘K
-            </span>
+                {openMenu === slug && (
+                  <div className="submenu-panel">
+                    <button
+                      className={`submenu-item ${
+                        isStreamActive && !route.subtheme ? "active" : ""
+                      }`}
+                      onClick={() => navigate({ view: "library", stream: slug, subtheme: "" })}
+                    >
+                      <span>All {label}</span>
+                      <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
+                        {streamCount}
+                      </span>
+                    </button>
+                    <div style={{ height: 1, background: "var(--border)", margin: "4px 0" }} />
+                    {subs.map((sub) => (
+                      <button
+                        key={sub.name}
+                        className={`submenu-item ${
+                          isStreamActive && route.subtheme === sub.name ? "active" : ""
+                        }`}
+                        onClick={() =>
+                          navigate({ view: "library", stream: slug, subtheme: sub.name })
+                        }
+                      >
+                        <span>{sub.name}</span>
+                        <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
+                          {sub.count}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+
+          <button
+            className={`menu-btn ${route.view === "strategy" ? "active" : ""}`}
+            onClick={() => navigate({ view: "strategy" })}
+          >
+            <Compass size={14} /> Game Plan
           </button>
-          <button className="icon-btn" onClick={() => syncWithGithub(true)} title="Check GitHub Updates">
-            <RefreshCw size={14} />
+
+          <button
+            className={`menu-btn ${route.view === "protocols" ? "active" : ""}`}
+            onClick={() => navigate({ view: "protocols" })}
+          >
+            <Shield size={14} /> Practice Protocols
           </button>
-          <button className="icon-btn" onClick={() => setSettingsOpen(true)} title="Reader & Cache Settings">
-            <Settings size={14} />
-          </button>
-        </div>
-      </header>
+        </nav>
+      </div>
 
       <div className="workspace">
-        {sidebarOpen && <aside className="left-rail">{sidebarContent}</aside>}
-
         <main className="main-canvas">
           <Suspense fallback={<div className="card">Loading view...</div>}>
             {route.view === "library" && (
               <LibraryView
                 books={books}
                 activeStream={route.stream}
+                activeSubtheme={route.subtheme}
+                searchQuery={searchQuery}
                 cachedBookIds={cachedIds}
                 onOpenBook={(bookId) => navigate({ view: "book", bookId })}
-                onSelectStream={(stream) => navigate({ view: "library", stream })}
+                onClearSubtheme={() =>
+                  navigate({ view: "library", stream: route.stream, subtheme: "" })
+                }
+                onClearSearch={() => setSearchQuery("")}
               />
             )}
 
@@ -367,7 +494,7 @@ export function App() {
               <BookReader
                 catalogBook={activeBook}
                 remoteHash={version?.files[`books/${activeBook.id}.json`]}
-                onBack={() => navigate({ view: "library", stream: "all" })}
+                onBack={() => navigate({ view: "library", stream: "all", subtheme: "" })}
                 onBookCached={handleBookCached}
                 onActiveChapterProgress={setProgressPct}
               />
@@ -377,49 +504,23 @@ export function App() {
               <div className="reader-measure">
                 <div className="card">
                   <p>Book `{route.bookId}` not found or not yet synthesized.</p>
-                  <button className="icon-btn" onClick={() => navigate({ view: "library", stream: "all" })}>
-                    Return to Library
+                  <button
+                    className="icon-btn"
+                    onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+                  >
+                    Return to All Books
                   </button>
                 </div>
               </div>
             )}
 
-            {route.view === "protocols" && <ProtocolsView protocols={protocols?.protocols || []} />}
+            {route.view === "protocols" && (
+              <ProtocolsView protocols={protocols?.protocols || []} />
+            )}
             {route.view === "strategy" && <StrategyAtlasView strategy={strategy} />}
           </Suspense>
         </main>
       </div>
-
-      {mobileNavOpen && (
-        <div className="drawer-backdrop" onClick={() => setMobileNavOpen(false)}>
-          <div className="drawer-sheet" onClick={(e) => e.stopPropagation()}>
-            {sidebarContent}
-          </div>
-        </div>
-      )}
-
-      <CommandSearch
-        open={searchOpen}
-        books={books}
-        onClose={() => setSearchOpen(false)}
-        onSelectBook={(bookId) => navigate({ view: "book", bookId })}
-      />
-
-      <ReaderSettingsModal
-        open={settingsOpen}
-        settings={settings}
-        version={version}
-        cachedCount={cachedIds.size}
-        onUpdateSettings={setSettings}
-        onCheckUpdates={() => syncWithGithub(true)}
-        onClearCache={async () => {
-          await clearAllCache();
-          await refreshCachedIds();
-          showToast("Local cache cleared");
-          await syncWithGithub(false);
-        }}
-        onClose={() => setSettingsOpen(false)}
-      />
 
       {toast && <div className="toast-pill">{toast}</div>}
     </div>

@@ -81,21 +81,27 @@ a:hover {
   left: 0;
   height: 3px;
   background: var(--accent);
-  z-index: 60;
+  z-index: 80;
   transition: width 150ms ease;
 }
 
-.app-header {
+/* Sticky Two-Row Top Chrome */
+.top-chrome {
   position: sticky;
   top: 0;
-  z-index: 40;
-  height: 56px;
+  z-index: 50;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.app-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 10px;
-  padding: 0 16px;
-  background: var(--surface);
+  padding: 8px 18px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -103,7 +109,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-width: 0;
+  flex-wrap: wrap;
 }
 
 .brand-btn {
@@ -114,10 +120,164 @@ a:hover {
   border: none;
   color: var(--text);
   font-weight: 700;
-  font-size: 0.96rem;
+  font-size: 1rem;
   cursor: pointer;
   padding: 4px 6px;
   white-space: nowrap;
+}
+
+.inline-search-wrap {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 420px;
+  min-width: 190px;
+}
+
+.inline-search-input {
+  width: 100%;
+  padding: 7px 32px 7px 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.86rem;
+}
+.inline-search-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.inline-search-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: none;
+  background: var(--surface-alt);
+  color: var(--muted);
+  cursor: pointer;
+}
+.inline-search-clear:hover {
+  color: var(--text);
+}
+
+.settings-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.seg-group {
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.seg-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.seg-btn:hover {
+  color: var(--text);
+}
+.seg-btn.active {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Main Menu + Sub-Menu Top Bar */
+.top-nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 18px;
+  flex-wrap: wrap;
+  background: var(--surface);
+}
+
+.menu-group {
+  position: relative;
+}
+
+.menu-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.menu-btn:hover {
+  background: var(--surface-alt);
+}
+.menu-btn.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.submenu-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 310px;
+  max-width: 90vw;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  padding: 6px;
+  z-index: 65;
+}
+
+.submenu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.83rem;
+  text-align: left;
+  cursor: pointer;
+}
+.submenu-item:hover {
+  background: var(--surface-alt);
+}
+.submenu-item.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .icon-btn {
@@ -143,49 +303,49 @@ a:hover {
   color: var(--accent);
   font-weight: 600;
 }
+.icon-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
 
 .workspace {
   display: flex;
-  min-height: calc(100vh - 56px);
+  min-height: calc(100vh - 104px);
 }
 
-.left-rail {
-  width: 268px;
-  flex-shrink: 0;
-  background: var(--surface);
-  border-right: 1px solid var(--border);
-  padding: 14px 12px;
-  overflow-y: auto;
-  position: sticky;
-  top: 56px;
-  height: calc(100vh - 56px);
+.book-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
 }
 
 .right-rail {
-  width: 300px;
+  width: 290px;
   flex-shrink: 0;
   background: var(--surface);
-  border-left: 1px solid var(--border);
-  padding: 14px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
   overflow-y: auto;
   position: sticky;
-  top: 56px;
-  height: calc(100vh - 56px);
+  top: 116px;
+  max-height: calc(100vh - 132px);
 }
 
 .main-canvas {
   flex: 1;
   min-width: 0;
-  padding: 24px 28px 96px;
+  padding: 22px 26px 96px;
 }
 
 .reader-measure {
-  max-width: 740px;
+  max-width: 760px;
   margin: 0 auto;
 }
 
 .wide-measure {
-  max-width: 1120px;
+  max-width: 1140px;
   margin: 0 auto;
 }
 
@@ -246,7 +406,7 @@ a:hover {
   border: none;
   background: transparent;
   color: var(--text);
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   text-align: left;
   cursor: pointer;
 }
@@ -315,29 +475,6 @@ th {
   margin-bottom: 14px;
 }
 
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 80;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 64px 16px 16px;
-}
-
-.modal-panel {
-  width: 100%;
-  max-width: 640px;
-  max-height: 78vh;
-  overflow-y: auto;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
-  padding: 16px;
-}
-
 .mobile-bottom-bar {
   display: none;
 }
@@ -371,18 +508,21 @@ th {
   box-shadow: var(--shadow);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1120px) {
   .right-rail {
     display: none;
   }
 }
 
 @media (max-width: 900px) {
-  .left-rail {
-    display: none;
+  .app-header {
+    padding: 8px 12px;
+  }
+  .top-nav-bar {
+    padding: 6px 12px;
   }
   .main-canvas {
-    padding: 14px 14px 86px;
+    padding: 14px 12px 86px;
   }
   .grid-3,
   .grid-4 {
