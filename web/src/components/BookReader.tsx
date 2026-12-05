@@ -133,6 +133,7 @@ export function BookReader({
   // Dictionary, Highlights, Notes state
   const [study, setStudy] = useState<BookStudyData>(() => loadBookStudy(catalogBook.id));
   const [selectedText, setSelectedText] = useState("");
+  const [selPos, setSelPos] = useState<{ x: number; y: number } | null>(null);
   const [dictQuery, setDictQuery] = useState("");
   const [dictLoading, setDictLoading] = useState(false);
   const [dictResult, setDictResult] = useState<DictResult | null>(null);
@@ -142,6 +143,7 @@ export function BookReader({
 
   const restoredScrollRef = useRef(false);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const articleRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -233,11 +235,42 @@ export function BookReader({
   };
 
   const handleTextSelection = () => {
-    const sel = window.getSelection()?.toString().trim() || "";
-    if (sel.length >= 2 && sel.length <= 600) {
-      setSelectedText(sel);
+    const selection = window.getSelection();
+    const sel = selection?.toString().trim() || "";
+    if (sel.length >= 2 && sel.length <= 600 && selection && selection.rangeCount > 0) {
+      const rect = selection.getRangeAt(0).getBoundingClientRect();
+      if (rect.width > 0 || rect.height > 0) {
+        const cx = Math.min(Math.max(rect.left + rect.width / 2, 130), window.innerWidth - 130);
+        const y = rect.top > 72 ? rect.top - 54 : Math.min(rect.bottom + 10, window.innerHeight - 64);
+        setSelectedText(sel);
+        setSelPos({ x: cx, y });
+        return;
+      }
+    }
+    if (!sel) {
+      setSelectedText("");
+      setSelPos(null);
     }
   };
+
+  useEffect(() => {
+    let t: number | undefined;
+    const onSelChange = () => {
+      if (tab !== "chapters") return;
+      window.clearTimeout(t);
+      t = window.setTimeout(() => {
+        const s = window.getSelection();
+        if (s && s.anchorNode && articleRef.current?.contains(s.anchorNode)) {
+          handleTextSelection();
+        }
+      }, 90);
+    };
+    document.addEventListener("selectionchange", onSelChange);
+    return () => {
+      window.clearTimeout(t);
+      document.removeEventListener("selectionchange", onSelChange);
+    };
+  }, [tab]);
 
   const runLookup = async (word: string) => {
     const q = word.trim();
@@ -526,26 +559,37 @@ export function BookReader({
             ))}
           </div>
 
-          {/* Floating Selection Action Bar for Dictionary, Highlighting, and Notes */}
-          {selectedText && tab === "chapters" && (
-            <div className="selection-bar">
-              <span className="mono" style={{ fontSize: "0.75rem", color: "var(--muted)", maxWidth: 200, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                &ldquo;{selectedText}&rdquo;
-              </span>
-              <button className="icon-btn active" onClick={() => runLookup(selectedText)}>
+          {/* Floating Selection Popup near selected text */}
+          {selectedText && selPos && tab === "chapters" && (
+            <div
+              className="selection-bar"
+              style={{ left: `${selPos.x}px`, top: `${selPos.y}px` }}
+              onMouseDown={(e) => e.preventDefault()}
+            >
+              <button
+                className="icon-btn active desktop-only"
+                onClick={() => runLookup(selectedText)}
+              >
                 <BookA size={14} /> Define
               </button>
-              <div style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
-                <Highlighter size={14} color="var(--muted)" />
-                <button className="hl-dot amber" title="Highlight Amber" onClick={() => addHighlight("amber")} />
-                <button className="hl-dot green" title="Highlight Green" onClick={() => addHighlight("green")} />
-                <button className="hl-dot blue" title="Highlight Blue" onClick={() => addHighlight("blue")} />
+              <div style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
+                <Highlighter size={15} color="var(--muted)" />
+                <button className="hl-dot amber" title="Highlight Amber" aria-label="Highlight Amber" onClick={() => addHighlight("amber")} />
+                <button className="hl-dot green" title="Highlight Green" aria-label="Highlight Green" onClick={() => addHighlight("green")} />
+                <button className="hl-dot blue" title="Highlight Blue" aria-label="Highlight Blue" onClick={() => addHighlight("blue")} />
               </div>
               <button className="icon-btn" onClick={openNoteFromSelection}>
                 <NotebookPen size={14} /> Add to Notes
               </button>
-              <button className="icon-btn" onClick={() => setSelectedText("")} aria-label="Dismiss selection">
-                <X size={13} />
+              <button
+                className="icon-btn"
+                onClick={() => {
+                  setSelectedText("");
+                  setSelPos(null);
+                }}
+                aria-label="Dismiss selection"
+              >
+                <X size={14} />
               </button>
             </div>
           )}
@@ -629,6 +673,7 @@ export function BookReader({
 
           {tab === "chapters" && activeChapter && (
             <article
+              ref={articleRef}
               className="card"
               onMouseUp={handleTextSelection}
               onTouchStart={handleTouchStart}

@@ -519,31 +519,42 @@ th {
 }
 
 .selection-bar {
-  position: sticky;
-  top: 62px;
-  z-index: 42;
+  position: fixed;
+  z-index: 90;
+  transform: translateX(-50%);
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   background: var(--surface);
-  border: 1px solid var(--accent);
-  border-radius: 10px;
+  border: 1.5px solid var(--accent);
+  border-radius: 12px;
   padding: 8px 12px;
-  margin-bottom: 12px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  max-width: 94vw;
 }
 
 .hl-dot {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1.5px solid var(--border);
   cursor: pointer;
+  flex-shrink: 0;
 }
 .hl-dot.amber { background: #f59e0b; }
 .hl-dot.green { background: #10b981; }
 .hl-dot.blue { background: #3b82f6; }
+
+@media (max-width: 900px) {
+  .desktop-only {
+    display: none !important;
+  }
+  .hl-dot {
+    width: 34px;
+    height: 34px;
+  }
+}
 
 .toast-pill {
   position: fixed;
@@ -569,9 +580,6 @@ th {
     position: static;
     padding: 5px 10px;
     gap: 5px;
-  }
-  .selection-bar {
-    top: 8px;
   }
   .top-nav-bar {
     flex-wrap: nowrap;
