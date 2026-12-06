@@ -1,5 +1,5 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { BookMarked, ChevronDown, Compass, RefreshCw, Shield, Sparkles } from "lucide-react";
+import { BookMarked, BookmarkCheck, ChevronDown, Compass, RefreshCw, Shield, Sparkles } from "lucide-react";
 import { LibraryView } from "./components/LibraryView";
 import {
   fetchVersionManifest,
@@ -7,6 +7,7 @@ import {
   loadCachedJson,
   syncChangedCachedBooks,
 } from "./lib/cache";
+import { loadCurrentlyReading, loadCurrentlyReadingAsync, saveCurrentlyReading } from "./lib/study";
 import type {
   CatalogPayload,
   ProtocolsPayload,
@@ -28,7 +29,7 @@ const StrategyAtlasView = lazy(() =>
 );
 
 type RouteState =
-  | { view: "library"; stream: StreamSlug | "all"; subtheme: string }
+  | { view: "library"; stream: StreamSlug | "all"; subtheme: string; readingOnly?: boolean }
   | { view: "book"; bookId: string }
   | { view: "protocols" }
   | { view: "strategy" };
@@ -40,16 +41,23 @@ function parseRouteString(rawHash: string): RouteState {
   if (h.startsWith("book/")) {
     return { view: "book", bookId: h.slice(5).toUpperCase() };
   }
+  if (h === "reading") {
+    return { view: "library", stream: "all", subtheme: "", readingOnly: true };
+  }
   if (h.startsWith("stream/")) {
     const rest = h.slice(7);
+    if (rest.endsWith("/reading")) {
+      const stream = (rest.slice(0, -8) || "all") as StreamSlug | "all";
+      return { view: "library", stream, subtheme: "", readingOnly: true };
+    }
     const [streamPart, subEncoded] = rest.split("/sub/");
     const stream = (streamPart || "all") as StreamSlug | "all";
     const subtheme = subEncoded ? decodeURIComponent(subEncoded) : "";
-    return { view: "library", stream, subtheme };
+    return { view: "library", stream, subtheme, readingOnly: false };
   }
   if (h === "protocols") return { view: "protocols" };
   if (h === "strategy") return { view: "strategy" };
-  return { view: "library", stream: "all", subtheme: "" };
+  return { view: "library", stream: "all", subtheme: "", readingOnly: false };
 }
 
 function getInitialRoute(): RouteState {
@@ -61,13 +69,16 @@ function getInitialRoute(): RouteState {
     window.location.hash = saved;
     return parseRouteString(saved);
   }
-  return { view: "library", stream: "all", subtheme: "" };
+  return { view: "library", stream: "all", subtheme: "", readingOnly: false };
 }
 
 function routeToHash(route: RouteState): string {
   if (route.view === "book") return `#/book/${route.bookId}`;
   if (route.view === "protocols") return "#/protocols";
   if (route.view === "strategy") return "#/strategy";
+  if (route.readingOnly) {
+    return route.stream === "all" ? "#/reading" : `#/stream/${route.stream}/reading`;
+  }
   if (route.stream !== "all") {
     return route.subtheme
       ? `#/stream/${route.stream}/sub/${encodeURIComponent(route.subtheme)}`
@@ -98,6 +109,7 @@ export function App() {
   const [protocols, setProtocols] = useState<ProtocolsPayload | null>(null);
   const [strategy, setStrategy] = useState<StrategyPayload | null>(null);
   const [cachedIds, setCachedIds] = useState<Set<string>>(new Set());
+  const [readingIds, setReadingIds] = useState<string[]>(loadCurrentlyReading);
   const [openMenu, setOpenMenu] = useState<StreamSlug | null>(null);
   const [menuPos, setMenuPos] = useState<{ left: number; top: number }>({ left: 12, top: 44 });
   const [searchQuery, setSearchQuery] = useState("");
@@ -185,6 +197,7 @@ export function App() {
   );
 
   useEffect(() => {
+    loadCurrentlyReadingAsync().then(setReadingIds);
     syncWithGithub(false);
     let lastFocusCheck = Date.now();
     const onFocus = () => {
@@ -234,6 +247,15 @@ export function App() {
     setCachedIds((prev) => new Set(prev).add(bid));
   }, []);
 
+  const toggleReading = useCallback((bid: string) => {
+    setReadingIds((prev) => {
+      const exists = prev.includes(bid);
+      const next = exists ? prev.filter((x) => x !== bid) : [bid, ...prev];
+      void saveCurrentlyReading(next);
+      return next;
+    });
+  }, []);
+
   const books = catalog?.books || [];
 
   const subthemesByStream = useMemo(() => {
@@ -277,11 +299,20 @@ export function App() {
 
           <button
             className={`menu-btn ${
-              route.view === "library" && route.stream === "all" ? "active" : ""
+              route.view === "library" && route.stream === "all" && !route.readingOnly ? "active" : ""
             }`}
-            onClick={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: false })}
           >
             <BookMarked size={14} /> All Books
+          </button>
+
+          <button
+            className={`menu-btn ${
+              route.view === "library" && route.stream === "all" && route.readingOnly ? "active" : ""
+            }`}
+            onClick={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: true })}
+          >
+            <BookmarkCheck size={14} /> Currently Reading ({readingIds.length})
           </button>
 
           {STREAM_LABELS.map(([slug, label]) => {
@@ -408,15 +439,33 @@ export function App() {
               const isStreamActive = route.view === "library" && route.stream === openMenu;
               const subs = subthemesByStream[openMenu] || [];
               const streamCount = books.filter((b) => b.stream === openMenu).length;
+              const streamReadingCount = books.filter(
+                (b) => b.stream === openMenu && readingIds.includes(b.id)
+              ).length;
               return (
                 <>
                   <button
-                    className={`submenu-item ${isStreamActive && !route.subtheme ? "active" : ""}`}
-                    onClick={() => navigate({ view: "library", stream: openMenu, subtheme: "" })}
+                    className={`submenu-item ${
+                      isStreamActive && !route.subtheme && !route.readingOnly ? "active" : ""
+                    }`}
+                    onClick={() =>
+                      navigate({ view: "library", stream: openMenu, subtheme: "", readingOnly: false })
+                    }
                   >
                     <span>All {label}</span>
                     <span className="mono" style={{ fontSize: "0.74rem", color: "var(--muted)" }}>
                       {streamCount}
+                    </span>
+                  </button>
+                  <button
+                    className={`submenu-item ${isStreamActive && route.readingOnly ? "active" : ""}`}
+                    onClick={() =>
+                      navigate({ view: "library", stream: openMenu, subtheme: "", readingOnly: true })
+                    }
+                  >
+                    <span>Currently Reading</span>
+                    <span className="mono" style={{ fontSize: "0.74rem", color: "var(--accent)" }}>
+                      {streamReadingCount}
                     </span>
                   </button>
                   <div style={{ height: 1, background: "var(--border)", margin: "4px 0" }} />
@@ -451,12 +500,23 @@ export function App() {
                 books={books}
                 activeStream={route.stream}
                 activeSubtheme={route.subtheme}
+                readingOnly={Boolean(route.readingOnly)}
+                readingIds={readingIds}
                 searchQuery={searchQuery}
                 cachedBookIds={cachedIds}
                 onSearchChange={setSearchQuery}
                 onOpenBook={(bookId) => navigate({ view: "book", bookId })}
+                onToggleReading={toggleReading}
+                onToggleReadingFilter={() =>
+                  navigate({
+                    view: "library",
+                    stream: route.stream,
+                    subtheme: "",
+                    readingOnly: !route.readingOnly,
+                  })
+                }
                 onClearSubtheme={() =>
-                  navigate({ view: "library", stream: route.stream, subtheme: "" })
+                  navigate({ view: "library", stream: route.stream, subtheme: "", readingOnly: false })
                 }
                 onClearSearch={() => setSearchQuery("")}
               />
@@ -466,7 +526,9 @@ export function App() {
               <BookReader
                 catalogBook={activeBook}
                 remoteHash={version?.files[`books/${activeBook.id}.json`]}
-                onBack={() => navigate({ view: "library", stream: "all", subtheme: "" })}
+                inReadingList={readingIds.includes(activeBook.id)}
+                onToggleReading={() => toggleReading(activeBook.id)}
+                onBack={() => navigate({ view: "library", stream: "all", subtheme: "", readingOnly: false })}
                 onBookCached={handleBookCached}
                 onActiveChapterProgress={setProgressPct}
               />

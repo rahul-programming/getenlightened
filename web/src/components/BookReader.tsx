@@ -3,6 +3,8 @@ import {
   ArrowLeft,
   BookA,
   Bookmark,
+  BookmarkCheck,
+  BookmarkPlus,
   ChevronLeft,
   ChevronRight,
   Highlighter,
@@ -31,6 +33,8 @@ import { getBookMarker } from "./LibraryView";
 interface Props {
   catalogBook: CatalogBook;
   remoteHash?: string;
+  inReadingList: boolean;
+  onToggleReading: () => void;
   onBack: () => void;
   onBookCached: (bookId: string) => void;
   onActiveChapterProgress: (pct: number) => void;
@@ -116,6 +120,8 @@ function renderParagraphWithHighlights(
 export function BookReader({
   catalogBook,
   remoteHash,
+  inReadingList,
+  onToggleReading,
   onBack,
   onBookCached,
   onActiveChapterProgress,
@@ -573,9 +579,19 @@ export function BookReader({
             <button className="icon-btn" onClick={onBack}>
               <ArrowLeft size={14} /> All Books
             </button>
-            <span className="badge">
-              <Bookmark size={12} /> Ch.{safeIdx + 1}/{chapters.length}
-            </span>
+            <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
+              <button
+                className={`icon-btn ${inReadingList ? "active" : ""}`}
+                onClick={onToggleReading}
+                title={inReadingList ? "Remove from Currently Reading" : "Add to Currently Reading"}
+              >
+                {inReadingList ? <BookmarkCheck size={14} /> : <BookmarkPlus size={14} />}
+                {inReadingList ? "Reading" : "+ Reading"}
+              </button>
+              <span className="badge">
+                <Bookmark size={12} /> Ch.{safeIdx + 1}/{chapters.length}
+              </span>
+            </div>
           </div>
 
           <div className="card" style={{ padding: "12px 16px" }}>

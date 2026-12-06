@@ -33,6 +33,7 @@ export interface DictResult {
 }
 
 const DICT_CACHE_KEY = "ge_dict_cache_v1";
+const READING_STORAGE_KEY = "ge_currently_reading_v1";
 const STUDY_DB_NAME = "getenlightened_study_v1";
 const STUDY_STORE_NAME = "book_study";
 
@@ -58,6 +59,68 @@ function openStudyDb(): Promise<IDBDatabase | null> {
     });
   }
   return studyDbPromise;
+}
+
+export function loadCurrentlyReading(): string[] {
+  try {
+    const raw = localStorage.getItem(READING_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === "string") : [];
+    }
+  } catch {
+    // ignore corrupt storage
+  }
+  return [];
+}
+
+export async function loadCurrentlyReadingAsync(): Promise<string[]> {
+  const localIds = loadCurrentlyReading();
+  const db = await openStudyDb();
+  if (!db) return localIds;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STUDY_STORE_NAME, "readonly");
+      const req = tx.objectStore(STUDY_STORE_NAME).get("__currently_reading__");
+      req.onsuccess = () => {
+        const rec = req.result as { bookId: string; ids?: string[] } | undefined;
+        if (rec?.ids && Array.isArray(rec.ids)) {
+          try {
+            localStorage.setItem(READING_STORAGE_KEY, JSON.stringify(rec.ids));
+          } catch {
+            // ignore quota
+          }
+          resolve(rec.ids);
+        } else {
+          if (localIds.length > 0) void saveCurrentlyReading(localIds);
+          resolve(localIds);
+        }
+      };
+      req.onerror = () => resolve(localIds);
+    } catch {
+      resolve(localIds);
+    }
+  });
+}
+
+export async function saveCurrentlyReading(ids: string[]): Promise<void> {
+  try {
+    localStorage.setItem(READING_STORAGE_KEY, JSON.stringify(ids));
+  } catch {
+    // ignore quota
+  }
+  const db = await openStudyDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(STUDY_STORE_NAME, "readwrite");
+      tx.objectStore(STUDY_STORE_NAME).put({ bookId: "__currently_reading__", ids, updatedAt: Date.now() });
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    } catch {
+      resolve();
+    }
+  });
 }
 
 export function loadBookStudy(bookId: string): BookStudyData {

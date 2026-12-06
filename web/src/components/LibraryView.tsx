@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Bookmark, BookOpen, Grid3X3, List, Search, X } from "lucide-react";
+import { Bookmark, BookmarkCheck, BookmarkPlus, BookOpen, Grid3X3, List, Search, X } from "lucide-react";
 import type { CatalogBook, StreamSlug } from "../types";
 
 export interface BookMarker {
@@ -27,10 +27,14 @@ interface Props {
   books: CatalogBook[];
   activeStream: StreamSlug | "all";
   activeSubtheme: string;
+  readingOnly: boolean;
+  readingIds: string[];
   searchQuery: string;
   cachedBookIds: Set<string>;
   onSearchChange: (value: string) => void;
   onOpenBook: (bookId: string) => void;
+  onToggleReading: (bookId: string) => void;
+  onToggleReadingFilter: () => void;
   onClearSubtheme: () => void;
   onClearSearch: () => void;
 }
@@ -39,10 +43,14 @@ export function LibraryView({
   books,
   activeStream,
   activeSubtheme,
+  readingOnly,
+  readingIds,
   searchQuery,
   cachedBookIds: _cachedBookIds,
   onSearchChange,
   onOpenBook,
+  onToggleReading,
+  onToggleReadingFilter,
   onClearSubtheme,
   onClearSearch,
 }: Props) {
@@ -50,12 +58,15 @@ export function LibraryView({
   const [statusFilter, setStatusFilter] = useState<string>("all");
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
 
+  const readingSet = useMemo(() => new Set(readingIds), [readingIds]);
+
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return books
       .filter((b) => {
         if (activeStream !== "all" && b.stream !== activeStream) return false;
         if (activeSubtheme && b.subtheme !== activeSubtheme) return false;
+        if (readingOnly && !readingSet.has(b.id)) return false;
         if (tierFilter && b.tier !== tierFilter) return false;
         if (statusFilter !== "all" && b.status !== statusFilter) return false;
         if (q) {
@@ -69,7 +80,7 @@ export function LibraryView({
         if (b.status === "verified" && a.status !== "verified") return 1;
         return a.priorityRank - b.priorityRank;
       });
-  }, [books, activeStream, activeSubtheme, tierFilter, statusFilter, searchQuery]);
+  }, [books, activeStream, activeSubtheme, readingOnly, readingSet, tierFilter, statusFilter, searchQuery]);
 
   const readyCount = useMemo(() => books.filter((b) => b.status === "verified").length, [books]);
 
@@ -132,6 +143,14 @@ export function LibraryView({
             <option value="pending">Queued</option>
           </select>
 
+          <button
+            className={`icon-btn ${readingOnly ? "active" : ""}`}
+            onClick={onToggleReadingFilter}
+            title="Filter by Currently Reading"
+          >
+            <BookmarkCheck size={14} /> Currently Reading
+          </button>
+
           <div style={{ display: "flex", gap: 4 }}>
             <button
               className={`icon-btn ${viewMode === "grid" ? "active" : ""}`}
@@ -161,10 +180,17 @@ export function LibraryView({
           )}
         </div>
 
-        {viewMode === "grid" ? (
+        {filtered.length === 0 ? (
+          <div className="card-alt" style={{ textAlign: "center", padding: "24px 16px", color: "var(--muted)" }}>
+            {readingOnly
+              ? "No books in Currently Reading for this view. Click '+ Reading' on any book card to add it."
+              : "No matching books found."}
+          </div>
+        ) : viewMode === "grid" ? (
           <div className="grid-2">
             {filtered.map((b) => {
               const isReady = b.status === "verified";
+              const isReading = readingSet.has(b.id);
               const marker = getBookMarker(b.id);
               return (
                 <div
@@ -210,14 +236,25 @@ export function LibraryView({
                       display: "flex",
                       justifyContent: "space-between",
                       alignItems: "center",
+                      flexWrap: "wrap",
+                      gap: 6,
                       borderTop: "1px solid var(--border)",
                       paddingTop: 8,
                       marginTop: 2,
                     }}
                   >
-                    <span className="mono" style={{ fontSize: "0.75rem", color: "var(--muted)" }}>
-                      {b.targetChapters} chapters
-                    </span>
+                    <button
+                      className={`icon-btn ${isReading ? "active" : ""}`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onToggleReading(b.id);
+                      }}
+                      title={isReading ? "Remove from Currently Reading" : "Add to Currently Reading"}
+                    >
+                      {isReading ? <BookmarkCheck size={14} /> : <BookmarkPlus size={14} />}
+                      {isReading ? "Reading" : "+ Reading"}
+                    </button>
+
                     {isReady ? (
                       <button
                         className="icon-btn active"
