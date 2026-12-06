@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "In the Buddha's Words",
+    "description": "In first-person experience, this anthology maps how ordinary, reactive awareness—caught in aging, craving, and mental resistance—can be trained step by step into unshaken clarity. By observing bodily sensations, feelings, and thoughts as conditioned, passing events without an owner, clinging to 'I' and 'mine' dissolves into the quiet freedom of Nibbāna.",
+    "children": [
+      {
+        "label": "Human Condition, the Buddha & Open Inquiry",
+        "description": "The opening movement (General Introduction and Chapters I–III) grounds the path in an honest look at suffering, the Buddha's own awakening, and the call to test every teaching in direct experience. Rather than demanding blind belief, it pairs a realistic diagnosis of impermanence with a spirit of careful investigation.",
+        "children": [
+          {
+            "label": "The Pāli Canon & Oral Structure",
+            "description": "Bhikkhu Bodhi organizes discourses from the four major Nikāyas (Dīgha, Majjhima, Saṁyutta, Aṅguttara) plus the Udāna and Itivuttaka into a progressive thematic arc. His endnotes draw on Buddhaghosa's Visuddhimagga and classical Theravāda commentaries to clarify technical terms, forming the shared textual root later expanded by Madhyamaka and Yogācāra."
+          },
+          {
+            "label": "Aging, Illness, Death & the Two Darts",
+            "description": "Discourses such as SN 3.25 (the approaching mountain) and AN 3.35 (the three divine messengers) expose the inevitability of decay, while SN 36.6 separates unavoidable physical pain from the second dart of mental resistance. This distinction closely parallels Stoic philosophy, where Epictetus separates external events from our reactive judgments."
+          },
+          {
+            "label": "Vastness of Saṁsāra & Roots of Conflict",
+            "description": "Chapter I (SN 15.1–8, SN 22.99) portrays saṁsāra as a beginningless cycle in which beings circle like a dog tied to a post, while DN 15 and AN 3.69 trace social strife to greed, hatred, and delusion. Unlike Kashmir Shaivism, which sees the cosmos as the joyful play of one Consciousness, the suttas view conditioned rebirth as a trap driven by craving."
+          },
+          {
+            "label": "The Buddha's Quest & First Discourse",
+            "description": "MN 26 and MN 36 recount Gotama's renunciation, his rejection of extreme self-mortification, and his discovery of dependent origination under the Bodhi tree. In SN 56.11, he sets forth the Middle Way and the Four Noble Truths, framing awakening as a discoverable human path rather than divine revelation."
+          },
+          {
+            "label": "Free Inquiry & Testing the Dhamma",
+            "description": "In the Kālāma Sutta (AN 3.65), the Buddha advises seekers not to accept teachings merely on rumor, tradition, or authority, but to test whether they lead to harm or welfare. MN 47 and MN 95 further show how to examine a teacher's conduct and verify the truth step by step, balancing critical inquiry with growing trust."
+          }
+        ]
+      },
+      {
+        "label": "Ethical Foundations, Lay Life & Kamma",
+        "description": "Chapters IV and V show that early Buddhism honors responsible family life, honest work, and civic harmony as the bedrock of inner growth. By practicing generosity, moral restraint, and understanding kamma, householders cultivate both present peace and fortunate future conditions.",
+        "children": [
+          {
+            "label": "Mutual Duties in Family & Society",
+            "description": "The Sigālovāda Sutta (DN 31) and AN 4.55 lay out reciprocal duties between parents, children, spouses, teachers, and workers as the ethical fabric of household life. Like Confucian and Stoic civic ethics, these suttas root spiritual maturity in everyday faithfulness rather than social withdrawal."
+          },
+          {
+            "label": "Right Livelihood & Lay Happiness",
+            "description": "AN 8.54, AN 5.177, and AN 4.62 affirm four kinds of lay happiness—ownership, enjoyment, freedom from debt, and blamelessness—earned through non-harming trades. Rather than condemning wealth outright, the Buddha treats ethical prosperity as a support for generosity and peace of mind."
+          },
+          {
+            "label": "Social Harmony & Just Governance",
+            "description": "MN 104 and DN 16 teach conditions for communal concord, while DN 26 links poverty and moral decay to a ruler's failure to support citizens. In MN 93, the Buddha dismantles caste superiority by arguing that worth rests on conduct rather than birth, echoing later egalitarian currents across Indian traditions."
+          },
+          {
+            "label": "Kamma: Intentional Action & Its Fruits",
+            "description": "AN 4.232, MN 41, and MN 135 define kamma as intentional action (cetanā) expressed through body, speech, and mind, shaping future well-being and rebirth. Buddhaghosa's commentaries clarify how kamma operates as a natural causal law rather than fatalism or divine reward, differing from deterministic materialism."
+          },
+          {
+            "label": "Generosity, Precepts & Fortunate Rebirth",
+            "description": "AN 8.36, AN 8.39 (the Five Precepts), AN 8.43 (Uposatha observance), and AN 11.13 show how giving (dāna) and non-harming purify the heart and lead to heavenly realms. These practices mirror the foundational ethical restraints (yama and niyama) of Pātañjala Yoga."
+          }
+        ]
+      },
+      {
+        "label": "Deepening Perspective & Entering the Path",
+        "description": "Chapters VI and VII shift attention from worldly security to the deeper limits of sensual pleasure and rigid opinions. Seeing those limits awakens spiritual urgency (saṁvega) and motivates entry into the Noble Eightfold Path and the Graduated Training.",
+        "children": [
+          {
+            "label": "Gratification, Danger & Escape",
+            "description": "AN 3.101, MN 13, MN 54, and MN 75 analyze experience through three lenses: its brief sweetness (assāda), its inevitable drawback (ādīnava), and freedom from clinging (nissaraṇa). Whereas Śākta and Kaula Tantra often harness desire as spiritual fuel, the Pāli suttas cool craving by exposing its hidden cost."
+          },
+          {
+            "label": "Four Dhamma Summaries & Danger in Views",
+            "description": "In MN 82, Raṭṭhapāla summarizes why the world is unstable, shelterless, without ownership, and insatiable, while Ud 6.4 illustrates dogmatic quarrels through the parable of blind men touching an elephant. It 49 warns against both clinging to eternalism and falling into annihilationism."
+          },
+          {
+            "label": "Urgency & Heartwood of the Holy Life",
+            "description": "MN 63 uses the simile of a man struck by a poisoned arrow to dismiss speculative metaphysics that delay healing, while MN 29 warns against mistaking fame or mere concentration for the heartwood of liberation. This pragmatic urgency parallels Stoic reminders to focus only on what transforms character."
+          },
+          {
+            "label": "The Noble Eightfold Path & Good Friendship",
+            "description": "SN 45.8 defines all eight factors of the path—grouped into virtue (sīla), concentration (samādhi), and wisdom (paññā)—while SN 45.2 declares admirable friendship (kalyāṇamittatā) to be the whole of the spiritual life. Buddhaghosa's Visuddhimagga uses this threefold structure as the blueprint for the entire path."
+          },
+          {
+            "label": "The Graduated Training",
+            "description": "MN 27 and MN 39 lay out the step-by-step training from moral restraint and sense-guarding to mindfulness, abandoning the five hindrances, entering the jhānas, and realizing liberation. Each stage naturally prepares the mind for the next, much like the eight limbs (aṣṭāṅga) of Pātañjala Yoga."
+          }
+        ]
+      },
+      {
+        "label": "Mastering the Mind through Calm & Mindfulness",
+        "description": "Chapter VIII gathers the Canon's core meditation instructions for taming a scattered mind and cultivating steady clarity. It weaves together serenity (samatha), insight (vipassanā), loving-kindness, mindfulness of breathing, and deep meditative absorption (jhāna).",
+        "children": [
+          {
+            "label": "Mind as Forerunner, Serenity & Insight",
+            "description": "AN 1.21–30 highlight the mind's power when tamed, while AN 4.170 and AN 4.94 explain how serenity (samatha) and insight (vipassanā) can be developed in sequence or together. Later Theravāda commentators, including Buddhaghosa, debate how much deep jhāna is needed before liberating wisdom arises."
+          },
+          {
+            "label": "Overcoming the Five Hindrances & Distractions",
+            "description": "SN 46.55 compares the five hindrances—sensual desire, ill will, sloth, restlessness, and doubt—to five distortions in a bowl of water, while MN 20 offers five practical tactics to replace unwholesome thoughts. AN 3.101 likens this mental clearing to a goldsmith refining ore step by step."
+          },
+          {
+            "label": "Loving-Kindness & the Six Recollections",
+            "description": "In MN 21, the Buddha sets the standard for patience with the simile of the saw, urging disciples to radiate unshakeable loving-kindness (mettā) even under extreme provocation. AN 6.10 adds six calming recollections—including the Triple Gem, generosity, and deities—to steady faith and joy."
+          },
+          {
+            "label": "The Four Establishments of Mindfulness",
+            "description": "The Satipaṭṭhāna Sutta (MN 10) trains direct, non-reactive observation across four domains: body, feelings, states of mind, and mental phenomena (dhammas). Its bare, present-moment clarity later inspired Zen's emphasis on direct awareness without conceptual overlay."
+          },
+          {
+            "label": "Mindfulness of Breathing & the Jhānas",
+            "description": "SN 54.13 details sixteen steps of mindfulness of breathing (ānāpānasati) linking bodily calm to insight, while SN 28.1–9 describe the four fine-material jhānas. While these deep absorptions resemble samādhi in Pātañjala Yoga, the Buddha treats them as temporary supports for insight rather than union with an eternal puruṣa."
+          }
+        ]
+      },
+      {
+        "label": "Liberating Wisdom & Planes of Realization",
+        "description": "Chapters IX and X represent the summit of the anthology, turning a calm, steady mind toward direct insight into the nature of reality. Seeing impermanence, dependent origination, and non-self cuts the root of clinging and opens the four stages of awakening.",
+        "children": [
+          {
+            "label": "The Five Aggregates & Non-Self (Anattā)",
+            "description": "SN 22.56, SN 22.59, and SN 22.95 dissect personal identity into five changing aggregates—form, feeling, perception, formations, and consciousness—and compare them to foam, bubbles, and mirages. This radical denial of a permanent self (anattā) contrasts sharply with Yoga's eternal puruṣa and Kashmir Shaivism's supreme Śiva."
+          },
+          {
+            "label": "Six Sense Bases, Emptiness & Elements",
+            "description": "In SN 35.28 (the Fire Sermon), the six sense doors are seen as burning with greed, hatred, and delusion, while SN 35.85 defines the world as 'empty' (suñña) because it lacks a self or anything belonging to a self. Later Madhyamaka philosophy expands this early Pāli teaching on emptiness into a full critique of inherent existence."
+          },
+          {
+            "label": "Dependent Origination & Four Noble Truths",
+            "description": "SN 12.1 and SN 12.15 (Kaccānagotta Sutta) present dependent origination (paṭicca-samuppāda) as the middle way between absolute existence and non-existence, showing how ignorance fuels suffering. SN 56.24 affirms that all Buddhas awaken by penetrating the Four Noble Truths."
+          },
+          {
+            "label": "Noble Persons & Stream-Entry",
+            "description": "AN 8.59 and SN 55.1–5 describe the noble community and the first stage of awakening, stream-entry (sotāpatti), which permanently severs identity-view, doubt, and clinging to mere rules and rituals. As MN 22 notes, even the Dhamma itself is a raft to be let go of once the far shore is reached."
+          },
+          {
+            "label": "Nonreturning, Arahantship & the Tathāgata",
+            "description": "MN 64 and MN 140 trace the shedding of subtle sensual desire, ill will, and conceit until the arahant rests in unshakeable Nibbāna, free from all future rebirth. SN 22.58 and AN 4.23 honor the Tathāgata as the pioneer who discovered this ancient path and taught it out of compassion."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Two Darts: Pain vs. Mental Resistance",
+      "content": "In SN 36.6, the Buddha explains that when an untrained person feels physical pain, they suffer twice. The first dart is the raw bodily sensation, which even awakened people experience. The second dart is the mental sorrow, anger, and resistance added on top of that pain. By noticing unpleasant feelings without fighting them, awareness removes the second dart and stops multiplying suffering."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Gratification, Danger, and Escape",
+      "content": "Across AN 3.101 and MN 13, the Buddha uses a three-part lens to examine any pleasure or attachment. First, we notice the gratification—the brief enjoyment that pulls the mind in. Second, we look honestly at the danger—the anxiety, aging, and conflict that follow clinging. Third, seeing both clearly reveals the escape, which is letting go of craving rather than repressing life."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "Five Practical Ways to Tame Distracting Thoughts",
+      "content": "In MN 20, the Buddha gives a step-by-step toolkit for handling unwanted thoughts during meditation. First, replace an unwholesome thought with a wholesome one, like driving out a coarse peg with a fine one. If it persists, examine its danger, then ignore it and turn attention elsewhere, then trace its causal root. As a last resort, press the mind down with firm resolve until clarity returns."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "The Graduated Training as a Step-by-Step Ladder",
+      "content": "MN 27 and MN 39 present spiritual growth as a logical sequence rather than a sudden leap. Ethical restraint calms external conflict, sense-guarding keeps the mind from being hijacked, and mindfulness clears away the five hindrances. Only then do deep calm states (jhānas) and liberating wisdom arise naturally. Each stage builds the exact stability needed for the next."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "The Threefold Training: Sīla, Samādhi, Paññā",
+      "content": "Bhikkhu Bodhi structures the entire anthology around the Buddha's own three-part framework: moral virtue (sīla), mental concentration (samādhi), and wisdom (paññā). Virtue stabilizes daily conduct in family and society so regret does not agitate the mind. Concentration gathers scattered attention into steady, peaceful focus. Wisdom then uses that clear lens to see impermanence and non-self directly."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Kamma as Intentional Action (Cetanā)",
+      "content": "In AN 4.232 and MN 135, the Buddha defines kamma not as blind fate, but as intentional action (cetanā) expressed through body, speech, and mind. Wholesome intentions rooted in generosity, kindness, and clarity produce peaceful results, while greedy or hateful intentions bring future hardship. Because kamma depends on present choice, people are not trapped by the past. Every moment offers a chance to plant healthier causes."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "The Five Aggregates and Non-Self (Anattā)",
+      "content": "In SN 22.59, the Buddha examines what we call 'I' and finds five shifting processes: physical form, feeling, perception, mental formations, and consciousness. None of these five aggregates lasts forever or stays under our total control, so none can be a permanent self. When awareness stops claiming these passing events as 'me' or 'mine,' craving loses its anchor. Non-self is not a bleak theory, but a direct way to drop unnecessary burdens."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Dependent Origination (Paṭicca-samuppāda)",
+      "content": "SN 12.1 and SN 12.15 explain that all conditioned experience arises through interconnected causes rather than by chance or a creator's will. Ignorance and craving keep the twelve-link chain of birth, aging, and sorrow turning. When ignorance is replaced by clear seeing, the links unravel and suffering ceases. This causal law shows how continuity happens across moments and lifetimes without needing an unchanging soul."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "The Four Establishments of Mindfulness (Satipaṭṭhāna)",
+      "content": "The Satipaṭṭhāna Sutta (MN 10) maps out four concrete fields for training awareness: the body, feelings, states of mind, and mental patterns (dhammas). Instead of daydreaming or judging experience, the practitioner notices each phenomenon simply as it appears and passes away. Observing breath, posture, pleasant or painful feelings, and moods steadies attention in the present. Over time, this bare knowing reveals impermanence firsthand."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Stream-Entry and the Ten Fetters",
+      "content": "Chapter X (SN 55.1–5, MN 64) maps awakening as the gradual breaking of ten mental fetters that bind beings to saṁsāra. At stream-entry (sotāpatti), the first three fetters—belief in a permanent self, skeptical doubt, and clinging to mere rituals—fall away for good. A stream-enterer is assured of full awakening within seven lifetimes at most. Later stages—once-returner, nonreturner, and arahant—uproot subtle sensual desire, ill will, and conceit."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Serenity (Samatha) vs. Insight (Vipassanā)",
+      "content": "AN 4.170 and AN 4.94 show that some disciples develop deep meditative absorption (samatha) before insight (vipassanā), while others lead with insight or pair them together. Later Theravāda commentators, especially Buddhaghosa in the Visuddhimagga, carefully systemize these routes and debate how much jhāna concentration is strictly required for awakening. While early suttas allow flexible entry points, the commentarial tradition stresses that both calm and clear seeing must eventually unite."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Rebirth Without a Permanent Soul",
+      "content": "A classic puzzle in the anthology is how Chapter V can teach kamma and rebirth across lifetimes while Chapter IX denies any permanent self (anattā). Early discourses resolve this tension through dependent origination: rebirth is a continuous stream of cause and effect, not a fixed soul hopping between bodies. Later commentators like Buddhaghosa illustrate this with a flame lighting another candle—continuous, yet never the exact same entity."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Lay Happiness vs. Monastic Renunciation",
+      "content": "Chapters IV and V warmly praise family harmony, honest wealth, and heavenly rebirth, whereas Chapters VI and VII warn that sensual pleasure is a dangerous trap. Rather than contradicting himself, the Buddha adapts his teaching to each listener's readiness. Householders need ethical stability and wholesome joy first, while those seeking complete release from rebirth must eventually let go of worldly ties. Bhikkhu Bodhi's arrangement highlights both tiers as part of one graduated path."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Free Inquiry vs. Faith in the Buddha",
+      "content": "The Kālāma Sutta (AN 3.65) famously urges listeners not to rely on scripture, teachers, or tradition, but to test teachings in their own experience. Yet Chapters II and X emphasize deep confidence (saddhā) in the Buddha's unique awakening and taking refuge in the Triple Gem. Early Buddhism resolves this by treating faith as a provisional trust that motivates practice, which later matures into verified knowledge through direct observation."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Sutta Metaphors vs. Abhidhamma Precision",
+      "content": "The Pāli suttas speak in vivid stories, similes, and practical lists tailored to specific people in daily life. In his endnotes, Bhikkhu Bodhi often draws on Buddhaghosa's fifth-century commentaries and Abhidhamma definitions to pin down exact mental factors. Modern scholars sometimes note a subtle shift between the open, poetic language of the early discourses and the stricter technical categories of later scholasticism."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Buddhist Jhāna vs. Pātañjala Yoga Samādhi",
+      "content": "Both the Pāli Canon (Chapter VIII) and Pātañjala Yoga train moral restraint, breath awareness, and deep meditative absorption—called jhāna in Buddhism and samādhi in Yoga. Both traditions agree that a scattered, craving-driven mind cannot see truth clearly. However, classical Yoga aims to isolate a pure, eternal witnessing self (puruṣa) from changing nature (prakṛti). By contrast, Chapter IX teaches that even consciousness is conditioned and empty of any eternal self."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "The Two Darts and Stoic Control of Judgment",
+      "content": "The Buddha's teaching on the two darts (SN 36.6) shares striking practical ground with Stoic philosophers like Epictetus and Marcus Aurelius. Both traditions distinguish unavoidable physical events from the painful mental stories and judgments we add to them, and both prize virtue over wealth. They diverge on their ultimate horizon: Stoicism seeks rational harmony with a providential cosmos (Logos), while the Pāli Canon aims beyond worldly harmony to complete release from rebirth."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Sensual Restraint vs. Tantric Transmutation",
+      "content": "Both the Pāli suttas and Tantric traditions pay close attention to the body, breath, and sensory experience rather than ignoring them. Yet while Śākta and Kaula Tantra often harness desire, energy, and ritual as fuel for awakening, Chapter VI treats sensual craving as a fire to cool down through careful restraint and insight. Later Vajrayāna Tantra builds upon these same Pāli foundations of ethics and non-self while adding visualization and mantra."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Non-Self (Anattā) vs. Kashmir Shaivism's Universal Consciousness",
+      "content": "Kashmir Shaivism (Trika and Pratyabhijñā) teaches that all experience is the vibrant play (spanda) of one supreme, free Consciousness (Śiva), and liberation means recognizing one's identity with that cosmic awareness. In contrast, In the Buddha's Words teaches that there is no universal Self, creator, or underlying substance behind experience. Freedom comes from seeing how dependent origination constructs suffering and letting all conditioned grasping cease in Nibbāna."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Pāli Emptiness as the Root of Later Buddhist Schools",
+      "content": "As an anthology of the early Pāli Nikāyas, this book preserves the shared root of all later Buddhist traditions. Short suttas like SN 35.85—which declares the world 'empty' because it lacks a self—foreshadow Madhyamaka's full critique of inherent existence. Likewise, AN 1.21–30 on mind as the forerunner anticipate Yogācāra's focus on consciousness, while Satipaṭṭhāna's bare awareness resonates deeply with Zen."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Two Darts (SN 36.6)",
+      "explanation": "In the Sallatta Sutta, the Buddha compares physical pain to being struck by a first dart, and mental grief, worry, or resistance to being struck by a second dart. While ordinary people suffer both darts, a trained disciple feels the bodily pain without adding the second dart of mental reactivity."
+    },
+    {
+      "title": "The Mountain Crushing In from All Sides (SN 3.25)",
+      "explanation": "Speaking to King Pasenadi, the Buddha likens old age and death to four giant solid-rock mountains rolling in from all four directions, crushing every living thing in their path. Because no army, wealth, or spell can hold them back, the only wise response is to live ethically and practice the Dhamma right now."
+    },
+    {
+      "title": "The Dog Tied to a Post (SN 22.99)",
+      "explanation": "To illustrate how beings remain trapped in saṁsāra, the Buddha compares an uninstructed person to a dog tied by a leash to a stout post. Wherever the dog runs, stands, or lies down, it can only circle that same post—just as a mind clinging to the five aggregates keeps circling around 'I' and 'mine.'"
+    },
+    {
+      "title": "The Blind Men and the Elephant (Ud 6.4)",
+      "explanation": "A king gathers men blind from birth to touch different parts of an elephant—head, ear, tusk, trunk, or tail—and each insists the whole elephant resembles only the part he felt, leading to a fistfight. The Buddha uses this story to show how ascetics and philosophers quarrel when they mistake a partial view for the whole truth."
+    },
+    {
+      "title": "The Five Aggregates as Foam, Bubble, Mirage, Plantain Trunk, and Illusion (SN 22.95)",
+      "explanation": "Examined closely, physical form is like a lump of river foam, feeling like a fleeting water bubble, perception like a shimmering desert mirage, mental formations like a hollow plantain trunk with no heartwood, and consciousness like a magician's trick. None of them holds any solid, lasting self."
+    },
+    {
+      "title": "The Raft for Crossing Over (MN 22)",
+      "explanation": "A traveler builds a raft to cross a dangerous flood to the safe far shore, but would be foolish to carry the heavy raft on his shoulders afterward. In the same way, the Buddha explains that his teachings are meant for crossing over suffering, not for dogmatic clinging once their purpose is fulfilled."
+    }
+  ]
+}

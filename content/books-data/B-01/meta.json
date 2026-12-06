@@ -1,0 +1,325 @@
+{
+  "verifiedUrls": [
+    "https://www.loc.gov",
+    "https://readingfaithfully.org",
+    "https://suttacentral.net",
+    "https://www.simonandschuster.com"
+  ],
+  "webVerificationSummary": "Verified the complete ten-chapter Table of Contents, General Introduction, subsection titles, and exact Pāli Canon sutta numbers (DN, MN, SN, AN, Ud, It) for Bhikkhu Bodhi's In the Buddha's Words (Wisdom Publications) via Library of Congress, ReadingFaithfully.org, SuttaCentral, and publisher listings, along with Bhikkhu Bodhi's use of classical Theravāda commentaries (Buddhaghosa and the Visuddhimagga) in his endnotes.",
+  "onePageSummary": {
+    "elevatorPitch": "In the Buddha's Words gathers key discourses from the Pāli Canon into a clear, step-by-step journey from everyday human suffering to full awakening. Bhikkhu Bodhi arranges the Buddha's own words—paired with clear chapter introductions and traditional Theravāda notes—so readers can see how ethics, meditation, and wisdom fit together as one whole path.",
+    "executiveSummary": "In the Buddha's Words, edited and translated by the American scholar-monk Bhikkhu Bodhi, is a thematic anthology of the earliest Buddhist scriptures, known as the Pāli Canon. The Buddha lived in northern India around the fifth century BCE, and his talks were memorized and passed down by monks before being written down in Sri Lanka in the Pāli language. Because the full Pāli Canon fills thousands of pages and mixes short sayings with long dialogues, new and experienced readers often struggle to see the big picture. Bhikkhu Bodhi solves this problem by selecting key discourses from the four major collections—the Dīgha, Majjhima, Saṁyutta, and Aṅguttara Nikāyas, along with short texts like the Udāna and Itivuttaka—and arranging them in a logical, progressive order.\n\nThe book opens with a General Introduction that explains how the Pāli Canon is built, how the early Buddhist community preserved it, and how to read the repetitive style of oral texts. From there, the anthology unfolds across ten thematic chapters. Each chapter begins with a clear introduction by Bhikkhu Bodhi that sets the historical and doctrinal context. At the back of the book, his endnotes clarify tricky Pāli terms by drawing on classical Theravāda commentaries, especially the fifth-century scholar-monk Buddhaghosa and his famous manual, the Visuddhimagga (Path of Purification).\n\nThe first three chapters set the stage. Chapter I looks honestly at the human condition: aging, illness, death, mental distress, social conflict, and the vast, beginningless cycle of rebirth (saṁsāra). Chapter II tells the story of the Buddha himself—his birth, his search for truth, his awakening, his decision to teach out of compassion, and his first talk on the Middle Way and the Four Noble Truths. Chapter III shows how a seeker should approach the Dhamma (the Buddha's teaching), encouraging open investigation rather than blind belief, as seen in the famous Kālāma Sutta.\n\nChapters IV and V address people living ordinary family and civic lives. Rather than demanding that everyone become a monk or nun right away, the Buddha gives practical guidance on marriage, parenting, honest work, handling money, and building peaceful communities. Chapter V then explains kamma (intentional action and its moral results), generosity, and the Five Precepts as the way to a fortunate future rebirth. These chapters show that everyday kindness and ethics form the necessary ground for any deeper inner growth.\n\nChapters VI through X trace the direct path to complete freedom from suffering. Chapter VI deepens the reader's view of the world by exposing the limits of sensual pleasure and rigid opinions. Chapter VII maps out the Noble Eightfold Path and the Graduated Training. Chapter VIII focuses on mastering the mind through overcoming mental blocks, cultivating loving-kindness (mettā), practicing mindfulness of breathing, and entering deep calm states (jhānas). Chapter IX shines the light of wisdom (paññā) on the five aggregates, the six sense bases, dependent origination (paṭicca-samuppāda), and non-self (anattā). Finally, Chapter X describes the four stages of awakening—from stream-entry to the fully freed arahant—and the supreme peace of Nibbāna.",
+    "coreThesis": "The book argues that the Buddha's teachings in the Pāli Canon are not a random mix of sayings or mere philosophy, but a unified, step-by-step training that meets people where they are—guiding them from honest ethical living in the world to deep mental calm, clear insight into reality, and complete freedom from suffering (Nibbāna).",
+    "keyPillars": [
+      {
+        "title": "Honest Diagnosis of Suffering (Dukkha)",
+        "description": "Chapter I shows that dissatisfaction is built into ordinary life, from aging and death to inner anxiety and social conflict. Discourses like the Dart of Painful Feeling (SN 36.6) distinguish physical pain from the second dart of mental resistance. Looking at the vast span of saṁsāra (the cycle of repeated birth and death) creates a healthy sense of urgency. Without this honest starting point, spiritual practice stays shallow."
+      },
+      {
+        "title": "Inquiry Before Blind Faith",
+        "description": "Chapter III emphasizes that the Dhamma (the Buddha's teaching) invites careful testing in daily experience. In the Kālāma Sutta (AN 3.65), the Buddha tells seekers not to accept claims merely from tradition, rumor, or authority, but to check whether actions lead to harm or welfare. Other talks, like MN 47 and MN 95, show how to test a teacher's character and verify teachings step by step. Faith in early Buddhism grows out of clear observation, not blind obedience."
+      },
+      {
+        "title": "Grounded Lay Ethics and Kamma",
+        "description": "Chapters IV and V prove that early Buddhism values wholesome family life, honest work, and civic harmony. Talks like the Sigālovāda Sutta (DN 31) and AN 4.62 lay out mutual duties between parents, partners, and workers, plus the four kinds of lay happiness. Chapter V explains kamma (intentional action) as the moral law shaping future well-being and rebirth. Generosity (dāna) and the Five Precepts build the stable character needed for meditation."
+      },
+      {
+        "title": "Mastering the Mind (Samādhi)",
+        "description": "Chapter VIII gathers the Canon's core meditation instructions for taming a restless mind. It pairs serenity (samatha, calm concentration) with insight (vipassanā, clear seeing) and shows how to clear away the five mental hindrances. Key discourses include the Satipaṭṭhāna Sutta (MN 10) on the four foundations of mindfulness and SN 54.13 on mindfulness of breathing. Loving-kindness (mettā) and deep states of absorption (jhānas) further refine awareness."
+      },
+      {
+        "title": "Liberating Wisdom (Paññā) and Non-Self",
+        "description": "Chapter IX moves from calm focus to penetrating wisdom into how experience actually works. Through the five aggregates (body, feeling, perception, mental formations, consciousness), the six sense bases, and dependent origination (paṭicca-samuppāda), the Buddha shows that everything conditioned is impermanent and empty of a fixed, separate self (anattā). Seeing this clearly cuts off craving and ignorance at their root. Bhikkhu Bodhi's endnotes draw on Buddhaghosa's commentaries to clarify these subtle causal links."
+      },
+      {
+        "title": "Stages of Awakening and Nibbāna",
+        "description": "Chapter X maps out the real results of walking the path through four progressive levels of noble persons (ariyapuggalas). It starts with stream-entry (sotāpatti), where doubt and belief in a permanent self fall away, and moves through nonreturning to the arahant, who has ended all greed, hatred, and delusion. The final section honors the Tathāgata (the Buddha) as the pioneer who discovered the path on his own. Together, these texts show that Nibbāna (the unconditioned peace beyond suffering) is an achievable reality, not a distant myth."
+      }
+    ],
+    "frameworkName": "The Graduated Path of Sīla, Samādhi, and Paññā",
+    "frameworkSummary": "Across its ten chapters, the anthology presents the Buddha's own three-part training: moral virtue (sīla), mental concentration (samādhi), and wisdom (paññā). It begins by awakening a realistic view of life's fragility, then builds ethical stability in daily life, trains attention through mindfulness and calm, and finally uproots ignorance through direct insight into impermanence, suffering, and non-self.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Facing the Human Condition & Meeting the Teacher",
+        "summary": "Recognize aging, change, and suffering honestly, learn how the Buddha awakened, and approach the Dhamma through open inquiry (Chapters I–III)."
+      },
+      {
+        "step": 2,
+        "name": "Building Ethical Stability & Merit (Sīla)",
+        "summary": "Practice right livelihood, harmonious family and community duties, generosity (dāna), and the Five Precepts to create inner and outer peace (Chapters IV–V)."
+      },
+      {
+        "step": 3,
+        "name": "Deepening Perspective & Entering the Path",
+        "summary": "See the hidden drawbacks of sensual clinging and rigid views, and commit to the Noble Eightfold Path and the Graduated Training (Chapters VI–VII)."
+      },
+      {
+        "step": 4,
+        "name": "Mastering the Mind (Samādhi)",
+        "summary": "Overcome the five mental hindrances, cultivate loving-kindness, and train attention through mindfulness of breathing and the four foundations of mindfulness (Chapter VIII)."
+      },
+      {
+        "step": 5,
+        "name": "Shining the Light of Wisdom (Paññā)",
+        "summary": "Investigate the five aggregates, six sense bases, elements, and dependent origination to see impermanence and non-self directly (Chapter IX)."
+      },
+      {
+        "step": 6,
+        "name": "Walking the Planes of Realization",
+        "summary": "Progress through stream-entry, nonreturning, and arahantship until all mental defilements cease in Nibbāna (Chapter X)."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Newcomers seeking a clear overview of the Buddha's core message",
+        "recommendedChapters": "General Introduction, Chapters I, II, III, and VII",
+        "rationale": "These chapters explain how the Pāli Canon works, diagnose human suffering, tell the Buddha's life story, and lay out the Noble Eightfold Path without heavy technical detail."
+      },
+      {
+        "goalOrAudience": "Householders wanting practical ethics for family, work, and society",
+        "recommendedChapters": "Chapters IV and V",
+        "rationale": "These sections gather the Buddha's direct advice on marriage, parenting, money, right livelihood, social harmony, generosity, and the Five Precepts."
+      },
+      {
+        "goalOrAudience": "Meditation practitioners focused on mindfulness and concentration",
+        "recommendedChapters": "Chapters VII and VIII",
+        "rationale": "Together they cover the Graduated Training, overcoming the five hindrances, loving-kindness, the Satipaṭṭhāna Sutta (MN 10), mindfulness of breathing (SN 54.13), and the jhānas."
+      },
+      {
+        "goalOrAudience": "Advanced students of Buddhist philosophy and liberation",
+        "recommendedChapters": "Chapters VI, IX, and X (plus the Endnotes)",
+        "rationale": "These chapters dive deep into non-self (anattā), the five aggregates, dependent origination, the Four Noble Truths, and the four stages of awakening, supported by Bhikkhu Bodhi's commentarial notes."
+      }
+    ],
+    "strengths": [
+      "Turns a massive, scattered oral canon into a single, coherent storyline from daily ethics to Nibbāna.",
+      "Uses Bhikkhu Bodhi's accurate, readable translations of the Pāli Nikāyas without watering down the original meaning.",
+      "Includes clear chapter introductions that connect each group of suttas to the larger map of the path.",
+      "Grounds difficult terms in classical Theravāda commentaries (such as Buddhaghosa's Visuddhimagga) via detailed endnotes.",
+      "Gives equal respect to practical lay life (Chapters IV–V) and deep contemplative realization (Chapters VIII–X)."
+    ],
+    "internalTensionsAndDebates": [
+      {
+        "title": "Serenity (Samatha) vs. Insight (Vipassanā)",
+        "description": "Chapter VIII shows multiple paths to awakening: some disciples develop deep absorption states (jhānas) before insight, while others lead with insight. Later commentators like Buddhaghosa debate how much deep concentration is strictly required before liberating wisdom can arise."
+      },
+      {
+        "title": "Non-Self (Anattā) and Rebirth Without a Soul",
+        "description": "Chapter V teaches kamma and rebirth across lifetimes, while Chapter IX denies any permanent self (anattā) inside the five aggregates. Early suttas and later commentators explain this tension through dependent origination—a changing stream of cause and effect continues without a fixed soul."
+      },
+      {
+        "title": "Worldly Lay Happiness vs. Renunciation",
+        "description": "Chapters IV and V praise family wealth, good marriages, and heavenly rebirth, whereas Chapters VI and VII warn that sensual pleasure is a trap and praise leaving household life. Bhikkhu Bodhi shows these are not contradictions, but two tiers of teaching suited to different levels of readiness."
+      },
+      {
+        "title": "Reasoned Inquiry vs. Faith in the Buddha",
+        "description": "The Kālāma Sutta (Chapter III) urges people to test teachings for themselves rather than rely on authority. Yet Chapter II and Chapter X emphasize deep faith (saddhā) in the Buddha's unique awakening and taking refuge in the Triple Gem, creating an ongoing balance between questioning and trust."
+      },
+      {
+        "title": "Early Sutta Openness vs. Later Commentarial Systematization",
+        "description": "The Pāli suttas often speak in vivid metaphors and flexible lists tailored to specific listeners. In his endnotes, Bhikkhu Bodhi sometimes brings in Buddhaghosa's stricter Abhidhamma definitions, which modern scholars occasionally compare against the simpler wording of the early discourses."
+      }
+    ]
+  },
+  "neutralAwarenessFraming": "In first-person experience, the path mapped in In the Buddha's Words points toward noticing what is happening right now inside the knowing space in which phenomena appear. Instead of chasing pleasant feelings or fighting painful ones—the second dart described in the suttas—practice begins with quietly noticing sensations, thoughts, and moods as passing events. As attention steadies through mindfulness of breathing and the four foundations of mindfulness, open first-person awareness sees clearly that body, feelings, and thoughts arise and vanish on their own without any fixed owner inside them. When clinging to 'I' and 'mine' drops away, what remains is an unshaken, peaceful clarity free from reactivity.",
+  "crossStreamSynthesis": {
+    "yoga": "Both the Pāli Canon and Pātañjala Yoga train ethical restraint, steady attention, and deep meditative absorption (jhāna in Buddhism, samādhi in Yoga) to end suffering. However, classical Yoga seeks to separate pure witnessing consciousness (puruṣa) from changing nature (prakṛti), whereas the Buddha's teaching in Chapter IX rejects any eternal self or puruṣa, seeing even consciousness as conditioned and non-self (anattā).",
+    "tantra": "Both traditions work closely with the body, breath, and sensory experience rather than ignoring them. Yet while Śākta and Kaula Tantra often use desire, ritual, and energy as fuel for awakening, the Pāli suttas in Chapter VI treat sensual craving as a fire to cool down through careful restraint, renunciation, and mindfulness. Vajrayāna Tantra later builds on these same Pāli foundations of ethics and non-self while adding visualization and mantra.",
+    "kashmirShaivism": "Kashmir Shaivism (Trika and Pratyabhijñā) teaches that all experience is the vibrant play (spanda) of one supreme, free Consciousness (Śiva), and liberation means recognizing one's identity with that cosmic awareness. In contrast, In the Buddha's Words teaches that there is no universal Self or creator behind experience; liberation comes from seeing how dependent origination creates suffering and letting all conditioned grasping cease in Nibbāna.",
+    "buddhism": "As an anthology of the Pāli Nikāyas, this book represents the shared early root of all Buddhist schools. Later Madhyamaka philosophy expands the suttas' teaching on emptiness (such as SN 35.85 in Chapter IX) into a full critique of inherent existence, Yogācāra develops the suttas' focus on mind as the forerunner, and Zen echoes the direct, non-conceptual clarity of mindfulness and letting go.",
+    "stoicism": "Stoic thinkers like Epictetus and Marcus Aurelius share strong practical ground with the Buddha: both distinguish physical hardship from the mental stories we add to it, both value virtue over wealth, and both train attention to stay calm amid life's ups and downs. They differ in their goal: Stoicism aims for rational harmony with a providential cosmos (Logos), while the Pāli Canon aims beyond worldly harmony to complete release from rebirth and conditioned existence."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "General Introduction: Structure and Voice of the Pāli Canon",
+      "sectionScope": "General Introduction"
+    },
+    {
+      "order": 2,
+      "headline": "Old Age, Illness, and Death as Universal Messengers",
+      "sectionScope": "Chapter I, Section 1 (SN 3.3, SN 3.25, AN 3.35)"
+    },
+    {
+      "order": 3,
+      "headline": "The Tribulations of Unreflective Living",
+      "sectionScope": "Chapter I, Section 2 (SN 36.6, AN 8.6, SN 22.7)"
+    },
+    {
+      "order": 4,
+      "headline": "A World in Turmoil: Roots of Conflict and Hatred",
+      "sectionScope": "Chapter I, Section 3 (AN 2.37, DN 21, DN 15, AN 3.69)"
+    },
+    {
+      "order": 5,
+      "headline": "Without Discoverable Beginning: The Vastness of Saṁsāra",
+      "sectionScope": "Chapter I, Section 4 (SN 15.1, SN 15.2, SN 15.5, SN 15.8, SN 22.99)"
+    },
+    {
+      "order": 6,
+      "headline": "The Bringer of Light: Rare Appearance and Birth of a Buddha",
+      "sectionScope": "Chapter II, Sections 1–2 (AN 1.170–186, MN 123)"
+    },
+    {
+      "order": 7,
+      "headline": "The Quest for Enlightenment and the Awakening",
+      "sectionScope": "Chapter II, Sections 3–4 (MN 26, MN 36, MN 85, SN 12.10)"
+    },
+    {
+      "order": 8,
+      "headline": "The Decision to Teach and the First Discourse",
+      "sectionScope": "Chapter II, Sections 5–6 (SN 6.1, MN 26, SN 56.11)"
+    },
+    {
+      "order": 9,
+      "headline": "Approaching the Dhamma: Openness and Free Inquiry",
+      "sectionScope": "Chapter III, Sections 1–2 (AN 3.129/131, AN 3.65 Kālāma Sutta)"
+    },
+    {
+      "order": 10,
+      "headline": "Testing the Teaching, the Teacher, and Steps to Truth",
+      "sectionScope": "Chapter III, Sections 3–5 (SN 42.11, MN 47, MN 95)"
+    },
+    {
+      "order": 11,
+      "headline": "Happiness in This Present Life: Society and Family Duties",
+      "sectionScope": "Chapter IV, Sections 1–2 (AN 3.14, DN 31, AN 4.63, AN 2.33, AN 4.53, AN 4.55, AN 7.63)"
+    },
+    {
+      "order": 12,
+      "headline": "Present Welfare, Right Livelihood, and Lay Happiness",
+      "sectionScope": "Chapter IV, Sections 3–5 (AN 8.54, AN 5.177, AN 4.61, AN 4.62, AN 8.49)"
+    },
+    {
+      "order": 13,
+      "headline": "Harmony in the Community and Just Governance",
+      "sectionScope": "Chapter IV, Section 6 (MN 104, MN 93, DN 16, DN 26, DN 5)"
+    },
+    {
+      "order": 14,
+      "headline": "The Law of Kamma: Intentional Action and Its Fruits",
+      "sectionScope": "Chapter V, Section 1 (AN 4.232, MN 41, MN 135)"
+    },
+    {
+      "order": 15,
+      "headline": "Merit and Generosity: The Key to Good Fortune",
+      "sectionScope": "Chapter V, Section 2 (It 22, AN 8.36, AN 4.39, AN 7.49, It 36)"
+    },
+    {
+      "order": 16,
+      "headline": "The Five Precepts, Observance Days, and Recollecting Deities",
+      "sectionScope": "Chapter V, Sections 3–4 (AN 8.39, AN 8.43, AN 11.13)"
+    },
+    {
+      "order": 17,
+      "headline": "Four Wonderful Things and Gratification, Danger, and Escape",
+      "sectionScope": "Chapter VI, Sections 1–2 (AN 4.128, AN 3.101, AN 3.105)"
+    },
+    {
+      "order": 18,
+      "headline": "Objects of Attachment, Sensual Pitfalls, and Life's Brevity",
+      "sectionScope": "Chapter VI, Sections 3–5 (MN 13, MN 54, MN 75, AN 7.74)"
+    },
+    {
+      "order": 19,
+      "headline": "Four Summaries of the Dhamma and the Danger in Views",
+      "sectionScope": "Chapter VI, Sections 6–7 (MN 82, AN 1.306–308, Ud 6.4, It 49)"
+    },
+    {
+      "order": 20,
+      "headline": "From Divine Realms to Infernal, and the Perils of Saṁsāra",
+      "sectionScope": "Chapter VI, Sections 8–9 (AN 4.125, SN 15.3, SN 15.13)"
+    },
+    {
+      "order": 21,
+      "headline": "Why Enter the Path? Urgency, Heartwood, and Fading Lust",
+      "sectionScope": "Chapter VII, Section 1 (MN 63, MN 29, SN 45.41–48)"
+    },
+    {
+      "order": 22,
+      "headline": "Analysis of the Noble Eightfold Path and Good Friendship",
+      "sectionScope": "Chapter VII, Sections 2–3 (SN 45.8, SN 45.2)"
+    },
+    {
+      "order": 23,
+      "headline": "The Graduated Training and Higher Stages with Similes",
+      "sectionScope": "Chapter VII, Sections 4–5 (MN 27, MN 39)"
+    },
+    {
+      "order": 24,
+      "headline": "Mastering the Mind: Key Role of Mind, Serenity, and Insight",
+      "sectionScope": "Chapter VIII, Sections 1–2 (AN 1.21–30, AN 2.31, AN 4.170, AN 4.94)"
+    },
+    {
+      "order": 25,
+      "headline": "The Five Hindrances, Refining the Mind, and Distracting Thoughts",
+      "sectionScope": "Chapter VIII, Sections 3–5 (SN 46.55, AN 3.101, MN 20)"
+    },
+    {
+      "order": 26,
+      "headline": "The Mind of Loving-Kindness and the Six Recollections",
+      "sectionScope": "Chapter VIII, Sections 6–7 (MN 21, AN 6.10)"
+    },
+    {
+      "order": 27,
+      "headline": "The Four Establishments of Mindfulness",
+      "sectionScope": "Chapter VIII, Section 8 (MN 10 Satipaṭṭhāna Sutta)"
+    },
+    {
+      "order": 28,
+      "headline": "Mindfulness of Breathing and Mastery of the Jhānas",
+      "sectionScope": "Chapter VIII, Sections 9–10 (SN 54.13, SN 28.1–9)"
+    },
+    {
+      "order": 29,
+      "headline": "Shining the Light of Wisdom: Images, Conditions, and Right View",
+      "sectionScope": "Chapter IX, Sections 1–3 (AN 4.143, MN 146, AN 8.2, MN 9)"
+    },
+    {
+      "order": 30,
+      "headline": "Domain of Wisdom: The Five Aggregates and Non-Self",
+      "sectionScope": "Chapter IX, Section 4(1) (SN 22.56, SN 22.82/MN 109, SN 22.59, SN 22.45, SN 22.95)"
+    },
+    {
+      "order": 31,
+      "headline": "Domain of Wisdom: The Six Sense Bases and Emptiness",
+      "sectionScope": "Chapter IX, Section 4(2) (SN 35.26, SN 35.28, SN 35.147–149, SN 35.85, SN 35.234)"
+    },
+    {
+      "order": 32,
+      "headline": "Domain of Wisdom: The Elements",
+      "sectionScope": "Chapter IX, Section 4(3) (SN 14.1, SN 14.37–39, MN 140)"
+    },
+    {
+      "order": 33,
+      "headline": "Domain of Wisdom: Dependent Origination",
+      "sectionScope": "Chapter IX, Section 4(4) (SN 12.1, SN 12.20, SN 12.33, SN 12.15, SN 12.38, SN 12.44)"
+    },
+    {
+      "order": 34,
+      "headline": "Domain of Wisdom: The Four Noble Truths",
+      "sectionScope": "Chapter IX, Section 4(5) (SN 56.24, SN 56.20, SN 56.31, SN 56.21)"
+    },
+    {
+      "order": 35,
+      "headline": "Planes of Realization: Noble Persons as the Field of Merit",
+      "sectionScope": "Chapter X, Section 1 (AN 8.59, SN 48.18, MN 22, MN 73, MN 70)"
+    },
+    {
+      "order": 36,
+      "headline": "Stream-Entry: Entering the Fixed Course of Awakening",
+      "sectionScope": "Chapter X, Section 2 (SN 55.5, SN 25.1, SN 13.1, SN 55.2, SN 55.1)"
+    },
+    {
+      "order": 37,
+      "headline": "Nonreturning and the Arahant: Freedom from Fetters and Conceit",
+      "sectionScope": "Chapter X, Sections 3–4 (MN 64, AN 4.169, SN 55.3, SN 46.3, SN 22.89, SN 48.53, AN 9.7, AN 9.26, AN 10.90, MN 140, SN 22.76)"
+    },
+    {
+      "order": 38,
+      "headline": "The Tathāgata: The Buddha as Pioneer and Supreme Teacher",
+      "sectionScope": "Chapter X, Section 5 (SN 22.58, It 84, SN 47.12, MN 12, SN 56.38, MN 19, SN 22.78, AN 4.23/It 112)"
+    }
+  ]
+}
