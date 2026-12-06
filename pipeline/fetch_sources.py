@@ -25,6 +25,7 @@ TARGET_CHAPTER_OVERRIDES: dict[str, int] = {
     "Y-17": 28,
     "Y-19": 28,
     "KS-01": 16,
+    "B-07": 72,
 }
 
 UA = "GetEnlightenedCanonResearch/1.0 (open-access scholarly compilation)"
@@ -431,6 +432,26 @@ def process_book_source(
                 "\n\n".join(f"== {t} ==\n{c}" for t, c in chapters_list),
                 encoding="utf-8",
             )
+    elif prov == "internet_archive_multi":
+        urls = cat_entry.get("download_urls", [])
+        if not urls:
+            return None
+        raw_txt_path = bdir / "raw_source.txt"
+        if not raw_txt_path.exists():
+            vol_texts = []
+            for v_idx, u in enumerate(urls, start=1):
+                vol_p = bdir / f"source-vol-{v_idx}.txt"
+                download_bytes(u, vol_p)
+                vol_texts.append(
+                    f"=== VOLUME {v_idx} ===\n"
+                    + clean_text(vol_p.read_text(encoding="utf-8", errors="replace"))
+                )
+            raw_txt_path.write_text("\n\n".join(vol_texts), encoding="utf-8")
+        full_text = raw_txt_path.read_text(encoding="utf-8")
+        eff_ch = TARGET_CHAPTER_OVERRIDES.get(
+            bid, cat_entry.get("target_chapters", book["target_chapters"])
+        )
+        chapters_list = split_into_chapters(full_text, eff_ch, bid)
     else:
         dl_url = cat_entry.get("download_url")
         if not dl_url:

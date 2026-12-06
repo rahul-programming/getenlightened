@@ -1,149 +1,480 @@
 {
   "verifiedUrls": [
-    "https://en.wikipedia.org/wiki/Dhammapada",
-    "https://suttacentral.net/dhp",
-    "https://www.shambhala.com"
+    "https://archive.org/details/buddhistlegends01budd",
+    "https://archive.org/details/buddhistlegends02budd",
+    "https://archive.org/details/buddhistlegends03budd",
+    "https://www.shambhala.com/the-dhammapada-9781590303801.html"
   ],
-  "webVerificationSummary": "Verified the 26-chapter (vagga) structure and 423-verse numbering of the Pāli Dhammapada from the Khuddaka Nikāya, Gil Fronsdal's 2005 Shambhala translation (The Dhammapada: A New Translation of the Buddhist Classic with Annotations), and the classical 5th-century Pāli commentary Dhammapada-aṭṭhakathā attributed to Buddhaghosa, alongside the 9-section chapter slices in the local source files.",
+  "webVerificationSummary": "Verified the 26-chapter (423-verse) Pāli Khuddaka Nikāya structure of The Dhammapada (including Gil Fronsdal's modern translation) and the complete 3-volume Dhammapada-aṭṭhakathā (E. W. Burlingame's Buddhist Legends, Harvard Oriental Series Vols. 28–30, 1921) across all 72 grounded source slices (orig-ch-01.txt through orig-ch-72.txt).",
   "onePageSummary": {
-    "elevatorPitch": "The Dhammapada gathers 423 short verses from the early Pāli Buddhist tradition into 26 themed chapters on how intention shapes every human experience. Rather than offering abstract philosophy, it gives direct, memorable guidance on taming the mind, letting go of anger and craving, and living with steady heedfulness.",
-    "executiveSummary": "The Dhammapada is one of the best-known and most widely read scriptures of early Buddhism. It belongs to the Khuddaka Nikāya (Minor Collection) of the Pāli Canon and brings together 423 pithy verses arranged across 26 chapters, called vaggas (sections). Gil Fronsdal's modern translation from the Pāli pairs clear, direct English with notes that connect the ancient verses to daily ethical living and meditation practice.\n\nThe text opens with a sharp psychological claim in the first chapter, Pairs (Yamakavagga). Every action of body and speech begins in intention (cetanā) and mind (manas). When a person speaks or acts from a corrupt, angry, or greedy mind, suffering follows like a cartwheel following the ox's foot. When a person speaks or acts from a clear, kind mind, happiness follows like a shadow that never leaves. This law of cause and effect runs through all 26 chapters.\n\nFrom the opening verses, the anthology builds a practical portrait of inner training. In Diligence (Appamādavagga) and The Mind (Cittavagga), the verses compare the untrained mind to a fish flopping on dry ground or a poorly roofed house that lets rain seep in. The antidote is appamāda—heedfulness, or watchful care—alongside sense restraint, moderation, and steady effort. Rather than blaming external enemies, the text insists that an untrained mind harms a person far more than any foe, while a well-trained mind brings lasting safety.\n\nThe middle chapters widen out to everyday conduct, aging, and social harmony. Chapters on The Fool (Bālavagga), The Wise (Paṇḍitavagga), The Rod (Daṇḍavagga), Old Age (Jarāvagga), and Anger (Kodhavagga) contrast foolish reactivity with calm discernment. The verses urge readers to meet hatred with love, replace harsh speech with gentleness, and see the body's decay clearly instead of clinging to passing beauty. They also stress personal responsibility: no ritual, outward robe, or birthright can purify a person who still harms others.\n\nLater chapters turn toward the deeper path of freedom. The Path (Maggavagga) names the Noble Eightfold Path and the three marks of existence—impermanence, suffering, and non-self—as the clearest route out of confusion. Craving (Taṇhāvagga) likens thirsting desire to a creeping vine that chokes a tree, while Mendicants (Bhikkhuvagga) describes how inner restraint and meditation bring a quiet, unshakeable joy.\n\nIn the classical Theravāda tradition, these compact verses are read alongside the Dhammapada-aṭṭhakathā, the 5th-century Pāli commentary attributed to Buddhaghosa. That commentary supplies the background story (vatthu) for each verse, showing how the Buddha spoke these lines to monks, householders, kings, and doubters in specific moments of conflict or grief. The anthology closes with Brahmins (Brāhmaṇavagga), redefining a true spiritual elder not by family birth or ritual status, but by inner purity, non-violence, and freedom from craving.",
-    "coreThesis": "Suffering and peace are not accidents of fate or gifts from ritual; they grow directly out of the quality of our intentions, our restraint over anger and craving, and our steady, watchful care of the mind.",
+    "elevatorPitch": "The Dhammapada gathers 423 short Pāli verses into 26 thematic chapters that show how an untrained mind creates suffering while a watchful, disciplined mind finds lasting peace. Paired with the classical Dhammapada Commentary (Dhammapada-aṭṭhakathā), each verse is anchored in vivid human stories of monks, laypeople, kings, and doubters learning to let go of anger, craving, and carelessness.",
+    "executiveSummary": "The Dhammapada, meaning 'Verses on the Dhamma' or 'Path of Truth,' is one of the best-known and most widely read scriptures in the Pāli Canon. Preserved in the Khuddaka Nikāya (Minor Collection), it brings together 423 short, memorable verses arranged into 26 topical chapters called vaggas. Modern translations such as Gil Fronsdal's A New Translation render these Pāli stanzas in crisp, direct English, keeping the rhythm and practical urgency of the original oral teachings.\n\nIn the Theravāda tradition, the verses do not stand alone. Around 450–500 CE in Sri Lanka, a compiler—traditionally linked with Buddhaghosa—assembled the Dhammapada-aṭṭhakathā (Dhammapada Commentary), translated into English by Eugene Watson Burlingame as Buddhist Legends (Harvard Oriental Series, Vols. 28–30, 1921). This vast commentary attaches 299 frame stories to the 423 verses, showing the concrete human situations—quarrels, grief, greed, pride, and sudden moments of insight—in which the Buddha is said to have spoken each stanza.\n\nThe opening chapter, Pairs (Yamaka Vagga), sets the tone of the entire work: mind (manas or citta) precedes all actions, and a corrupted mind brings suffering as surely as a cartwheel follows the ox's hoof, while a clear mind brings happiness like a shadow that never leaves. The second chapter, Heedfulness (Appamāda Vagga), declares careful attention the path to the deathless, while carelessness is the path of death. Together, these opening chapters establish that awakening is not a matter of birth, ritual, or social rank, but of daily mental training.\n\nSubsequent chapters examine the unruly nature of thought (Citta Vagga), the fleeting beauty of life compared to flowers (Puppha Vagga), the contrast between foolishness and wisdom (Bāla and Paṇḍita Vaggas), and the steady calm of the awakened person (Arahanta Vagga). Later sections address evil deeds and their consequences (Pāpa and Niraya Vaggas), non-harming (Daṇḍa Vagga), aging (Jarā Vagga), self-reliance (Atta Vagga), anger (Kodha Vagga), and the root cause of restlessness—craving or thirst (Taṇhā Vagga).\n\nThe closing chapters—The Monk (Bhikkhu Vagga) and The Brahman (Brāhmaṇa Vagga)—redefine spiritual nobility. A true brahman is not someone born into a priestly caste or performing outer sacrifices, but anyone who has laid down violence, conquered anger, and seen through clinging. Whether read as stark poetry in Fronsdal's translation or through the 299 narrative parables of the Commentary, The Dhammapada offers a complete, practical map from reactive habit to quiet freedom.",
+    "coreThesis": "Suffering and freedom are both forged in the mind: by replacing carelessness, anger, and craving with steady heedfulness (appamāda), ethical restraint (sīla), and clear seeing (paññā), any person can untangle reactive habits and realize unshakable peace (nibbāna).",
     "keyPillars": [
       {
-        "title": "Intention as the Root of Experience",
-        "description": "The opening verses of Pairs (Yamakavagga, verses 1–2) declare that mind and intention come first in all things. Corrupt intentions bring lingering distress, while pure intentions bring steady ease. In the Pāli tradition and Buddhaghosa's commentary, this means moral quality lives in the inner motive before any outer deed appears. Changing one's life therefore begins with watching what moves the heart."
+        "title": "Mind as the Forerunner",
+        "description": "The first two verses of the Yamaka Vagga (vv. 1–2) state that mind leads all experiences and shapes every word and deed. In the Citta Vagga (vv. 33–43), the text compares the mind to a trembling fish pulled from water, hard to hold still yet capable of great steadiness when guarded. Training attention is therefore more urgent than controlling outer events. Even an enemy cannot harm a person as deeply as an ill-directed mind (v. 42)."
       },
       {
-        "title": "Heedfulness (Appamāda) and Mind-Taming",
-        "description": "Chapters 2 and 3 (Appamādavagga and Cittavagga) treat heedfulness—wakeful, careful attention—as the path to the deathless state. Because the mind darts quickly and is hard to hold still, it must be guarded like a frontier city or straightened like an arrow by a fletcher. A well-roofed house keeps out the rain of lust and anger. Without steady watchfulness, even great learning turns hollow."
+        "title": "Heedfulness Over Carelessness",
+        "description": "The Appamāda Vagga (vv. 21–32) calls heedfulness (appamāda)—steady, alert care—the path to the deathless, while heedlessness (pamāda) is the path to death. Through stories like King Udena, Sāmāvatī, and Little Wayman (Cūḷapanthaka), the commentary shows how even slow learners or busy householders awaken through persistent awareness. Heedfulness does not mean anxious tension; it means staying awake to what the mind is doing right now. Without this watchfulness, good intentions fade like water through a cracked pot."
       },
       {
-        "title": "Non-Violence, Patience, and Defeating Anger",
-        "description": "In The Rod (Daṇḍavagga) and Anger (Kodhavagga), the text grounds ethics in simple empathy: every creature trembles at pain and loves life. Verse 5 states the famous rule that hatred never ends hatred, only love (avera, non-hatred) puts it to rest. Anger is compared to a lurching chariot that a skilled driver must rein in. True strength lies in conquering oneself rather than defeating a thousand foes in battle (verse 103)."
+        "title": "Non-Hatred and Non-Harming",
+        "description": "Verse 5 in the Yamaka Vagga delivers one of Buddhism's clearest ethical principles: hatred never ends hatred; only non-hatred (avera) brings it to rest. The Daṇḍa Vagga (vv. 129–145) reminds readers that every living being trembles at violence and loves life, so one should neither kill nor cause others to kill. In the Kodha Vagga (vv. 221–234), anger is compared to a runaway chariot that only a skilled driver can rein in. Conquering anger with patience and truth is praised above conquering a thousand warriors in battle (v. 103)."
       },
       {
-        "title": "Uprooting Craving and Seeing Impermanence",
-        "description": "The Path (Maggavagga) and Craving (Taṇhāvagga) diagnose why people stay trapped in restlessness. All conditioned things are impermanent, stressful, and not-self (verses 277–279). Craving (taṇhā) grows like a clinging vine wherever a person indulges in sense-pleasures without restraint. Cutting that root through wisdom and meditation frees the mind from fear and grief."
+        "title": "Self-Reliance and Ethical Restraint",
+        "description": "In the Atta Vagga (vv. 157–166), the text insists that you are your own refuge; no external savior or ritual can purify another person. The Pāpa Vagga (vv. 116–128) and Mala Vagga (vv. 235–255) warn that small repeated wrongs accumulate just as drops of water fill a jar, while hidden faults corrode the mind like rust eating iron. True purity comes from guarding body, speech, and thought (v. 231–233, v. 361). Real self-respect means refusing to trade inner integrity for praise, wealth, or comfort."
       },
       {
-        "title": "Inner Character Over Outward Status",
-        "description": "Across The Just (Dhammaṭṭhavagga) and Brahmins (Brāhmaṇavagga), the verses reject empty religious display. Shaving one's head, wearing an ocher robe, reciting many texts, or being born into a priestly family means nothing if greed and dishonesty remain. A true elder, mendicant, or brahmin is defined solely by truthfulness, harmlessness toward all beings, and freedom from inner stains."
+        "title": "Seeing Through Craving and Impermanence",
+        "description": "The Jarā Vagga (vv. 146–156) and Magga Vagga (vv. 273–289) confront aging, sickness, and loss directly, noting that all conditioned things are impermanent (anicca) and unsatisfactory (dukkha) when clung to. Famous commentary stories like Kisā Gotamī's search for a mustard seed from a house untouched by death (VIII.13) turn abstract philosophy into lived truth. The Taṇhā Vagga (vv. 334–359) compares craving (taṇhā) to a spreading vine that binds us to repeated sorrow. Cutting that root through clear seeing brings freedom that no worldly gain can match."
+      },
+      {
+        "title": "True Nobility Beyond Birth and Ritual",
+        "description": "The final chapter, Brāhmaṇa Vagga (vv. 383–423), contains 41 verses redefining what makes a true 'brahman' or noble person. Matted hair, family lineage, and outer austerity mean nothing if greed and anger remain inside (vv. 393–394). Instead, a true brahman is anyone who speaks gently, clings to nothing, harbors no hostility toward those who strike, and sees the end of suffering. By closing the book here, the Dhammapada opens the highest spiritual ideal to anyone willing to practice it."
       }
     ],
-    "frameworkName": "The Threefold Training in Ethics, Composure, and Wisdom",
-    "frameworkSummary": "Although the Dhammapada is a verse anthology rather than a formal treatise, its 26 chapters trace a clear inner path: guarding conduct and speech, steadying and purifying the restless mind, and seeing through impermanence and craving to reach peace.",
+    "frameworkName": "The Threefold Training in Daily Life (Sīla, Samādhi, Paññā)",
+    "frameworkSummary": "Across its 26 chapters, The Dhammapada organizes spiritual growth around three linked trainings: ethical restraint of body and speech (sīla), steady calming and guarding of the mind (samādhi/citta-bhāvanā), and clear insight into impermanence and craving (paññā), culminating in unshakable freedom (nibbāna).",
     "frameworkSteps": [
       {
         "step": 1,
-        "name": "Guarding Intention and Conduct (Sīla)",
-        "summary": "Notice the motives behind speech and action, abstain from lying, killing, and harsh words, and meet hostility with restraint and kindness."
+        "name": "Recognize Mind as the Root (Yamaka & Citta Vaggas)",
+        "summary": "See clearly that suffering and ease begin in mental intention rather than external circumstances, and commit to watching thoughts closely."
       },
       {
         "step": 2,
-        "name": "Cultivating Heedfulness (Appamāda)",
-        "summary": "Wake up from negligence, guard the senses like a watchman at a city gate, and choose wise companions over foolish habits."
+        "name": "Cultivate Heedfulness (Appamāda Vagga)",
+        "summary": "Replace careless, automatic habits with alert, patient attention in every daily action."
       },
       {
         "step": 3,
-        "name": "Taming and Settling the Mind (Samādhi)",
-        "summary": "Steer the restless, wandering mind away from anger and sensual distraction through steady meditation and contentment."
+        "name": "Restrain Harm and Anger (Pāpa, Daṇḍa & Kodha Vaggas)",
+        "summary": "Refuse to repay harm with harm, rein in anger before it acts, and protect all beings from violence."
       },
       {
         "step": 4,
-        "name": "Seeing Impermanence and Cutting Craving (Paññā)",
-        "summary": "Observe the rise and fall of body and thoughts, recognize that conditioned things are fleeting and not-self, and pull out craving at its root."
+        "name": "Take Responsibility for Yourself (Atta & Mala Vaggas)",
+        "summary": "Stop looking for external purification or blaming others; clean away inner blemishes like a silversmith refining silver bit by bit."
       },
       {
         "step": 5,
-        "name": "Abiding in Unshakeable Peace (Nibbāna)",
-        "summary": "Live free of fear, conceit, and clinging—untraceable like a bird in the sky, and untouched by praise, blame, or loss."
+        "name": "Walk the Eightfold Path and See Impermanence (Magga & Jarā Vaggas)",
+        "summary": "Contemplate aging, death, and the passing nature of all things so attachment loses its grip."
+      },
+      {
+        "step": 6,
+        "name": "Uproot Craving and Live Free (Taṇhā, Bhikkhu & Brāhmaṇa Vaggas)",
+        "summary": "Cut the vine of craving at its root and embody quiet, fearless goodwill toward every being."
       }
     ],
     "readingRoadmap": [
       {
-        "goalOrAudience": "Readers seeking the core psychology of mind and habit",
-        "recommendedChapters": "Section 1 (Vaggas 1–3: Pairs, Diligence, The Mind)",
-        "rationale": "Verses 1–43 lay out the entire psychological foundation: intention, heedfulness, and how to guard a restless mind."
+        "goalOrAudience": "First-time readers seeking the core teachings in pure verse",
+        "recommendedChapters": "Books I–III (vv. 1–43) & Book XX (vv. 273–289)",
+        "rationale": "Covers mind as forerunner, heedfulness, taming thought, and the Noble Eightfold Path in concise, memorable stanzas."
       },
       {
-        "goalOrAudience": "Readers working with anger, conflict, and daily relationships",
-        "recommendedChapters": "Section 4 (The Rod) and Section 6 (The Beloved, Anger, Stains)",
-        "rationale": "These chapters directly address harsh speech, vengeance, attachment to loved ones, and how to check anger before it takes over."
+        "goalOrAudience": "Readers struggling with anger, conflict, or difficult people",
+        "recommendedChapters": "Book I (v. 5), Book X (vv. 129–145), Book XVII (vv. 221–234)",
+        "rationale": "Directly addresses how hatred perpetuates itself and how patience and non-harming break the cycle."
       },
       {
-        "goalOrAudience": "Readers interested in meditation, wisdom, and freedom from craving",
-        "recommendedChapters": "Section 7 (The Path), Section 8 (Craving), and Section 9 (Mendicants, Brahmins)",
-        "rationale": "These closing sections present the Eightfold Path, the three marks of existence, the imagery of uprooting craving, and the portrait of a fully freed person."
+        "goalOrAudience": "Readers facing grief, aging, or fear of loss",
+        "recommendedChapters": "Book IV (vv. 44–59), Book VIII (Stories VIII.12–13), Book XI (vv. 146–156)",
+        "rationale": "Uses the flower metaphor, the mustard-seed parable of Kisā Gotamī, and reflections on aging to soften clinging."
+      },
+      {
+        "goalOrAudience": "Readers interested in the narrative parables behind the verses",
+        "recommendedChapters": "Synopses (Sections 6–13) and Stories I.8, II.1, IV.8, VIII.12–13, XXVI.39",
+        "rationale": "Shows how the Dhammapada-aṭṭhakathā weaves vivid human biographies—such as Sāmāvatī, Visākhā, Paṭācārā, and Aṅgulimāla—around the terse Pāli verses."
       }
     ],
     "strengths": [
-      "Remarkable compression: each verse delivers a complete psychological insight in just a few memorable lines.",
-      "Everyday metaphors—a leaky roof, an ox's cartwheel, a bee taking nectar without harming the flower—make subtle ideas immediately concrete.",
-      "Balanced scope: it speaks both to ordinary householders seeking honest, peaceful living and to dedicated meditators aiming at full liberation.",
-      "Consistent moral clarity that prizes inner honesty and harmlessness above ritual, lineage, or outward religious appearance.",
-      "Gil Fronsdal's translation keeps the Pāli rhythm crisp and accessible without diluting key terms."
+      "Compresses the full arc of early Buddhist ethics, meditation, and wisdom into 423 sharp, unforgettable verses.",
+      "Speaks directly to both monastics and ordinary householders without requiring technical philosophical training.",
+      "Uses vivid everyday imagery—oxen and cartwheels, flowers, rust on iron, elephants, and deep lakes—that stays clear across centuries.",
+      "The Dhammapada-aṭṭhakathā commentary preserves 299 rich folk and monastic stories that bring the abstract verses down to earth.",
+      "Gil Fronsdal's modern English translation (alongside Burlingame's complete commentary translation) keeps the Pāli crisp, accurate, and free of artificial archaisms."
     ],
     "internalTensionsAndDebates": [
-      "Householder ethics versus total renunciation: Some chapters praise generosity, family fairness, and good rebirth, while others—like The Beloved (Piyavagga)—warn that holding anything dear breeds sorrow and urge leaving home behind.",
-      "Standalone verses versus commentarial stories: Modern scholars note that the verses work as universal sayings, whereas Buddhaghosa's Dhammapada-aṭṭhakathā ties each verse to a specific historical story that sometimes narrows or reshapes its meaning.",
-      "The paradox of 'the self' (atta) in a non-self teaching: Chapter 12 (Attavagga) repeatedly says 'you are your own refuge' and 'tame yourself,' even though Chapter 20 (verse 279) states that all things are non-self (anattā). Commentators resolve this by reading atta as practical personal responsibility rather than a permanent soul.",
-      "Translating key Pāli terms like manas and dhamma: Translators debate whether the opening verse's manopubbaṅgamā dhammā means 'mind precedes all mental states' or 'intention is the leader of all things' (as Fronsdal renders it), shifting the emphasis between cognition and moral choice."
+      "Verse autonomy versus commentary context: Scholars note that many Dhammapada verses were originally floating proverbs or drawn from other Pāli Suttas, so the later 5th-century Commentary stories (aṭṭhakathā) sometimes invent dramatic backstories to explain a simple stanza.",
+      "Self-reliance versus devotion: Verse 160 famously says 'Oneself indeed is one's own refuge,' yet many commentary legends emphasize faith in the Buddha, merit-making through almsgiving, and rebirth in heavenly realms.",
+      "Renunciation versus lay life: Chapters like Bhikkhu Vagga praise solitary monastic restraint, while stories like Visākhā (IV.8) and Anāthapiṇḍika celebrate generous householders who attain deep realization without leaving family life.",
+      "Gender portrayals in the Commentary: While the verses themselves treat awakening as open to all and the Commentary honors wise women like Visākhā, Sāmāvatī, Paṭācārā, and Kisā Gotamī, several folk stories (such as XVIII.5) reflect ancient monastic anxieties and stereotypes about women.",
+      "Translation choices in key Pāli terms: Translators differ on rendering dhamma ('truth,' 'teachings,' or 'phenomena'), citta/manas ('mind' or 'heart'), and brāhmaṇa ('brahman' or 'holy person'), with Gil Fronsdal favoring clear, consistent terms and explanatory notes."
     ]
   },
-  "neutralAwarenessFraming": "From the standpoint of open first-person awareness, the Dhammapada's verses describe how experience is shaped moment by moment before any outer action occurs. Rather than treating anger, craving, or dullness as fixed traits of a person, the text invites quietly noticing these impulses as passing weather in the knowing space in which phenomena appear. When heedfulness is present, thoughts and feelings are seen clearly as rising and falling events, allowing choice and restraint without clinging or fighting oneself.",
+  "neutralAwarenessFraming": "In open first-person awareness, The Dhammapada points to how thoughts, emotions, and impulses arise in the knowing space in which phenomena appear. Instead of fighting every passing mood or blindly acting it out, heedfulness (appamāda) means quietly noticing without clinging as anger, craving, or restlessness forms and dissolves. When awareness rests steady and unentangled—like a deep, clear lake—reactive habits lose their momentum on their own.",
   "crossStreamSynthesis": {
-    "yoga": "Agrees closely with Pātañjala Yoga on the need to steady a restless mind, restrain harmful impulses, and practice non-violence (ahiṃsā) and truthfulness. Diverges because the Dhammapada rejects a permanent eternal Self (ātman/puruṣa) and treats even deep meditative states as conditioned tools for ending craving rather than union with a timeless witness.",
-    "tantra": "Shares the focus on transforming raw energy—such as turning away from dullness toward wakeful vigor—and valuing direct inner realization over empty external ritual. Diverges sharply in method: the Dhammapada counsels strict sense restraint and cooling desire, whereas Śākta and Vajrayāna Tantra often work directly with desire and sensory experience as fuel for awakening.",
-    "kashmirShaivism": "Aligns with Kashmir Shaivism's insight that outer purity rituals are useless without inner clarity and that awareness shapes how the world is experienced. Diverges at the root: Kashmir Shaivism sees all phenomena as the joyful play of one supreme consciousness (Śiva), while the Dhammapada views conditioned existence as impermanent and unsatisfactory, aiming at cool extinguishment (nibbāna).",
-    "buddhism": "Sits at the heart of early Pāli Buddhism, distilling the Sutta Piṭaka's teachings on karma, the Noble Eightfold Path, and the three marks of existence into portable poetry. Later Mahāyāna schools like Madhyamaka and Zen keep its stress on non-clinging and mind-mastery, while expanding its ideal of personal liberation into universal compassion for all beings.",
-    "stoicism": "Mirrors Epictetus, Seneca, and Marcus Aurelius remarkably well: both teach that suffering comes from our own judgments and desires rather than external events, and both prize self-command over conquering others. Diverges on the ultimate horizon: Stoicism seeks calm alignment with rational cosmic nature (logos), whereas the Dhammapada aims to step completely out of the cycle of rebirth and conditioned existence."
+    "yoga": "Shares Pātañjala Yoga's emphasis on ethical restraint (yamas/sīla), taming a restless mind (citta-vritti / citta-bhāvanā), and non-harming (ahimsā). Diverges by rejecting any permanent unchanging Self (puruṣa or ātman), treating even deep concentration as a tool for seeing impermanence rather than union with an eternal soul.",
+    "tantra": "Shares Tantra's focus on working directly with everyday experience, speech, and mental energy rather than mere book learning. Diverges sharply in method: the Dhammapada urges cooling and uprooting craving (taṇhā) through restraint and dispassion, whereas Śākta and Kaula Tantra often harness desire and sensory intensity as fuel for awakening.",
+    "kashmirShaivism": "Shares Kashmir Shaivism's keen attention to how awareness contracts into egoic grasping or rests open and unshakeable. Diverges at the root: Kashmir Shaivism views all phenomena as the creative play of one supreme Consciousness (Śiva), while the Dhammapada treats all conditioned things as impermanent and points toward cooling craving into nibbāna.",
+    "buddhism": "Sits at the heart of the Pāli Khuddaka Nikāya as a distilled anthology of early Buddhist ethics and mind-training, echoing the Majjhima and Saṃyutta Nikāyas. Later Mahāyāna traditions (Madhyamaka, Yogācāra, Zen) keep its focus on mind as forerunner and non-hatred, while expanding emptiness (śūnyatā) and Bodhisattva compassion beyond the individual arahat ideal.",
+    "stoicism": "Strongly parallels Epictetus, Seneca, and Marcus Aurelius on guarding the mind, distinguishing what is up to us (our intentions and reactions) from what is not, and meeting anger or insult with calm self-mastery. Diverges in ultimate aim: Stoics align with a rational cosmos (Logos) and civic duty, while the Dhammapada aims at total release from rebirth and craving (nibbāna)."
   },
   "chapterOutline": [
     {
       "order": 1,
-      "headline": "Intention, Heedfulness, and Guarding the Mind",
-      "sectionScope": "Vaggas 1–3: Pairs (Yamakavagga, Dhp 1–20), Diligence (Appamādavagga, Dhp 21–32), The Mind (Cittavagga, Dhp 33–43)"
+      "headline": "Volume 1 Front Matter and Contents (Books I–XVII)",
+      "sectionScope": "Volume 1 Title Page, Editorial Note, and Table of Contents for Books I–XVII (orig-ch-01)"
     },
     {
       "order": 2,
-      "headline": "Fleeting Beauty, the Fool, and Wise Companions",
-      "sectionScope": "Vaggas 4–6: Flowers (Pupphavagga, Dhp 44–59), The Fool (Bālavagga, Dhp 60–75), The Astute (Paṇḍitavagga, Dhp 76–89)"
+      "headline": "Contents (Books XVIII–XXVI) and Introduction §§ 1–2",
+      "sectionScope": "Table of Contents for Books XVIII–XXVI; Introduction §§ 1–2 on Buddhist legends and parallels (orig-ch-02)"
     },
     {
       "order": 3,
-      "headline": "The Freed Sage, Meaningful Words, and Turning from Harm",
-      "sectionScope": "Vaggas 7–9: The Perfected Ones (Arahantavagga, Dhp 90–99), The Thousands (Sahassavagga, Dhp 100–115), Wickedness (Pāpavagga, Dhp 116–128)"
+      "headline": "Introduction § 3: Buddhist Legend Cycles",
+      "sectionScope": "Introduction § 3 covering infancy, mission, and canonical legend cycles (orig-ch-03)"
     },
     {
       "order": 4,
-      "headline": "Non-Violence, Aging, and Self-Reliance",
-      "sectionScope": "Vaggas 10–12: The Rod (Daṇḍavagga, Dhp 129–145), Old Age (Jarāvagga, Dhp 146–156), The Self (Attavagga, Dhp 157–166)"
+      "headline": "Introduction §§ 4–6b: Canon, Structure, and Motifs",
+      "sectionScope": "Introduction §§ 4–6b on Dhammapada's place in the Pāli Canon and Commentary structure (orig-ch-04)"
     },
     {
       "order": 5,
-      "headline": "Seeing Through the World, the Buddhas, and True Happiness",
-      "sectionScope": "Vaggas 13–15: The World (Lokavagga, Dhp 167–178), The Buddhas (Buddhavagga, Dhp 179–196), Happiness (Sukhavagga, Dhp 197–208)"
+      "headline": "Introduction §§ 6c–17: Story Motifs and Dating",
+      "sectionScope": "Introduction §§ 6c–17 on animal fables, saints' legends, and c. 450–500 CE dating (orig-ch-05)"
     },
     {
       "order": 6,
-      "headline": "Attachment, Mastering Anger, and Removing Inner Stains",
-      "sectionScope": "Vaggas 16–18: The Beloved (Piyavagga, Dhp 209–220), Anger (Kodhavagga, Dhp 221–234), Stains (Malavagga, Dhp 235–255)"
+      "headline": "Synopses of Book I: Pairs (Yamaka Vagga)",
+      "sectionScope": "Synopses of Stories I.1–I.14 covering Dhammapada vv. 1–20 (orig-ch-06)"
     },
     {
       "order": 7,
-      "headline": "Living by Principle, Walking the Path, and Everyday Wisdom",
-      "sectionScope": "Vaggas 19–21: The Just (Dhammaṭṭhavagga, Dhp 256–272), The Path (Maggavagga, Dhp 273–289), Miscellaneous (Pakiṇṇakavagga, Dhp 290–305)"
+      "headline": "Synopses of Book II (Heedfulness) and Book III (Thoughts)",
+      "sectionScope": "Synopses of Stories II.1–III.9 covering Dhammapada vv. 21–43 (orig-ch-07)"
     },
     {
       "order": 8,
-      "headline": "The Downward Path, Noble Endurance, and Uprooting Craving",
-      "sectionScope": "Vaggas 22–24: Hell (Nirayavagga, Dhp 306–319), Elephants (Nāgavagga, Dhp 320–333), Craving (Taṇhāvagga, Dhp 334–359)"
+      "headline": "Synopses of Book IV: Flowers (Stories 1–7)",
+      "sectionScope": "Synopses of King Udena conclusion and Book IV Stories IV.1–IV.7, vv. 44–52 (orig-ch-08)"
     },
     {
       "order": 9,
-      "headline": "The Restrained Mendicant and the True Brahmin",
-      "sectionScope": "Vaggas 25–26: Mendicants (Bhikkhuvagga, Dhp 360–382), Brahmins (Brāhmaṇavagga, Dhp 383–423)"
+      "headline": "Synopses of Books IV–VII: Flowers through Arahat",
+      "sectionScope": "Synopses of Stories IV.8–VII.10 covering Dhammapada vv. 53–99 (orig-ch-09)"
+    },
+    {
+      "order": 10,
+      "headline": "Synopses of Books VIII–XII: Thousands through Self",
+      "sectionScope": "Synopses of Stories VIII.1–XII.5 covering Dhammapada vv. 100–161 (orig-ch-10)"
+    },
+    {
+      "order": 11,
+      "headline": "Synopses of Books XIII–XVIII: World through Blemishes",
+      "sectionScope": "Synopses of Stories XIII.1–XVIII.10 covering Dhammapada vv. 167–252 (orig-ch-11)"
+    },
+    {
+      "order": 12,
+      "headline": "Synopses of Books XIX–XXV: Righteous through Monk",
+      "sectionScope": "Synopses of Stories XIX.1–XXV.12 covering Dhammapada vv. 256–382 (orig-ch-12)"
+    },
+    {
+      "order": 13,
+      "headline": "Synopses of Book XXVI and Book I Story 1 Begun",
+      "sectionScope": "Synopses of Book XXVI (vv. 383–423); Book I Pairs (Yamaka Vagga) Story I.1, v. 1 (orig-ch-13)"
+    },
+    {
+      "order": 14,
+      "headline": "Book I: Pairs — Mind as Forerunner (Stories I.1–I.4)",
+      "sectionScope": "Book I Stories I.1–I.4 covering Dhammapada vv. 1–4 (orig-ch-14)"
+    },
+    {
+      "order": 15,
+      "headline": "Book I: Pairs — Non-Hatred and Sense Restraint (Stories I.5–I.7)",
+      "sectionScope": "Book I Stories I.5–I.7 (Kosambi monks, Kāla brothers, Mahākāla) covering vv. 5–10 (orig-ch-15)"
+    },
+    {
+      "order": 16,
+      "headline": "Book I: Pairs — The Chief Disciples (Story I.8a–b)",
+      "sectionScope": "Book I Story I.8a–b (Sāriputta and Moggallāna) covering vv. 7–12 (orig-ch-16)"
+    },
+    {
+      "order": 17,
+      "headline": "Book I: Pairs — Essence vs. Non-Essence (Story I.8c–d)",
+      "sectionScope": "Book I Story I.8c–d (Sāriputta, Moggallāna, and Sañjaya) covering vv. 11–12 (orig-ch-17)"
+    },
+    {
+      "order": 18,
+      "headline": "Book I: Pairs — Nanda, Cunda, and Devadatta (Stories I.9–I.12)",
+      "sectionScope": "Book I Stories I.9–I.12 covering Dhammapada vv. 13–17 (orig-ch-18)"
+    },
+    {
+      "order": 19,
+      "headline": "Book I End and Book II: Heedfulness (King Udena Begun)",
+      "sectionScope": "Book I Stories I.13–I.14 (vv. 18–20); Book II Appamāda Vagga Story II.1a–b (v. 21) (orig-ch-19)"
+    },
+    {
+      "order": 20,
+      "headline": "Book II: Heedfulness — King Udena Cycle (Story II.1c–e)",
+      "sectionScope": "Book II Story II.1c–e (Udena, Vāsuladattā, and Ghosaka) covering vv. 21–23 (orig-ch-20)"
+    },
+    {
+      "order": 21,
+      "headline": "Book II: Heedfulness — Sāmāvatī and Māgandiyā (Story II.1f–h)",
+      "sectionScope": "Book II Story II.1f–h (Sāmāvatī's steadfastness and Māgandiyā's plot) covering vv. 21–23 (orig-ch-21)"
+    },
+    {
+      "order": 22,
+      "headline": "Book II: Heedfulness — Kumbhaghosaka and Little Wayman",
+      "sectionScope": "Book II Stories II.2–II.3 (The Voice of a Rich Man; Little Wayman) covering vv. 24–25 (orig-ch-22)"
+    },
+    {
+      "order": 23,
+      "headline": "Book II: Heedfulness — Simpletons' Holiday and Kassapa",
+      "sectionScope": "Book II Stories II.4–II.6 (Simpletons' Holiday; Kassapa the Great) covering vv. 26–29 (orig-ch-23)"
+    },
+    {
+      "order": 24,
+      "headline": "Book II: Heedfulness — How Magha Became Sakka",
+      "sectionScope": "Book II Stories II.7–II.9 (Magha, Arahatship, and Tissa) covering vv. 30–32 (orig-ch-24)"
+    },
+    {
+      "order": 25,
+      "headline": "Volume 2 and Book III: Thoughts (Citta Vagga, Stories III.1–III.5)",
+      "sectionScope": "Book III Stories III.1–III.5 (Elder Meghiya, Mind-Reader, Thought-Controlled) covering vv. 33–38 (orig-ch-25)"
+    },
+    {
+      "order": 26,
+      "headline": "Book III End and Book IV: Flowers (Stories IV.1–IV.3a)",
+      "sectionScope": "Book III Stories III.6–III.9 (vv. 39–43); Book IV Puppha Vagga Stories IV.1–IV.3a (vv. 44–46) (orig-ch-26)"
+    },
+    {
+      "order": 27,
+      "headline": "Book IV: Flowers — Viḍūḍabha and Husband-Honorer",
+      "sectionScope": "Book IV Stories IV.3b–IV.4 (Viḍūḍabha's Vengeance; Husband-Honorer) covering vv. 47–48 (orig-ch-27)"
+    },
+    {
+      "order": 28,
+      "headline": "Book IV: Flowers — Niggardly Kosiya and Visākhā",
+      "sectionScope": "Book IV Stories IV.5–IV.8a (Kosiya, Pāṭhika, and Marriage of Visākhā) covering vv. 49–53 (orig-ch-28)"
+    },
+    {
+      "order": 29,
+      "headline": "Book IV: Flowers — Marriage of Visākhā Continued",
+      "sectionScope": "Book IV Story IV.8b (Visākhā's generosity and wisdom) covering v. 53 (orig-ch-29)"
+    },
+    {
+      "order": 30,
+      "headline": "Book IV: Flowers — Ānanda, Godhika, and Sirigutta",
+      "sectionScope": "Book IV Stories IV.9–IV.12 covering Dhammapada vv. 54–59 (orig-ch-30)"
+    },
+    {
+      "order": 31,
+      "headline": "Book V: The Simpleton (Bāla Vagga, Stories V.1–V.2)",
+      "sectionScope": "Book V Stories V.1–V.2 (The King and the Poor Man; Rebellious Pupil) covering vv. 60–61 (orig-ch-31)"
+    },
+    {
+      "order": 32,
+      "headline": "Book V: The Simpleton — Pickpocket, Wise Fool, and Leper",
+      "sectionScope": "Book V Stories V.3–V.10 covering Dhammapada vv. 62–69 (orig-ch-32)"
+    },
+    {
+      "order": 33,
+      "headline": "Book V: The Simpleton — Jambuka and Ghost Tales",
+      "sectionScope": "Book V Stories V.11–V.14 (Jambuka, Snake-Ghost, Citta and Sudhamma) covering vv. 70–74 (orig-ch-33)"
+    },
+    {
+      "order": 34,
+      "headline": "Book V: The Simpleton — Seven-Year-Old Novice",
+      "sectionScope": "Book V Story V.15 (Seven-Year-Old Novice Wins All Hearts) covering v. 75 (orig-ch-34)"
+    },
+    {
+      "order": 35,
+      "headline": "Book VI: The Wise Man (Paṇḍita Vagga, Stories VI.1–VI.5)",
+      "sectionScope": "Book VI Stories VI.1–VI.5 (Spiritual Treasure, Channa, Kappina) covering vv. 76–80 (orig-ch-35)"
+    },
+    {
+      "order": 36,
+      "headline": "Book VI: The Wise Man — Unshaken as a Rock",
+      "sectionScope": "Book VI Stories VI.6–VI.7 (Unshaken as a Rock; After the Storm, Calm) covering vv. 81–82 (orig-ch-36)"
+    },
+    {
+      "order": 37,
+      "headline": "Book VI End and Book VII: The Arahat (Stories VII.1–VII.9)",
+      "sectionScope": "Book VI Stories VI.8–VI.11 (vv. 83–89); Book VII Arahanta Vagga Stories VII.1–VII.9 (vv. 90–98) (orig-ch-37)"
+    },
+    {
+      "order": 38,
+      "headline": "Book VII End and Book VIII: Thousands (Stories VIII.1–VIII.2)",
+      "sectionScope": "Book VII Story VII.10 (v. 99); Book VIII Sahassa Vagga Stories VIII.1–VIII.2 (Bāhiya) covering vv. 100–101 (orig-ch-38)"
+    },
+    {
+      "order": 39,
+      "headline": "Book VIII: Thousands — Conquer Yourself First (Stories VIII.3–VIII.9)",
+      "sectionScope": "Book VIII Stories VIII.3–VIII.9 (Kuṇḍalakesī, Gain and Loss, Sāriputta's Kin) covering vv. 102–109 (orig-ch-39)"
+    },
+    {
+      "order": 40,
+      "headline": "Book VIII: Thousands — Paṭācārā and Kisā Gotamī",
+      "sectionScope": "Book VIII Stories VIII.10–VIII.13 (Paṭācārā; Kisā Gotamī's Mustard Seed) covering vv. 110–113 (orig-ch-40)"
+    },
+    {
+      "order": 41,
+      "headline": "Book VIII End and Book IX: Evil (Pāpa Vagga, Stories IX.1–IX.6)",
+      "sectionScope": "Book VIII Story VIII.14 (vv. 114–115); Book IX Pāpa Vagga Stories IX.1–IX.6 (vv. 116–122) (orig-ch-41)"
+    },
+    {
+      "order": 42,
+      "headline": "Book IX: Evil — Small Deeds Accumulate (Stories IX.7–IX.11)",
+      "sectionScope": "Book IX Stories IX.7–IX.11 (Merchant Great-Wealth, Hunters, Jeweler) covering vv. 123–127 (orig-ch-42)"
+    },
+    {
+      "order": 43,
+      "headline": "Book IX End and Book X: The Rod (Daṇḍa Vagga, Stories X.1–X.7)",
+      "sectionScope": "Book IX Story IX.12 (v. 128); Book X Daṇḍa Vagga Stories X.1–X.7 covering vv. 129–137 (orig-ch-43)"
+    },
+    {
+      "order": 44,
+      "headline": "Book X: The Rod — Minister Santati and Sukha the Novice",
+      "sectionScope": "Book X Stories X.8–X.11 covering Dhammapada vv. 138–145 (orig-ch-44)"
+    },
+    {
+      "order": 45,
+      "headline": "Book XI: Old Age (Jarā Vagga, Stories XI.1–XI.5)",
+      "sectionScope": "Book XI Jarā Vagga Stories XI.1–XI.5 (Visākhā's Companions, Aged Nun) covering vv. 146–150 (orig-ch-45)"
+    },
+    {
+      "order": 46,
+      "headline": "Book XI End and Book XII: Self (Atta Vagga, Stories XII.1–XII.5)",
+      "sectionScope": "Book XI Stories XI.6–XI.9 (vv. 151–156); Book XII Atta Vagga Stories XII.1–XII.5 (vv. 157–161) (orig-ch-46)"
+    },
+    {
+      "order": 47,
+      "headline": "Book XII End and Book XIII: The World (Stories XIII.1–XIII.8)",
+      "sectionScope": "Book XII Stories XII.6–XII.10 (vv. 162–166); Book XIII Loka Vagga Stories XIII.1–XIII.8 (vv. 167–174) (orig-ch-47)"
+    },
+    {
+      "order": 48,
+      "headline": "Book XIII: The World — Ciñcā Falsely Accuses the Buddha",
+      "sectionScope": "Book XIII Story XIII.9 covering Dhammapada vv. 175–176 (orig-ch-48)"
+    },
+    {
+      "order": 49,
+      "headline": "Book XIII End and Book XIV: The Enlightened (Stories XIV.1–XIV.2a)",
+      "sectionScope": "Book XIII Stories XIII.10–XIII.11 (vv. 177–178); Book XIV Buddha Vagga Stories XIV.1–XIV.2a (vv. 179–181) (orig-ch-49)"
+    },
+    {
+      "order": 50,
+      "headline": "Book XIV: The Enlightened — The Twin Miracle",
+      "sectionScope": "Book XIV Story XIV.2b (The Twin Miracle and Descent from Heaven) covering v. 181 (orig-ch-50)"
+    },
+    {
+      "order": 51,
+      "headline": "Book XIV End and Book XV: Happiness (Sukha Vagga, Stories XV.1–XV.2)",
+      "sectionScope": "Book XIV Stories XIV.3–XIV.9 (vv. 182–196); Book XV Sukha Vagga Stories XV.1–XV.2 (vv. 197–200) (orig-ch-51)"
+    },
+    {
+      "order": 52,
+      "headline": "Book XV End and Book XVI: Objects of Affection (Piya Vagga)",
+      "sectionScope": "Book XV Stories XV.3–XV.8 (vv. 201–208); Book XVI Piya Vagga Stories XVI.1–XVI.6 (vv. 209–215) (orig-ch-52)"
+    },
+    {
+      "order": 53,
+      "headline": "Book XVI End and Book XVII: Anger (Kodha Vagga, Stories XVII.1–XVII.3)",
+      "sectionScope": "Book XVI Stories XVI.7–XVI.9 (vv. 216–220); Book XVII Kodha Vagga Stories XVII.1–XVII.3 (vv. 221–224) (orig-ch-53)"
+    },
+    {
+      "order": 54,
+      "headline": "Book XVII End and Book XVIII: Blemishes (Mala Vagga, Stories XVIII.1–4)",
+      "sectionScope": "Book XVII Stories XVII.4–XVII.8 (vv. 225–234); Book XVIII Mala Vagga Stories XVIII.1–XVIII.4 (vv. 235–240) (orig-ch-54)"
+    },
+    {
+      "order": 55,
+      "headline": "Book XVIII: Blemishes — Removing Inner Rust (Stories XVIII.5–XVIII.12)",
+      "sectionScope": "Book XVIII Mala Vagga Stories XVIII.5–XVIII.12 covering vv. 241–255 (orig-ch-55)"
+    },
+    {
+      "order": 56,
+      "headline": "Book XIX: The Righteous and Book XX: The Path (Stories XX.1–XX.7)",
+      "sectionScope": "Book XIX Dhammaṭṭha Vagga (vv. 256–272); Book XX Magga Vagga Stories XX.1–XX.7 (vv. 273–282) (orig-ch-56)"
+    },
+    {
+      "order": 57,
+      "headline": "Book XX End and Book XXI: Miscellaneous (Stories XXI.1–XXI.2)",
+      "sectionScope": "Book XX Stories XX.8–XX.12 (vv. 283–289); Book XXI Pakiṇṇaka Vagga Stories XXI.1–XXI.2 (vv. 290–291) (orig-ch-57)"
+    },
+    {
+      "order": 58,
+      "headline": "Book XXI End and Book XXII: Hell (Niraya Vagga, Stories XXII.1–4)",
+      "sectionScope": "Book XXI Stories XXI.3–XXI.9 (vv. 292–305); Book XXII Niraya Vagga Stories XXII.1–XXII.4 (vv. 306–309) (orig-ch-58)"
+    },
+    {
+      "order": 59,
+      "headline": "Book XXII End and Book XXIII: The Elephant (Nāga Vagga, Stories XXIII.1–5)",
+      "sectionScope": "Book XXII Stories XXII.5–XXII.9 (vv. 310–319); Book XXIII Nāga Vagga Stories XXIII.1–XXIII.5 (vv. 320–325) (orig-ch-59)"
+    },
+    {
+      "order": 60,
+      "headline": "Book XXIII End and Book XXIV: Craving (Taṇhā Vagga, Stories XXIV.1–6)",
+      "sectionScope": "Book XXIII Stories XXIII.6–XXIII.8 (vv. 326–333); Book XXIV Taṇhā Vagga Stories XXIV.1–XXIV.6 (vv. 334–344) (orig-ch-60)"
+    },
+    {
+      "order": 61,
+      "headline": "Book XXIV End and Book XXV: The Monk (Story XXV.1)",
+      "sectionScope": "Book XXIV Stories XXIV.7–XXIV.12 (vv. 345–359); Book XXV Bhikkhu Vagga Story XXV.1 (vv. 360–361) (orig-ch-61)"
+    },
+    {
+      "order": 62,
+      "headline": "Book XXV: The Monk — Sense Restraint and Contentment (Stories XXV.2–10)",
+      "sectionScope": "Book XXV Bhikkhu Vagga Stories XXV.2–XXV.10 covering vv. 362–379 (orig-ch-62)"
+    },
+    {
+      "order": 63,
+      "headline": "Book XXV End and Book XXVI: The Brahman (Stories XXVI.1–XXVI.2)",
+      "sectionScope": "Book XXV Stories XXV.11–XXV.12 (vv. 380–382); Book XXVI Brāhmaṇa Vagga Stories XXVI.1–XXVI.2 (vv. 383–384) (orig-ch-63)"
+    },
+    {
+      "order": 64,
+      "headline": "Book XXVI: The Brahman — True Nobility (Stories XXVI.3–XXVI.21)",
+      "sectionScope": "Book XXVI Brāhmaṇa Vagga Stories XXVI.3–XXVI.21 covering vv. 385–405 (orig-ch-64)"
+    },
+    {
+      "order": 65,
+      "headline": "Book XXVI: The Brahman — Non-Clinging and Patience (Stories XXVI.22–32)",
+      "sectionScope": "Book XXVI Brāhmaṇa Vagga Stories XXVI.22–XXVI.32 covering vv. 406–413 (orig-ch-65)"
+    },
+    {
+      "order": 66,
+      "headline": "Book XXVI: The Brahman — Jotika and Jaṭila (Story XXVI.33)",
+      "sectionScope": "Book XXVI Brāhmaṇa Vagga Story XXVI.33 covering vv. 414–416 (orig-ch-66)"
+    },
+    {
+      "order": 67,
+      "headline": "Book XXVI: The Brahman — Aṅgulimāla and Final Verses (Stories XXVI.34–40)",
+      "sectionScope": "Book XXVI Stories XXVI.34–XXVI.40 covering Dhammapada vv. 417–423; Index opening (orig-ch-67)"
+    },
+    {
+      "order": 68,
+      "headline": "General Index to Volumes 28–30 (Part 1: A–K)",
+      "sectionScope": "General Index entries A through K across all three volumes (orig-ch-68)"
+    },
+    {
+      "order": 69,
+      "headline": "General Index to Volumes 28–30 (Part 2: K–S)",
+      "sectionScope": "General Index entries K through S across all three volumes (orig-ch-69)"
+    },
+    {
+      "order": 70,
+      "headline": "General Index (Part 3: T–Z) and Warren Memorial Note",
+      "sectionScope": "General Index entries T through Z and Henry Clarke Warren biographical sketch (orig-ch-70)"
+    },
+    {
+      "order": 71,
+      "headline": "Harvard Oriental Series Descriptive Catalog",
+      "sectionScope": "Descriptive list of Harvard Oriental Series Volumes 1–30 (orig-ch-71)"
+    },
+    {
+      "order": 72,
+      "headline": "Series Announcements, Library List, and Colophon",
+      "sectionScope": "Publisher announcements, public library distribution list, and colophon (orig-ch-72)"
     }
   ]
 }

@@ -205,7 +205,10 @@ Exact schema per `ch-XX.json`:
 After writing all files in this chunk, call `finish` with "done"."""
             return await agent(prompt=ch_prompt, schema={"type": "string"}, role=f"{bid} Ch {nums}")
 
-        await parallel(chunks, run_chunk)
+        for wave_idx in range(0, len(chunks), 8):
+            wave = chunks[wave_idx:wave_idx + 8]
+            log(f"{bid} · Wave {wave_idx // 8 + 1}/{(len(chunks) + 7) // 8} ({len(wave)} chunks)")
+            await parallel(wave, run_chunk)
 
     # 3. Extras (Faithful Mind Map + 18-22 Idea Cards + Original Text Analogies)
     extras_path = bdir / "extras.json"

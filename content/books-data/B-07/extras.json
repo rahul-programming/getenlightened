@@ -1,135 +1,135 @@
 {
   "mindMap": {
     "label": "The Dhammapada",
-    "description": "From the standpoint of open first-person awareness, The Dhammapada reveals how every experience of distress or ease is shaped moment by moment by intention before any outer action occurs. Across 423 verses and 26 chapters (vaggas), the text traces how steady heedfulness, non-violence, and clear insight into impermanence quiet the restless mind. Rather than relying on birth, ritual, or external authority, freedom is realized directly in the present knowing space by uprooting craving and anger at their source.",
+    "description": "In open, neutral awareness, I observe how thoughts, impulses, and intentions precede every word and deed, shaping suffering or ease before any outward action occurs. By replacing carelessness, anger, and craving with steady heedfulness (appamāda), ethical restraint (sīla), and clear seeing (paññā), reactive habits lose their momentum and quiet freedom (nibbāna) becomes directly known.",
     "children": [
       {
-        "label": "1. Intention, Heedfulness, and Mind-Taming",
-        "description": "The opening three chapters (Yamakavagga, Appamādavagga, and Cittavagga) establish that mind and intention (cetanā) are the forerunner of all experience. Because an unguarded mind darts impulsively toward greed and anger, steady heedfulness (appamāda) is required to protect and straighten attention.",
+        "label": "Canon, Text & Commentary Architecture",
+        "description": "Preserved within the Khuddaka Nikāya of the Pāli Tipiṭaka, The Dhammapada gathers 423 concise verses into 26 thematic chapters (vaggas), presented in clear modern English by Gil Fronsdal. In the Theravāda tradition, these stanzas are paired with the 5th-century Dhammapada-aṭṭhakathā (translated by E. W. Burlingame as Buddhist Legends), which attaches 299 narrative frame stories.",
         "children": [
           {
-            "label": "Intention Precedes Experience (Dhp 1–2)",
-            "description": "In Yamakavagga (verses 1–2), all phenomena are preceded by mind (manopubbaṅgamā dhammā), which Gil Fronsdal renders as intention being the leader of all things. Buddhaghosa's Dhammapada-aṭṭhakathā illustrates this through the contrasting stories of Cakkhupāla and Maṭṭhakuṇḍalī, showing how inner motive determines karmic fruit. This parallels Stoic psychology, where inner judgment rather than external events governs suffering."
+            "label": "Tipiṭaka & Khuddaka Nikāya",
+            "description": "The Dhammapada sits in the Khuddaka Nikāya (Lesser Collection) of the Sutta Piṭaka alongside the Jātakas, Udāna, and Sutta Nipāta. Its 423 verses function as a distilled anthology of early Buddhist ethics and mind-training gathered from across the canon. Like the Stoic Enchiridion, it compresses vast philosophical treatises into memorable daily maxims."
           },
           {
-            "label": "Heedfulness as the Deathless Path (Appamāda)",
-            "description": "Appamādavagga (Dhp 21–32) declares heedfulness (appamāda) the path to the deathless state (amata), while negligence is the path of death. In the commentary, Queen Sāmāvatī's watchful serenity contrasts with Māgandiyā's careless spite, underscoring wakeful care in daily life. Similar to Pātañjala Yoga's call for unbroken practice (abhyāsa), heedfulness keeps awareness from slipping into automatic habit."
+            "label": "26 Thematic Vaggas",
+            "description": "The anthology is organized into 26 topical chapters ranging from Pairs (Yamaka Vagga) and Heedfulness (Appamāda Vagga) to Craving (Taṇhā Vagga) and The Brahman (Brāhmaṇa Vagga). Each vagga groups verses around a specific psychological or ethical theme, moving from foundational mental discipline to final liberation. Gil Fronsdal's translation preserves this brisk, direct poetic cadence without archaic phrasing."
           },
           {
-            "label": "Guarding the Restless Mind (Cittavagga)",
-            "description": "Cittavagga (Dhp 33–43) describes the mind as trembling, fickle, and difficult to restrain, like a fish pulled from water onto dry ground. The verses instruct the practitioner to guard the mind like a frontier fortress and straighten it as a fletcher straightens an arrow. Unlike Kashmir Shaivism, which celebrates spontaneous mental play as Śiva, early Buddhism treats the untrained mind as a source of peril requiring disciplined taming."
+            "label": "Dhammapada-aṭṭhakathā & Jātaka Structure",
+            "description": "Compiled in Sri Lanka around 450–500 CE, the Dhammapada Commentary embeds most verses in an eight-part Jātaka-style frame: citing the gāthā, naming the subject, narrating the Story of the Present (paccuppanna-vatthu), noting spiritual fruits, and revealing the Story of the Past (atīta-vatthu). Unlike Vedic commentaries that prioritize word-by-word glosses, the Pāli commentary treats narrative as the primary vehicle of meaning. This mirrors how Tantric siddha hagiographies use vivid human drama to ground abstract realization."
           },
           {
-            "label": "The Well-Roofed Mind vs. Leaky Habits",
-            "description": "Verses 13–14 contrast an undeveloped mind—like a poorly thatched house where rain seeps in—with a well-developed mind that remains dry against the downpour of lust. The commentary links this to Nanda's struggle with sensual longing before his meditative steadiness matured. In both early Buddhism and Stoicism, inner fortification prevents passing impressions from flooding the heart."
+            "label": "Kammabala & Past-Life Causality",
+            "description": "A central motif of the Commentary is kammabala—the unstoppable force of past intentional deeds (puñña and apuñña) across rebirths. Stories like Ghosaka (II.1) and Moggallāna (X.7) illustrate that no deity or ritual erases past actions, and even awakened saints experience residual physical consequences. This echoes Yoga's concept of saṃskāras (deep mental impressions), while diverging from Kashmir Shaivism's doctrine of grace (śaktipāta) dissolving bondage."
           },
           {
-            "label": "Seeing Reality vs. Mistaking Appearance (Dhp 11–12)",
-            "description": "Yamakavagga warns that mistaking the unessential for the essential keeps beings trapped in wrong intention, whereas seeing the essential as essential leads to clarity. In the Pāli tradition, this points to discerning wholesome mental states from seductive distractions before acting. This mirrors Yogic discrimination (viveka), though aimed here at ethical clarity rather than an eternal Witness."
+            "label": "Cross-Regional Recensions & Folk Motifs",
+            "description": "Beyond the Pāli version, Sanskrit-derived Chinese Dharmapada collections (from 223 CE) and the Tibetan Udānavarga attest to the anthology's pan-Asian reach. Burlingame's Introduction (§§ 6b–17) catalogs shared folk motifs—such as the luck-child, the Act of Truth (saccakiriyā), and animal fables—linking Indian storytelling with wider world literature. Yet beneath the folkloric humor and drama, every narrative bends back toward mental clarity and ethical awakening."
           }
         ]
       },
       {
-        "label": "2. Discernment, Companionship, and Impermanence",
-        "description": "Chapters on Flowers, The Fool, The Astute, Old Age, and The World contrast unreflective habit with clear-eyed discernment. By observing how bodies, flowers, and worldly praise fade, a wise person chooses noble companionship and stops chasing illusions.",
+        "label": "Mind as Forerunner & Heedfulness",
+        "description": "The opening three books establish that mental intention precedes all experience and that steady, alert watchfulness (appamāda) is the dividing line between bondage and freedom. Rather than trying to control external fortune, the practitioner trains attention at its source.",
         "children": [
           {
-            "label": "Fleeting Beauty and the Bee's Example (Pupphavagga)",
-            "description": "Pupphavagga (Dhp 44–59) compares human life to fragile blossoms swept away by death even while gathering sense pleasures. Verse 49 praises the sage who moves through a village like a bee taking nectar without harming the flower's color or scent. Classical commentators note this models non-exploitative mendicancy, echoing Yoga's aparigraha (non-grasping)."
+            "label": "Mind Precedes All Things (vv. 1–2)",
+            "description": "The Yamaka Vagga opens by declaring mind (manas) the forerunner of all phenomena: a corrupted mind brings suffering like a cartwheel following an ox's hoof, while a clear mind brings happiness like an inseparable shadow. Stories I.1 (Cakkhupāla) and I.2 (Maṭṭhakuṇḍalī) show that intention—not physical sight or outward ritual—determines kammic fruit. In Pātañjala Yoga and Stoicism alike, inner intention (cetanā / prohairesis) is similarly placed above external events."
           },
           {
-            "label": "The Fool vs. The Astute (Bālavagga & Paṇḍitavagga)",
-            "description": "Bālavagga (Dhp 60–75) depicts the fool as one who does not recognize their own foolishness and mistakes sweet-tasting evil for honey until it ripens into pain. Paṇḍitavagga (Dhp 76–89) counters that one should follow a wise friend who points out faults as if revealing hidden treasure. Stoic mentors like Seneca similarly warn that foolish company reinforces vice while honest counsel heals."
+            "label": "The Trembling Mind (Citta Vagga, vv. 33–43)",
+            "description": "Book III compares the untrained mind to a quivering fish pulled onto dry land, hard to restrain and quick to chase whatever it wants. Yet once guarded and focused, that same mind brings greater protection than mother or father, whereas an ill-directed mind harms worse than any enemy (v. 42). Story III.2 shows a monk overcoming fear of impure thoughts by facing them with steady awareness rather than fleeing."
           },
           {
-            "label": "Seeing Through Aging and the Body (Jarāvagga)",
-            "description": "Jarāvagga (Dhp 146–156) strips away vanity by calling the body a painted puppet, a city of bones plastered with flesh and blood that inevitably decays. Verses 153–154 record the Buddha's exclamation upon awakening: seeing the housebuilder (craving) and shattering the rafters of ignorance. While Tantra often sacralizes the body as a temple of energy, the Dhammapada uses bodily impermanence to loosen attachment."
+            "label": "Appamāda vs. Pamāda (vv. 21–32)",
+            "description": "The Appamāda Vagga calls heedfulness (appamāda) the path to the deathless (nibbāna) and heedlessness (pamāda) the path of death. Heedfulness is not anxious tension, but continuous, wakeful care toward what the mind is doing in the present moment. Both Early Buddhism and Epictetus's Stoicism treat this moment-to-moment vigilance (prosochē) as the indispensable root of freedom."
           },
           {
-            "label": "Seeing the World as a Mirage (Lokavagga)",
-            "description": "Lokavagga (Dhp 167–178) urges looking upon the world as a bubble or a mirage (Dhp 170) so the king of death cannot find one. Verse 174 remarks that most people are blind, and only a few see clearly like birds escaping a net. This resonates with Mahāyāna Buddhism's later emphasis on the illusory nature of conditioned appearances, grounded here in direct sobriety."
+            "label": "Awakening in Ordinary & Humble Lives",
+            "description": "Commentary Story II.1 (the King Udena cycle) contrasts Queen Sāmāvatī's unshakable heedfulness and loving-kindness (mettā) with Māgandiyā's consuming hatred. In Story II.3, Little Wayman (Cūḷapanthaka)—unable to memorize a single verse—attains Arahatship simply by rubbing a clean cloth with mindful attention and seeing impermanence. These accounts prove that awakening depends on direct awareness, not scholarly brilliance or monastic rank."
           },
           {
-            "label": "The Perfected Sage Beyond Trace (Arahantavagga)",
-            "description": "Arahantavagga (Dhp 90–99) portrays the freed sage (arahant) as untroubled by loss or gain, whose track cannot be traced like birds flying through the sky. Having abandoned all accumulation and mastered the senses, the sage is calm in mind, speech, and action. This state of unshakeable equanimity parallels the Stoic sage's tranquility, yet transcends all rebirth."
+            "label": "Sense Restraint & Vigilance (vv. 7–14)",
+            "description": "Using the twin verses on Mahākāla and Cūḷakāla (I.6, vv. 7–8) and Nanda (I.9, vv. 13–14), Book I warns that an unguarded mind is pierced by lust just as rain pours through a poorly thatched roof. Guarding the sense doors (indriya-saṃvara) starves reactive craving before it solidifies into action. Unlike Tantric methods that intentionally stir sensory intensity, the Dhammapada counsels cool, steady restraint."
           }
         ]
       },
       {
-        "label": "3. Non-Violence, Anger, and Self-Mastery",
-        "description": "Across The Thousands, The Rod, The Self, The Beloved, Anger, and Elephants, the text builds an ethic of radical harmlessness and inner command. True strength is measured not by dominating others or winning battles, but by conquering anger and becoming one's own steady refuge.",
+        "label": "Ethical Restraint, Non-Hatred & Self-Reliance",
+        "description": "Across the middle chapters, ethical conduct (sīla) is framed not as obedience to external commands, but as practical self-protection and universal non-harming. Hatred, violence, and hidden faults are dismantled through personal responsibility.",
         "children": [
           {
-            "label": "Non-Hatred Ends Hatred (Dhp 5 & Kodhavagga)",
-            "description": "Verse 5 states a foundational rule: hatred never ends through hatred; only non-hatred (avera) puts it to rest. Kodhavagga (Dhp 221–234) expands this by comparing a person who checks rising anger to a skilled charioteer holding back a lurching chariot (Dhp 222). Buddhaghosa's commentary pairs verse 5 with the story of two feuding co-wives whose cycle of vengeance ends only through forgiveness, mirroring Marcus Aurelius's counsel against retaliation."
+            "label": "Non-Hatred Ends Hatred (v. 5 & I.5)",
+            "description": "Verse 5 delivers a foundational ethical law: hatred is never appeased by hatred in this world; only non-hatred (avera) brings it to rest. In Story I.5, quarreling monks at Kosambi stop fighting only when reminded that all beings share the same mortality (v. 6). This directly parallels Stoic forbearance toward wrongdoers, grounded here in seeing the shared fragility of life."
           },
           {
-            "label": "Empathy as the Root of Non-Violence (Daṇḍavagga)",
-            "description": "Daṇḍavagga (Dhp 129–145) grounds ethics in shared vulnerability: every being trembles at the rod and loves life, so one should neither kill nor cause others to kill. Harsh speech rebounds like a struck bronze gong (Dhp 134), whereas silence and gentleness bring peace. This directly aligns with Pātañjala Yoga's first restraint, ahiṃsā (non-harming in thought, word, and deed)."
+            "label": "Non-Harming & The Rod (Daṇḍa Vagga, vv. 129–145)",
+            "description": "Book X observes that every living being trembles at the rod and loves life, so one should take oneself as the measure and neither kill nor cause others to kill (vv. 129–130). True safety cannot be won by harming others for personal pleasure, as shown by Minister Santati and Sukha the Novice (X.8–11). This aligns closely with Yoga's first yama, ahiṃsā (non-violence)."
           },
           {
-            "label": "Self-Reliance Without a Permanent Soul (Attavagga)",
-            "description": "Attavagga (Dhp 157–166) declares that oneself is one's own refuge (attā hi attano nātho) and urges taming oneself before advising others. Verse 103 in Sahassavagga adds that conquering oneself is far greater than conquering a thousand men a thousand times in battle. Commentators clarify that 'self' (atta) here means practical moral agency, harmonizing with non-self (anattā) while differing from Kashmir Shaivism's universal Self."
+            "label": "Reining in Anger (Kodha Vagga, vv. 221–234)",
+            "description": "The Kodha Vagga likens someone who checks rising anger to a skilled charioteer holding back a speeding chariot, while others merely hold the reins (v. 222). Conquer anger with non-anger, stinginess with generosity, and falsehood with truth (v. 223). Conquering oneself in this way is praised above defeating a thousand warriors in battle (v. 103)."
           },
           {
-            "label": "The Sorrow Born of Clinging to the Beloved (Piyavagga)",
-            "description": "Piyavagga (Dhp 209–220) observes that from what is held dear (piya) arise grief and fear, so one who is free from attachment has neither sorrow nor fear. Buddhaghosa's commentary recounts Visākhā's grief over her granddaughter's death to show how clinging multiplies vulnerability. This creates a sharp contrast with householder devotion, aligning more closely with Stoic detachment from externals."
+            "label": "Accumulation of Small Deeds & Inner Rust",
+            "description": "The Pāpa Vagga (vv. 116–128) warns against underestimating small wrongs, noting that a water jar fills drop by drop. Similarly, the Mala Vagga (vv. 235–255) compares inner blemishes to rust that corrodes the very iron from which it arises, and urges purifying oneself bit by bit like a silversmith refining silver (v. 239). Because intention (cetanā) defines guilt (IX.7), outer rituals cannot cleanse an unguarded heart."
           },
           {
-            "label": "Noble Endurance Like the Tusker (Nāgavagga)",
-            "description": "Nāgavagga (Dhp 320–333) compares the patient sage enduring verbal abuse to a great elephant enduring arrows in battle (Dhp 320). Just as a tamed elephant carries the king into combat, a tamed person is the noblest among beings. Both early Buddhism and Stoicism prize this uncomplaining endurance of insults as the hallmark of inner sovereignty."
+            "label": "Oneself as Own Refuge (Atta Vagga, vv. 157–166)",
+            "description": "Book XII insists that each person is their own refuge (attā hi attano nātho) and that no one else can purify or defile another (vv. 160, 165). Doing what is harmful is easy, while doing what is wholesome and beneficial is hard (v. 163). While commentary stories also honor devotion to the Buddha, the verses themselves place full agency squarely on personal practice."
           }
         ]
       },
       {
-        "label": "4. The Path, Uprooting Craving, and Inner Purification",
-        "description": "The Dhammapada diagnoses how unwholesome habits stain the mind and bind beings to suffering, while mapping the exact route to freedom. Through the Noble Eightfold Path, clear insight into the three marks of existence, and cutting craving at its root, inner stains are burned away.",
+        "label": "Impermanence, Aging & Uprooting Craving",
+        "description": "Clear seeing (paññā) confronts aging, loss, and death directly rather than masking them with distraction. By seeing all conditioned things as impermanent and unsatisfactory when clung to, the root of craving (taṇhā) is severed.",
         "children": [
           {
-            "label": "The Noble Eightfold Path and Three Marks (Maggavagga)",
-            "description": "Maggavagga (Dhp 273–289) identifies the Eightfold Path as the best of paths and the Four Noble Truths as the best of truths. Verses 277–279 state the three marks of conditioned existence: all conditioned things are impermanent (anicca) and unsatisfactory (dukkha), and all phenomena are non-self (anattā). Seeing this with wisdom turns one away from suffering, distinguishing Buddhism from eternalist Yoga metaphysics."
+            "label": "Flowers & Fleeting Beauty (Puppha Vagga, vv. 44–59)",
+            "description": "Book IV compares human life to delicate flowers gathered before death sweeps the gatherer away like a flood sweeping a sleeping village (v. 47). Yet like a bee taking nectar without harming the flower's color or scent, a sage moves through the village without clinging or causing harm (v. 49). Even the fragrance of virtue travels against the wind, outlasting sandalwood and jasmine (v. 54)."
           },
           {
-            "label": "Craving as a Creeping Vine (Taṇhāvagga)",
-            "description": "Taṇhāvagga (Dhp 334–359) warns that in a heedless person, craving (taṇhā) grows like a māluvā creeper that wraps around and chokes a tree. Unlike a tree cut down while its root remains intact, sorrow returns again and again unless latent craving is pulled up by the root (Dhp 338). While Śākta Tantra may harness desire as a vehicle, the Dhammapada insists on cutting craving's root completely."
+            "label": "Aging & The City of Bones (Jarā Vagga, vv. 146–156)",
+            "description": "The Jarā Vagga strips away vanity by describing the body as a painted puppet and a city built of bones, plastered with flesh and blood, housing aging and death (vv. 147–150). Seeing this fragile structure clearly—as in the stories of Visākhā's companions and the aged nun (XI.1–5)—dissolves sensual infatuation. Verses 153–154 celebrate the 'housebuilder' (craving) being seen and the rafters shattered."
           },
           {
-            "label": "Removing Inner Stains Like a Silversmith (Malavagga)",
-            "description": "Malavagga (Dhp 235–255) likens spiritual practice to a silversmith blowing away impurities from silver bit by bit, moment by moment (Dhp 239). Just as rust eats away the iron from which it arises, one's own unwholesome deeds lead one to a bad end. The commentary notes this gradual, patient purification counters any notion of instant ritual absolution."
+            "label": "Grief & Impermanence (VIII.12–13)",
+            "description": "In Book VIII, Paṭācārā and Kisā Gotamī lose their entire families to sudden tragedy. Sent by the Buddha to fetch a mustard seed from a house untouched by death, Kisā Gotamī discovers that death visits every home, transforming private grief into universal insight into impermanence (anicca). One day spent seeing the rise and fall of things outweighs a hundred years of blind existence (v. 113)."
           },
           {
-            "label": "Momentum of Good and Harmful Deeds (Pāpavagga & Nirayavagga)",
-            "description": "Pāpavagga (Dhp 116–128) teaches that neither good nor evil should be underestimated, for even small drops of water fill a large jar over time (Dhp 121–122). Nirayavagga (Dhp 306–319) warns that false speech, hypocrisy, and harming the innocent lead downward to torment. This underscores the Pāli doctrine of kamma as moral momentum rather than arbitrary divine punishment."
+            "label": "The Eightfold Path & Three Marks (Magga Vagga)",
+            "description": "Book XX declares the Noble Eightfold Path the best of paths and the Four Noble Truths the best of truths (v. 273). Verses 277–279 state the three marks of existence: all conditioned phenomena are impermanent (anicca), all conditioned phenomena are unsatisfactory (dukkha), and all dhammas are not-self (anattā). Here Buddhism diverges sharply from Pātañjala Yoga and Advaita/Shaiva systems that posit an eternal Self (puruṣa or Śiva)."
           },
           {
-            "label": "The Path of Effort Over Ritual (Maggavagga Dhp 276)",
-            "description": "Verse 276 reminds practitioners that Buddhas only point the way; each person must make the effort themselves (tumhehi kiccam ātappaṃ). Outer austerities, matted hair, or recitation cannot cleanse someone who has not conquered doubt and clinging. This personal responsibility echoes early Yoga's disciplined effort (tapas) while rejecting Vedic ritualism."
+            "label": "Cutting the Vine of Craving (Taṇhā Vagga)",
+            "description": "Book XXIV compares craving (taṇhā) to a spreading Māluvā creeper that chokes the heedless mind, binding beings tighter than fetters of iron, wood, or rope (vv. 334, 345). If the root of craving remains intact, cut-down sorrow grows back again like a felled tree (v. 338). Liberation comes only by uprooting thirst across past, present, and future (v. 348)."
           }
         ]
       },
       {
-        "label": "5. True Character Over Outward Status",
-        "description": "In The Just, The Buddhas, Happiness, Mendicants, and Brahmins, the anthology redefines spiritual nobility from the inside out. Birth, robes, titles, and scripted learning mean nothing without truthfulness, contentment, and freedom from craving.",
+        "label": "The Awakened Ideal & True Nobility",
+        "description": "The closing chapters contrast foolishness with wisdom and redefine spiritual nobility. Rather than caste, outer austerity, or monastic robes, inner stillness, harmlessness, and non-clinging mark the true sage.",
         "children": [
           {
-            "label": "Being Just Without Haste or Bias (Dhammaṭṭhavagga)",
-            "description": "Dhammaṭṭhavagga (Dhp 256–272) declares that one is not established in Dhamma by deciding matters rashly, nor is one an elder merely because of grey hair. True justice belongs to one who weighs both right and wrong calmly, without partiality or violence. Similarly, verse 268 notes that silence alone does not make one a sage (muni) if confusion remains inside."
+            "label": "The Simpleton vs. The Wise (Bāla & Paṇḍita Vaggas)",
+            "description": "Books V and VI contrast the simpleton (bāla)—who mistakes sweet-tasting evil for honey until it ripens into agony (v. 69)—with the wise person (paṇḍita), who welcomes honest correction as if shown a hidden treasure (v. 76). Like a solid rock unshaken by wind, the wise remain steady amid praise and blame (v. 81). Wisdom grows through noble friendship (kalyāṇa-mitta) and delighting in truth (dhammapīti)."
           },
           {
-            "label": "The True Mendicant (Bhikkhuvagga)",
-            "description": "Bhikkhuvagga (Dhp 360–382) states that wearing a patchwork robe does not make a true bhikkhu; rather, restraint of eye, ear, tongue, and mind defines the mendicant. Even a young monk devoted to the teaching illuminates the world like the moon freed from clouds (Dhp 382). Buddhaghosa links verse 362 to a monk who practiced quiet contentment, reflecting early monastic ideals of simplicity."
+            "label": "The Arahat & Unshakable Peace (vv. 90–99, 197–208)",
+            "description": "The Arahanta Vagga portrays the awakened one as having crossed the journey, free of grief and mental taints (āsavas), leaving no track in the sky like birds in flight (vv. 90–93). In the Sukha Vagga, true happiness is living without hatred among the hateful and owning nothing—like the radiant gods who feed on joy (vv. 197, 200). Health is the greatest gain, contentment the greatest wealth, and nibbāna the highest bliss (v. 204)."
           },
           {
-            "label": "Redefining the True Brahmin (Brāhmaṇavagga)",
-            "description": "Brāhmaṇavagga (Dhp 383–423), the longest chapter, radically redefines 'brahmin' from a hereditary caste title to an inner moral and spiritual attainment. Verse 393 insists one is not a brahmin by matted hair, lineage, or birth, but by truthfulness, harmlessness, and non-clinging. This direct critique of caste privilege parallels later Mahāyāna and Tantric rejections of birth-based purity."
+            "label": "The Bhikkhu's Inner Discipline (vv. 360–382)",
+            "description": "Book XXV emphasizes that wearing a patched robe does not make a monk (bhikkhu) if greed and deceit remain. True monastic life means restraining eye, ear, tongue, body, and mind (vv. 360–361), living content with little, and pairing calm meditation (jhāna) with clear wisdom (paññā, v. 372). Seeing the rise and fall of the five aggregates (khandhas) brings pure, unconditioned joy (v. 374)."
           },
           {
-            "label": "True Happiness Beyond Enmity (Sukhavagga)",
-            "description": "Sukhavagga (Dhp 197–208) opens with the joyous refrain that we live happily without hate among those who hate, and without greed among the greedy. Verse 204 calls health the greatest gain, contentment the greatest wealth, trust the best kinship, and nibbāna the highest bliss. Unlike hedonistic pursuit, this happiness arises from the absence of feverish craving."
+            "label": "Redefining the True Brāhmaṇa (vv. 383–423)",
+            "description": "The final and longest chapter (41 verses) radically redefines the brāhmaṇa (brahman). Neither birth, family lineage, nor matted hair makes a person noble; only truth, harmlessness, patience under abuse, and freedom from craving earn that name (vv. 393–396, 399). By closing here, The Dhammapada opens the highest spiritual ideal to any person regardless of social rank."
           },
           {
-            "label": "The Rare Awakening of the Buddhas (Buddhavagga)",
-            "description": "Buddhavagga (Dhp 179–196) summarizes the timeless teaching of all Buddhas in verse 183: refrain from all evil, cultivate the good, and purify one's own mind. It rejects taking refuge in mountains, forests, or shrines out of fear, pointing instead to the Triple Gem—Buddha, Dhamma, and Saṅgha—and seeing the Four Noble Truths. This grounds devotion in clear understanding rather than superstition."
+            "label": "Transformation of the Fallen (Aṅgulimāla & Nāga)",
+            "description": "In Story XXVI.39, the notorious serial killer Aṅgulimāla abandons violence, attains Arahatship, and endures stoning with patient non-retaliation—showing that past evil cannot block present awakening when craving ceases. Similarly, the Nāga Vagga (vv. 320–333) compares the patient sage enduring harsh words to a battle-tested elephant enduring arrows. Even the deepest conditioning yields to resolute mindfulness and compassion."
           }
         ]
       }
@@ -139,148 +139,148 @@
     {
       "id": "ic-01",
       "type": "mental-model",
-      "title": "Intention as the Forerunner (Cetanā)",
-      "content": "The opening two verses of The Dhammapada teach that intention comes before every word and deed. If a person speaks or acts with a corrupted intention, suffering follows them like a cartwheel follows the hoof of the ox pulling it. If a person speaks or acts with a clear, kind intention, happiness follows them like a shadow that never leaves. Moral quality lives in the inner motive before any outer action appears. Changing one's experience therefore starts by noticing what moves the heart."
+      "title": "Mind as Forerunner of Experience",
+      "content": "The opening two verses of The Dhammapada teach that mind (manas) precedes all actions and experiences. If we speak or act with a corrupted mind, suffering follows just as a heavy cartwheel follows the hoof of the ox pulling it. If we speak or act with a clear, steady mind, ease follows like our own shadow that never leaves. This means our inner intention shapes our lived reality more decisively than outer events."
     },
     {
       "id": "ic-02",
       "type": "mental-model",
-      "title": "Guarding the Frontier City",
-      "content": "Verse 40 and verse 315 compare the body and mind to a border fortress that must be guarded both inside and out. Just as a watchman at a city gate checks who enters and leaves, a practitioner watches what enters through the eyes, ears, and thoughts. If the gate is left open, greed and anger slip in and overwhelm the mind. When the fortress is well-guarded, a person rests safely even amid external turmoil."
+      "title": "Heedfulness as Continuous Watchfulness",
+      "content": "In the Appamāda Vagga, heedfulness (appamāda) is called the path to the deathless, while heedlessness (pamāda) is called the path of death. Heedfulness does not mean anxious tension or overthinking. It means staying awake to what the mind is doing right now before careless habits take over. Through steady watchfulness, even ordinary people like Queen Sāmāvatī or slow learners like Little Wayman awaken."
     },
     {
       "id": "ic-03",
       "type": "mental-model",
-      "title": "The Charioteer and Rising Anger",
-      "content": "In Anger (Kodhavagga, verse 222), someone who checks rising anger is compared to a skilled driver holding back a lurching chariot. Most people let anger seize the reins and carry them into harsh words or regret. The Dhammapada calls that person merely a holder of the reins, not a real driver. True skill means catching the first heat of irritation and steadying it before it speeds out of control."
+      "title": "Checking Anger Like a Charioteer",
+      "content": "Verse 222 in the Kodha Vagga compares anger to a runaway chariot. Anyone can sit in the seat and hold the reins, but only a true driver can bring a speeding chariot to a halt. When anger rises, pausing before speaking or striking breaks the chain reaction of harm. Conquering our own reactivity is praised above defeating a thousand enemies on a battlefield."
     },
     {
       "id": "ic-04",
       "type": "mental-model",
-      "title": "Droplet Accumulation of Habit",
-      "content": "Verses 121 and 122 in Wickedness (Pāpavagga) warn against dismissing small actions as harmless or unimportant. A water jar is filled not by one giant wave, but drop by drop over time. In the same way, small acts of carelessness or deceit slowly fill a life with distress. Likewise, small, steady acts of kindness and honesty quietly build a life of ease."
+      "title": "Oneself as One's Own Refuge",
+      "content": "The Atta Vagga states plainly that we are our own refuge, because no one else can purify or defile us from the outside. Relying on rituals, lucky charms, or other people to fix our inner life only delays real change. Because we alone shape our intentions, we alone can untangle our habits. Taking full responsibility turns every daily choice into a step toward freedom."
     },
     {
       "id": "ic-05",
       "type": "mental-model",
-      "title": "The Silversmith's Gradual Purification",
-      "content": "In Stains (Malavagga, verse 239), inner training is compared to a silversmith refining silver. A smith does not clean metal all at once, but blows away impurities bit by bit, moment by moment. Similarly, a wise person removes inner stains of greed, anger, and delusion gradually as they appear. Patience with steady, repeated clearing replaces the wish for an instant fix."
+      "title": "Seeing the Body as a Fragile City",
+      "content": "The Jarā Vagga invites us to look honestly at aging rather than hiding from it. It describes the body as a painted puppet and a city of bones plastered with flesh and blood, where decay and pride quietly live together. Seeing this fragility clearly does not produce self-hatred; instead, it dissolves vanity and clinging. When we stop demanding permanence from what is changing, fear loses its grip."
     },
     {
       "id": "ic-06",
       "type": "concept",
-      "title": "Appamāda (Heedfulness)",
-      "content": "Heedfulness (appamāda) is the central virtue of Chapter 2 (Appamādavagga, verses 21–32). It means wakeful, careful attention to one's mind, speech, and actions in the present moment. The text calls heedfulness the path to the deathless state, while negligence (pamāda) is the path of death. Even when others are careless and asleep to their habits, the heedful person stays alert like a swift horse outpacing a weak one."
+      "title": "Non-Hatred Ends Hatred (Avera)",
+      "content": "Verse 5 delivers one of early Buddhism's clearest ethical laws: hatred never ends hatred, and only non-hatred (avera) brings it to rest. Retaliation feeds the very fire it tries to put out, trapping both sides in endless conflict. In Story I.5, quarreling monks at Kosambi only stop fighting when they remember that everyone shares the same mortality. Letting go of resentment is not weakness; it is the only way peace becomes possible."
     },
     {
       "id": "ic-07",
       "type": "concept",
-      "title": "Avera (Non-Hatred Ends Hatred)",
-      "content": "Verse 5 states one of the most famous principles in the entire anthology: hatred never ends through hatred in this world. Returning insult for insult or harm for harm only keeps the fire burning across generations. Only non-hatred (avera)—meeting hostility with patience and goodwill—puts hatred to rest. The text calls this an eternal law that holds true regardless of who started the conflict."
+      "title": "Small Deeds Accumulate Like Water Drops",
+      "content": "In the Pāpa Vagga (vv. 121–122), the Buddha warns against dismissing small wrongs or small acts of kindness as meaningless. Just as a water jar fills up drop by drop, a foolish person fills themselves with harm bit by bit, and a wise person fills themselves with goodness. Character is rarely built in one dramatic moment. It is shaped quietly by the repeated small choices we make every day."
     },
     {
       "id": "ic-08",
       "type": "concept",
       "title": "The Three Marks of Existence",
-      "content": "In The Path (Maggavagga, verses 277–279), the Dhammapada summarizes the three basic traits of all conditioned things. First, all conditioned things are impermanent (anicca); second, all conditioned things are unsatisfactory or stressful (dukkha). Third, all phenomena are non-self (anattā), meaning nothing holds a fixed, separate essence. Seeing these three clearly with wisdom is said to turn a person away from suffering."
+      "content": "Verses 277–279 in the Magga Vagga summarize the core Buddhist insight into reality. All conditioned things are impermanent (anicca), all conditioned things are unsatisfactory when clung to (dukkha), and all phenomena are not-self (anattā). Seeing these three truths directly—not just agreeing with them intellectually—loosens our grip on possessions, status, and grief. Wisdom begins when we stop expecting changing things to stay still."
     },
     {
       "id": "ic-09",
       "type": "concept",
-      "title": "Taṇhā (Craving) as a Creeping Vine",
-      "content": "Craving (taṇhā) is the thirsting desire that keeps beings bound to restlessness and sorrow. In Taṇhāvagga (verses 334–338), craving in a careless person is said to grow like a māluvā creeper that wraps around a tree and chokes it. Just as a cut tree grows back if its root remains unharmed, suffering returns if craving is only trimmed on the surface. Freedom comes only when that underlying thirst is pulled out at the root."
+      "title": "Craving (Taṇhā) as the Root of Sorrow",
+      "content": "The Taṇhā Vagga identifies craving—restless thirst for pleasure, existence, or escape—as the root cause of repeated suffering. If a tree is cut down while its root remains undamaged, new shoots will sprout again; in the same way, sorrow returns whenever craving is left intact. Iron and wooden chains are weak compared to the pull of longing. Freedom comes only by cutting that root through clear awareness."
     },
     {
       "id": "ic-10",
       "type": "concept",
-      "title": "The True Brahmin by Conduct, Not Birth",
-      "content": "The final chapter, Brahmins (Brāhmaṇavagga, verses 383–423), takes the respected social title of 'brahmin' and gives it a completely new meaning. Verse 393 states that a person does not become a brahmin by matted hair, family clan, or birth. Instead, a true brahmin is defined by truthfulness, non-violence toward all creatures, and freedom from greed and clinging. Inner character, not inherited status, is the only measure of spiritual nobility."
+      "title": "Redefining the True Brahman",
+      "content": "The 41 verses of the Brāhmaṇa Vagga turn social hierarchy upside down. Birth into a priestly family, matted hair, and outer austerities do not make anyone spiritually noble if greed and anger remain inside. Instead, a true brahman is anyone who harms no living being, speaks gently, clings to nothing, and bears abuse with patience. By ending the book here, The Dhammapada opens awakening to everyone."
     },
     {
       "id": "ic-11",
       "type": "commentary-debate",
-      "title": "Translating Manopubbaṅgamā: Mind vs. Intention",
-      "content": "The first line of the Dhammapada reads 'manopubbaṅgamā dhammā,' and translators debate how best to render the Pāli word manas. Gil Fronsdal translates it as 'intention is the leader of all things,' emphasizing moral choice as the driver of experience. Other translators render manas as 'mind' ('mind precedes all mental states'), stressing broader cognitive awareness. Both readings agree that inner orientation shapes what follows, though they place slightly different weight on choice versus perception."
+      "title": "Floating Proverbs vs. Commentary Stories",
+      "content": "Modern scholars note that many Dhammapada verses likely began as concise oral proverbs or excerpts from other Pāli discourses. Centuries later, around 450–500 CE, the Dhammapada-aṭṭhakathā attached 299 vivid backstories to explain who spoke each verse and why. Some tales match the stanza closely, while others use loose Udāna-style links or folkloric drama to drive home a moral. Reading both together lets us appreciate the stark poetry alongside the living storytelling tradition."
     },
     {
       "id": "ic-12",
       "type": "commentary-debate",
-      "title": "Self-Reliance (Atta) vs. Non-Self (Anattā)",
-      "content": "Chapter 12 (Attavagga, verses 157–166) repeatedly uses the word atta ('self'), declaring that 'you are your own refuge' and urging readers to 'tame yourself.' Yet Chapter 20 (verse 279) states plainly that all phenomena are non-self (anattā). Classical commentators resolve this apparent tension by reading atta in Chapter 12 as practical personal responsibility, not a permanent metaphysical soul. You cannot hand over your inner work to someone else, even though there is no fixed, unchanging self inside."
+      "title": "Self-Reliance vs. Merit and Devotion",
+      "content": "A striking tension runs between the verses and the Commentary's popular legends. The verses repeatedly declare that each person must walk the path alone and purify themselves through meditation and restraint. Yet many Commentary tales highlight faith in the Buddha, generous almsgiving to monks, and rebirth in heavenly realms through accumulated merit (puñña). Together, they show how early Buddhism held both radical personal insight and everyday devotional practice."
     },
     {
       "id": "ic-13",
       "type": "commentary-debate",
-      "title": "Universal Verses vs. Commentarial Stories (Vatthu)",
-      "content": "In the Theravāda tradition, the Dhammapada is read alongside the 5th-century Dhammapada-aṭṭhakathā attributed to Buddhaghosa. That commentary supplies a detailed background story (vatthu) for every verse, tying it to a specific monk, king, or householder. Modern scholars point out that the verses themselves read as timeless, universal sayings that often predate those stories. While the stories make the verses vivid, they can sometimes narrow a broad insight down to a single event."
+      "title": "Monastic Renunciation vs. Lay Awakening",
+      "content": "Chapters like the Bhikkhu Vagga praise solitary monastic life, simple robes, and guarding the senses away from worldly distractions. At the same time, major Commentary cycles celebrate laypeople like Visākhā (IV.8), Queen Sāmāvatī (II.1), and Minister Santati (X.8) who reach deep awakening while living in palaces and households. This tension reminds readers that inner non-clinging matters more than outer lifestyle. Still, the text warns that household life carries heavier distractions to navigate."
     },
     {
       "id": "ic-14",
       "type": "commentary-debate",
-      "title": "Householder Ethics vs. Total Renunciation",
-      "content": "Across its 26 chapters, the Dhammapada speaks to two different audiences at once. Many verses praise ordinary householder virtues like honesty, generosity, mild speech, and earning a good rebirth. Other chapters, especially The Beloved (Piyavagga, verses 209–220), warn that holding anything dear brings grief and urge leaving home behind. Rather than contradicting each other, these strands reflect a spectrum from peaceful daily living to full monastic renunciation."
+      "title": "Word Glosses vs. Living Narrative",
+      "content": "In his Introduction (§ 5), E. W. Burlingame points out a major shift in how Pāli commentators worked compared to Vedic scholars. While Hindu commentators kept stories secondary to explaining exact grammar, Pāli compilers shrank the word-by-word notes and expanded the legends. Many fifth-century verbal glosses in the Dhammapada Commentary rely on circular definitions or weak puns on much older Pāli words. Its lasting genius lies in its human stories rather than its philology."
     },
     {
       "id": "ic-15",
       "type": "commentary-debate",
-      "title": "Buddha as Guide vs. Object of Refuge",
-      "content": "Verse 276 in The Path declares that Buddhas only point the way, and each person must make the effort themselves. At the same time, Buddhavagga (verses 179–196) praises the Buddha as peerless and recommends taking refuge in the Buddha, Dhamma, and Saṅgha. Commentators balance these two notes by explaining that refuge is not passive dependency. Trusting the Buddha's awakening inspires confidence, but walking the path remains each person's own work."
+      "title": "Translating Core Pāli Terms",
+      "content": "Translators of The Dhammapada face difficult choices because single Pāli words carry layered meanings. Terms like dhamma can mean truth, teaching, law, or mental phenomena depending on the verse, while citta and manas span thought, heart, and mind. Older translations often used Victorian or Biblical phrasing like 'sin' or 'holy man' that obscured the psychological directness of the Pāli. Gil Fronsdal's modern translation favors crisp, consistent English that preserves the urgency of the original stanzas."
     },
     {
       "id": "ic-16",
       "type": "cross-stream",
-      "title": "Dhammapada and Stoicism: Inner Judgment and Self-Command",
-      "content": "The Dhammapada shares deep common ground with Stoic thinkers like Epictetus, Seneca, and Marcus Aurelius. Both teach that distress comes from our own judgments and desires rather than external events, and both prize conquering oneself above defeating enemies. Both also urge meeting insults with calm endurance instead of anger. They diverge on the final horizon: Stoicism seeks calm alignment with rational cosmic nature (logos), whereas the Dhammapada aims to step completely out of rebirth and conditioned existence."
+      "title": "Stoic Prosochē and Buddhist Appamāda",
+      "content": "Both Epictetus's Stoicism and The Dhammapada teach that suffering comes from how we judge and react to events, not from the events themselves. Stoic vigilance (prosochē) closely parallels Buddhist heedfulness (appamāda), as both train us to guard every impression before anger or desire takes over. Yet their final goals diverge cleanly. Stoicism aligns us with a rational cosmos and civic duty, while The Dhammapada aims at complete release from craving and rebirth (nibbāna)."
     },
     {
       "id": "ic-17",
       "type": "cross-stream",
-      "title": "Dhammapada and Pātañjala Yoga: Mind-Taming and Non-Violence",
-      "content": "Early Buddhism in the Dhammapada aligns closely with Pātañjala Yoga on practical discipline. Both insist on taming a restless, wandering mind through steady practice and cultivating non-violence (ahiṃsā) and truthfulness. However, their underlying maps of reality differ sharply. Yoga posits an eternal, unchanging Witness-Self (puruṣa) to be uncovered, whereas the Dhammapada teaches non-self (anattā) and uses meditation to uproot craving altogether."
+      "title": "Yoga Saṃskāras and Past-Life Kammabala",
+      "content": "The Commentary's stories of habits persisting across five hundred lifetimes—such as a monk insulting people out of old Brahmin habit (XXVI.25)—closely echo Pātañjala Yoga's concept of saṃskāras. Both traditions recognize that repeated actions carve deep mental grooves that shape future behavior and perception. Both also share ethical non-harming (ahiṃsā) and mind-taming. However, Yoga seeks the isolation of an eternal witnessing Self (puruṣa), whereas The Dhammapada teaches not-self (anattā)."
     },
     {
       "id": "ic-18",
       "type": "cross-stream",
-      "title": "Dhammapada and Tantra: Restraint vs. Transformation",
-      "content": "Both the Dhammapada and Tantric traditions value direct inner realization over empty external rituals or caste pride. Yet their methods move in opposite directions when it comes to desire and the senses. The Dhammapada counsels strict sense restraint, cooling down craving, and seeing the body's decay to loosen attachment. Śākta and Vajrayāna Tantra, by contrast, often work directly with sensory experience and desire as raw energy to fuel awakening."
+      "title": "Restraint vs. Tantric Harnessing of Desire",
+      "content": "The Dhammapada and Tantric traditions both reject empty book learning in favor of direct transformation of everyday speech, body, and mind. Yet their methods move in opposite directions when handling desire and sensory intensity. The Dhammapada urges cooling and uprooting craving (taṇhā) through sense restraint, dispassion, and quiet observation. By contrast, Śākta and Kaula Tantra often harness passion and sensory energy directly as fuel for awakening."
     },
     {
       "id": "ic-19",
       "type": "cross-stream",
-      "title": "Dhammapada and Kashmir Shaivism: Purity vs. Cosmic Play",
-      "content": "The Dhammapada and Kashmir Shaivism both reject the idea that outer bathing, birthright, or mechanical rituals can purify a person without inner clarity. Both also recognize that the quality of awareness shapes how the world is experienced. At the root, however, they part ways on the nature of existence. Kashmir Shaivism sees all phenomena as the joyful play of one supreme consciousness (Śiva), while the Dhammapada sees conditioned things as impermanent and aims at cool extinguishment (nibbāna)."
+      "title": "Unforgiving Kamma vs. Shaiva Grace",
+      "content": "Kashmir Shaivism and The Dhammapada both pay close attention to how open awareness contracts into egoic grasping or rests clear and unshaken. Where they differ most sharply is on whether past bondage can be dissolved by grace. In Kashmir Shaivism, divine grace (śaktipāta) can burn away accumulated karma in an instant, because all phenomena are the play of supreme Consciousness (Śiva). The Dhammapada Commentary insists there is no forgiveness of past deeds, and freedom comes only by ceasing to create new craving."
     },
     {
       "id": "ic-20",
       "type": "cross-stream",
-      "title": "Early Pāli Buddhism and Later Mahāyāna",
-      "content": "The Dhammapada sits at the heart of early Pāli Buddhism, distilling the Sutta Piṭaka's teachings on intention, the Eightfold Path, and the three marks of existence into memorable verse. Later Mahāyāna traditions like Madhyamaka and Zen keep its core emphasis on non-clinging, mind-mastery, and seeing things as a mirage. Where Mahāyāna expands the ideal of personal liberation (the arahant) into the bodhisattva vow to free all beings, the Dhammapada focuses directly on purifying one's own mind and harming no one."
+      "title": "Early Theravāda Seed of Mahāyāna Mind",
+      "content": "As a core text of the Pāli Khuddaka Nikāya, The Dhammapada distills early Buddhist ethics, meditation, and the arahat ideal. Later Mahāyāna schools—including Yogācāra, Madhyamaka, and Zen—kept its opening insight that mind precedes all phenomena and that hatred ends only through non-hatred. At the same time, Mahāyāna expanded this foundation into universal emptiness (śūnyatā) and the Bodhisattva vow to liberate all beings. The Dhammapada remains the shared bedrock of both paths."
     }
   ],
   "textualAnalogies": [
     {
-      "title": "The Ox's Cartwheel and the Shadow (Dhp 1–2)",
-      "explanation": "In the opening pair of verses, suffering follows an unwholesome intention just as a heavy cartwheel follows the hoof of the ox pulling it, never falling behind. Conversely, happiness follows a pure intention just as a person's own shadow follows them effortlessly wherever they go."
+      "title": "The Cartwheel Following the Ox & The Inseparable Shadow (vv. 1–2)",
+      "explanation": "In the opening verses of the Yamaka Vagga, a corrupted mind brings suffering as inevitably as a cartwheel follows the hoof of the ox pulling the cart, while a pure mind brings happiness like a shadow that never leaves its owner."
     },
     {
-      "title": "The Leaky Roof vs. Well-Roofed House (Dhp 13–14)",
-      "explanation": "Rain pours into a house with a poorly thatched roof, just as lust and anger seep into an undeveloped, unguarded mind. When the roof is tightly thatched and well-constructed, the rain cannot penetrate, illustrating how meditative training protects the mind from emotional flooding."
+      "title": "A Fish Pulled from Water onto Dry Land (v. 34)",
+      "explanation": "In the Citta Vagga, the untrained mind is compared to a fish yanked out of its watery home and thrown onto dry ground, thrashing wildly in every direction as it tries to escape Māra's realm."
     },
     {
-      "title": "The Fish Flopping on Dry Ground (Dhp 34)",
-      "explanation": "Cittavagga compares the restless, agitated mind to a fish yanked out of its watery home and tossed onto dry land. Thrashing about in panic, the mind resists being pulled away from its familiar realm of sensual habits until steady training calms it."
+      "title": "Rain Piercing an Ill-Thatched House (vv. 13–14)",
+      "explanation": "Just as rain pours through a poorly thatched roof while leaving a well-thatched house dry, lust and reactive craving break into an unguarded, undeveloped mind but cannot penetrate a mind steady in meditation."
     },
     {
-      "title": "The Bee Gathering Nectar Without Harming the Flower (Dhp 49)",
-      "explanation": "Pupphavagga praises the sage who moves through a village just like a bee gathering nectar from a blossom. The bee takes what it needs without damaging the flower's color or scent, modeling a life of gentle, non-exploitative simplicity."
+      "title": "The Bee Gathering Nectar Without Harming the Flower (v. 49)",
+      "explanation": "In the Puppha Vagga, a wise sage moves through a village just like a bee taking nectar from a blossom—gathering sustenance gently without injuring the flower's color or fragrance."
     },
     {
-      "title": "The Charioteer Controlling a Lurching Chariot (Dhp 222)",
-      "explanation": "Kodhavagga compares someone who checks rising anger to a skilled driver reigning in a speeding, lurching chariot. Anyone can hold the leather reins while being dragged along, but true mastery lies in steering the impulse before it crashes."
+      "title": "Rust Eating Iron & The Silversmith Refining Silver (vv. 239–240)",
+      "explanation": "In the Mala Vagga, inner blemishes are compared to rust that corrodes the very iron from which it arises, while a wise person cleanses their own faults bit by bit, just as a silversmith blows away impurities from silver."
     },
     {
-      "title": "The Māluvā Creeper Choking a Tree (Dhp 334–338)",
-      "explanation": "Taṇhāvagga likens craving in a heedless person to a creeping māluvā vine that wraps around a sāla tree and chokes it. Just as a felled tree sprouts again if its root remains intact underground, sorrow keeps returning unless craving is pulled up by the root."
+      "title": "The Mustard Seed from a House Untouched by Death (Story VIII.13)",
+      "explanation": "When Kisā Gotamī begs the Buddha to revive her dead child, he asks her to bring a mustard seed from any household where no one has ever died—leading her to see directly that death and impermanence touch every family alike."
     }
   ]
 }

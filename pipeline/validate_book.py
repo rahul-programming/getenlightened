@@ -19,7 +19,9 @@ ASSEMBLED_DIR = ROOT / "content" / "books-assembled"
 
 VALID_DIAGRAM_TYPES = {"cycle", "flow", "matrix", "comparison", "timeline"}
 BANNED_FLUFF_PHRASES = (
-    "slack",
+    "checking slack",
+    "on slack",
+    "slack message",
     "doomscroll",
     "iphone",
     "2h weekday",

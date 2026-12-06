@@ -233,9 +233,14 @@ CURATED_SOURCES: dict[str, dict] = {
         "note": "Suttanipata complete CC0 Bhikkhu Sujato",
     },
     "B-07": {
-        "provider": "suttacentral_nikaya",
-        "nikaya": "dhp",
-        "note": "Dhammapada complete CC0 Bhikkhu Sujato",
+        "provider": "ia_multi",
+        "identifiers": [
+            "buddhistlegends01budd",
+            "buddhistlegends02budd",
+            "buddhistlegends03burluoft",
+        ],
+        "target_chapters": 72,
+        "note": "E.W. Burlingame 1921 Buddhist Legends (HOS 28-30, complete 3-vol Dhammapada Commentary with all 299+ stories)",
     },
     "B-08": {
         "provider": "suttacentral_nikaya",
@@ -550,6 +555,19 @@ def resolve_book(book: dict) -> tuple[str, dict]:
             if found:
                 found["note"] = cur["note"]
                 return bid, found
+        elif prov == "ia_multi":
+            parts = [check_ia_item(ident) for ident in cur.get("identifiers", [])]
+            parts = [p for p in parts if p]
+            if parts:
+                return bid, {
+                    "sourceMode": "web_source",
+                    "provider": "internet_archive_multi",
+                    "identifiers": cur["identifiers"],
+                    "download_urls": [p["download_url"] for p in parts],
+                    "target_chapters": cur.get("target_chapters", 60),
+                    "format": "txt",
+                    "note": cur["note"],
+                }
         elif prov == "gutenberg":
             found = search_gutenberg(cur["query"])
             if found:

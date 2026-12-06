@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:52:18.182967+00:00",
+  "updated_at": "2026-12-05T13:51:20.652931+00:00",
   "books": {
     "Y-22": {
       "sourceMode": "memory_only",
@@ -63,14 +63,6 @@
       "size_bytes": 573819,
       "download_url": "https://archive.org/download/pratyabhijnahridayajaidevsingh/Pratyabhijna%20Hridaya%20-%20Jaidev%20Singh_djvu.txt",
       "note": "Jaideva Singh Pratyabhijnahrdayam"
-    },
-    "B-07": {
-      "provider": "suttacentral",
-      "nikaya": "dhp",
-      "note": "Dhammapada complete CC0 Bhikkhu Sujato",
-      "sourceMode": "web_source",
-      "sc_kind": "suttacentral_nikaya",
-      "format": "sc_json"
     },
     "S-04": {
       "sourceMode": "memory_only",
@@ -1868,6 +1860,23 @@
       "sourceMode": "memory_only",
       "provider": "none_free_legal_verified",
       "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-07": {
+      "sourceMode": "web_source",
+      "provider": "internet_archive_multi",
+      "identifiers": [
+        "buddhistlegends01budd",
+        "buddhistlegends02budd",
+        "buddhistlegends03burluoft"
+      ],
+      "download_urls": [
+        "https://archive.org/download/buddhistlegends01budd/buddhistlegends01budd_djvu.txt",
+        "https://archive.org/download/buddhistlegends02budd/buddhistlegends02budd_djvu.txt",
+        "https://archive.org/download/buddhistlegends03burluoft/buddhistlegends03burluoft_djvu.txt"
+      ],
+      "target_chapters": 72,
+      "format": "txt",
+      "note": "E.W. Burlingame 1921 Buddhist Legends (HOS 28-30, complete 3-vol Dhammapada Commentary with all 299+ stories)"
     }
   }
 }
