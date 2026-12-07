@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T12:59:58.153660+00:00",
+  "updated_at": "2026-12-07T08:17:58.473933+00:00",
   "books": {
     "Y-22": {
       "id": "Y-22",
@@ -54,7 +54,7 @@
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/y-22-the-yoga-sutras-of-patanjali.html",
-      "updated_at": "2026-12-06T12:36:42.116351+00:00",
+      "updated_at": "2026-12-07T08:17:58.359111+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 465550
@@ -145,7 +145,7 @@
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/b-01-in-the-buddhas-words.html",
-      "updated_at": "2026-12-06T12:59:58.149846+00:00",
+      "updated_at": "2026-12-07T08:17:58.383311+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 366997
@@ -304,7 +304,7 @@
       "min_target_chars": 1009987,
       "target_chapters": 72,
       "html_path": "books/b-07-the-dhammapada.html",
-      "updated_at": "2026-12-06T12:36:42.156928+00:00",
+      "updated_at": "2026-12-07T08:17:58.424662+00:00",
       "notes": "",
       "source_mode": "web_source",
       "content_chars": 1052520
@@ -393,7 +393,7 @@
       "min_target_chars": 14779,
       "target_chapters": 2,
       "html_path": "books/b-12-satipatthana-sutta-mn-10-dn-22.html",
-      "updated_at": "2026-12-06T12:36:42.167468+00:00",
+      "updated_at": "2026-12-07T08:17:58.437134+00:00",
       "notes": "",
       "source_mode": "web_source",
       "content_chars": 17341
@@ -461,7 +461,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-51-vimalakirti-nirdesa-sutra.html",
-      "updated_at": "2026-12-06T12:36:42.174912+00:00",
+      "updated_at": "2026-12-07T08:17:58.444738+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 100979
@@ -512,7 +512,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-64-bodhicaryavatara-way-of-the-bodhisattva.html",
-      "updated_at": "2026-12-06T12:42:51.638911+00:00",
+      "updated_at": "2026-12-07T08:17:58.456324+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 103489
@@ -575,11 +575,12 @@
       "chapters_done": [],
       "extras_done": false,
       "actual_chars": 0,
-      "min_target_chars": 450000,
-      "target_chapters": 42,
+      "min_target_chars": 561197,
+      "target_chapters": 38,
       "html_path": "",
       "updated_at": "",
-      "notes": ""
+      "notes": "",
+      "source_mode": "web_source"
     },
     "S-08": {
       "id": "S-08",
@@ -730,16 +731,29 @@
       "priority_rank": 33,
       "stream": "buddhism",
       "tier": 2,
-      "status": "pending",
-      "meta_done": false,
-      "chapters_done": [],
-      "extras_done": false,
-      "actual_chars": 0,
+      "status": "verified",
+      "meta_done": true,
+      "chapters_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "extras_done": true,
+      "actual_chars": 108669,
       "min_target_chars": 45000,
       "target_chapters": 10,
-      "html_path": "",
-      "updated_at": "",
-      "notes": ""
+      "html_path": "books/b-52-the-heart-sutra-prajnaparamitahrdaya.html",
+      "updated_at": "2026-12-07T08:17:58.462737+00:00",
+      "notes": "",
+      "source_mode": "memory_only",
+      "content_chars": 49000
     },
     "S-23": {
       "id": "S-23",
@@ -810,16 +824,29 @@
       "priority_rank": 38,
       "stream": "buddhism",
       "tier": 2,
-      "status": "pending",
-      "meta_done": false,
-      "chapters_done": [],
-      "extras_done": false,
-      "actual_chars": 0,
+      "status": "verified",
+      "meta_done": true,
+      "chapters_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "extras_done": true,
+      "actual_chars": 108060,
       "min_target_chars": 45000,
       "target_chapters": 10,
-      "html_path": "",
-      "updated_at": "",
-      "notes": ""
+      "html_path": "books/b-53-the-diamond-sutra-vajracchedika.html",
+      "updated_at": "2026-12-07T08:17:58.468664+00:00",
+      "notes": "",
+      "source_mode": "memory_only",
+      "content_chars": 49192
     },
     "S-29": {
       "id": "S-29",
@@ -954,16 +981,29 @@
       "priority_rank": 47,
       "stream": "buddhism",
       "tier": 2,
-      "status": "pending",
-      "meta_done": false,
-      "chapters_done": [],
-      "extras_done": false,
-      "actual_chars": 0,
+      "status": "verified",
+      "meta_done": true,
+      "chapters_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "extras_done": true,
+      "actual_chars": 106920,
       "min_target_chars": 45000,
       "target_chapters": 10,
-      "html_path": "",
-      "updated_at": "",
-      "notes": ""
+      "html_path": "books/b-66-the-platform-sutra-of-the-sixth-patriarch.html",
+      "updated_at": "2026-12-07T08:17:58.472511+00:00",
+      "notes": "",
+      "source_mode": "memory_only",
+      "content_chars": 48752
     },
     "S-51": {
       "id": "S-51",

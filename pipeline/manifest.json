@@ -410,10 +410,11 @@
       "focus_for_lay_liberation": "152 discourses packed with detailed meditation instructions & psychological insights",
       "editions_and_notes": "Core manual of practice",
       "book_class": "encyclopedic_canon",
-      "estimated_orig_chars": 1500000,
-      "min_target_chars": 450000,
-      "target_chapters": 42,
-      "priority_rank": 23
+      "estimated_orig_chars": 1870600,
+      "min_target_chars": 561197,
+      "target_chapters": 38,
+      "priority_rank": 23,
+      "source_mode": "web_source"
     },
     {
       "id": "S-08",
