@@ -1,0 +1,307 @@
+{
+  "mindMap": {
+    "label": "Mūlamadhyamakakārikā (*Fundamental Wisdom of the Middle Way*)",
+    "description": "When I examine the things I take to be solid and self-existent, I discover that every phenomenon arises only in dependence on conditions and lacks any independent essence (svabhāva). In this awareness, I see that emptiness (śūnyatā) is not nothingness, but the very reason change, causality, and liberation are possible.",
+    "children": [
+      {
+        "label": "Causation, Motion, and Sensory Constituents (Chs. 1–5)",
+        "description": "I begin by testing the basic building blocks of experience—causes, motion, senses, aggregates, and elements—against the assumption that they exist by their own power. Nāgārjuna uses the fourfold negation (catuṣkoṭi) to dismantle both Abhidharma substance-pluralism and Nyāya-Sāṃkhya causal theories.",
+        "children": [
+          {
+            "label": "The Eight Negations and Fourfold Arising (Ch. 1)",
+            "description": "The Dedicatory Verses open with eight negations—no cessation, no arising, no annihilation, no permanence, no coming, no going, no difference, no identity—describing dependent origination as peaceful and free of conceptual proliferation (prapañca). Verse 1.1 denies arising from self (Sāṃkhya), other (Abhidharma), both, or neither (materialists), showing that if an effect already existed or were wholly alien, causation would be redundant or arbitrary.",
+            "children": []
+          },
+          {
+            "label": "Four Conditions Without Inherent Power (Ch. 1)",
+            "description": "Nāgārjuna examines the four classical Abhidharma conditions: causal, object-support, immediate, and dominant. In verses 1.3–1.14, he shows that none of these conditions contains an inherent causal power (kriyā) or essence of the effect, echoing David Hume's later critique of necessary connection in empirical causation.",
+            "children": []
+          },
+          {
+            "label": "The Paradox of Motion: Three Times (Ch. 2)",
+            "description": "In Gatāgataparīkṣā, Nāgārjuna divides any path into what has already been traversed (gata), what has not yet been traversed (agata), and what is presently being traversed (gamyamāna). Because the present moment of moving has no independent span apart from past and future, he shows—much like Zeno's arrow paradox—that motion cannot belong to an inherently real mover.",
+            "children": []
+          },
+          {
+            "label": "Sense Faculties Cannot See Themselves (Ch. 3)",
+            "description": "Examining the six sense faculties beginning with the eye (cakṣurādīndriya), Nāgārjuna argues that vision does not see itself and therefore cannot inherently see anything else either. As Candrakīrti comments, seer, seeing, and seen exist only in mutual dependence, undermining realist theories of direct perception.",
+            "children": []
+          },
+          {
+            "label": "Aggregates (Skandhas) and Elements (Dhātus) (Chs. 4–5)",
+            "description": "Form (rūpa) cannot exist apart from its cause, nor can a cause exist apart from form, dissolving the Abhidharma attempt to ground reality in irreducible dharmas. In Chapter 5, space (ākāśa) and the six elements are shown to depend on their defining characteristics (lakṣaṇa), proving that neither characteristic nor characterized has independent reality.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Desire, Conditioned Marks, Agent, and Fire-Fuel (Chs. 6–11)",
+        "description": "I next examine how qualities relate to their possessors, how actions relate to agents, and how conditioned phenomena arise, endure, and cease. Across these chapters, Nāgārjuna exposes the circularity of trying to separate a thing from its properties or an actor from its deed.",
+        "children": [
+          {
+            "label": "Desire and the Desirous Person (Ch. 6)",
+            "description": "Nāgārjuna asks whether desire (rāga) exists before the desirous person (rakta) or simultaneously with them. Neither works under inherent existence: if separate, they could never combine; if simultaneous, they would not depend on one another, paralleling F.H. Bradley's regress on relations.",
+            "children": []
+          },
+          {
+            "label": "The Three Marks of the Conditioned (Ch. 7)",
+            "description": "Every conditioned phenomenon (saṁskṛta) is said in Abhidharma to have arising, endurance, and decay. Nāgārjuna shows that if arising itself is conditioned, it needs another arising to produce it, triggering an infinite regress unless conditioned things are understood as dreamlike and illusory (7.34).",
+            "children": []
+          },
+          {
+            "label": "Agent and Action Mutual Dependence (Ch. 8)",
+            "description": "An existing agent does not perform an existing action, nor does a non-existing agent perform a non-existing action. As Siderits and Katsura highlight, agent (kāraka) and action (karman) are mutually constituted, much like Hegel's master-slave or grammatical subject-verb interdependence.",
+            "children": []
+          },
+          {
+            "label": "Critique of the Prior Subject (Ch. 9)",
+            "description": "Opponents (such as Pudgalavādins and Nyāya-Vaiśeṣika) posit a pre-existing subject (pūrva) behind seeing and hearing to unify experience. Nāgārjuna shows that a subject prior to all sensory acts cannot be known or linked to them, anticipating Hume's bundle theory and Kant's critique of the substantial soul.",
+            "children": []
+          },
+          {
+            "label": "Fire, Fuel, and Cosmic Limits (Chs. 10–11)",
+            "description": "Chapter 10 uses fire (agni) and fuel (indhana) as a paradigm for self and aggregates: fire is neither identical to fuel nor completely separate from it. Chapter 11 extends this to the beginning and end of saṁsāra (pūrvāparakoṭi), showing that birth, aging, and death have no ultimate first or last limit.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Suffering, Inherent Essence, Bondage, and Karma (Chs. 12–17)",
+        "description": "I turn here to the existential heart of Buddhism: suffering, the illusion of fixed essence (svabhāva), bondage, and moral responsibility. Nāgārjuna demonstrates that moral accountability and liberation do not require permanent entities; in fact, permanence would make change and freedom impossible.",
+        "children": [
+          {
+            "label": "Suffering, Compounded Things, and Connection (Chs. 12–14)",
+            "description": "Chapter 12 refutes that suffering (duḥkha) is self-caused, other-caused, both, or causeless, mirroring the fourfold causal critique of Chapter 1. Chapters 13 and 14 show that deceptive compounded things (saṁskāras) lack essence and that distinct entities with fixed essences could never enter into contact (saṁsarga).",
+            "children": []
+          },
+          {
+            "label": "The Impossibility of Svabhāva (Ch. 15)",
+            "description": "Chapter 15 is the philosophical pivot of the text: svabhāva (inherent essence) is defined as uncreated and independent of anything else. Because everything we experience is conditioned and changing, svabhāva is impossible, and clinging to either eternalism (existence) or nihilism (non-existence) misses the Middle Way (15.10).",
+            "children": []
+          },
+          {
+            "label": "Bondage and Liberation Without a Fixed Self (Ch. 16)",
+            "description": "If compounded things transmigrate, they cannot be permanent or impermanent; if a person is sought among the five aggregates, no fixed self is found. Therefore, as Garfield emphasizes, neither bondage nor liberation belongs to an inherently existing entity, and nirvāṇa is not a literal escape to another realm.",
+            "children": []
+          },
+          {
+            "label": "Karma and Its Fruit Without Permanence (Ch. 17)",
+            "description": "Nāgārjuna reviews Abhidharma models of karmic continuity—such as the 'imperishable note' (avipraṇāśa)—and rejects both eternalist persistence of action and nihilistic annihilation. Karma produces fruit conventionally like a magical creation, preserving ethical responsibility without requiring a permanent soul.",
+            "children": []
+          },
+          {
+            "label": "Avoiding Eternalism and Annihilationism (Chs. 15 & 17)",
+            "description": "Across Chapters 15 and 17, Nāgārjuna cites the Kātyāyanāvavāda Sūtra, where the Buddha rejects both 'it exists' and 'it does not exist'. This middle path between eternalism (śāśvatavāda) and annihilationism (ucchedavāda) parallels Aristotle's mean applied to ontology rather than virtue.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Self, Time, Becoming, and the Tathāgata (Chs. 18–23)",
+        "description": "I examine how the dismantling of self and phenomena resolves the puzzles of time, causal combination, becoming, and even the nature of an awakened Buddha. When conceptual proliferation ceases, what remains is direct peace beyond linguistic fabrication.",
+        "children": [
+          {
+            "label": "Self, Phenomena, and the Cessation of Prapañca (Ch. 18)",
+            "description": "Chapter 18 investigates the self (ātman) in relation to the aggregates: if identical, the self would arise and perish; if different, it would lack any aggregate-marks. When 'I' and 'mine' cease, karma and afflictions cease, and liberation arises from the quieting of conceptual proliferation (prapañca).",
+            "children": []
+          },
+          {
+            "label": "The Relationality of Time (Ch. 19)",
+            "description": "Present and future depend on the past, yet if they already existed in the past, they would be past rather than present or future. Time has no independent substance apart from changing phenomena, resonating with McTaggart's critique of the A-series and Augustine's puzzle of time.",
+            "children": []
+          },
+          {
+            "label": "Causal Combinations and Becoming (Chs. 20–21)",
+            "description": "Chapter 20 tests whether an effect exists inside a combination of causes (sāmagrī) or outside it, refuting both pre-existence and total novelty. Chapter 21 shows that arising (sambhava) and dissolution (vibhava) cannot occur either together or apart, dissolving any fixed substance behind becoming.",
+            "children": []
+          },
+          {
+            "label": "The Nature of the Tathāgata (Ch. 22)",
+            "description": "A Buddha (Tathāgata) is neither the five aggregates, nor separate from them, nor in them, nor possessing them, just like fire and fuel. Applying the fourfold negation (empty, non-empty, both, neither), Nāgārjuna warns that even 'emptiness' must not be reified into an essence (22.11).",
+            "children": []
+          },
+          {
+            "label": "Mental Errors and the Four Perversions (Ch. 23)",
+            "description": "Afflictions like desire, aversion, and delusion arise from conceptualizing the pure and impure, and they depend on the four perversions (viparyaya): taking the impermanent as permanent, suffering as bliss, non-self as self, and impure as pure. Because these errors depend on conditions, they are empty and can be uprooted.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "The Two Truths, Nirvāṇa, and Relinquishing Views (Chs. 24–27)",
+        "description": "I reach the culmination of the treatise, where Nāgārjuna answers the charge that emptiness destroys Buddhism itself. Instead, he shows that emptiness is the foundation of the Four Noble Truths, the non-duality of saṁsāra and nirvāṇa, and the letting go of all dogmatic views.",
+        "children": [
+          {
+            "label": "The Two Truths (Ch. 24.8–10)",
+            "description": "In Chapter 24, Nāgārjuna explains that the Buddha's teaching relies on two truths: conventional truth (saṁvṛti-satya) and ultimate truth (paramārtha-satya). Without relying on everyday convention, the ultimate cannot be taught, and without understanding the ultimate, nirvāṇa is not attained.",
+            "children": []
+          },
+          {
+            "label": "Emptiness as Dependent Origination (Ch. 24.18–19)",
+            "description": "Verse 24.18 declares that whatever is dependently originated is emptiness, a dependent designation, and itself the Middle Way. Far from destroying the Four Noble Truths, emptiness is what makes suffering, its origin, its cessation, and the path possible; if things had fixed essences, nothing could ever change.",
+            "children": []
+          },
+          {
+            "label": "Non-Duality of Saṁsāra and Nirvāṇa (Ch. 25.19–20)",
+            "description": "After rejecting that nirvāṇa is an existent thing, non-existence, both, or neither, Nāgārjuna states that there is not the slightest difference between saṁsāra and nirvāṇa. As Garfield and Candrakīrti explain, nirvāṇa is not another place, but saṁsāra seen without clinging and conceptual fabrication.",
+            "children": []
+          },
+          {
+            "label": "The Twelve Links of Dependent Origination (Ch. 26)",
+            "description": "Chapter 26 presents the positive, conventional account of the twelve links (dvādaśāṅga) from ignorance (avidyā) to aging and death. By showing how ignorance drives craving and rebirth—and how wisdom stops them—Nāgārjuna affirms the traditional Buddhist path within emptiness.",
+            "children": []
+          },
+          {
+            "label": "Relinquishing All Speculative Views (Ch. 27)",
+            "description": "The final chapter dismantles the sixteen speculative views (dṛṣṭi) about whether the self and cosmos are eternal, finite, or survive death. The work closes in homage to Gautama, who out of compassion taught the true Dharma for the relinquishing of all views (27.30), echoing Wittgenstein's ladder.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Fourfold Negation (Catuṣkoṭi)",
+      "content": "Nāgārjuna repeatedly tests every claim against four possibilities: it is, it is not, it both is and is not, and it neither is nor is not. He does not use this tool to prove that nothing exists at all. Instead, he shows that none of these four boxes can hold an inherently existing thing. Once all four options collapse, the mind stops trying to freeze reality into fixed concepts. You can use this mental model whenever you feel trapped between two rigid extremes."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Reductio ad Absurdum (Prasaṅga)",
+      "content": "Nāgārjuna rarely puts forward his own counter-theory about how things ultimately exist. Instead, he accepts his opponent's assumptions for the sake of argument and traces them to a contradiction. If an opponent claims causes produce effects through fixed essence, Nāgārjuna shows that fixed essence makes change impossible. By letting each rigid claim refute itself, the method clears away illusion without building a new dogma. This is why later commentators like Candrakīrti call this the Prāsaṅgika approach."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Three-Time Test for Action",
+      "content": "In Chapter 2, Nāgārjuna tests motion by splitting time into the path already walked, the path not yet walked, and the present moment of walking. Nothing is moving in the past or future, and the present moment has no independent span without them. The same test applies to arising, burning, or any action we assume is a solid event. When we look closely for the exact instant an independent action happens, we only find relationships across time. This shifts our view from isolated events to continuous dependence."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Mutual Dependence Over One-Way Foundation",
+      "content": "Ordinary thinking looks for a bottom-most brick—a first cause, a pure substance, or an independent self—to hold everything else up. Nāgārjuna replaces this pyramid model with a web of mutual dependence, like fire and fuel or agent and action. Neither side comes first on its own, because each name only makes sense in relation to the other. When you stop searching for an unconditioned anchor inside conditioned life, you see how things work together conventionally. Stability comes from interdependence, not from hidden essences."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "The Two-Truths Lens",
+      "content": "Chapter 24 offers a two-lens model for understanding reality: conventional truth and ultimate truth. Conventional truth is the everyday world of names, promises, causes, and moral choices. Ultimate truth is the insight that none of those everyday things possesses an independent essence. Rather than competing, the two lenses need each other: you can only point to ultimate emptiness using everyday words. Seeing through both lenses at once keeps you from falling into either blind realism or careless nihilism."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Svabhāva (Inherent Essence)",
+      "content": "In Chapter 15, Nāgārjuna defines svabhāva as an essence that is uncreated, independent, and never changes. Opponents in the Abhidharma tradition thought basic elements (dharmas) had svabhāva even if composite things did not. Nāgārjuna proves that anything with svabhāva could never be caused, never interact, and never cease. Since everything we encounter is caused and changing, nothing has svabhāva. Recognizing its absence is the key to understanding emptiness."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Emptiness Equals Dependent Origination",
+      "content": "In verse 24.18, Nāgārjuna makes his most famous equation: whatever arises in dependence on conditions is emptiness (śūnyatā). People often fear that emptiness means a bleak void where nothing matters. Nāgārjuna argues the exact opposite: emptiness simply means lacking independent existence. Because a seed is empty of a fixed seed-essence, it can sprout into a tree. Emptiness is what makes growth, healing, and awakening possible."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Prapañca (Conceptual Proliferation)",
+      "content": "Prapañca refers to the mind's habit of spinning out labels, categories, and stories and then mistaking them for solid things. In the Dedicatory Verses and Chapter 18, Nāgārjuna links liberation directly to the quieting of prapañca. When we cling to 'I' and 'mine,' conceptual proliferation fuels craving, anger, and confusion. Seeing emptiness does not destroy awareness; it calms the compulsive labeling that creates suffering. Silence here means freedom from mental fabrication, not blankness."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Non-Duality of Saṁsāra and Nirvāṇa",
+      "content": "In Chapter 25, Nāgārjuna shocks traditionalists by declaring that there is no difference between saṁsāra and nirvāṇa. He does not mean that suffering and awakening feel the same to a confused mind. He means that nirvāṇa is not a separate place you travel to after destroying the world. Both saṁsāra and nirvāṇa share the exact same nature—emptiness. When you stop grasping at the cycle of existence as inherently real, that very reality is experienced as peace."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "The Emptiness of Emptiness",
+      "content": "In Chapters 13 and 22, Nāgārjuna warns that emptiness itself is not a hidden supreme substance. If you turn emptiness into a fixed thing, you have missed the point and caught a dangerous disease. Emptiness is only a provisional teaching—a medicine used to cure the habit of clinging to essences. Once the clinging is gone, the concept of emptiness is also let go. As verse 13.8 states, those who cling to emptiness as a view are incurable."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Prāsaṅgika vs. Svātantrika Method",
+      "content": "Later Indian commentators split over how Nāgārjuna's arguments should be framed in formal debate. Bhāviveka (Svātantrika) argued that Madhyamaka philosophers must offer independent logical syllogisms to prove emptiness. Buddhapālita and Candrakīrti (Prāsaṅgika) countered that independent syllogisms sneak in shared assumptions about inherent existence. They insisted Nāgārjuna only exposes contradictions inside the opponent's own framework. Garfield and Siderits & Katsura both highlight how this debate shapes how we read Chapter 1."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Abhidharma Dharmas Under Critique",
+      "content": "The main Buddhist opponents throughout the MMK are Abhidharma schools like the Sarvāstivāda. They agreed that chariots and people are mere labels, but claimed the tiny building blocks (dharmas) behind them are ultimately real. Nāgārjuna turns their own logic against them in Chapters 1, 4, 5, and 7. He shows that even ultimate dharmas cannot stand on their own without conditions and characteristics. Thus, he extends emptiness from persons all the way to all phenomena."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Does Emptiness Destroy the Four Noble Truths?",
+      "content": "In Chapter 24, an opponent objects that if everything is empty, there is no arising or ceasing, which destroys the Four Noble Truths, the Sangha, and the Buddha. Nāgārjuna flips the accusation completely on its head. He replies that if things had fixed inherent essences (svabhāva), suffering could never be ended and a non-Buddha could never become a Buddha. Only because things are empty of fixed essence can transformation occur. Emptiness is the savior of Buddhist practice, not its enemy."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "How Does Karma Work Without a Permanent Soul?",
+      "content": "In Chapter 17, Nāgārjuna addresses a classic Buddhist dilemma: if actions vanish immediately, how can they bring results lifetimes later? Earlier schools invented subtle mechanisms like an 'imperishable note' (avipraṇāśa) or a continuous mental stream to bridge the gap. Nāgārjuna rejects both eternalist persistence and total annihilation of deeds. Instead, he compares karma to a magical creation that functions reliably at the conventional level without needing a permanent carrier. Ethics holds together through dependent patterns, not solid substances."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Semantic vs. Metaphysical Readings of MMK",
+      "content": "Modern translators like Mark Siderits and Jay Garfield offer complementary angles on Nāgārjuna's project. Siderits emphasizes a semantic anti-realist reading: ultimate reality is simply the absence of any mind-independent 'truth-makers' for our words. Garfield emphasizes a broader phenomenological and ontological reading where emptiness frees us from reifying both subjects and objects. Both agree that Nāgārjuna is not denying the everyday world of tables, pain, and compassion. He is denying only the philosopher's myth of self-sufficient essence."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Nāgārjuna and David Hume on Causation",
+      "content": "In Chapter 1, Nāgārjuna argues that we never find an inherent causal power hiding inside conditions that forces an effect to appear. Centuries later, the Scottish philosopher David Hume made a strikingly similar point about billiard balls. Hume observed that we see one event follow another, but never observe a hidden 'necessary connection' binding them. Both thinkers dismantle the belief in occult causal glue. Where Hume stopped at skeptical habit, Nāgārjuna used this insight to point toward liberation from clinging."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Zeno's Paradoxes and Chapter 2 on Motion",
+      "content": "Nāgārjuna's analysis of motion in Chapter 2 closely parallels Zeno of Elea's famous arrow paradox. Zeno argued that at any single instant, a flying arrow occupies a space equal to itself and is therefore motionless, making continuous motion paradoxical. Nāgārjuna similarly shows that you cannot locate an independent act of going in the past, future, or present. Zeno used his paradoxes to defend Parmenides's unchanging One. Nāgārjuna used his to show that neither motion nor rest has inherent existence."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Sāṃkhya Satkāryavāda vs. Dependent Origination",
+      "content": "When Nāgārjuna denies that things arise from themselves in verse 1.1, his primary target is the Hindu Sāṃkhya school. Sāṃkhya taught satkāryavāda—the view that the effect already pre-exists in the cause, like oil in sesame seeds. Nāgārjuna points out that if the effect already exists, producing it again is pointless and leads to endless repetition. By refuting self-causation, he clears space for a middle way where effects are neither identical to their causes nor wholly alien to them."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Wittgenstein's Ladder and Letting Go of Views",
+      "content": "At the end of the MMK (27.30), Nāgārjuna honors the Buddha for teaching the Dharma in order to relinquish all views. This recalls Ludwig Wittgenstein's famous image at the end of the Tractatus, where he compares his own propositions to a ladder you must throw away after climbing it. For both thinkers, philosophy is not a collection of eternal metaphysical facts. It is a therapeutic activity that cures us of linguistic and conceptual confusion. Once the cure works, even the philosophical tools are set aside."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Hume, Kant, and the Prior Subject (Ch. 9)",
+      "content": "In Chapter 9, Nāgārjuna refutes the idea of a pre-existing subject (ātman) standing behind seeing, hearing, and thinking. David Hume later looked inward and found only a bundle of shifting perceptions, never a permanent 'self' observing them. Immanuel Kant argued that the 'I' is a logical condition for unifying experience, not a knowable substance. Nāgārjuna goes further than both by showing that subject and experience co-arise together, leaving no independent self to cling to."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Fire and Fuel (Chapter 10)",
+      "explanation": "Nāgārjuna uses fire (agni) and fuel (indhana) to model the relationship between the self (ātman) and the five aggregates. Fire cannot be identical to fuel, or else the doer and the deed would be the same; yet fire cannot exist completely apart from fuel, or else it could burn without anything to burn. They exist only in mutual dependence, proving that neither has an independent essence."
+    },
+    {
+      "title": "Dream, Illusion, and City of Gandharvas (Chapters 7 & 23)",
+      "explanation": "In verses 7.34 and 23.8, Nāgārjuna compares arising, endurance, and decay—as well as desire, aversion, and delusion—to a magical illusion (māyā), a dream (svapna), and a city of Gandharvas (a mirage-like city in the clouds). These images do not mean nothing appears; rather, things appear vividly while lacking the solid substance we project onto them."
+    },
+    {
+      "title": "A Snake Wrongly Grasped (Chapter 24.11)",
+      "explanation": "In verse 24.11, Nāgārjuna warns that misunderstanding emptiness can ruin a person of little wisdom, 'like a snake wrongly grasped or a spell wrongly cast.' If someone mistakes emptiness for nihilism, they harm themselves morally and spiritually, whereas grasping it skillfully brings freedom from suffering."
+    },
+    {
+      "title": "The Lamp Illuminating Itself (Chapter 7.8–12)",
+      "explanation": "To refute the idea that a conditioned mark like arising can produce itself, Nāgārjuna examines the traditional analogy of a lamp (pradīpa) illuminating both itself and other objects. He points out that there is no darkness inside a lamp for it to dispel, so the lamp neither illuminates itself nor can an unlit lamp reach darkness to destroy it."
+    },
+    {
+      "title": "The Magical Creation and Its Creator (Chapter 17.31–32)",
+      "explanation": "At the close of Chapter 17, Nāgārjuna compares the agent and their karmic action to a magical projection (nirmita) created by a master magician, or a city in the sky. Just as a magically created figure performs deeds that look real without having an enduring core, karma and its results operate conventionally without an inherently existing actor."
+    }
+  ]
+}
