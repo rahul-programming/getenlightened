@@ -1,0 +1,65 @@
+{
+  "id": "ch-07",
+  "order": 7,
+  "headline": "With Jāliya (Jāliya Sutta)",
+  "sectionScope": "DN 7: Whether the soul and body are the same or different, answered through the path",
+  "content": "While staying near Kosambī in Ghosita’s monastery, the Buddha received two visitors. They were the wanderer Muṇḍiya and Jāliya, a student of the wood-bowl ascetic. After polite greetings, they stood to one side and asked a classic metaphysical question. They wanted to know whether the soul (jīva, the supposed inner life-principle) and the body (sarīra) are one and the same thing, or whether the soul is one thing and the body is another.\n\nInstead of picking either side of the debate, the Buddha invited them to listen closely. He walked them step by step through the gradual path of training. First, a Realized One (Tathāgata, an awakened teacher) appears in the world and teaches the path. A mendicant (bhikkhu, a monastic practitioner) hears this teaching and becomes steady in ethical conduct (sīla, harmless living).\n\nNext, the mendicant trains the mind and enters the first absorption (jhāna, a state of deep, calm focus). The Buddha paused and asked the two visitors a pointed question. If a practitioner knows and sees experience at this level, would it be right for them to claim that the soul and body are the same, or that they are different? The two visitors answered yes, it would be right.\n\nThe Buddha then replied that he himself knows and sees in this way, yet he makes neither claim. He walked them through the second, third, and fourth absorptions in the same way. At each deeper stage of stillness, the visitors said a practitioner might rightly make one of those two claims. Each time, the Buddha said he knows and sees these states, yet refuses to declare either view.\n\nThe Buddha then pointed to the next stage, where the mind turns toward knowledge and vision (ñāṇadassana, clear direct insight into mind and body). Once again, the visitors thought someone at this stage could rightly answer the soul-and-body question. Once again, the Buddha said he knows and sees this clearly, yet does not take either side.\n\nFinally, the Buddha described the goal of the path: the ending of all mental defilements (āsavakkhaya). At this point, the practitioner understands directly that there is nothing further to be born or done here. The Buddha asked if it would be right for such an awakened person to say the soul and body are the same or different. Now the two visitors answered no, it would not be right.\n\nThe Buddha agreed, explaining that he knows and sees this final freedom, and still makes neither claim. In open first-person awareness, clinging and the sense of a separate self have ended. Once you see directly how body and mind work, the urge to trap reality inside either theory simply drops away. Satisfied with this clear answer, Muṇḍiya and Jāliya warmly approved the Buddha’s words.",
+  "keyTerms": [
+    {
+      "term": "Jīva",
+      "meaning": "The supposed soul or permanent life-principle that thinkers debated as either identical with or separate from the body."
+    },
+    {
+      "term": "Sarīra",
+      "meaning": "The physical body, paired with jīva in the classical question of whether mind or life is separate from flesh."
+    },
+    {
+      "term": "Jhāna",
+      "meaning": "Deep meditative absorption, progressing through four increasingly quiet and unified states of mind."
+    },
+    {
+      "term": "Ñāṇadassana",
+      "meaning": "Direct knowledge and vision, where a steady mind sees the true nature of body and awareness firsthand."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Puruṣa and Prakṛti (pure witness vs. body-mind nature)",
+      "relation": "Classical Yoga separates pure awareness from the body, whereas the Buddha refuses to declare either sameness or difference and points instead to direct freedom."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Setting aside unprovable speculation for practical virtue",
+      "relation": "Both traditions steer seekers away from endless metaphysical guessing and back toward ethical action and clear self-mastery."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Direct recognition beyond conceptual labels",
+      "relation": "Both agree that ultimate understanding is lived directly rather than settled by taking sides in dualistic word-debates."
+    }
+  ],
+  "keyTakeaway": "Rather than choosing whether soul and body are identical or separate, the Buddha shows that walking the path to full awakening dissolves the need for either claim.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the Path Dissolves the Soul-Body Debate",
+    "nodes": [
+      {
+        "label": "Metaphysical Question",
+        "sublabel": "Are soul and body the same or different?"
+      },
+      {
+        "label": "Ethics & Four Jhānas",
+        "sublabel": "Stillness deepens, yet the Buddha makes neither claim"
+      },
+      {
+        "label": "Knowledge & Vision",
+        "sublabel": "Direct insight into mind and body without taking sides"
+      },
+      {
+        "label": "Awakened Freedom",
+        "sublabel": "Defilements end and the urge to speculate drops away"
+      }
+    ]
+  }
+}

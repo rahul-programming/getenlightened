@@ -1,0 +1,67 @@
+{
+  "id": "ch-06",
+  "order": 6,
+  "headline": "With Mahāli (Mahāli Sutta)",
+  "sectionScope": "DN 6: Psychic powers, the Noble Eightfold Path, and why monks train",
+  "content": "The Buddha was staying near Vesālī in the Great Wood at the hall with the peaked roof. Several brahmin emissaries from Kosala and Magadha were in town on business and heard that he was nearby. They knew his reputation as an awakened teacher whose Dhamma—the true teaching—was good in the beginning, middle, and end. They walked to the hall to meet him, where his attendant, Venerable Nāgita, told them the Buddha was on retreat and could not be disturbed. Determined to see him, they sat down to wait.\n\nSoon after, Oṭṭhaddha the Licchavi—whom the Buddha later addresses as Mahāli—arrived with a large group of Licchavis and received the same answer from Nāgita. He also sat down to wait. Seeing so many people waiting, the novice Sīha asked Nāgita to let them meet the Buddha. Nāgita told Sīha to ask the Buddha himself, and the Buddha agreed, asking Sīha to spread a seat in the shade outside his dwelling. Once the visitors were seated, Mahāli brought up a puzzle about his friend Sunakkhatta the Licchavi. Sunakkhatta had lived under the Buddha's guidance for nearly three years and could see pleasant heavenly sights, yet could not hear heavenly sounds. Mahāli asked whether those heavenly sounds actually exist.\n\nThe Buddha replied that heavenly sounds really do exist, and explained why Sunakkhatta could not hear them. The reason lies in how a practitioner trains samādhi—focused mental immersion. If a mendicant directs mental immersion toward the east, south, west, north, above, below, and across with the single aim of seeing heavenly sights, that person sees heavenly sights but does not hear heavenly sounds. If the training aims only at hearing heavenly sounds, that person hears them without seeing sights. Only a mendicant who develops mental immersion in both directions experiences both heavenly sights and heavenly sounds. Sunakkhatta's experience was simply one-sided.\n\nMahāli then assumed that monks lead the spiritual life under the Buddha in order to gain these psychic powers of heavenly sight and sound. The Buddha corrected him at once: mendicants do not train for the sake of such powers. They train for four far finer attainments. First is stream-entry, achieved by ending three mental fetters—self-view, doubt, and clinging to rites—so that one is safe from lower rebirth and assured of awakening. Second is the once-returner, who weakens greed, hate, and delusion and returns to this world only once more before ending suffering. Third is the non-returner, who ends the five lower fetters, is reborn spontaneously in a pure realm, and reaches final peace there. Fourth is the arahant—the fully liberated person—who destroys all defilements and realizes undefiled freedom of heart and wisdom in this very life.\n\nWhen Mahāli asked what path leads to these four noble attainments, the Buddha pointed directly to the Noble Eightfold Path. This practical training has eight linked parts: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. Together, these eight factors shape how a person sees the world, speaks, acts, earns a living, and settles the mind in open first-person awareness.\n\nTo show how this path rises above metaphysical guessing, the Buddha told Mahāli about an earlier visit at Ghosita's monastery near Kosambī. Two renunciates—the wanderer Muṇḍiya and Jāliya, pupil of the wood-bowl ascetic—had asked him a classic philosophical riddle: are the soul and the body the same thing, or is the soul one thing and the body another? Instead of taking a side, the Buddha walked them step by step through the actual training of a mendicant: mastering ethics, entering the first through fourth jhānas (deep states of calm mental absorption), turning the mind to knowledge and vision, and finally knowing that nothing further remains to be done.\n\nAt each earlier stage of meditation, the two renunciates admitted that someone who knows and sees that far might still speak of soul and body as identical or separate, though the Buddha himself refused to make either claim. Yet when the Buddha described the final stage of full liberation, they agreed it would not even make sense to label soul and body as the same or different. For someone who directly sees the end of suffering, that speculative riddle loses all force. Satisfied with this clear answer, Mahāli approved the Buddha's words.",
+  "keyTerms": [
+    {
+      "term": "Samādhi (Immersion)",
+      "meaning": "Steady, unified concentration of mind developed through meditation, which can be directed toward specific experiences or toward liberating insight."
+    },
+    {
+      "term": "Stream-enterer",
+      "meaning": "A practitioner who has ended the first three mental fetters and is assured of reaching full awakening."
+    },
+    {
+      "term": "Arahant",
+      "meaning": "A fully awakened person who has ended all greed, hate, and delusion and realized freedom of heart and wisdom in this life."
+    },
+    {
+      "term": "Noble Eightfold Path",
+      "meaning": "The Buddha's eight-part practical path of view, purpose, speech, action, livelihood, effort, mindfulness, and immersion leading to the end of suffering."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Siddhis (Psychic powers) as distractions",
+      "relation": "Both traditions acknowledge that deep concentration can produce extraordinary perceptions, and both warn that these powers are secondary side effects rather than the true goal of liberation."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Setting aside idle speculation",
+      "relation": "Like the Buddha declining to debate whether soul and body are identical or separate, Stoics focus on practical ethical living and inner freedom rather than unanswerable metaphysical riddles."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Direct realization beyond concepts",
+      "relation": "Both streams recognize that at the height of spiritual insight, rigid conceptual labels about the self and body fall away in direct, non-conceptual knowing."
+    }
+  ],
+  "keyTakeaway": "Psychic powers are merely a byproduct of focused meditation; the true purpose of the spiritual life is ending mental fetters and realizing freedom through the Noble Eightfold Path.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Psychic Powers vs. The True Goal of Training",
+    "comparison": {
+      "sideA": {
+        "title": "One-Sided Immersion",
+        "items": [
+          "Focuses on heavenly sights or sounds",
+          "Depends on how attention is aimed",
+          "Leaves greed, hate, and delusion intact",
+          "Not the purpose of the spiritual life"
+        ]
+      },
+      "sideB": {
+        "title": "The Noble Eightfold Path",
+        "items": [
+          "Develops ethics, mindfulness, and wisdom",
+          "Leads to the four noble attainments",
+          "Ends fetters and metaphysical riddles",
+          "Brings undefiled freedom in this life"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ch-12",
+  "order": 12,
+  "headline": "With Lohicca (Lohicca Sutta)",
+  "sectionScope": "DN 12: Why spiritual truth should be shared and what makes a worthy teacher",
+  "content": "While traveling through the land of Kosala with five hundred monks, the Buddha arrived at a town called Sālavatikā. At that time, a brahmin named Lohicca lived there on a rich royal estate granted to him by King Pasenadi. Although Lohicca was respected, he held a harmful belief (pāpaka diṭṭhi): he thought that if a spiritual seeker gained any good quality, they should keep it to themselves and never teach it to anyone else. He asked, 'What can one person really do for another?' To him, teaching others was like cutting off an old bond only to tie yourself into a new one—a greedy and misguided act.\n\nEven so, Lohicca heard glowing reports of the Buddha's reputation. People said the ascetic Gotama was fully awakened, accomplished in knowledge and conduct, and taught a Dhamma (the Buddha's teaching and truth) that was good in the beginning, good in the middle, and good in the end. Wanting to meet him, Lohicca sent his barber Rosika to invite the Buddha and his five hundred monks for a meal the next day. The Buddha accepted silently. The next morning, as Rosika walked behind the Buddha to his master's home, he quietly told the Buddha about Lohicca's view and begged him to talk Lohicca out of it.\n\nAfter Lohicca personally served the meal and the monks finished eating, the Buddha sat down with him and asked directly if he really held that belief. Lohicca admitted that he did. Instead of arguing in abstract terms, the Buddha used two simple comparisons from everyday life. First, he asked Lohicca to imagine someone saying, 'Lohicca lives in Sālavatikā. He alone should enjoy all the income from this estate and share nothing with anyone else.' Lohicca agreed that such a rule would hurt all the people whose livelihood depended on him. The Buddha led him step by step: hurting others is unkind, unkindness comes from hostility rather than love, and hostility reflects wrong view (micchādiṭṭhi), which leads to painful rebirth.\n\nNext, the Buddha applied the exact same test to King Pasenadi, who ruled over Kāsi and Kosala. If someone said the king should keep all the kingdom's wealth for himself and share none of it, that would harm Lohicca and everyone else who depended on the king. Lohicca agreed that this too would be unkind, hostile, and wrong view.\n\nThe Buddha then connected this to spiritual life. When people hear and practice a clear teaching, they can reach high stages of growth—from stream-entry (sotāpatti, the first irreversible step toward awakening) to once-return, non-return, or full perfection (arahantship), or at least plant good seeds for a heavenly rebirth. Anyone who says a teacher should keep spiritual truth to themselves blocks others from that welfare. That attitude is not harmless detachment; it is unkind, hostile, and wrong view.\n\nHaving shown why truth must be shared, the Buddha explained that not every teacher is worthy of praise. He described three kinds of teachers who deserve to be reprimanded, and said that blaming them is fair and accurate. First is a teacher who has not reached the goal of the spiritual life themselves, and whose students refuse to listen or practice. Such a teacher is like a person forcing advances on someone who turns away.\n\nSecond is a teacher who has not reached the goal themselves, even though their students listen eagerly and try to understand. That teacher deserves blame too, because they are like a farmer who leaves their own field overgrown with weeds while trying to weed someone else's field. Before guiding others, a teacher must do the inner work themselves.\n\nThird is a teacher who has actually reached the goal of the spiritual life, yet teaches students who refuse to listen, pay attention, or practice. Even this accomplished teacher deserves blame for staying tied to unresponsive students. Turning Lohicca's own words back on him, the Buddha noted that this is truly like cutting off an old bond only to create a new bond.\n\nLohicca then asked whether there is any teacher in the world who does not deserve blame. The Buddha answered yes: a Realized One (Tathāgata) who has awakened and teaches the gradual path. Under such a teacher, a student trains in ethics (sīla), practices the four meditative absorptions (jhānas, states of steady, unified attention), develops clear knowledge and vision, and realizes the end of suffering. When a teacher has reached the goal and their students actually achieve these high distinctions, blaming that teacher is false and baseless.\n\nMoved by this clear reasoning, Lohicca compared himself to a person falling over a cliff who was grabbed by the hair and pulled onto solid ground. He praised the Buddha for righting what was overturned, revealing what was hidden, pointing out the path to the lost, and lighting a lamp in the dark. Lohicca then took refuge in the Buddha, the Dhamma, and the Saṅgha (the monastic community) as a lay follower for life.",
+  "keyTerms": [
+    {
+      "term": "Micchādiṭṭhi",
+      "meaning": "Wrong view or harmful misconception, such as believing spiritual truth should be hoarded rather than shared for the welfare of others."
+    },
+    {
+      "term": "Sotāpatti",
+      "meaning": "Stream-entry, the first decisive stage of awakening in which a practitioner directly sees the path and can no longer fall back into lower realms."
+    },
+    {
+      "term": "Jhāna",
+      "meaning": "A state of steady, unified meditative absorption developed on the gradual path of ethical living and mental training."
+    },
+    {
+      "term": "Tathāgata",
+      "meaning": "The Realized One, a title for a fully awakened Buddha who teaches from direct personal realization."
+    },
+    {
+      "term": "Saṅgha",
+      "meaning": "The community of monks and realized practitioners who preserve and practice the Buddha's teaching."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Cosmopolitan duty to share wisdom",
+      "relation": "Like the Buddha rejecting Lohicca's spiritual hoarding, Stoics teach that human beings are made to cooperate and that wisdom gains value when shared for the common good."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Qualification of the guru (teacher)",
+      "relation": "Both traditions insist a teacher must first realize the path personally rather than preaching theory without inner attainment—like weeding one's own field first."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Adhikāra (readiness of the student)",
+      "relation": "Both traditions recognize that genuine transmission requires both a realized teacher and a receptive, attentive student who is willing to practice."
+    }
+  ],
+  "keyTakeaway": "Withholding spiritual truth harms others out of hostility, while a blameless teacher is one who has realized the path and guides willing students to real inner freedom.",
+  "diagram": {
+    "type": "matrix",
+    "title": "The Four Teacher-Student Outcomes",
+    "quadrants": [
+      {
+        "title": "Unaccomplished Teacher + Unwilling Student",
+        "description": "Blameworthy: forcing instruction on those who turn away."
+      },
+      {
+        "title": "Unaccomplished Teacher + Willing Student",
+        "description": "Blameworthy: weeding another's field while neglecting one's own."
+      },
+      {
+        "title": "Accomplished Teacher + Unwilling Student",
+        "description": "Blameworthy: trading freedom for a new bond with indifferent listeners."
+      },
+      {
+        "title": "Accomplished Teacher + Willing Student",
+        "description": "Blameless: real attainment is passed on and realized by the student."
+      }
+    ]
+  }
+}

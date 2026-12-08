@@ -1,0 +1,289 @@
+{
+  "verifiedUrls": [
+    "https://suttacentral.net/dn",
+    "https://www.accesstoinsight.org/tipitaka/dn/index.html",
+    "https://wisdomexperience.org/product/long-discourses-buddha/"
+  ],
+  "webVerificationSummary": "Verified the 34-sutta structure and three traditional divisions (Silakkhandhavagga DN 1-13, Mahavagga DN 14-23, Patikavagga DN 24-34) against SuttaCentral, Access to Insight, Wisdom Publications (Maurice Walshe's translation), and the 34 local source slices (Bhikkhu Sujato's public-domain translation) in content/sources/B-02/.",
+  "onePageSummary": {
+    "elevatorPitch": "The Long Discourses of the Buddha gathers 34 foundational dialogues where the Buddha teaches ethics, meditation, social harmony, and the end of suffering. It bridges everyday household life, deep contemplative training, and vivid debates with rival thinkers of ancient India.",
+    "executiveSummary": "The Digha Nikaya, or Collection of Long Discourses, is the first major book of the Pali Canon's Sutta Pitaka, the core scripture of Theravada Buddhism. Preserved orally for centuries before being written down in Sri Lanka, it records 34 extended teachings and narratives attributed to the Buddha and his closest disciples. Maurice Walshe's modern English translation, alongside Bhikkhu Sujato's public-domain rendering used in our source slices, makes these ancient dialogues clear and readable. Classical Theravada tradition relies on Buddhaghosa's fifth-century commentary, the Sumangalavilasini, to explain the background stories, Pali terms, and monastic practices inside each discourse.\n\nThe collection is arranged into three major parts, called vaggas or chapters. The first division, Silakkhandhavagga (Discourses 1 to 13), centers on moral conduct (sila), asceticism, and the step-by-step path of mental training. In famous dialogues like the Brahmajala Sutta (DN 1) and Samannaphala Sutta (DN 2), the Buddha refuses speculative dogmas and instead shows a king the visible, real-life fruits of ethical restraint, sense control, and calm meditation. Many suttas here engage proud brahmin priests and wandering ascetics, arguing that true nobility comes from inner character and wisdom rather than birth or animal sacrifice.\n\nThe second division, Mahavagga (Discourses 14 to 23), shifts toward sweeping narratives, deep doctrine, and intensive meditation. Its centerpiece is the Mahaparinibbana Sutta (DN 16), the longest text in the collection, which chronicles the Buddha's final journey, his last instructions to rely on the teaching rather than a human successor, and his passing away. This section also houses the Mahanidana Sutta (DN 15) on how suffering arises through connected conditions, and the Mahasatipatthana Sutta (DN 22), the most detailed manual in early Buddhism on training mindfulness of body, feelings, mind, and mental patterns.\n\nThe third division, Patikavagga (Discourses 24 to 34), explores social ethics, cosmic history, protection chants, and memory-friendly lists. It includes the Cakkavatti Sihanada Sutta (DN 26) and Agganna Sutta (DN 27), which trace how greed and poverty destabilize society and how kingship and social classes emerged over vast cycles of time. For householders, the Sigalovada Sutta (DN 31) offers a practical code of mutual respect between parents, children, teachers, spouses, friends, and workers.\n\nThe collection closes with two massive summary texts, the Sangiti Sutta (DN 33) and Dasuttara Sutta (DN 34), spoken primarily by the senior disciple Sariputta. These final discourses organize hundreds of Buddhist concepts into numbered groups from one to ten so the community could chant and preserve the teaching together without dispute. Taken as a whole, the Digha Nikaya presents early Buddhism not as a narrow monastic rulebook, but as a complete vision of personal awakening, reasoned dialogue, and humane society.",
+    "coreThesis": "Suffering ends not through blind ritual, extreme self-torture, or metaphysical guesswork, but through a testable, gradual path of ethical living, steady mindfulness, and clear insight into how experience arises and passes away.",
+    "keyPillars": [
+      {
+        "title": "Ethics and the Gradual Training (DN 1–13)",
+        "description": "The first division repeats a core training sequence called the gradual path. It begins with sila (moral conduct), such as refraining from harming, stealing, lying, and harsh speech. From there, a practitioner guards the senses, cultivates contentment, and clears away mental hindrances. In DN 2, the Buddha demonstrates to King Ajatasattu how this step-by-step discipline produces immediate peace of mind right in this life."
+      },
+      {
+        "title": "Reasoned Critique of Dogma and Caste (DN 1, 3–5, 13)",
+        "description": "In DN 1 (Brahmajala Sutta), the Buddha maps out 62 philosophical views about an eternal self or universe and shows they all stem from clinging to limited experience. In dialogues with brahmins like Ambattha (DN 3), Sonadanda (DN 4), and Kutadanta (DN 5), he challenges hereditary privilege and bloody sacrifices. He redefines a true brahmin as anyone who lives with honesty, kindness, and wisdom. Buddhaghosa's commentary highlights how the Buddha adapts his tone to meet each listener's pride without anger."
+      },
+      {
+        "title": "Dependent Origination and the Illusion of a Fixed Self (DN 15, DN 9)",
+        "description": "The Mahanidana Sutta (DN 15) gives one of the deepest explanations of paticca-samuppada (dependent origination), showing how consciousness and mind-body processes mutually condition one another. Instead of an unchanging soul, experience is a flowing chain of causes, contact, feeling, and craving. In DN 9 (Potthapada Sutta), the Buddha explains that states of perception arise and cease based on training, so no permanent self hides behind them."
+      },
+      {
+        "title": "The Four Foundations of Mindfulness (DN 22)",
+        "description": "The Mahasatipatthana Sutta (DN 22) serves as the classic blueprint for satipatthana (establishing mindfulness). It trains clear, steady observation across four areas: the body and breath, pleasant or painful feelings, changing moods of the mind, and recurring mental patterns like the five hindrances and the Four Noble Truths. Rather than fighting thoughts, the practitioner watches them arise and fade without clinging."
+      },
+      {
+        "title": "The Buddha's Final Journey and Self-Reliance (DN 16)",
+        "description": "The Mahaparinibbana Sutta (DN 16) blends biography with core instruction during the Buddha's last months. He refuses to name a single human ruler to replace him, telling his followers to make themselves and the Dhamma (teaching and natural truth) their own island and refuge. He outlines seven habits that keep a community harmonious and urges everyone to test teachings against his recorded words before accepting them."
+      },
+      {
+        "title": "Lay Ethics, Just Society, and Cosmic Cycles (DN 26, 27, 31)",
+        "description": "The Digha Nikaya speaks directly to everyday citizens and rulers, not only monks. DN 31 (Sigalovada Sutta) replaces empty directional worship with practical care for family, teachers, friends, employees, and spiritual guides. Meanwhile, DN 26 and DN 27 warn that when rulers neglect poverty, crime and violence spread, while generosity and fairness restore social order across long cosmic cycles."
+      }
+    ],
+    "frameworkName": "The Gradual Path (Sila–Samadhi–Panna) and Four Foundations of Mindfulness",
+    "frameworkSummary": "Across the Digha Nikaya, spiritual growth unfolds as a natural, causal progression rather than a sudden miracle. Ethical restraint calms external conflict, sense guarding steadies attention, deep stillness quiets mental agitation, and mindfulness reveals the impermanent nature of all experience.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Moral Conduct (Sila)",
+        "summary": "Adopt harmless, honest living by avoiding killing, stealing, sexual misconduct, lying, and divisive speech, which removes guilt and social friction."
+      },
+      {
+        "step": 2,
+        "name": "Sense Restraint and Clear Awareness (Indriya-samvara & Sampajanna)",
+        "summary": "Notice sights, sounds, and thoughts without immediately reacting with greed or irritation, while bringing full attention to simple daily movements."
+      },
+      {
+        "step": 3,
+        "name": "Clearing the Five Hindrances (Nivarana)",
+        "summary": "Recognize and release sensual craving, ill will, sluggishness, restlessness, and skeptical doubt so the mind becomes bright and workable."
+      },
+      {
+        "step": 4,
+        "name": "Establishing Mindfulness and Absorbed Stillness (Satipatthana & Jhana)",
+        "summary": "Anchor open attention on the breath, body, feelings, and mind (DN 22), or settle into the four progressive states of calm, unified stillness called jhanas (DN 2)."
+      },
+      {
+        "step": 5,
+        "name": "Direct Insight and Liberation (Panna & Nibbana)",
+        "summary": "See directly how suffering depends on craving and clinging, letting go of fixed views of a self to realize lasting peace and freedom."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "For Practical Meditation and Mindfulness",
+        "recommendedChapters": "DN 22 (Mahasatipatthana), DN 2 (Samannaphala), DN 9 (Potthapada)",
+        "rationale": "DN 22 gives the complete manual for observing body, feelings, and mind, while DN 2 and DN 9 explain the stages of calm stillness and how perception shifts in meditation."
+      },
+      {
+        "goalOrAudience": "For Everyday Householders and Social Ethics",
+        "recommendedChapters": "DN 31 (Sigalovada), DN 26 (Cakkavatti Sihanada), DN 5 (Kutadanta)",
+        "rationale": "DN 31 lays out clear, mutual duties for family, work, and friendship, while DN 26 and DN 5 show how generosity and economic fairness sustain a peaceful society."
+      },
+      {
+        "goalOrAudience": "For Core Buddhist Philosophy and Psychology",
+        "recommendedChapters": "DN 1 (Brahmajala), DN 15 (Mahanidana), DN 11 (Kevaddha)",
+        "rationale": "DN 1 dismantles 62 rigid theories of self and world, DN 15 maps the chain of dependent origination, and DN 11 questions where all physical elements finally cease."
+      },
+      {
+        "goalOrAudience": "For History, Narrative, and the Buddha's Life",
+        "recommendedChapters": "DN 16 (Mahaparinibbana), DN 14 (Mahapadana), DN 27 (Agganna)",
+        "rationale": "DN 16 tells the moving story of the Buddha's final days, DN 14 recounts the lives of past Buddhas, and DN 27 offers an ancient origin story of human society."
+      },
+      {
+        "goalOrAudience": "For Quick Reference and Systematic Study",
+        "recommendedChapters": "DN 33 (Sangiti), DN 34 (Dasuttara)",
+        "rationale": "Compiled for communal chanting, these two closing discourses organize the entire range of early Buddhist teachings into clean numerical lists from one to ten."
+      }
+    ],
+    "strengths": [
+      "Presents the full scope of early Buddhism in one place, balancing deep meditation, social ethics, philosophy, and human storytelling.",
+      "Shows the Buddha as a patient, witty debater who uses everyday similes—like a debt-free merchant or a land-spotting bird—to explain subtle truths.",
+      "Includes the Mahaparinibbana Sutta (DN 16) and Mahasatipatthana Sutta (DN 22), two of the most influential texts in all of Buddhist history.",
+      "Offers concrete, non-dogmatic guidance for lay householders (DN 31) and civic leaders (DN 26) alongside monastic training.",
+      "Walshe's translation and Sujato's rendering both replace stiff Victorian phrasing with clear, natural English."
+    ],
+    "internalTensionsAndDebates": [
+      "Literal history versus satire in the Agganna Sutta (DN 27): Scholars debate whether the story of glowing beings falling into greed and inventing rice farming is a literal cosmology or a playful parody of brahmin creation myths.",
+      "Calm absorption versus bare insight: Suttas like DN 2 treat deep jhana (absorbed stillness) as the standard bridge to awakening, whereas parts of DN 22 emphasize direct mindfulness of changing phenomena without requiring deep absorption first.",
+      "Consciousness without feature (vinnana anidassana) in DN 11: Theravada commentators like Buddhaghosa interpret this phrase as a metaphor for Nibbana, while some modern interpreters debate whether it points to a luminous mode of awareness.",
+      "Editorial layers in the Mahaparinibbana Sutta (DN 16): Historians note that DN 16 weaves together very early memories of the Buddha's death with later devotional episodes about relics and stupas.",
+      "Monastic renunciation versus householder life: While DN 2 praises leaving home to live as a wanderer, DN 31 affirms that an ethical householder can flourish spiritually right inside family and work life."
+    ]
+  },
+  "neutralAwarenessFraming": "Seen through open first-person awareness, the Digha Nikaya is a practical guide to noticing how experience constructs itself moment by moment. Instead of claiming a hidden inner owner behind thoughts, texts like DN 15 and DN 22 invite the practitioner to watch sensations, moods, and beliefs appear and dissolve inside the knowing space in which phenomena appear. Quietly noticing without clinging softens reactivity, reveals that rigid views are just passing mental events, and leaves a clear, unburdened presence.",
+  "crossStreamSynthesis": {
+    "yoga": "Both Patanjali's Yoga Sutras and the Digha Nikaya teach a step-by-step path starting with ethical restraint, moving through sense control, and culminating in deep meditative absorption (jhana / samadhi). However, classical Yoga aims to separate a pure, eternal witness (purusha) from nature, whereas the Digha Nikaya (DN 1, DN 9, DN 15) denies any permanent self or witness and seeks freedom by seeing how all experience arises through conditions.",
+    "tantra": "Later Tantric traditions share the Digha Nikaya's interest in cosmic hierarchies, protective chants (like DN 32, Atanatiya), and subtle shifts in perception. Yet early Pali Buddhism avoids Tantric ritual transmutation of desire and deity-yoga, insisting instead on gradual calming of craving, clear ethical boundaries, and direct insight into impermanence.",
+    "kashmirShaivism": "Kashmir Shaivism views the world as the dynamic, joyful play of one universal Consciousness (Shiva) and encourages recognizing one's identity with that supreme awareness. The Digha Nikaya agrees that rigid dualities and mental concepts bind us, but it rejects any cosmic creator or universal Self (DN 1, DN 13), pointing instead to Nibbana as the complete quenching of greed, hatred, and delusion.",
+    "buddhism": "As the opening collection of the Pali Sutta Pitaka, the Digha Nikaya forms the bedrock for later Buddhist schools. Its teaching on dependent origination (DN 15) directly inspired Nagarjuna's Madhyamaka philosophy of emptiness, while its analysis of perception and consciousness (DN 9, DN 11) foreshadowed Yogacara psychology and Zen's emphasis on direct, unfabricated awareness.",
+    "stoicism": "Stoics like Epictetus and Marcus Aurelius share the Digha Nikaya's focus on ethical character, self-mastery, and distinguishing what is in our control—our reactions and intentions—from external events. Both traditions use mindfulness of the present moment to cool anger and grief, though Stoicism trusts a rational cosmic order (Logos), while the Buddha teaches that even cosmic cycles are impermanent and liberation lies beyond rebirth."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "The Divine Net (Brahmajāla Sutta)",
+      "sectionScope": "DN 1: Ethics (short, middle, large) and the 62 speculative views on self and world"
+    },
+    {
+      "order": 2,
+      "headline": "The Fruits of the Ascetic Life (Sāmaññaphala Sutta)",
+      "sectionScope": "DN 2: King Ajātasattu's question, six rival teachers, and the complete gradual path"
+    },
+    {
+      "order": 3,
+      "headline": "With Ambaṭṭha (Ambaṭṭha Sutta)",
+      "sectionScope": "DN 3: Dialogue on caste pride, true nobility, and ethical conduct"
+    },
+    {
+      "order": 4,
+      "headline": "With Soṇadaṇḍa (Soṇadaṇḍa Sutta)",
+      "sectionScope": "DN 4: What makes a true brahmin—the union of ethics and wisdom"
+    },
+    {
+      "order": 5,
+      "headline": "With Kūṭadanta (Kūṭadanta Sutta)",
+      "sectionScope": "DN 5: Replacing blood sacrifice with social welfare, generosity, and the Dhamma"
+    },
+    {
+      "order": 6,
+      "headline": "With Mahāli (Mahāli Sutta)",
+      "sectionScope": "DN 6: Psychic powers, the Noble Eightfold Path, and why monks train"
+    },
+    {
+      "order": 7,
+      "headline": "With Jāliya (Jāliya Sutta)",
+      "sectionScope": "DN 7: Whether the soul and body are the same or different, answered through the path"
+    },
+    {
+      "order": 8,
+      "headline": "The Lion's Roar to Kassapa (Mahāsīhanāda Sutta)",
+      "sectionScope": "DN 8: True asceticism beyond extreme self-torture"
+    },
+    {
+      "order": 9,
+      "headline": "With Poṭṭhapāda (Poṭṭhapāda Sutta)",
+      "sectionScope": "DN 9: How meditative perception arises and ceases, and unanswered metaphysical questions"
+    },
+    {
+      "order": 10,
+      "headline": "With Subha (Subha Sutta)",
+      "sectionScope": "DN 10: Ānanda summarizes the three pillars of ethics, stillness, and wisdom"
+    },
+    {
+      "order": 11,
+      "headline": "With Kevaḍḍha (Kevaḍḍha Sutta)",
+      "sectionScope": "DN 11: Three kinds of miracles, the highest being instruction, and the monk's quest to Brahmā"
+    },
+    {
+      "order": 12,
+      "headline": "With Lohicca (Lohicca Sutta)",
+      "sectionScope": "DN 12: Why spiritual truth should be shared and what makes a worthy teacher"
+    },
+    {
+      "order": 13,
+      "headline": "Experts in the Three Vedas (Tevijja Sutta)",
+      "sectionScope": "DN 13: The true path to union with Brahmā through the four boundless attitudes"
+    },
+    {
+      "order": 14,
+      "headline": "The Great Discourse on Traces Left Behind (Mahāpadāna Sutta)",
+      "sectionScope": "DN 14: The seven past Buddhas and the life story of Buddha Vipassī"
+    },
+    {
+      "order": 15,
+      "headline": "The Great Discourse on Causation (Mahānidāna Sutta)",
+      "sectionScope": "DN 15: Dependent origination, views of self, planes of consciousness, and eight liberations"
+    },
+    {
+      "order": 16,
+      "headline": "The Great Discourse on Extinguishment (Mahāparinibbāna Sutta)",
+      "sectionScope": "DN 16: The Buddha's final journey, last teachings, passing away, and relic distribution"
+    },
+    {
+      "order": 17,
+      "headline": "King Mahāsudassana (Mahāsudassana Sutta)",
+      "sectionScope": "DN 17: The ancient wheel-turning king's splendor and its lesson on impermanence"
+    },
+    {
+      "order": 18,
+      "headline": "With Janavasabha (Janavasabha Sutta)",
+      "sectionScope": "DN 18: Rebirths of faithful followers and the assembly of the gods"
+    },
+    {
+      "order": 19,
+      "headline": "The Great Steward (Mahāgovinda Sutta)",
+      "sectionScope": "DN 19: The past life of the wise steward who taught the path to the Brahmā realm"
+    },
+    {
+      "order": 20,
+      "headline": "The Great Congregation (Mahāsamaya Sutta)",
+      "sectionScope": "DN 20: Vast gathering of deities from across the cosmos honoring the Buddha"
+    },
+    {
+      "order": 21,
+      "headline": "Sakka's Questions (Sakkapañha Sutta)",
+      "sectionScope": "DN 21: The ruler of the gods asks about the roots of conflict, envy, and inner peace"
+    },
+    {
+      "order": 22,
+      "headline": "The Longer Discourse on Mindfulness Meditation (Mahāsatipaṭṭhāna Sutta)",
+      "sectionScope": "DN 22: The four foundations of mindfulness—body, feelings, mind, and dhammas—plus the Four Noble Truths"
+    },
+    {
+      "order": 23,
+      "headline": "With Pāyāsi (Pāyāsi Sutta)",
+      "sectionScope": "DN 23: Venerable Kassapa debates a skeptical chieftain over rebirth and moral causality"
+    },
+    {
+      "order": 24,
+      "headline": "About Pāṭikaputta (Pāṭika Sutta)",
+      "sectionScope": "DN 24: Sunakkhatta's disillusionment, psychic powers, and the origin of the cosmos"
+    },
+    {
+      "order": 25,
+      "headline": "The Lion's Roar at Udumbarikā's Monastery (Udumbarika Sīhanāda Sutta)",
+      "sectionScope": "DN 25: Critique of harsh asceticism and the core heartwood of true practice"
+    },
+    {
+      "order": 26,
+      "headline": "The Wheel-Turning Monarch (Cakkavatti Sīhanāda Sutta)",
+      "sectionScope": "DN 26: Righteous governance, poverty breeding crime, and the future Buddha Metteyya"
+    },
+    {
+      "order": 27,
+      "headline": "What Came First (Aggañña Sutta)",
+      "sectionScope": "DN 27: Cosmic evolution, rise of property and kingship, and origin of the four social classes"
+    },
+    {
+      "order": 28,
+      "headline": "Inspiring Confidence (Sampasādanīya Sutta)",
+      "sectionScope": "DN 28: Sāriputta's praise of the Buddha's unmatched insight and teaching skill"
+    },
+    {
+      "order": 29,
+      "headline": "An Impressive Discourse (Pāsādika Sutta)",
+      "sectionScope": "DN 29: Qualities of a complete spiritual path and preserving harmony after a teacher's death"
+    },
+    {
+      "order": 30,
+      "headline": "The Marks of a Great Man (Lakkhaṇa Sutta)",
+      "sectionScope": "DN 30: The thirty-two physical marks of a Great Man and the ethical deeds that cause them"
+    },
+    {
+      "order": 31,
+      "headline": "Advice to Sigālaka (Siṅgālovāda Sutta)",
+      "sectionScope": "DN 31: The layperson's code of conduct—avoiding drains on wealth and honoring six social relationships"
+    },
+    {
+      "order": 32,
+      "headline": "The Āṭānāṭiya Protection (Āṭānāṭiya Sutta)",
+      "sectionScope": "DN 32: Protective verses taught by the Four Great Kings for peaceful forest meditation"
+    },
+    {
+      "order": 33,
+      "headline": "Reciting in Concert (Saṅgīti Sutta)",
+      "sectionScope": "DN 33: Sāriputta's communal summary of teachings arranged in groups from one to ten"
+    },
+    {
+      "order": 34,
+      "headline": "Up to Ten (Dasuttara Sutta)",
+      "sectionScope": "DN 34: Final systematic framework grouping 550 doctrinal items from one to ten for clarity and recall"
+    }
+  ]
+}

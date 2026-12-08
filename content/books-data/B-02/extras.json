@@ -1,0 +1,282 @@
+{
+  "mindMap": {
+    "label": "The Long Discourses of the Buddha (*Dīgha Nikāya*)",
+    "description": "As I examine *The Long Discourses of the Buddha (Dīgha Nikāya)*, I see a unified architecture that grounds philosophical debate and cosmic vision in direct ethical and meditative training. Across thirty-four suttas, the collection moves from clearing away speculative views and cultivating the gradual path to establishing dependent origination, mindfulness, social justice, and communal preservation of the Dhamma.",
+    "children": [
+      {
+        "label": "1. The Gradual Path, Ethics & Critique of Speculative Views (DN 1–13)",
+        "description": "The opening *Sīlakkhandha Vagga* establishes the foundational training of ethics, sense-restraint, meditative stillness, and liberating insight. Through dialogues with kings, brahmins, and wandering ascetics, it dismantles rigid dogma, caste pride, and extreme self-mortification in favor of verifiable inner transformation.",
+        "children": [
+          {
+            "label": "The Divine Net of Sixty-Two Views (DN 1)",
+            "description": "In the *Brahmajāla Sutta*, the Buddha classifies all sixty-two possible speculative theories about the past, future, self, and cosmos as products of craving and sensory contact. Like a fisherman's fine net, his insight encompasses every theorist and shows how liberation lies in seeing the arising and passing of feelings rather than adopting a view."
+          },
+          {
+            "label": "The Gradual Path & Fruits of Renunciation (DN 2)",
+            "description": "Answering King Ajātasattu after the king recounts six rival teachers' doctrines, the *Sāmaññaphala Sutta* lays out the complete gradual training from moral restraint to the four *jhānas* and the Three Knowledges. The discourse contrasts fatalism and amoral materialism with the immediate, visible fruits of ethical and meditative discipline."
+          },
+          {
+            "label": "Redefining Brahminhood, Caste & Sacrifice (DN 3–5)",
+            "description": "In *Ambaṭṭha*, *Soṇadaṇḍa*, and *Kūṭadanta*, the Buddha challenges hereditary caste superiority and bloody Vedic rituals through Socratic questioning. He leads brahmin elders to agree that true nobility is defined by ethics and wisdom, and that true sacrifice consists in generous social welfare and harmlessness."
+          },
+          {
+            "label": "True Asceticism Beyond Self-Torture (DN 8, 12)",
+            "description": "The *Mahāsīhanāda Sutta* distinguishes authentic renunciation from theatrical self-punishment, noting that extreme fasting without inner purification yields only pride. In *Lohicca*, the Buddha adds that a worthy teacher must first cross the flood of defilements and then freely share the Dhamma without hoarding truth."
+          },
+          {
+            "label": "The Three Pillars & Brahmavihāras (DN 9–11, 13)",
+            "description": "Ānanda summarizes the entire path in *Subha* as three interconnected pillars: ethics (*sīla*), concentration (*samādhi*), and wisdom (*paññā*). Meanwhile, *Poṭṭhapāda*, *Kevaḍḍha*, and *Tevijja* elevate the miracle of instruction over psychic display and redefine union with Brahmā as cultivating the four boundless attitudes (*brahmavihāras*)."
+          }
+        ]
+      },
+      {
+        "label": "2. Dependent Origination, Mindfulness & the Buddha's Final Legacy (DN 14–16, 22)",
+        "description": "At the heart of the *Mahā Vagga*, these discourses present the deepest doctrinal frameworks of early Buddhism alongside the narrative of the Buddha's final months. They anchor liberation in the direct observation of conditioned arising, bodily and mental impermanence, and self-reliance on the Dhamma.",
+        "children": [
+          {
+            "label": "Lineage of the Seven Buddhas (DN 14)",
+            "description": "The *Mahāpadāna Sutta* places Gotama Buddha within a recurring cosmic pattern of seven Buddhas, detailing the life of Buddha Vipassī from his descent from Tusita heaven to his awakening. It demonstrates that every Buddha discovers the same universal law of dependent origination rather than inventing a personal creed."
+          },
+          {
+            "label": "Dependent Origination & Views of Self (DN 15)",
+            "description": "In the *Mahānidāna Sutta*, the Buddha corrects Ānanda's assumption that dependent origination (*paṭiccasamuppāda*) is simple, tracing how consciousness and name-and-form (*nāmarūpa*) mutually condition one another. He further analyzes how theories of a fixed self arise from misidentifying feeling, and outlines the eight liberations."
+          },
+          {
+            "label": "The Four Foundations of Mindfulness (DN 22)",
+            "description": "The *Mahāsatipaṭṭhāna Sutta* presents the direct path for purification through systematic contemplation of the body, feelings, states of mind, and mental phenomena (*dhammas*). It integrates the Five Hindrances, Five Aggregates, and Seven Factors of Awakening directly into an extended exposition of the Four Noble Truths."
+          },
+          {
+            "label": "The Last Journey & Four Great References (DN 16)",
+            "description": "The *Mahāparinibbāna Sutta* chronicles the Buddha's final journey, his teaching to the Vajjians on communal harmony, and his passing into final extinguishment at Kusinārā. To guard against future distortion, he establishes the Four Great References (*mahāpadesa*), requiring every claimed teaching to be checked against the *Sutta* and *Vinaya*."
+          },
+          {
+            "label": "Islands Unto Yourselves & Relic Distribution (DN 16)",
+            "description": "Refusing to name a human successor, the Buddha instructs his followers to be islands and refuges unto themselves by taking the Dhamma as their guide through mindfulness. Following his cremation, the brahmin Doṇa averts war among rival clans by dividing the relics into eight equal portions for stupas."
+          }
+        ]
+      },
+      {
+        "label": "3. Cosmology, Deities & Debates on Rebirth (DN 18–21, 23–24, 27)",
+        "description": "These suttas situate human awakening within a vast, dynamic cosmos populated by deities, past sages, and skeptical materialists. Rather than treating gods as supreme creators, they show devas seeking the Buddha's counsel while rational debate refutes both nihilism and divine-creation myths.",
+        "children": [
+          {
+            "label": "Sakka's Questions on Conflict & Papañca (DN 21)",
+            "description": "In the *Sakkapañha Sutta*, Sakka, ruler of the gods, asks why beings live in hostility and hatred despite wishing to live in peace. The Buddha traces conflict backward through envy, stinginess, likes and dislikes, craving, and conceptual proliferation (*papañca*), showing how sensory restraint cuts the chain."
+          },
+          {
+            "label": "Kassapa's Debate with Materialist Pāyāsi (DN 23)",
+            "description": "The *Pāyāsi Sutta* records a lively debate between Venerable Kumāra Kassapa and Chieftain Pāyāsi, who cites crude physical experiments to deny rebirth and moral causality. Kassapa dismantles Pāyāsi's materialism through vivid analogies, demonstrating that consciousness cannot be weighed or trapped like a physical object."
+          },
+          {
+            "label": "Cosmic Evolution & Rise of Property (DN 27)",
+            "description": "Rejecting the Vedic claim that social classes were born from different parts of Brahmā's body, the *Aggañña Sutta* describes a cyclical cosmos where luminous beings gradually coarsen through greed. Private property, theft, and kingship arise through social contract, and the four classes emerge merely as occupational roles."
+          },
+          {
+            "label": "Deva Assemblies & the Great Steward (DN 18–20)",
+            "description": "In *Janavasabha*, *Mahāgovinda*, and *Mahāsamaya*, the Buddha reveals the auspicious rebirths of faithful lay followers and recounts a past life as a wise steward who taught the path to the Brahmā realm. Vast hosts of deities assemble in honor of the awakened Sangha, illustrating that ethical humanity surpasses celestial status."
+          },
+          {
+            "label": "Miracles, Origins & Sunakkhatta's Doubt (DN 24)",
+            "description": "In the *Pāṭika Sutta*, the Buddha addresses the disillusioned ex-monk Sunakkhatta, who left the order because the Buddha refused to perform crowd-pleasing miracles or speculate on cosmic origins. The discourse clarifies that genuine spiritual authority rests on ending suffering, not on theatrical wonders."
+          }
+        ]
+      },
+      {
+        "label": "4. Righteous Kingship, Social Ethics & Lay Conduct (DN 17, 26, 31–32)",
+        "description": "Far from ignoring worldly life, the *Dīgha Nikāya* articulates a clear political and civic ethic for rulers and householders alike. It links economic justice directly to public morality and gives laypeople a practical code for wealth management and mutual respect.",
+        "children": [
+          {
+            "label": "The Wheel-Turning Monarch & Poverty-Crime Cycle (DN 26)",
+            "description": "The *Cakkavatti Sīhanāda Sutta* warns that when a ruler neglects to provide resources to the poor, poverty breeds theft, which escalates into violence, lying, and societal collapse. Moral recovery eventually restores human longevity and prepares the world for the future Buddha Metteyya."
+          },
+          {
+            "label": "King Mahāsudassana & Impermanence of Glory (DN 17)",
+            "description": "Set in ancient Kusāvatī, the *Mahāsudassana Sutta* describes the unimaginable wealth and power of a past wheel-turning monarch—who was the Buddha himself in a former life. By revealing that even the grandest imperial splendor vanishes completely, the discourse turns royal awe into direct insight into impermanence."
+          },
+          {
+            "label": "The Layperson's Six Directions (DN 31)",
+            "description": "Meeting young Sigālaka, who blindly worships the six cardinal directions, the Buddha transforms the ritual into a web of reciprocal social duties in the *Siṅgālovāda Sutta*. Honoring the six directions means fulfilling mutual obligations toward parents, teachers, spouse, friends, workers, and spiritual guides."
+          },
+          {
+            "label": "Avoiding the Six Drains on Wealth (DN 31)",
+            "description": "The *Siṅgālovāda Sutta* also equips householders with practical economic discipline by warning against six ruinous habits: intoxicants, late-night wandering, obsessive entertainment, gambling, bad companions, and laziness. It contrasts false friends who flatter and take with true friends who protect and share."
+          },
+          {
+            "label": "The Āṭānāṭiya Protective Verses (DN 32)",
+            "description": "In the *Āṭānāṭiya Sutta*, the Four Great Kings offer protective verses (*paritta*) to shield forest-dwelling meditators from hostile non-human beings. Classical commentary notes that such protection works only when paired with loving-kindness and ethical integrity, never as a substitute for mental training."
+          }
+        ]
+      },
+      {
+        "label": "5. Preserving the Dhamma: Systematic Summaries & Harmony (DN 25, 28–30, 33–34)",
+        "description": "The concluding *Pāṭika Vagga* shifts focus toward institutional longevity, teacher evaluation, and systematic memorization. Knowing that schism arises when teachings are vague or unorganized, Sāriputta and the Buddha assemble comprehensive, numbered frameworks to keep the Dhamma intact.",
+        "children": [
+          {
+            "label": "The Heartwood Beyond Mere Austerity (DN 25)",
+            "description": "In the *Udumbarika Sīhanāda Sutta*, the Buddha critiques the ascetic Nigrodha's belief that harsh penance constitutes the pinnacle of spiritual life. Using the simile of a tree's bark, sapwood, and heartwood, he shows that outer austerity is merely the bark, while unshakeable liberation is the true core."
+          },
+          {
+            "label": "Inspiring Confidence & Teacher's Skill (DN 28–29)",
+            "description": "In *Sampasādanīya*, Sāriputta proclaims his unmatched confidence in the Buddha's diagnostic skill in teaching mindfulness, psychic powers, and liberation. In *Pāsādika*, prompted by the death of the Jain leader Nātaputta and the resulting schism among his followers, the Buddha outlines what makes a complete spiritual path endure harmoniously."
+          },
+          {
+            "label": "The Thirty-Two Marks & Their Kammic Causes (DN 30)",
+            "description": "The *Lakkhaṇa Sutta* connects each of the thirty-two physical marks of a Great Man (*Mahāpurisa*) to specific ethical deeds practiced across countless past lives. Rather than treating physical traits as arbitrary luck, it frames them as the karmic ripening of truthfulness, generosity, and non-violence."
+          },
+          {
+            "label": "Reciting in Concert: The Saṅgīti Framework (DN 33)",
+            "description": "Distressed by the infighting among Jain disciples after their teacher's death, Sāriputta delivers the *Saṅgīti Sutta* so the Sangha can recite the Dhamma in unison. He organizes core teachings into numbered lists from ones to tens, establishing a shared doctrinal standard for communal harmony."
+          },
+          {
+            "label": "Up to Ten: The 550-Item Dasuttara Matrix (DN 34)",
+            "description": "Closing the entire collection, the *Dasuttara Sutta* arranges 550 doctrinal items from one to ten under ten recurring functional categories—such as what must be developed, understood, abandoned, or realized. This final matrix turns the vast teachings of the *Dīgha Nikāya* into a portable, rigorous study guide."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Net of Sixty-Two Views",
+      "content": "People love to argue about whether the soul is eternal, whether the universe is infinite, or whether anything survives death. In the *Brahmajāla Sutta* (DN 1), the Buddha maps out sixty-two such theories and compares them to fish caught inside a fine-meshed net. Instead of picking a favorite theory, he steps outside the net by looking at what causes views to arise in the first place. Every metaphysical opinion grows out of sensory contact, pleasant or painful feeling, and craving. When you observe feeling without clinging to it, the urge to defend rigid theories drops away."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "The Gradual Path as Escalating Purification",
+      "content": "Spiritual growth is not a sudden leap into mysticism; it works like clearing muddy water step by step. In the *Sāmaññaphala Sutta* (DN 2), the Buddha lays out a strict sequence starting with everyday ethics to quiet guilt and regret. Once outward conduct is clean, guarding the senses and practicing mindfulness clear away the five mental hindrances. Only then does the mind settle into deep stillness (*jhāna*), which makes clear insight into impermanence and suffering possible. Skipping the early ethical steps leaves meditation shallow and unstable."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Six-Directional Social Web",
+      "content": "In the *Siṅgālovāda Sutta* (DN 31), a young man named Sigālaka bows to the six directions every morning without knowing why. The Buddha reframes those six directions—east, south, west, north, down, and up—as the six core relationships of daily life. Parents, teachers, spouses, friends, workers, and spiritual guides each stand in one direction and deserve specific, practical care. Spiritual life for a householder does not mean escaping society; it means honoring mutual duties in every direction. When each person fulfills their role, the whole community stays balanced."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Poverty as the Root of Social Decay",
+      "content": "In the *Cakkavatti Sīhanāda Sutta* (DN 26), a king tries to rule purely through moral decrees while ignoring growing poverty. Because people lack basic means to live, theft appears, and the king's harsh punishments only push thieves to carry weapons and kill. Lying, slander, and social breakdown spread rapidly until human life shrinks in both quality and length. The sutta's model is blunt: crime is not fixed by policing alone when basic economic needs go unmet. Fair distribution of resources and moral leadership must work together."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "The Numerical Matrix for Oral Preservation",
+      "content": "Without printing presses, a spiritual movement risks splitting into rival sects as soon as its founder dies. Seeing this happen to a rival group, Sāriputta creates the *Saṅgīti* (DN 33) and *Dasuttara* (DN 34) frameworks to protect the Dhamma. He groups hundreds of teachings into numbered sets from one to ten, and tags each item by what to cultivate, understand, or let go. This turns complex philosophy into an easy-to-check mental index that monks can chant together. Shared structure keeps memory accurate and prevents needless arguments."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "The Three Tiers of Ethics",
+      "content": "In DN 1 and DN 2, ethical conduct (*sīla*) is divided into short, middle, and long sections rather than treated as a single vague rule. The short section covers basic non-harming, honesty, sexual restraint, and avoiding intoxicants or harsh speech. The middle section addresses avoiding luxury, entertainment, and hoarding goods. The long section forbids monks from making a living through fortune-telling, astrology, charms, or political meddling. Together, these three tiers purify both outer behavior and the subtle ways people exploit others."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Mutual Conditioning of Consciousness and Mind-Body",
+      "content": "In the *Mahānidāna Sutta* (DN 15), Ānanda remarks that dependent origination seems easy to understand, and the Buddha gently corrects him. The discourse traces suffering back to craving, feeling, and contact, then highlights a tight reciprocal loop at the base. Consciousness (*viññāṇa*) and name-and-form (*nāmarūpa*, or mind-and-body) depend on each other like two sheaves of reeds leaning together. Neither can stand on its own as a permanent, independent soul. Seeing this mutual dependence dissolves the illusion of a fixed self."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "The Four Foundations of Mindfulness",
+      "content": "The *Mahāsatipaṭṭhāna Sutta* (DN 22) presents mindfulness as a structured four-part training rather than passive relaxation. First, you observe the body—breathing, postures, and physical impermanence—to break identification with flesh. Second, you notice feelings simply as pleasant, unpleasant, or neutral before craving reacts. Third, you watch changing moods of mind, and fourth, you examine mental patterns like the five hindrances and the Four Noble Truths. Practiced steadily, these four foundations cut through delusion directly."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "The Chain of Mental Proliferation (Papañca)",
+      "content": "In the *Sakkapañha Sutta* (DN 21), Sakka, ruler of the gods, asks why humans and devas still fight and envy one another even though everyone wants peace. The Buddha traces hostility backward step by step: envy and stinginess come from likes and dislikes, which come from desire, which comes from thinking. At the very root sits *papañca*—the mind's habit of spinning endless stories, labels, and comparisons around simple sense experiences. By guarding which thoughts you feed and which you starve, conflict can be stopped at its source."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "The Four Great References (Mahāpadesa)",
+      "content": "Shortly before passing away in the *Mahāparinibbāna Sutta* (DN 16), the Buddha gives a clear rule for verifying future teachings. If someone claims, 'I heard this directly from the Buddha,' or from a famous elder or learned community, you must neither accept nor reject it blindly. Instead, you compare the words carefully against the existing discourses (*Sutta*) and monastic rules (*Vinaya*). If they fit harmoniously, you accept them; if they clash, you set them aside. Truth is tested by coherence with the Dhamma, not by who claims authority."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Are Soul and Body Identical or Different?",
+      "content": "In the *Jāliya Sutta* (DN 7) and *Poṭṭhapāda Sutta* (DN 9), ascetics press the Buddha to declare whether the soul (*jīva*) and the body (*sarīra*) are the same thing or separate. The Buddha sets both options aside as unanswered questions (*avyākata*). He explains that someone who actually walks the gradual path, attains deep stillness, and sees reality directly no longer needs to speculate about such labels. Classical commentaries note that both 'same' and 'different' secretly assume a permanent soul exists in the first place. Answering either way would trap the listener in a false premise."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Is Harsh Austerity the Essence of Spiritual Life?",
+      "content": "Ancient ascetics like Kassapa (DN 8) and Nigrodha (DN 25) believed that starving the body, sleeping on thorns, or going naked proved supreme holiness. The Buddha counters that extreme self-torture is easy to perform yet leaves greed, anger, and conceit completely intact. In fact, harsh penance often inflates spiritual pride, making ascetics look down on others. True asceticism means taming the mind, letting go of the five hindrances, and cultivating loving-kindness. Outer austerity is merely tree bark; inner freedom is the heartwood."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "What Makes a True Brahmin: Birth or Conduct?",
+      "content": "Brahmin scholars like Ambaṭṭha (DN 3) and Soṇadaṇḍa (DN 4) assumed that high birth, fair complexion, and Vedic memorization made them superior to everyone else. Through gentle, persistent questioning, the Buddha strips away each external badge until Soṇadaṇḍa himself admits what truly counts. Even without noble lineage or wealth, a person with unshakeable ethics (*sīla*) and liberating wisdom (*paññā*) is a true brahmin. Conversely, high birth without moral restraint means nothing. The Buddha turns a hereditary caste title into an earned ethical ideal."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Does Anything Survive Death? Kassapa vs. Pāyāsi",
+      "content": "In the *Pāyāsi Sutta* (DN 23), Chieftain Pāyāsi argues that there is no afterlife because his grim experiments never caught a departing soul. He weighed dying criminals before and after death, and sealed a condemned man in a jar to see if a spirit escaped. Venerable Kumāra Kassapa refutes this naive materialism by showing that non-physical processes cannot be measured with scales or traps. Just as a sleeping person's dreams cannot be seen by bystanders, consciousness operates beyond crude physical instruments. The debate models how early Buddhism argued against annihilationism using reason and everyday observation."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "What Does 'Be Islands Unto Yourselves' Mean?",
+      "content": "In DN 16, the Buddha tells Ānanda that monks should live as 'islands unto themselves' (*attadīpā*) and 'refuges unto themselves' after he is gone. Modern readers sometimes mistake this for rugged individualism or inventing one's own truth. However, the Buddha immediately defines what he means in the very next sentence: practicing the four foundations of mindfulness. Classical commentary (*Sumaṅgalavilāsinī*) confirms that relying on oneself here means relying on the Dhamma through direct practice, not worshipping an eternal ego or rejecting the Sangha."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Union with Brahmā: Ritual vs. Boundless Goodwill",
+      "content": "In the *Tevijja Sutta* (DN 13), young brahmins argue over which Vedic hymns lead to union with Brahmā, the supreme deity of their tradition. The Buddha points out that none of their teachers have ever seen Brahmā face-to-face, making their claims empty guesswork. Instead of rejecting their goal outright, he redefines what Brahmā is like: free from anger, hatred, and malice. Therefore, the real path to Brahmā's company is pervading every direction with boundless loving-kindness, compassion, appreciative joy, and equanimity. Ethical heart-training replaces priestly ritual."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Six Rival Philosophies of Ancient India",
+      "content": "The *Sāmaññaphala Sutta* (DN 2) preserves a rare snapshot of six major non-Buddhist teachers competing in fifth-century BCE India. They range from Pūraṇa Kassapa's amoralism and Makkhali Gosāla's strict fatalism to Ajita Kesakambalī's hard materialism, which claimed people dissolve completely into the four elements at death. Others taught eternal atomism (Pakudha), total skepticism (Sañjaya), or Jain fourfold restraint (Nigaṇṭha Nātaputta). By presenting all six side by side, the sutta shows how the Buddha carved a middle path between fatalistic despair and eternalist dogma."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Replacing Blood Sacrifice with Economic Welfare",
+      "content": "When the brahmin Kūṭadanta prepares to slaughter hundreds of animals for a grand Vedic sacrifice (DN 5), the Buddha tells him a story of a wise ancient king. Faced with bandits and unrest, that king's chaplain advised against executing rebels or killing cattle to appease the gods. Instead, the king gave grain and seed to farmers, capital to merchants, and fair wages to government workers, which wiped out crime completely. True sacrifice, the Buddha concludes, is generosity, non-violence, and supporting a peaceful society—culminating in ethical restraint and awakening."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Cosmic Evolution vs. Divine Creation of Caste",
+      "content": "Vedic hymns claimed that the four social classes were created at the dawn of time from the mouth, arms, thighs, and feet of a cosmic being. In the *Aggañña Sutta* (DN 27), the Buddha pokes fun at this myth and offers a naturalistic account of cosmic and social evolution. As the universe re-forms, radiant beings gradually grow greedy for tasty earth and hoarded rice, causing physical differences, private property, and theft to appear. People then elect a ruler by common consent to keep order, and classes form strictly by job rather than divine decree."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "The Three Miracles: Psychic Power vs. Teaching",
+      "content": "In ancient India, spiritual teachers often proved their worth by displaying supernatural feats like flying or reading minds. When a householder asks the Buddha to perform such wonders in the *Kevaḍḍha Sutta* (DN 11), the Buddha refuses. He explains that psychic power and mind-reading easily impress crowds yet fail to cure greed or anger, and skeptics simply dismiss them as magic tricks. The highest miracle, he declares, is the miracle of instruction (*anusāsanī-pāṭihāriya*): teaching someone how to train their own mind and end suffering."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Fisherman's Fine-Meshed Net (DN 1)",
+      "explanation": "In the *Brahmajāla Sutta*, the Buddha compares his analysis of the sixty-two speculative views to a skilled fisherman casting a finely woven net over a small pond. Just as no sizable creature inside the pond can escape the mesh, every possible theory about the self and universe is caught inside the Buddha's framework of sensory contact and craving."
+    },
+    {
+      "title": "The Freed Prisoner, Cured Invalid, and Crossed-Over Traveler (DN 2)",
+      "explanation": "In the *Sāmaññaphala Sutta*, abandoning each of the five mental hindrances is compared to five real-world reliefs: a merchant paying off every debt with profit to spare, a sick person recovering their health, a prisoner walking free from jail, an enslaved person gaining independence, and a traveler safely crossing a dangerous desert."
+    },
+    {
+      "title": "The Clear Mountain Pool (DN 2)",
+      "explanation": "Also in the *Sāmaññaphala Sutta*, a monk whose mind is purified through the four *jhānas* is compared to a sharp-eyed person standing on the bank of a crystal-clear mountain lake. Because the water is completely still and untroubled, they can clearly see shells, pebbles, and schools of fish moving below—just as the concentrated mind directly perceives karma, rebirth, and the Four Noble Truths."
+    },
+    {
+      "title": "The Line of Blind Men and the Staircase to Nowhere (DN 13)",
+      "explanation": "In the *Tevijja Sutta*, brahmins who claim to teach the path to union with Brahmā without ever having seen Brahmā are compared to a row of blind men holding onto each other's backs—neither the first, middle, nor last can see the road. The Buddha adds a second image of a man building a staircase at a crossroads to climb up to a palace he has never seen and cannot locate."
+    },
+    {
+      "title": "The Heated Iron Ball and the Conch Blower (DN 23)",
+      "explanation": "In the *Pāyāsi Sutta*, Venerable Kumāra Kassapa counters Pāyāsi's claim that weighing a corpse disproves consciousness by comparing a living body to a red-hot iron ball and a dead body to a cold one: heat makes the iron lighter and softer, yet has no weight of its own on a scale. He also compares searching for a physical soul inside a corpse to villagers smashing open a conch shell to find the person who made the music."
+    }
+  ]
+}
