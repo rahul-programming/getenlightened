@@ -1,0 +1,319 @@
+{
+  "verifiedUrls": [
+    "https://suttacentral.net/mn",
+    "https://www.accesstoinsight.org/tipitaka/mn/index.html",
+    "https://en.wikipedia.org/wiki/Majjhima_Nikaya"
+  ],
+  "webVerificationSummary": "Verified the 152-sutta structure of the Majjhima Nikāya across its three traditional divisions (Mūlapaṇṇāsa MN 1–50, Majjhimapaṇṇāsa MN 51–100, Uparipaṇṇāsa MN 101–152) and fifteen vaggas (chapters) via SuttaCentral, Access to Insight, and the Bhikkhu Ñāṇamoli and Bhikkhu Bodhi translation framework, mapped 1-to-1 against the 38 four-sutta source slices (orig-ch-01.txt through orig-ch-38.txt).",
+  "onePageSummary": {
+    "elevatorPitch": "The Middle Length Discourses of the Buddha (Majjhima Nikāya) brings together 152 dialogues that lay out the full path from everyday ethics to deep meditation and complete freedom from suffering. Translated by Bhikkhu Ñāṇamoli and edited by Bhikkhu Bodhi with notes from classical Pāli commentaries, it shows the Buddha teaching monks, kings, skeptics, and householders through practical training, sharp questioning, and vivid similes.",
+    "executiveSummary": "The Majjhima Nikāya, or Middle Length Discourses, is the second collection of the Sutta Piṭaka (the Basket of Discourses) in the Pāli Canon. It preserves 152 suttas (discourses) spoken by the Buddha and his senior disciples in northern India during the fifth century BCE. For centuries, monks memorized and chanted these texts orally before writing them down in Sri Lanka in the first century BCE. In English, Bhikkhu Ñāṇamoli drafted the translation and Bhikkhu Bodhi later edited, unified, and annotated it using Buddhaghosa's fifth-century commentary, the Papañcasūdanī (The Dispeller of Proliferation), along with its sub-commentary.\n\nThe collection is arranged into three major sections called paṇṇāsas (fifties). The Root Fifty (MN 1–50) introduces the core problems of the mind, the Four Foundations of Mindfulness, the Buddha's own search for awakening, and key similes such as the saw, the snake, and the relay chariots. The Middle Fifty (MN 51–100) records lively encounters with householders, wandering ascetics, kings like Pasenadi, and Brahmin priests debating birth, caste, and spiritual purity. The Latter Fifty (MN 101–152) explores advanced meditation on emptiness, detailed breakdowns of karma and the six sense bases, and final instructions to dying or seasoned disciples.\n\nAt the heart of the book is a clear diagnosis of human suffering and a step-by-step cure. The Buddha teaches that suffering (dukkha) does not come from outside fate or an angry god, but from craving (taṇhā) and clinging (upādāna) to things that constantly change. When we mistake fleeting thoughts, feelings, and body states for a permanent self (attā), we build fear, greed, and conflict. By seeing how experiences arise and pass away through conditions—a principle called dependent origination (paṭiccasamuppāda)—the mind stops clinging and finds lasting peace.\n\nUnlike abstract philosophy, the Majjhima Nikāya treats awakening as a concrete skill learned in stages. Again and again, discourses such as the Elephant's Footprint (MN 27) and the Discourse to Gaṇaka Moggallāna (MN 107) describe the Gradual Training (anupubbasikkhā). A student starts with ethical restraint, guards the senses, and practices mindfulness in every daily posture. Next, the practitioner calms the five hindrances—desire, ill will, dullness, restlessness, and doubt—and enters four levels of deep meditative stillness called jhānas. From that steady, clear mind, the practitioner turns attention toward impermanence and sees through the root causes of suffering.\n\nWhat makes this collection stand out is its human warmth and psychological precision. The Buddha speaks differently to each listener: he gives gentle, practical advice on honesty to his young son Rāhula (MN 61), answers metaphysical puzzles with the parable of a man shot by a poisoned arrow (MN 63), and uses tough, direct logic to dismantle the pride of debaters like Saccaka (MN 35–36). Together, the 152 discourses form a complete handbook of Buddhist psychology, meditation instruction, and clear living.",
+    "coreThesis": "Suffering arises from craving and from mistaking changing body-mind processes for a fixed self, and it ends completely through a gradual training in ethical conduct, sense restraint, meditative stillness, and direct insight into impermanence, non-self, and dependent origination.",
+    "keyPillars": [
+      {
+        "title": "1. The Gradual Training from Ethics to Awakening",
+        "description": "The collection presents spiritual freedom as a step-by-step path rather than a sudden leap. Discourses like MN 27, MN 39, MN 51, and MN 107 lay out a clear sequence starting with moral restraint, honest livelihood, and guarding the senses. Only after daily conduct is clean does the student train in contentment, mindfulness, and letting go of mental hindrances. Buddhaghosa's commentary highlights how each step supports the next, ensuring that deep meditation rests on a stable, ethical life."
+      },
+      {
+        "title": "2. Mindfulness of Body, Feelings, Mind, and Patterns",
+        "description": "MN 10 (Satipaṭṭhāna Sutta) and MN 118 (Ānāpānasati Sutta) provide the most detailed meditation manuals in early Buddhism. They train the practitioner to observe breathing, physical postures, pleasant and painful feelings, shifting moods, and core mental patterns with clear, non-reactive attention. Rather than forcing the mind into blankness, mindfulness watches how every experience appears and fades. MN 119 adds sixteen body practices that ground awareness directly in physical sensation."
+      },
+      {
+        "title": "3. Seeing Through Craving and the Illusion of a Fixed Self",
+        "description": "From the very first discourse (MN 1), the Buddha shows how the untrained mind twists raw experience into 'I', 'me', and 'mine'. MN 22 (The Simile of the Cobra) warns against holding spiritual teachings—or ideas of a permanent self—too tightly, comparing the teaching to a raft meant for crossing a river, not for carrying on one's back. Later discourses like MN 109 and MN 148 examine the five aggregates (body, feeling, perception, mental formations, and consciousness) and the six sense bases to show that nothing inside them is permanent or self."
+      },
+      {
+        "title": "4. Dependent Origination and the Psychology of Suffering",
+        "description": "The discourses trace suffering to specific mental habits rather than random chance. MN 18 (The Honey-Cake) shows how sense contact triggers feeling, perception, thinking, and proliferating mental stories (papañca) that breed conflict. MN 38 refutes the idea that a fixed consciousness travels unchanged from life to life, teaching instead that consciousness arises in dependence on sense organs and objects. MN 9 (Right View), spoken by Sāriputta, maps the whole chain of dependent origination in sixteen clear ways."
+      },
+      {
+        "title": "5. Calming Thought, Entering Jhāna, and Cultivating Emptiness",
+        "description": "The text gives practical tools for working with an unruly mind. MN 19 and MN 20 offer five concrete methods for replacing or stopping obsessive thoughts, from shifting attention to relaxing tension in the body. MN 111 and MN 121–122 describe how deep meditative stillness (jhāna) leads step by step into refined states of emptiness (suññatā), where disturbances drop away while clear knowing remains. Buddhaghosa notes that this stillness serves as a launchpad for liberating wisdom."
+      },
+      {
+        "title": "6. Ethics, Non-Harm, and Social Equality",
+        "description": "The Majjhima Nikāya applies mindfulness and compassion to everyday relationships and society. MN 21 (The Simile of the Saw) teaches radical patience and loving-kindness even under severe mistreatment. In the Brahmin dialogues (MN 93, MN 95, MN 98), the Buddha challenges rigid caste claims, arguing that a person's worth comes from ethical action and inner purity, not birth. MN 135 and MN 136 clarify karma (kamma) as intentional action that shapes character over time, avoiding both fatalism and simplistic moral accounting."
+      }
+    ],
+    "frameworkName": "The Gradual Training (Anupubbasikkhā) and Four Noble Truths",
+    "frameworkSummary": "Across the Majjhima Nikāya, the Buddha organizes spiritual practice into a progressive training that moves from outer behavior to inner stillness and liberating insight, all aimed at understanding suffering, its cause, its ending, and the path to that ending.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Confidence and Wise Reflection",
+        "summary": "Hearing the teaching, testing it against one's own experience (MN 47, MN 95), and choosing to step away from harmful habits."
+      },
+      {
+        "step": 2,
+        "name": "Ethical Conduct (Sīla)",
+        "summary": "Refraining from killing, stealing, sexual misconduct, lying, and divisive speech so the mind is free from remorse (MN 8, MN 41, MN 61)."
+      },
+      {
+        "step": 3,
+        "name": "Sense Restraint and Moderation",
+        "summary": "Guarding the eyes, ears, and other senses so greed and irritation do not flood in, paired with simple living and moderation in food (MN 2, MN 27, MN 39)."
+      },
+      {
+        "step": 4,
+        "name": "Mindfulness and Clear Comprehension",
+        "summary": "Staying alert and aware in walking, standing, sitting, lying down, and breathing, observing body and feelings without clinging (MN 10, MN 118, MN 119)."
+      },
+      {
+        "step": 5,
+        "name": "Overcoming the Five Hindrances",
+        "summary": "Recognizing and quieting sensual desire, ill will, laziness, restlessness, and skeptical doubt (MN 20, MN 27, MN 39)."
+      },
+      {
+        "step": 6,
+        "name": "Meditative Stillness (The Four Jhānas)",
+        "summary": "Resting in unified, joyful, and then deeply equanimous absorption where scattered thinking settles (MN 27, MN 36, MN 111)."
+      },
+      {
+        "step": 7,
+        "name": "Liberating Insight and the Ending of Taints",
+        "summary": "Seeing impermanence, suffering, and non-self directly across all experience, releasing craving and attaining unshakeable freedom (MN 1, MN 22, MN 140, MN 148)."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Beginners wanting core meditation instructions",
+        "recommendedChapters": "Ch. 3 (MN 9–12), Ch. 5 (MN 17–20), Ch. 30 (MN 117–120)",
+        "rationale": "Covers the Four Foundations of Mindfulness (MN 10), working with distracting thoughts (MN 19–20), and Mindfulness of Breathing (MN 118)."
+      },
+      {
+        "goalOrAudience": "Readers seeking the Buddha's life story and classic parables",
+        "recommendedChapters": "Ch. 6 (MN 21–24), Ch. 7 (MN 25–28), Ch. 9 (MN 33–36), Ch. 22 (MN 85–88)",
+        "rationale": "Includes the Simile of the Saw (MN 21), the Cobra (MN 22), the Buddha's own search and awakening (MN 26, MN 36), and the conversion of Aṅgulimāla (MN 86)."
+      },
+      {
+        "goalOrAudience": "Students interested in psychology, selfhood, and philosophy",
+        "recommendedChapters": "Ch. 1 (MN 1–4), Ch. 16 (MN 61–64), Ch. 18 (MN 69–72), Ch. 37 (MN 145–148)",
+        "rationale": "Explores how the ego constructs identity (MN 1), why speculative metaphysics misses the point (MN 63, MN 72), and how sense experience works (MN 148)."
+      },
+      {
+        "goalOrAudience": "Readers interested in ethics, society, and lay life",
+        "recommendedChapters": "Ch. 11 (MN 41–44), Ch. 14 (MN 53–56), Ch. 24 (MN 93–96), Ch. 34 (MN 133–136)",
+        "rationale": "Addresses lay ethical conduct (MN 41, MN 54), caste and human equality (MN 93, MN 96), and the nuanced workings of karma (MN 135–136)."
+      },
+      {
+        "goalOrAudience": "Advanced meditators studying emptiness and subtle awareness",
+        "recommendedChapters": "Ch. 27 (MN 105–108), Ch. 28 (MN 109–112), Ch. 31 (MN 121–124), Ch. 35 (MN 137–140)",
+        "rationale": "Examines subtle states of emptiness (MN 121–122), one-by-one insight into meditative states (MN 111), and the analysis of the elements (MN 140)."
+      }
+    ],
+    "strengths": [
+      "Combines deep philosophical clarity with concrete, step-by-step meditation instructions that readers can test directly in practice.",
+      "Preserves vivid, human portraits of the Buddha interacting with kings, skeptics, householders, children, and rival teachers.",
+      "Uses memorable, down-to-earth similes—like the poisoned arrow, the raft, the elephant's footprint, and the saw—to make subtle psychology easy to grasp.",
+      "Bhikkhu Ñāṇamoli and Bhikkhu Bodhi's edition pairs accurate, consistent English terminology with clear notes from the classical Pāli commentaries (Papañcasūdanī).",
+      "Balances individual inner training with clear social ethics, challenging birth-based caste pride and rigid asceticism."
+    ],
+    "internalTensionsAndDebates": [
+      "Stillness (samatha) versus insight (vipassanā): Commentators and modern teachers debate whether deep meditative absorption (jhāna) is strictly required before awakening, or whether bare insight into impermanence can liberate on its own (see MN 64, MN 70, and MN 111).",
+      "What happens to an awakened person after death: In dialogues like MN 72 (With Vacchagotta on Fire), the Buddha refuses to say an awakened one either exists, does not exist, both, or neither, sparking long-standing debates over whether nibbāna is pure cessation or an indescribable reality.",
+      "Lay life versus monastic renunciation: While MN 71 and MN 73 acknowledge laypeople reaching deep stages of awakening, other discourses stress that full liberation normally requires leaving household responsibilities behind.",
+      "Karma and moral responsibility: MN 101 argues against the Jain view that all present pain comes from past-life karma, and MN 136 shows that good actions do not always bring immediate pleasant results, leaving room for debate over how intention and past deeds interact.",
+      "Oral repetition and textual layers: Scholars note that the 152 suttas show signs of oral editing over generations, with stock formulas repeated verbatim across different contexts and later analytical discourses (like MN 111 and MN 115) reflecting early systematic summaries."
+    ]
+  },
+  "neutralAwarenessFraming": "In neutral first-person terms, the Majjhima Nikāya trains open first-person awareness to notice sensations, thoughts, feelings, and urges as passing events inside the knowing space in which phenomena appear. Instead of fighting experience or claiming an inner owner behind it, the practitioner learns to rest in clear, steady presence—quietly noticing without clinging as habits of greed, aversion, and self-storytelling lose their grip.",
+  "crossStreamSynthesis": {
+    "yoga": "Both the Majjhima Nikāya and Pātañjala Yoga use ethical restraint, sense withdrawal, and deep meditative absorption (jhāna in Buddhism, samādhi in Yoga) to quiet the mind. However, Yoga seeks to isolate a pure, eternal witness-consciousness (puruṣa) from nature, while the Majjhima Nikāya teaches that even subtle consciousness is conditioned and empty of any permanent self.",
+    "tantra": "Both traditions work closely with the body, breath, and intense emotions rather than ignoring them. Yet while Śākta and Vajrayāna Tantra often use ritual, mantra, and visualization to transform desire into awakened energy, the Majjhima Nikāya takes a cooler, analytical approach—observing desire and bodily sensations until clinging fades away.",
+    "kashmirShaivism": "Kashmir Shaivism views the entire universe as the dynamic play of one supreme consciousness (Śiva) and teaches recognition (pratyabhijñā) of that unified awareness. The Majjhima Nikāya avoids any single cosmic self or universal consciousness, focusing instead on seeing how individual experience arises from causes and finding peace when craving ends.",
+    "buddhism": "As a foundational collection of the Pāli Canon, the Majjhima Nikāya provides the core vocabulary—mindfulness, emptiness (suññatā), dependent origination, and the aggregates—that later schools developed. Madhyamaka expanded its teachings on emptiness into a critique of all fixed essences, Yogācāra deepened its analysis of perception and mind, and Zen echoed its direct, anti-dogmatic spirit seen in parables like the raft (MN 22).",
+    "stoicism": "Both the Majjhima Nikāya and Stoic thinkers like Epictetus and Marcus Aurelius train the mind to separate raw events from the anxious stories we add to them, and both value self-mastery, patience, and calm under insult. They diverge at the root: Stoicism aligns reason with a rational, providential cosmos, whereas the Buddha aims to dismantle the sense of a separate self entirely and step beyond all conditioned existence."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "The Root of Perception, Taints, and Overcoming Fear",
+      "sectionScope": "Sutta MN1 – Sutta MN4 (The Root of All Things; All the Defilements; Heirs in the Teaching; Fear and Dread)"
+    },
+    {
+      "order": 2,
+      "headline": "Inner Blemishes, Pure Wishes, and Self-Effacement",
+      "sectionScope": "Sutta MN5 – Sutta MN8 (Unblemished; One Might Wish; The Simile of the Cloth; Self-Effacement)"
+    },
+    {
+      "order": 3,
+      "headline": "Right View, Mindfulness Meditation, and the Lion's Roar",
+      "sectionScope": "Sutta MN9 – Sutta MN12 (Right View; Mindfulness Meditation; Shorter & Longer Discourses on the Lion's Roar)"
+    },
+    {
+      "order": 4,
+      "headline": "The Mass of Suffering, Self-Assessment, and Mental Blocks",
+      "sectionScope": "Sutta MN13 – Sutta MN16 (Greater & Shorter Discourses on the Mass of Suffering; Measuring Up; Hard-heartedness)"
+    },
+    {
+      "order": 5,
+      "headline": "Forest Solitude, Mental Proliferation, and Taming Thought",
+      "sectionScope": "Sutta MN17 – Sutta MN20 (Jungle Thickets; The Honey-Cake; Two Kinds of Thought; How to Stop Thinking)"
+    },
+    {
+      "order": 6,
+      "headline": "Parables of the Saw, the Cobra, the Termite Mound, and Relay Chariots",
+      "sectionScope": "Sutta MN21 – Sutta MN24 (The Simile of the Saw; The Simile of the Cobra; The Termite Mound; Chariots at the Ready)"
+    },
+    {
+      "order": 7,
+      "headline": "The Noble Quest and the Elephant's Footprint",
+      "sectionScope": "Sutta MN25 – Sutta MN28 (Sowing; The Noble Quest; Shorter & Longer Similes of the Elephant's Footprint)"
+    },
+    {
+      "order": 8,
+      "headline": "Seeking the Heartwood and Harmony at Gosiṅga",
+      "sectionScope": "Sutta MN29 – Sutta MN32 (Longer & Shorter Similes of the Heartwood; Shorter & Longer Discourses at Gosiṅga)"
+    },
+    {
+      "order": 9,
+      "headline": "The Cowherd's Skill and Debates with Saccaka",
+      "sectionScope": "Sutta MN33 – Sutta MN36 (Longer & Shorter Discourses on the Cowherd; Shorter & Longer Discourses with Saccaka)"
+    },
+    {
+      "order": 10,
+      "headline": "Ending Craving and the True Training at Assapura",
+      "sectionScope": "Sutta MN37 – Sutta MN40 (Shorter & Longer Discourses on the Ending of Craving; Longer & Shorter Discourses at Assapura)"
+    },
+    {
+      "order": 11,
+      "headline": "Conduct for Householders and Deep Questions on Dhamma",
+      "sectionScope": "Sutta MN41 – Sutta MN44 (The People of Sālā; The People of Verañjā; The Great & Shorter Elaborations)"
+    },
+    {
+      "order": 12,
+      "headline": "Choosing Practices, Testing a Teacher, and Monastic Harmony",
+      "sectionScope": "Sutta MN45 – Sutta MN48 (Shorter & Great Discourses on Taking Up Practices; The Inquirer; The Mendicants of Kosambī)"
+    },
+    {
+      "order": 13,
+      "headline": "Encounters with Brahmā, Māra, Ascetics, and a Householder",
+      "sectionScope": "Sutta MN49 – Sutta MN52 (On the Invitation of Divinity; The Warning to Māra; With Kandaraka; The Wealthy Citizen)"
+    },
+    {
+      "order": 14,
+      "headline": "Training the Lay Follower: Potaliya, Jīvaka, and Upāli",
+      "sectionScope": "Sutta MN53 – Sutta MN56 (A Trainee; With Potaliya the Householder; With Jīvaka; With Upāli)"
+    },
+    {
+      "order": 15,
+      "headline": "Extreme Austerity, Speech, Feelings, and the Sure Bet",
+      "sectionScope": "Sutta MN57 – Sutta MN60 (The Ascetic Who Behaved Like a Dog; With Prince Abhaya; Many Kinds of Feeling; A Sure Bet)"
+    },
+    {
+      "order": 16,
+      "headline": "Advice to Rāhula and the Parable of the Poisoned Arrow",
+      "sectionScope": "Sutta MN61 – Sutta MN64 (Advice to Rāhula at Ambalaṭṭhika; Longer Advice to Rāhula; Shorter & Longer Discourses with Māluṅkyaputta)"
+    },
+    {
+      "order": 17,
+      "headline": "Monastic Discipline, Gradual Letting Go, and Mutual Care",
+      "sectionScope": "Sutta MN65 – Sutta MN68 (With Bhaddāli; The Simile of the Quail; At Cātumā; At Naḷakapāna)"
+    },
+    {
+      "order": 18,
+      "headline": "Forest Etiquette, Monastic Rules, and Vacchagotta on Fire",
+      "sectionScope": "Sutta MN69 – Sutta MN72 (With Gulissāni; At Kīṭāgiri; To Vacchagotta on the Three Knowledges; With Vacchagotta on Fire)"
+    },
+    {
+      "order": 19,
+      "headline": "Debates on Views, Health, and Hollow Spiritual Paths",
+      "sectionScope": "Sutta MN73 – Sutta MN76 (Longer Discourse with Vacchagotta; With Dīghanakha; With Māgaṇḍiya; With Sandaka)"
+    },
+    {
+      "order": 20,
+      "headline": "Dialogues with Wanderers on Perfection and Inner Knowledge",
+      "sectionScope": "Sutta MN77 – Sutta MN80 (Longer Discourse with Sakuludāyī; With Uggāhamāna; Shorter Discourse with Sakuludāyī; With Vekhanasa)"
+    },
+    {
+      "order": 21,
+      "headline": "Stories of Devotion, Renunciation, and Impermanent Kingship",
+      "sectionScope": "Sutta MN81 – Sutta MN84 (With Ghaṭīkāra; With Raṭṭhapāla; About King Maghadeva; At Madhurā)"
+    },
+    {
+      "order": 22,
+      "headline": "Prince Bodhi, the Bandit Aṅgulimāla, and Grief from Attachment",
+      "sectionScope": "Sutta MN85 – Sutta MN88 (With Prince Bodhi; With Aṅgulimāla; Born from the Beloved; The Foreign Cloth)"
+    },
+    {
+      "order": 23,
+      "headline": "King Pasenadi's Devotion and the Brahmins Brahmāyu and Sela",
+      "sectionScope": "Sutta MN89 – Sutta MN92 (Shrines to the Teaching; At Kaṇṇakatthala; With Brahmāyu; With Sela)"
+    },
+    {
+      "order": 24,
+      "headline": "Challenging Caste Claims and Testing Truth by Experience",
+      "sectionScope": "Sutta MN93 – Sutta MN96 (With Assalāyana; With Ghoṭamukha; With Caṅkī; With Esukārī)"
+    },
+    {
+      "order": 25,
+      "headline": "True Nobility, Action Over Birth, and Direct Awakening",
+      "sectionScope": "Sutta MN97 – Sutta MN100 (With Dhanañjāni; With Vāseṭṭha; With Subha; With Saṅgārava)"
+    },
+    {
+      "order": 26,
+      "headline": "Debating Jain Karma, Subtle Views, and Settling Disputes",
+      "sectionScope": "Sutta MN101 – Sutta MN104 (At Devadaha; The Five and Three; Is This What You Think of Me?; At Sāmagāma)"
+    },
+    {
+      "order": 27,
+      "headline": "Overcoming Craving for Existence and the Gradual Training",
+      "sectionScope": "Sutta MN105 – Sutta MN108 (With Sunakkhatta; Conducive to the Imperturbable; With Moggallāna the Accountant; With Moggallāna the Guardian)"
+    },
+    {
+      "order": 28,
+      "headline": "The Five Aggregates, Step-by-Step Insight, and Sixfold Purity",
+      "sectionScope": "Sutta MN109 – Sutta MN112 (Longer & Shorter Discourses on the Full-Moon Night; One by One; The Sixfold Purification)"
+    },
+    {
+      "order": 29,
+      "headline": "Qualities of a True Person, What to Cultivate, and Many Elements",
+      "sectionScope": "Sutta MN113 – Sutta MN116 (A True Person; What Should and Should Not Be Cultivated; Many Elements; At Isigili)"
+    },
+    {
+      "order": 30,
+      "headline": "The Noble Eightfold Path, Breath Mindfulness, and Body Awareness",
+      "sectionScope": "Sutta MN117 – Sutta MN120 (The Great Forty; Mindfulness of Breathing; Mindfulness of the Body; Rebirth by Choice)"
+    },
+    {
+      "order": 31,
+      "headline": "Gradual Emptiness and Stories of Extraordinary Disciples",
+      "sectionScope": "Sutta MN121 – Sutta MN124 (Shorter & Longer Discourses on Emptiness; Incredible and Amazing; With Bakkula)"
+    },
+    {
+      "order": 32,
+      "headline": "Taming the Mind and Clearing Subtle Meditation Obstacles",
+      "sectionScope": "Sutta MN125 – Sutta MN128 (The Level of the Tamed; With Bhūmija; With Anuruddha; Corruptions)"
+    },
+    {
+      "order": 33,
+      "headline": "Folly, Wisdom, and Living Fully in the Present Moment",
+      "sectionScope": "Sutta MN129 – Sutta MN132 (The Foolish and the Astute; Messengers of the Gods; One Fine Night; Ānanda and One Fine Night)"
+    },
+    {
+      "order": 34,
+      "headline": "Present-Moment Awareness and the Nuances of Karma",
+      "sectionScope": "Sutta MN133 – Sutta MN136 (Mahākaccāna and One Fine Night; Lomasakaṅgiya and One Fine Night; Shorter & Longer Analyses of Deeds)"
+    },
+    {
+      "order": 35,
+      "headline": "Analyzing the Six Senses, Peace Without Conflict, and the Elements",
+      "sectionScope": "Sutta MN137 – Sutta MN140 (Analysis of the Six Sense Fields; Summary Recital and Analysis; Analysis of No Strife; Analysis of the Elements)"
+    },
+    {
+      "order": 36,
+      "headline": "Analyzing the Truths, Generosity, and Final Counsel to Dying Disciples",
+      "sectionScope": "Sutta MN141 – Sutta MN144 (Analysis of the Truths; Analysis of Religious Donations; Advice to Anāthapiṇḍika; Advice to Channa)"
+    },
+    {
+      "order": 37,
+      "headline": "Patience Under Hostility, Impermanence of the Senses, and Non-Self",
+      "sectionScope": "Sutta MN145 – Sutta MN148 (Advice to Puṇṇa; Advice from Nandaka; Shorter Advice to Rāhula; Six by Six)"
+    },
+    {
+      "order": 38,
+      "headline": "Unifying the Sense Bases, Alms Purity, and Mastery of the Faculties",
+      "sectionScope": "Sutta MN149 – Sutta MN152 (Great Discourse on the Six Sense Fields; With the People of Nagaravinda; Purification of Alms; Development of the Faculties)"
+    }
+  ]
+}

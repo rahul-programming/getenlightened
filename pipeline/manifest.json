@@ -938,10 +938,11 @@
       "focus_for_lay_liberation": "34 foundational discourses covering lay conduct (*DN 31*), mindfulness (*DN 22*), and cosmology",
       "editions_and_notes": "Sweeping narrative & doctrine",
       "book_class": "encyclopedic_canon",
-      "estimated_orig_chars": 1500000,
-      "min_target_chars": 450000,
-      "target_chapters": 42,
-      "priority_rank": 54
+      "estimated_orig_chars": 1129099,
+      "min_target_chars": 338745,
+      "target_chapters": 34,
+      "priority_rank": 54,
+      "source_mode": "web_source"
     },
     {
       "id": "S-02",
@@ -1023,10 +1024,11 @@
       "focus_for_lay_liberation": "Thousands of short discourses on dependent origination, five aggregates, & Noble Truths",
       "editions_and_notes": "Deep insight into *anattā* & *dukkha*",
       "book_class": "encyclopedic_canon",
-      "estimated_orig_chars": 1500000,
-      "min_target_chars": 450000,
-      "target_chapters": 42,
-      "priority_rank": 59
+      "estimated_orig_chars": 172434,
+      "min_target_chars": 51748,
+      "target_chapters": 40,
+      "priority_rank": 59,
+      "source_mode": "web_source"
     },
     {
       "id": "S-03",
@@ -1108,10 +1110,11 @@
       "focus_for_lay_liberation": "Graduated teachings (*1s–11s*) rich in lay ethics, *kamma*, friendships, & mental cultivation",
       "editions_and_notes": "Daily householder guidance",
       "book_class": "encyclopedic_canon",
-      "estimated_orig_chars": 1500000,
-      "min_target_chars": 450000,
-      "target_chapters": 42,
-      "priority_rank": 64
+      "estimated_orig_chars": 437507,
+      "min_target_chars": 131273,
+      "target_chapters": 40,
+      "priority_rank": 64,
+      "source_mode": "web_source"
     },
     {
       "id": "S-05",
@@ -1193,10 +1196,11 @@
       "focus_for_lay_liberation": "Oldest poetic-prose strata emphasizing non-clinging, peace, & inner sagacity",
       "editions_and_notes": "Early silent-sage (*muni*) ideal",
       "book_class": "standard_book",
-      "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "estimated_orig_chars": 228824,
+      "min_target_chars": 68655,
       "target_chapters": 15,
-      "priority_rank": 69
+      "priority_rank": 69,
+      "source_mode": "web_source"
     },
     {
       "id": "S-06",
@@ -1278,10 +1282,11 @@
       "focus_for_lay_liberation": "Inspired utterances (*\"There is an Unborn...\"*) and short prose-verse teachings",
       "editions_and_notes": "Glimpses of unconditioned freedom",
       "book_class": "standard_book",
-      "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
-      "target_chapters": 15,
-      "priority_rank": 74
+      "estimated_orig_chars": 161086,
+      "min_target_chars": 48331,
+      "target_chapters": 14,
+      "priority_rank": 74,
+      "source_mode": "web_source"
     },
     {
       "id": "S-07",
@@ -1363,10 +1368,11 @@
       "focus_for_lay_liberation": "Awakening poems of the Buddha's earliest male disciples overcoming struggle",
       "editions_and_notes": "Human, relatable breakthrough stories",
       "book_class": "standard_book",
-      "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "estimated_orig_chars": 46676,
+      "min_target_chars": 14010,
       "target_chapters": 15,
-      "priority_rank": 79
+      "priority_rank": 79,
+      "source_mode": "web_source"
     },
     {
       "id": "S-10",
@@ -1448,10 +1454,11 @@
       "focus_for_lay_liberation": "Intimate, piercing enlightenment poems by the earliest Buddhist women",
       "editions_and_notes": "Embodied liberation from grief & roles",
       "book_class": "standard_book",
-      "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "estimated_orig_chars": 80427,
+      "min_target_chars": 24136,
       "target_chapters": 15,
-      "priority_rank": 84
+      "priority_rank": 84,
+      "source_mode": "web_source"
     },
     {
       "id": "S-11",
@@ -1618,10 +1625,11 @@
       "focus_for_lay_liberation": "**Thanissaro Bhikkhu** / **Bhikkhu Anālayo**",
       "editions_and_notes": "",
       "book_class": "concise_scripture",
-      "estimated_orig_chars": 150000,
-      "min_target_chars": 45000,
-      "target_chapters": 10,
-      "priority_rank": 94
+      "estimated_orig_chars": 12296,
+      "min_target_chars": 3689,
+      "target_chapters": 1,
+      "priority_rank": 94,
+      "source_mode": "web_source"
     },
     {
       "id": "S-13",
@@ -1703,10 +1711,11 @@
       "focus_for_lay_liberation": "**Majjhima Nikāya** (Ñāṇamoli & Bodhi)",
       "editions_and_notes": "",
       "book_class": "concise_scripture",
-      "estimated_orig_chars": 150000,
-      "min_target_chars": 45000,
-      "target_chapters": 10,
-      "priority_rank": 99
+      "estimated_orig_chars": 18114,
+      "min_target_chars": 5435,
+      "target_chapters": 1,
+      "priority_rank": 99,
+      "source_mode": "web_source"
     },
     {
       "id": "S-14",
@@ -1788,10 +1797,11 @@
       "focus_for_lay_liberation": "**Bhikkhu Bodhi** (*Connected Discourses*)",
       "editions_and_notes": "",
       "book_class": "concise_scripture",
-      "estimated_orig_chars": 150000,
-      "min_target_chars": 45000,
-      "target_chapters": 10,
-      "priority_rank": 104
+      "estimated_orig_chars": 5878,
+      "min_target_chars": 1764,
+      "target_chapters": 1,
+      "priority_rank": 104,
+      "source_mode": "web_source"
     },
     {
       "id": "S-16",
@@ -1873,10 +1883,11 @@
       "focus_for_lay_liberation": "**Bhikkhu Bodhi**",
       "editions_and_notes": "",
       "book_class": "concise_scripture",
-      "estimated_orig_chars": 150000,
-      "min_target_chars": 45000,
-      "target_chapters": 10,
-      "priority_rank": 109
+      "estimated_orig_chars": 2980,
+      "min_target_chars": 894,
+      "target_chapters": 1,
+      "priority_rank": 109,
+      "source_mode": "web_source"
     },
     {
       "id": "S-17",

@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "The Middle Length Discourses of the Buddha (*Majjhima Nikāya*)",
+    "description": "In first-person awareness, these 152 discourses trace how my untrained mind turns raw sense contact into craving, identity, and suffering. By walking step by step through ethical restraint, mindfulness, meditative stillness, and direct insight into impermanence and non-self, clinging dissolves into unshakeable peace.",
+    "children": [
+      {
+        "label": "Root of Suffering, Perception & Mental Proliferation",
+        "description": "The opening discourses diagnose how suffering begins in subtle habits of perception and ego-making. Rather than blaming outside forces, the Buddha shows how sense contact spirals into conceptual stories and craving unless seen clearly at the root.",
+        "children": [
+          {
+            "label": "Conceiving 'I' and 'Mine' (Mūlapariyāya, MN 1)",
+            "description": "MN 1 shows how the ordinary mind perceives elements, beings, and even Nibbāna and immediately conceives them as 'I' or 'mine'. Buddhaghosa's commentary (*Papañcasūdanī*) notes this teaching humbled five hundred scholarly monks by exposing subtle pride, echoing Advaita's critique of egoic superimposition while rejecting any permanent Self."
+          },
+          {
+            "label": "Removing the Taints (Sabbāsava, MN 2)",
+            "description": "The Buddha outlines seven practical methods for draining deep-seated mental taints (*āsavas*): seeing, restraining, using wisely, enduring, avoiding, removing, and cultivating. Rather than relying on one rigid technique, awareness matches the remedy to the defilement, much like classical Stoic therapeutic exercises."
+          },
+          {
+            "label": "Mental Proliferation (Papañca, MN 18)",
+            "description": "In the Honey-Cake Discourse, Mahākaccāna maps how eye, form, and consciousness give rise to contact, feeling, perception, and then proliferating thoughts (*papañca*). Once stories about 'me' take over, they breed craving and conflict, a cognitive loop later analyzed in depth by Yogācāra psychology."
+          },
+          {
+            "label": "Taming Unwholesome Thoughts (MN 19–20)",
+            "description": "MN 19 separates thoughts into wholesome and unwholesome streams, while MN 20 gives five escalating ways to quiet obsessive thinking: replacing the image, seeing the danger, ignoring it, tracing its cause, or clenching down with firm resolve. This practical mental hygiene parallels Patanjali's *pratipakṣa-bhāvana* (cultivating the opposite thought)."
+          },
+          {
+            "label": "Dependent Consciousness vs. Fixed Soul (MN 38, MN 148)",
+            "description": "Refuting the monk Sāti, MN 38 compares consciousness to fire named after its fuel, arising only in dependence on sense organs and objects. MN 148 expands this into six sets of six, directly opposing the Upaniṣadic notion of an unchanging inner witness (*Ātman*) that wanders intact across lives."
+          }
+        ]
+      },
+      {
+        "label": "The Gradual Training, Ethics & Social Equality",
+        "description": "The Majjhima Nikāya grounds spiritual freedom in everyday conduct, honesty, and non-harm. It presents awakening as a progressive training open to all people regardless of birth or social rank.",
+        "children": [
+          {
+            "label": "Self-Effacement & Guarding the Mind (MN 5–8)",
+            "description": "Sāriputta and the Buddha warn in MN 5 and MN 7 that inner stains like anger, deceit, and envy spoil meditation just as dirt spoils dyed cloth. MN 8 (*Sallekha*) lists forty-four points of self-effacement, insisting that true purification begins by restraining one's own intentions rather than judging others."
+          },
+          {
+            "label": "The Gradual Training Sequence (MN 27, MN 39, MN 107)",
+            "description": "Across MN 27, MN 39, and MN 107, the Buddha lays out *anupubbasikkhā*, a step-by-step path from moral restraint and sense guarding to contentment, mindfulness, overcoming the five hindrances, and jhāna. Like Aristotle's habit-based virtue ethics, character is reshaped in stages rather than by a sudden leap."
+          },
+          {
+            "label": "Patience Under Hostility & Non-Harm (MN 21, MN 86, MN 145)",
+            "description": "MN 21 demands radical goodwill even if bandits saw one limb from limb, and MN 145 tests Puṇṇa's readiness to meet insults and murder without hatred. In MN 86, the serial killer Aṅgulimāla is transformed by fearless compassion, paralleling Stoic and Christian ethics of refusing inner retaliation."
+          },
+          {
+            "label": "Action Over Birth & Caste Equality (MN 93, MN 96, MN 98)",
+            "description": "Debating Brahmin scholars in MN 93 and MN 98, the Buddha argues from biology and ethics that human worth rests on conduct rather than caste lineage. Just as fire burns cleanly regardless of its wood, anyone who practices virtue and wisdom attains nobility, anticipating later Bhakti rejections of birth-based hierarchy."
+          },
+          {
+            "label": "Nuances of Intentional Action (Kamma, MN 57, MN 135–136)",
+            "description": "MN 135 and MN 136 define karma as intentional action by body, speech, and mind that ripens through complex conditions rather than rigid fatalism. In MN 57, the Buddha rejects blind ascetic mimicry, showing that inner intention determines whether a deed brings bright or dark results."
+          }
+        ]
+      },
+      {
+        "label": "Mindfulness, Jhāna & Gradual Emptiness",
+        "description": "Central meditation discourses provide concrete instructions for stabilizing attention and observing experience without clinging. Step by step, awareness moves from bodily grounding to deep absorption and refined emptiness.",
+        "children": [
+          {
+            "label": "Four Foundations of Mindfulness (MN 10)",
+            "description": "The *Satipaṭṭhāna Sutta* trains continuous awareness across body, feelings, mind-states, and dhammas. Buddhaghosa's commentary highlights how observing each phenomenon arise and vanish dismantles the illusion of a permanent owner, serving as the bedrock for modern Vipassanā traditions."
+          },
+          {
+            "label": "Breath & Body Awareness (MN 118–119)",
+            "description": "MN 118 (*Ānāpānasati*) integrates sixteen stages of breathing awareness with all four foundations of mindfulness and the seven awakening factors. MN 119 pairs this with bodily postures, anatomical reflection, and elements, grounding subtle insight in direct physical sensation."
+          },
+          {
+            "label": "The Four Jhānas & Subtle Obstacles (MN 27, MN 111, MN 128)",
+            "description": "Clearing the five hindrances opens the four jhānas—states of unified joy, tranquility, and equanimity—which Sāriputta analyzes factor by factor in MN 111 (*Anupada*). In MN 128, the Buddha coaches Anuruddha through eleven subtle meditation flaws like doubt, excess energy, and visions of light."
+          },
+          {
+            "label": "Gradual Entry into Emptiness (MN 121–122)",
+            "description": "MN 121 (*Cūḷasuññata*) guides Ānanda through progressively quieter perceptions—forest, earth, infinite space, nothingness—noting what is absent and what remains at each step. Bhikkhu Bodhi notes that emptiness here means freedom from specific disturbances, forming an early bridge to later Mahāyāna *śūnyatā*."
+          },
+          {
+            "label": "Living in the Present Moment (MN 131–134)",
+            "description": "The *Bhaddekaratta* discourses urge the practitioner neither to chase the past nor long for the future, but to see clearly each state arising right now. This non-clinging presence resonates with Zen *shikantaza* and contemplative Christian recollection while remaining anchored in impermanence."
+          }
+        ]
+      },
+      {
+        "label": "Open Inquiry, Debates & Pragmatic Dharma",
+        "description": "The Buddha frequently engages skeptics, wanderers, and disciples who hold rigid views or speculative theories. He models critical verification, practical urgency, and holding even true teachings lightly.",
+        "children": [
+          {
+            "label": "The Noble Quest & Middle Way (MN 26, MN 36)",
+            "description": "MN 26 recounts Gotama's departure from household life and his dissatisfaction with teachers who reached formless states without ending rebirth. MN 36 details his near-fatal self-starvation before discovering that joyful, balanced jhāna—not self-torture—opens the Middle Way to awakening."
+          },
+          {
+            "label": "Testing a Teacher & Preserving Truth (MN 47, MN 95)",
+            "description": "MN 47 (*Vīmaṁsaka*) invites students to scrutinize the Buddha's own conduct and speech over time for signs of greed, hatred, or delusion. MN 95 (*Caṅkī*) distinguishes preserving truth from claiming final certainty, outlining a twelve-step path from hearing and testing to direct realization."
+          },
+          {
+            "label": "Setting Aside Unanswered Speculations (MN 63, MN 72)",
+            "description": "In MN 63, Māluṅkyaputta's demand for cosmic answers is compared to a wounded man refusing to remove a poisoned arrow. In MN 72, the Buddha rejects all four views on an awakened one's afterlife, explaining that once clinging's fuel ends, concepts of 'exists' or 'does not exist' no longer apply."
+          },
+          {
+            "label": "The Sure Bet & Ethical Pragmatism (MN 60, MN 76)",
+            "description": "MN 60 (*Apaṇṇaka*) offers skeptics a rational wager: living ethically brings peace now even if there is no afterlife, and protects one's future if rebirth is real. MN 76 (*Sandaka*) evaluates four false spiritual paths and four flawed teachers, showing how reason clears away blind dogma."
+          },
+          {
+            "label": "Holding the Teaching Lightly (MN 22, MN 101)",
+            "description": "MN 22 warns against grasping the Dhamma for debate like catching a snake by the tail, comparing the teaching to a raft left behind after crossing a flood. In MN 101, the Buddha critiques Jain claims that harsh penance burns off old karma, emphasizing wise effort over dogmatic austerity."
+          }
+        ]
+      },
+      {
+        "label": "Deep Analysis of Reality & Final Liberation",
+        "description": "The final movement breaks experience down into aggregates, elements, truths, and sense fields so no corner of clinging remains unexamined. Seasoned disciples and dying householders alike receive direct guidance into final peace.",
+        "children": [
+          {
+            "label": "Right View & Dependent Origination (MN 9, MN 117)",
+            "description": "In MN 9 (*Sammādiṭṭhi*), Sāriputta explains Right View through sixteen lenses, culminating in the twelve-link chain of dependent origination (*paṭiccasamuppāda*). MN 117 (*Mahācattārīsaka*) shows how Right View, Right Effort, and Right Mindfulness work together across every factor of the Noble Eightfold Path."
+          },
+          {
+            "label": "The Five Aggregates & Non-Self (MN 28, MN 109, MN 146)",
+            "description": "MN 109 analyzes form, feeling, perception, formations, and consciousness to show that none of the five aggregates is permanent or worthy of being called 'self'. MN 28 links the four physical elements to dependent origination, while MN 146 uses a lamp's oil and wick to illustrate impermanence."
+          },
+          {
+            "label": "Analysis of the Elements & Truths (MN 115, MN 140–141)",
+            "description": "MN 140 (*Dhātuvibhaṅga*) teaches the wanderer Pukkusāti to see the body as borrowed earth, water, fire, air, space, and consciousness, leaving no ground for pride. MN 115 and MN 141 expand this analytical clarity to the Four Noble Truths and the laws of conditionality."
+          },
+          {
+            "label": "Deconstructing Sense Experience (MN 137, MN 148, MN 152)",
+            "description": "MN 137 classifies thirty-six feelings into worldly and unworldly streams, while MN 152 (*Indriyabhāvanā*) defines mastery of the faculties not as shutting one's eyes, but as recognizing pleasant and unpleasant feelings as conditioned and dropping attraction or aversion immediately."
+          },
+          {
+            "label": "Final Counsel & Unshakeable Peace (MN 24, MN 143–144)",
+            "description": "In MN 143, Sāriputta guides the dying lay supporter Anāthapiṇḍika to release clinging to every sense base, element, and world, lifting him to a higher birth. MN 24 (*Rathavinīta*) frames every stage of purity as a relay chariot whose sole purpose is reaching unconditioned Nibbāna."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Poisoned Arrow Filter (MN 63)",
+      "content": "Māluṅkyaputta threatens to leave the order unless the Buddha answers whether the cosmos is eternal or finite. The Buddha compares him to a man shot by a poisoned arrow who refuses surgery until he knows the archer's clan, height, and bow wood. Speculative puzzles do not cure suffering, and a person can waste a lifetime chasing them. This filter separates urgent questions that remove pain from abstract debates that stall practice."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "The Five-Step Thought Tamer (MN 19 & MN 20)",
+      "content": "In MN 19, the Buddha divides thoughts into two camps: wholesome (renunciation, goodwill, non-harm) and unwholesome (greed, ill will, cruelty). When unwholesome thoughts keep returning, MN 20 gives five escalating moves to quiet them. One can swap in a wholesome image, reflect on the danger, turn attention elsewhere, trace the thought's root, or clench the teeth and crush it with firm resolve. Instead of fighting the mind blindly, awareness applies the lightest tool that works."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Relay Chariots Map (MN 24)",
+      "content": "King Pasenadi travels swiftly between Sāvatthī and Sāketa by switching through seven fresh relay chariots along the road. Sāriputta and Puṇṇa apply this to the spiritual path: ethical purity leads to mental purity, then purity of view, overcoming doubt, knowing the path, insight, and finally Nibbāna. No single stage is the destination itself, even though each one is essential. Each step exists only to carry awareness cleanly to the next."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "The Sure Bet Principle (MN 60)",
+      "content": "Speaking to villagers in Sālā who are confused by conflicting teachers, the Buddha offers a practical wager on karma and another world. If moral consequences and rebirth exist, an ethical person wins peace now and a good outcome later. Even if no afterlife exists, the ethical person still lives free from guilt and blame here and now. By contrast, someone who acts recklessly loses in both scenarios."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "The Gradual Training Sequence (MN 27 & MN 107)",
+      "content": "The Buddha compares his path to training a thoroughbred horse or tracking an elephant's footprint step by step. Training starts with moral conduct, honest livelihood, and guarding the senses so greed and anger do not flood in. Next comes contentment, mindfulness in daily postures, and clearing the five hindrances. Only after the mind settles into the four jhānas does it turn toward liberating wisdom."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Mental Proliferation (Papañca, MN 18)",
+      "content": "In the Honey-Cake Discourse, Mahākaccāna traces how inner conflict grows out of simple sense contact. Eye meets form, producing eye-consciousness, contact, feeling, and perception. At that point, the untrained mind starts thinking and spinning stories around 'I' and 'mine'. Once this proliferating chatter (*papañca*) takes over, it loops back to overwhelm the person with craving, pride, and quarrels."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Conceiving Identity (Mūlapariyāya, MN 1)",
+      "content": "In the very first discourse, the Buddha shows how an untaught person perceives earth, water, fire, air, and even Nibbāna, and immediately conceives them as 'I', 'mine', or 'in me'. This subtle habit of claiming ownership turns neutral experience into fuel for delight and clinging. By contrast, an awakened arahant directly knows the same elements without building an ego around them. Freedom begins by noticing where experience is turned into identity."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Four Foundations of Mindfulness (MN 10)",
+      "content": "The Satipaṭṭhāna Sutta trains steady awareness across four domains: body, feelings, mind-states, and dhammas (mental patterns and truths). In each domain, the practitioner simply knows what is present—a long breath, a painful feeling, an angry mind, or a hindrance—without grasping or pushing it away. Watching how each state arises and passes away weakens the illusion of a permanent self. The Buddha calls this the direct path for purifying beings and ending sorrow."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Dependent Consciousness (MN 38)",
+      "content": "The monk Sāti claims that the same unchanging consciousness wanders from life to life. The Buddha firmly corrects him, explaining that consciousness is like fire: just as a fire is named after its fuel (wood, grass, or dung), consciousness arises only in dependence on a sense organ and its object. When the conditions change, that specific consciousness ceases. There is no permanent inner passenger traveling untouched beneath experience."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Six by Six: Deconstructing Sense Experience (MN 148)",
+      "content": "In the Chachakka Sutta, the Buddha breaks experience into six sets of six: internal sense bases, external objects, sense consciousnesses, contacts, feelings, and cravings. By examining each link one by one, the listener sees that every part depends on conditions and quickly fades away. Because nothing in those thirty-six factors stays fixed, none of them can honestly be called 'self'. Seeing this thoroughly cools the tendency toward greed, aversion, and conceit."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Why the Monks Did Not Delight in MN 1",
+      "content": "At the close of MN 1 (Mūlapariyāya Sutta), the text notes that the monks did not delight in the Buddha's words, a rare reaction in the canon. Buddhaghosa's commentary (*Papañcasūdanī*) explains that these five hundred monks were former Brahmin scholars proud of their intellect. The Buddha delivered this terse, demanding teaching specifically to humble their conceit so they would listen with fresh openness. According to the commentary, they later attained full awakening when he taught them a gentler discourse."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "What Happens to the Tathāgata After Death? (MN 72)",
+      "content": "The wanderer Vacchagotta asks whether an awakened one exists, does not exist, both, or neither after death, and the Buddha rejects all four options. Bhikkhu Bodhi and the Pāli commentaries explain that an awakened one cannot be pinned to the five changing aggregates. Just as an extinguished fire cannot be said to have gone north, south, east, or west, ordinary labels fail once the fuel of clinging is gone. The question itself rests on a mistaken assumption of a fixed self."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Are Jhānas Required for Awakening? (MN 64 & MN 70)",
+      "content": "Commentators have long debated whether deep meditative absorption (jhāna) is strictly necessary before attaining liberation. In MN 64 and MN 70, the Buddha distinguishes between disciples freed 'both ways' (through formless attainments and wisdom) and those freed 'by wisdom' (*paññāvimutta*). Buddhaghosa's commentary notes that even dry-insight practitioners who lack all eight attainments still rely on at least momentary or first-jhāna concentration to steady their liberating insight."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Karma Without Fatalism (MN 101 & MN 136)",
+      "content": "Jain ascetics in MN 101 claim that all present pain is caused strictly by past deeds and must be burned off through harsh self-torture. The Buddha refutes this rigid determinism, showing in MN 136 that karma operates through shifting intentions and conditions rather than a simple ledger. A person with dark past deeds can transform their mind through present ethics and wisdom, while an apparently virtuous person may still face delayed results from old habits."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Understanding Gradual Emptiness (MN 121)",
+      "content": "In MN 121 (Cūḷasuññata Sutta), the Buddha teaches Ānanda to notice what is absent in each stage of stillness, from a quiet forest to the base of nothingness. Bhikkhu Bodhi emphasizes that early Buddhist emptiness here means a state is 'empty of' specific disturbances while still recognizing what remains present. This concrete meditative method differs from later Mahāyāna philosophy, which uses emptiness primarily to deny inherent independent existence in all things."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "The Raft and Wittgenstein's Ladder (MN 22)",
+      "content": "In MN 22, the Buddha compares his teaching to a raft built to cross a dangerous river, warning that a wise traveler leaves it behind on the far shore. Centuries later, philosopher Ludwig Wittgenstein used a similar image, comparing his own propositions to a ladder that one must kick away after climbing up. Both traditions treat teachings as practical tools for clarity rather than sacred objects to cling to. Even right views become obstacles if turned into egoic possessions."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Non-Reactive Awareness and Stoic Judgment (MN 21 & MN 145)",
+      "content": "In MN 21 (The Simile of the Saw) and MN 145 (Advice to Puṇṇa), the Buddha trains followers to meet insults, threats, and even physical violence without inner hatred. Stoic thinkers like Epictetus and Marcus Aurelius teach a parallel discipline: external harm cannot corrupt one's inner character unless one consents to anger. While Stoics aim for rational duty within an ordered cosmos, the Buddha grounds patience in seeing that hatred only deepens personal suffering."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Dependent Consciousness vs. Upaniṣadic Ātman (MN 38 & MN 109)",
+      "content": "Classical Upaniṣads describe an unchanging, eternal witness-self (*Ātman*) that underlies all shifting thoughts and bodies. In MN 38 and MN 109, the Buddha directly challenges this view, showing that even consciousness arises and passes away in dependence on sense organs and objects. Rather than seeking an eternal inner essence behind experience, early Buddhism finds freedom by letting go of the search for any fixed self at all."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Action Over Birth vs. Caste Hierarchy (MN 93 & MN 98)",
+      "content": "Brahmin priests in MN 93 and MN 98 argue that their high birth makes them naturally pure and superior to other social classes. The Buddha responds with biological and ethical arguments, pointing out that all humans share the same physical nature and that nobility comes from conduct, not lineage. This mirrors later social-equality critiques in the Bhakti movement and Stoic cosmopolitanism, which both judged human worth by virtue rather than rank."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Present-Moment Awareness and Contemplative Presence (MN 131)",
+      "content": "In the Bhaddekaratta Sutta (MN 131), the Buddha urges practitioners not to chase the past or long for the future, but to see clearly whatever state is happening right now. Similar calls to radical presence appear in Zen (*shikantaza*) and Christian contemplative prayer, such as *The Cloud of Unknowing*, which sets aside memories and plans to rest in bare attention. In the Majjhima Nikāya, this presence is specifically paired with insight into impermanence so the mind is not swept away by what arises."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Simile of the Saw (MN 21)",
+      "explanation": "The Buddha tells his monks that even if bandits were to carve them limb by limb with a two-handled saw, anyone who lets their mind fill with hatred is not practicing his teaching. This vivid parable sets an uncompromising standard for guarding goodwill and non-reactivity under extreme provocation."
+    },
+    {
+      "title": "The Raft for Crossing Over (MN 22)",
+      "explanation": "A traveler weaves a raft from grass and branches to cross a perilous flood, then wonders whether to carry the raft on his head for the rest of the journey. The Buddha uses this image to show that the Dhamma is a practical vehicle for crossing over to freedom, not an ideological possession to cling to."
+    },
+    {
+      "title": "The Elephant's Footprint (MN 27)",
+      "explanation": "Just as the footprint of any walking animal fits inside the footprint of an elephant, all wholesome qualities are gathered within the Gradual Training. At the same time, a skilled tracker inspects signs carefully before declaring an elephant is truly huge, illustrating why a student must verify awakening step by step rather than jumping to conclusions."
+    },
+    {
+      "title": "The Relay Chariots (MN 24)",
+      "explanation": "King Pasenadi travels swiftly from Sāvatthī to Sāketa by changing through seven fresh relay chariots stationed along the road. Sāriputta and Puṇṇa explain that each stage of purification—from ethics to insight—carries the practitioner only to the next stage until final Nibbāna is reached without clinging to any milestone."
+    },
+    {
+      "title": "The Poisoned Arrow (MN 63)",
+      "explanation": "A man struck by a poisoned arrow refuses to let a surgeon pull it out until he learns the shooter's caste, name, height, and bow material, dying before his questions are answered. The Buddha uses this story to show why speculative debates about cosmic eternity or the afterlife must wait until the urgent wound of craving is healed."
+    },
+    {
+      "title": "The Cobra Grasped Wrongly (MN 22)",
+      "explanation": "A foolish person who grabs a venomous snake by the tail or body gets bitten and suffers, whereas a skilled handler pins its neck with a forked stick and holds it safely. Likewise, studying the teachings for debate or pride harms the student, while studying them to understand suffering brings safety and freedom."
+    }
+  ]
+}
