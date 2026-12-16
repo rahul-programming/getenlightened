@@ -1,0 +1,69 @@
+{
+  "id": "ch-02",
+  "order": 2,
+  "headline": "Comparative Method Across Pāli and Chinese Texts",
+  "sectionScope": "Textual methodology — Explaining how comparing Pāli Nikāyas with Chinese Āgama parallels reveals the earliest shared meditation instructions",
+  "content": "When modern readers look up Buddhist teachings on death, they often meet a mix of early discourses, later monastery rules, and medieval commentaries. Without a clear method, it is hard to tell which instructions go back to the earliest community and which ones grew later. Bhikkhu Anālayo solves this problem by comparing two ancient streams of text side by side. He places the Pāli Nikāyas (the early discourse collections preserved by the Theravāda school) alongside their Chinese Āgama parallels (early discourses translated into Chinese from Indic texts of other ancient Buddhist schools).\n\nOn the Pāli side, key collections include the Aṅguttara Nikāya (Numerical Discourses), the Saṁyutta Nikāya (Connected Discourses), and the Majjhima Nikāya (Middle Length Discourses). On the Chinese side, their counterparts are preserved in the Taishō canon, including the Ekottarika Āgama (T 125, Numbered Discourses), the Saṁyukta Āgama (T 99, Connected Discourses), and the Madhyama Āgama (T 26, Middle Length Discourses). For centuries after the Buddha passed away, oral reciters carried these discourses across different regions of India. Each lineage preserved the teachings in its own dialect before they were written down.\n\nComparing these separate lineages works much like cross-checking two independent witnesses. Small differences in phrasing or list order naturally appear over hundreds of years of oral memory. Yet when the same core meditation instruction appears in both a Pāli Nikāya and a Chinese Āgama, scholars can be confident it comes from a shared early source before the schools split apart. This method keeps the focus on what the earliest texts actually agree on, rather than relying on the habits of a single later tradition.\n\nA clear example comes from the Companion Discourses on Mindfulness of Death in the Aṅguttara Nikāya, known as AN 6.19 and AN 6.20, compared with their Chinese parallel in the Ekottarika Āgama, EĀ 40.8 (T 125). In both versions, the Buddha asks a group of monks how they practice mindfulness of death. Several monks answer that they reflect on dying within a day, or during the time it takes to eat a single meal. In both the Pāli and Chinese texts, the Buddha gently corrects them for still being negligent. Both traditions converge on the exact same urgent standard: true mindfulness of death means recognizing that life hangs on a single in-breath and out-breath.\n\nComparative reading also helps separate early discourse instructions from later commentarial systems. For example, centuries after the Nikāyas, the Pāli commentary tradition in works like the Visuddhimagga (Path of Purification) organized recollection of death into eight formal reflection themes. While those later lists can be useful teaching aids, checking the Pāli discourses against the Chinese Āgamas shows that the earliest practice was much simpler and more direct. It did not require memorizing complex scholastic lists before sitting down to meditate.\n\nAnālayo applies the same careful lens to body contemplation and charnel-ground meditations. In the Pāli Satipaṭṭhāna Sutta (MN 10) and its Chinese parallels in the Madhyama Āgama (MĀ 98) and Ekottarika Āgama (EĀ 12.1), practitioners contemplate a corpse in stages of decay. The exact number of decay stages differs slightly between the Pāli and Chinese versions. Yet the essential meditative step is identical across all of them: look clearly at a decaying body, and apply that same reality directly to your own living body with the thought, \"This body too is of the same nature; it will not escape this fate.\"\n\nReading Chinese Āgamas also requires careful attention to translation history. Early translators in China sometimes borrowed familiar Daoist or classical Chinese terms to express Indian Buddhist ideas. A hasty reader might mistake a Chinese translator's word choice for a brand-new doctrine. By comparing the Chinese text with its Pāli parallel, Anālayo looks past surface wording to uncover the shared meditative meaning underneath.\n\nFor a modern meditator, this comparative method is deeply practical rather than dryly academic. When you see the exact same breath-by-breath instruction repeated across separated ancient lineages, you gain quiet confidence in what truly matters on the cushion. You can follow the core sequence preserved in both AN 6.19 and EĀ 40.8 directly. First, sit upright in a stable, comfortable posture and bring open first-person awareness to the body. Second, let the breath flow naturally without forcing it deep or shallow.\n\nThird, as each breath moves in and out, notice how fragile life is in that exact interval. Reflect simply that living depends on this single breath continuing to the next. Fourth, watch for the subtle habit of pamāda (heedlessness or carelessness), such as drifting into plans for next week or next year while ignoring the present moment. When the mind wanders into distant plans, notice thoughts come and go without identifying with them, and gently return attention to the immediate breath. By anchoring practice in instructions verified across both Pāli and Chinese texts, the meditator avoids later detours and steps straight into the earliest shared path.",
+  "keyTerms": [
+    {
+      "term": "Nikāyas",
+      "meaning": "The early collections of the Buddha's discourses preserved in the Pāli language by the Theravāda tradition."
+    },
+    {
+      "term": "Āgamas",
+      "meaning": "The early collections of Buddhist discourses preserved in Chinese translation, parallel to the Pāli Nikāyas."
+    },
+    {
+      "term": "AN 6.19 & AN 6.20",
+      "meaning": "Two key Pāli discourses on mindfulness of death where the Buddha teaches breath-by-breath urgency."
+    },
+    {
+      "term": "EĀ 40.8",
+      "meaning": "The Ekottarika Āgama parallel in Chinese (T 125) that shares the same breath-level standard of death mindfulness."
+    },
+    {
+      "term": "Pamāda",
+      "meaning": "Heedlessness or carelessness, the mental habit of putting off practice because we assume we have plenty of time."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Sūtra core vs. later bhāṣya commentaries",
+      "relation": "Just as Yoga distinguishes Patañjali's concise root sūtras from later commentaries, Anālayo compares Pāli and Chinese parallels to distinguish early instructions from later expansions."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Shared core across Greek and Roman teachers",
+      "relation": "Comparing Epictetus and Marcus Aurelius reveals shared Stoic exercises beneath different personal styles, much like comparing Nikāyas and Āgamas reveals shared early meditation steps."
+    },
+    {
+      "stream": "Buddhism",
+      "concept": "Satipaṭṭhāna body contemplation (MN 10 / MĀ 98)",
+      "relation": "Cross-checking Pāli and Chinese Satipaṭṭhāna parallels confirms that applying the reality of decay to one's own body is a universal early core practice."
+    }
+  ],
+  "keyTakeaway": "Comparing Pāli Nikāyas with Chinese Āgama parallels filters out later regional additions and confirms the earliest shared, breath-by-breath instructions for mindfulness of death.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Comparative Study Reveals the Earliest Practice",
+    "nodes": [
+      {
+        "label": "Pāli Nikāyas",
+        "sublabel": "Early discourses preserved in Pāli (e.g., AN 6.19)"
+      },
+      {
+        "label": "Chinese Āgamas",
+        "sublabel": "Parallel discourses in Chinese (e.g., EĀ 40.8)"
+      },
+      {
+        "label": "Side-by-Side Comparison",
+        "sublabel": "Identify shared core vs. later regional shifts"
+      },
+      {
+        "label": "Earliest Shared Method",
+        "sublabel": "Breath-by-breath awareness of fragility"
+      }
+    ]
+  }
+}
