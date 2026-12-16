@@ -1,0 +1,282 @@
+{
+  "mindMap": {
+    "label": "A Meditator's Life of the Buddha: Based on the Early Discourses",
+    "description": "In open first-person awareness, I trace Siddhattha Gotama's life not as a distant miracle tale, but as a practical record of meditative trial, error, and direct insight reconstructed from the earliest Pāli Nikāyas and parallel Āgamas. By watching how fear, distraction, forceful effort, and calm clarity appear in awareness, his path becomes a testable training manual rather than an object of blind belief.",
+    "children": [
+      {
+        "label": "The Noble Search and Early Training",
+        "description": "This first pillar covers Bhikkhu Anālayo's comparative method alongside Gotama's initial steps from household ease into forest solitude. It shows how facing mortality, cleaning up ethical conduct, and sorting thoughts prepare a steady base for meditation.",
+        "children": [
+          {
+            "label": "Comparative Nikāya-Āgama Method",
+            "description": "Anālayo compares the Pāli Nikāyas with parallel Āgama discourses preserved in Chinese, Sanskrit, and Tibetan to filter out later legends. Where independent early traditions agree, the text reveals a grounded human portrait of Gotama's inner practice."
+          },
+          {
+            "label": "Facing Mortality and Going Forth",
+            "description": "In the Ariyapariyesanā-sutta (MN 26 / MĀ 204) and Sukhumāla-sutta (AN 3.38 / MĀ 117), Gotama's quest begins with honest reflection on aging, sickness, and death rather than staged chariot rides. Seeing his own vulnerability dissolves blind pride (mada) and sparks sober urgency (saṃvega) to seek unaging peace."
+          },
+          {
+            "label": "Moral Conduct and Forest Fear",
+            "description": "The Bhayabherava-sutta (MN 4 / EĀ 31.1) shows that clean ethical conduct (sīla) removes the inner guilt that feeds terror in solitary forests. Paralleling Stoic self-examination and Yoga's ethical restraints, Gotama meets fear directly in the posture where it arises until it subsides."
+          },
+          {
+            "label": "Sorting Wholesome and Unwholesome Thoughts",
+            "description": "In the Dvedhāvitakka-sutta (MN 19 / MĀ 102), Gotama divides thoughts into harmful ones rooted in desire, ill will, and cruelty, and helpful ones rooted in letting go and kindness. Like a cowherd guarding crops during the rains and resting after harvest, sharp vigilance gradually matures into relaxed awareness."
+          },
+          {
+            "label": "Overcoming Subtle Obstacles to Stillness",
+            "description": "The Upakkilesa-sutta (MN 128 / MĀ 72) warns that even wholesome thinking tires the mind if pushed too long, and identifies subtle hindrances such as doubt, dullness, and over-straining. Recognizing these mental blemishes early allows concentration (samādhi) to settle without tension."
+          }
+        ]
+      },
+      {
+        "label": "Deep Stillness and the Failure of Extremes",
+        "description": "This second pillar follows Gotama's mastery of deep concentration and his painful experiments with self-mortification. It explains why neither formless absorption nor brutal willpower could end suffering, leading him back to balanced ease.",
+        "children": [
+          {
+            "label": "Four Jhānas and Bodily Similes",
+            "description": "In the Mahāsaccaka-sutta (MN 36), the four jhānas are described with vivid physical similes such as lotus flowers soaked in cool water, keeping mindfulness wide awake. Anālayo contrasts this with later Visuddhimagga commentaries that define jhāna as shutting down all five outer senses."
+          },
+          {
+            "label": "Immaterial Attainments Under Early Teachers",
+            "description": "Under Āḷāra Kālāma and Uddaka Rāmaputta (MN 26 / MĀ 204), Gotama mastered the spheres of nothingness (ākiñcaññāyatana) and neither-perception-nor-non-perception. Unlike classical Yoga's pursuit of isolated pure witness, he saw these conditioned states still left subtle clinging intact."
+          },
+          {
+            "label": "Rejecting Forceful Control of the Mind",
+            "description": "Gotama tried crushing unwholesome thoughts by clenching his teeth and pressing his tongue to his palate (MN 36 / EĀ 31.8), leaving him drenched in sweat. Comparing this with the Vitakkasaṇṭhāna-sutta (MN 20 / MĀ 101), Anālayo shows that gentle redirection works where brute force fails."
+          },
+          {
+            "label": "Failure of Breath Retention",
+            "description": "Practicing breath-holding meditation (appānaka jhāna) produced piercing headaches and violent abdominal pain, showing that forcing prāṇa creates strain rather than freedom. Gotama abandoned breath suppression in favor of unforced mindfulness of breathing (ānāpānasati)."
+          },
+          {
+            "label": "Extreme Fasting and the Rose-Apple Memory",
+            "description": "Starving his body until his ribs and spine protruded (MN 36 / MN 12) only weakened his clarity without bringing insight. Recalling a spontaneous childhood jhāna under a rose-apple tree revealed that wholesome joy (pīti-sukha) is a natural support for awakening."
+          }
+        ]
+      },
+      {
+        "label": "The Night of Awakening and Core Teaching",
+        "description": "This third pillar traces the night of Gotama's liberation and his first teachings to the world. It unpacks how steady equanimity matured into the three higher knowledges, the Middle Way, and the Four Noble Truths.",
+        "children": [
+          {
+            "label": "Unshakeable Resolve and Facing Māra",
+            "description": "Grounded in balanced nourishment, Gotama roused fourfold energy (caturaṅga-viriya, MN 70 / Sn 3.2) to sit with firm determination without harming his body. In the Padhāna-sutta and MN 4, meeting Māra's armies symbolizes facing inner doubt, craving, and fear without retreating."
+          },
+          {
+            "label": "Recollection of Past Lives",
+            "description": "In the first watch of the night from the fourth jhāna (MN 36 / EĀ 31.8), Gotama recollected countless past lives (pubbenivāsānussati-ñāṇa). Paralleling Yoga Sūtra 3.18, seeing the long sweep of birth and death loosened attachment to any single fixed identity."
+          },
+          {
+            "label": "The Divine Eye and Pattern of Kamma",
+            "description": "In the second watch, the divine eye (dibba-cakkhu, MN 4 / MN 39) revealed how beings fare according to their intentional actions (kamma) of body, speech, and mind. Like watching a busy crossroads from an upper terrace, this sober vision highlights ethical responsibility."
+          },
+          {
+            "label": "Destruction of Influxes and Awakening",
+            "description": "In the third watch, Gotama saw the four truths directly and dismantled the mental influxes (āsava) of sensual desire, becoming, and ignorance. Like seeing pebbles and fish in a crystal-clear mountain pool, his mind released all clinging into unshakeable liberation."
+          },
+          {
+            "label": "Hesitation, Middle Way, and Three Turnings",
+            "description": "Moved by compassion after surveying the lotus pond of human readiness (MN 26 / MĀ 204), the Buddha taught the Middle Way (majjhimā paṭipadā) in SN 56.11 / SĀ 379. He framed the Four Noble Truths through three turnings (tiparivaṭṭa): knowing the truth, doing its task, and verifying completion."
+          }
+        ]
+      },
+      {
+        "label": "Honouring Truth, Emptiness, and Daily Conduct",
+        "description": "This fourth pillar examines how the awakened Buddha lived and related to truth, views, and everyday routines. It highlights his regular dwelling in emptiness and his quiet mindfulness in ordinary physical actions.",
+        "children": [
+          {
+            "label": "Honouring the Dharma Above Status",
+            "description": "In the Gārava-sutta (SN 6.2 / SĀ 1188), the newly awakened Buddha bowed not to any external deity, but to the Dharma itself. This sets direct realization and personal testing (MN 95) above blind loyalty to tradition or reputation."
+          },
+          {
+            "label": "Seeing Through Speculative Views",
+            "description": "In the Aggivacchagotta-sutta (MN 72), the Buddha refuses ten metaphysical positions, calling them a thicket of views that breeds agitation. Using the analogy of a quenched fire whose fuel is exhausted, he shows that a freed mind transcends conceptual labels."
+          },
+          {
+            "label": "Gradual Entry into Emptiness",
+            "description": "The Cūḷasuññata-sutta (MN 121 / MĀ 190) presents emptiness (suññatā) as a step-by-step letting go of grosser perceptions, from village bustle to forest, earth, and boundless space. Similar to Kashmir Shaivism's spacious awareness yet free of cosmic metaphysics, it trains the mind to rest unburdened."
+          },
+          {
+            "label": "Guarding Solitude Against Distraction",
+            "description": "In the Mahāsuññata-sutta (MN 122 / MĀ 191), the Buddha cautions Ānanda that delighting in chatter and company undermines inner stillness. Regular periods of quiet seclusion keep signless concentration (animitta-cetosamādhi) steady amid teaching duties."
+          },
+          {
+            "label": "Mindful Grace in Daily Routines",
+            "description": "The Brahmāyu-sutta (MN 91 / MĀ 161) shows observers convinced of the Buddha's awakening by how he walked, turned like an elephant, ate with taste yet without greed (rasapaṭisaṃvedī), and rested in the lion's posture. Awakening is verified in ordinary bodily presence, echoing Stoic prosochē."
+          }
+        ]
+      },
+      {
+        "label": "Compassionate Teaching, Aging, and Final Nirvana",
+        "description": "This fifth pillar covers the Buddha's forty-five years of patient instruction and his serene approach to aging, pain, and death. It shows how deep meditation sustains equanimity even as the physical body breaks down.",
+        "children": [
+          {
+            "label": "Gradual Instruction and Open Teaching",
+            "description": "Across MN 56 (Upāli-sutta) and MN 27, the Buddha used gradual instruction (anupubbikathā), moving from generosity and ethics to deeper insight, and tested claims in experience (AN 3.65). In DN 16, he affirmed that he kept no 'teacher's closed fist' (ācariyamuṭṭhi) of secret doctrines."
+          },
+          {
+            "label": "Skillful Adaptation and Unshaken Goodwill",
+            "description": "In the Kesi-sutta (AN 4.111), the Buddha compares his flexible teaching to a horse trainer using gentle or firm guidance as needed. Grounded in loving-kindness (mettā) and clear comprehension (sampajañña), he met insults and debates without anger."
+          },
+          {
+            "label": "Meeting Back Pain and Old Age",
+            "description": "In the Sekha-sutta (MN 53) and Beluva illness account (DN 16), the eighty-year-old Buddha openly acknowledged back pain and compared his body to a worn-out cart (jarasakaṭa). Using signless concentration and the seven awakening factors (SN 46.14–16), he met physical decline without distress."
+          },
+          {
+            "label": "Dropping the Second Arrow of Suffering",
+            "description": "The Sallatha-sutta (SN 36.6 / SĀ 470) distinguishes the unavoidable first arrow of bodily pain from the optional second arrow of mental resistance, grief, and fear. Just as advised to elderly Nakulapitā (SN 22.1), a sick body need not produce a sick mind."
+          },
+          {
+            "label": "Islands to Yourselves and Final Nirvana",
+            "description": "In the Mahāparinibbāna-sutta (DN 16 / DĀ 2), the dying Buddha urged practitioners to rely on mindfulness as their own island (attadīpā) rather than external saviors. Moving calmly through the absorptions and cessation, he entered final nirvana (parinirvāṇa) from the equanimity of the fourth jhāna."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "Facing Mortality to Dissolve Blind Pride",
+      "content": "Ordinary people feel secretly safe because of their youth, health, or simply being alive. In the Sukhumāla-sutta (AN 3.38 / MĀ 117), Gotama calls these three illusions 'intoxications' (mada). When we see someone who is sick, old, or dead, we often pull away in disgust instead of seeing our own future. Turning that mirror onto ourselves cuts through denial without causing panic. It awakens saṃvega, a sober urgency that shifts energy away from fragile status toward lasting peace."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Sorting Thoughts Like a Vigilant Cowherd",
+      "content": "In the Dvedhāvitakka-sutta (MN 19 / MĀ 102), Gotama divides every arising thought into two clear camps. Harmful thoughts stem from sensual craving, ill will, or cruelty, while helpful thoughts stem from letting go, goodwill, and non-harming. At first, a meditator must act like a cowherd during the rainy season, tapping straying cattle immediately so they do not ruin the crops. Once the harvest is cut and danger passes, the cowherd sits under a tree and watches calmly from afar. Effort naturally shifts from active correction to relaxed, steady awareness."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Four Noble Truths as a Medical Diagnosis",
+      "content": "In the Dhammacakkappavattana-sutta (SN 56.11 / SĀ 379), the Four Noble Truths work like a practical clinical treatment plan rather than abstract philosophy. First, you diagnose the illness: life involves dukkha (pain, stress, and instability). Second, you find the cause: craving (taṇhā) that keeps gripping what changes. Third, you confirm that a cure exists: letting go of craving brings complete relief (nirodha). Fourth, you follow the prescription: the Noble Eightfold Path of ethical, mental, and wisdom training."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Dropping the Second Arrow of Mental Resistance",
+      "content": "The Sallatha-sutta (SN 36.6 / SĀ 470) explains how an awakened mind handles physical pain without misery. Having a human body means you will inevitably be struck by the 'first arrow' of illness, aging, or back pain. Untrained minds immediately shoot themselves with a 'second arrow' of anger, fear, worry, and self-pity. By noticing bodily discomfort directly in awareness without fighting it, the second arrow is never fired. Even as the eighty-year-old Buddha's body felt like a worn-out cart, his mind remained unshaken."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "Being an Island to Yourself",
+      "content": "Shortly before his death in the Mahāparinibbāna-sutta (DN 16 / DĀ 2), the Buddha refused to appoint a supreme human successor. Instead, he told his followers to become islands and refuges to themselves (attadīpā), taking the Dharma as their only refuge. Practically, this means anchoring awareness in the four foundations of mindfulness: body, feelings, mind states, and mental patterns. You do not wait for an outside rescuer to fix your mind. Freedom depends on steady, self-reliant observation right in daily experience."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Clean Moral Conduct Dissolves Forest Fear",
+      "content": "When Gotama first meditated alone in frightening forests (MN 4 / EĀ 31.1), he noticed that fear thrives on hidden guilt. He checked his own actions of body, speech, and mind to be sure he held no deceit, greed, or ill will. Having clean moral conduct (sīla) brings non-regret (avippaṭisāra), which takes away fear's inner fuel. When terror still appeared at a snapped twig or prowling animal, he refused to run away. He stayed in the exact posture—walking, standing, sitting, or lying down—until fear passed on its own."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Wholesome Joy as Fuel for Concentration",
+      "content": "After years of starving himself near death, Gotama realized that an exhausted body cannot support deep insight. In the Mahāsaccaka-sutta (MN 36), he recalled a childhood afternoon under a rose-apple tree when his mind naturally settled into the first jhāna. That state was filled with pīti (uplifting joy) and sukha (quiet happiness) born not from craving, but from letting go. He saw that wholesome pleasure is blameless and actually steadies attention. Nourishing the body moderately and welcoming calm joy opened the real doorway to awakening."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "The Three Turnings and Twelve Aspects",
+      "content": "In SN 56.11, the Buddha explains that each of the Four Noble Truths must go through three practical turnings (tiparivaṭṭa), yielding twelve aspects in total. The first turning is recognizing the truth intellectually and experientially. The second turning is knowing its exact inner task: suffering must be fully understood, craving abandoned, cessation realized, and the path developed. The third turning is direct verification that the task has actually been completed. Awakening happens only when all twelve aspects are clearly known in direct experience."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Gradual Entry into Emptiness",
+      "content": "In the Cūḷasuññata-sutta (MN 121 / MĀ 190), emptiness (suññatā) is not a cold void or an abstract philosophical puzzle. It is a step-by-step meditative training in noticing what drops away from perception. Starting with a quiet forest, the meditator drops thoughts of people and village noise, then rests in earth, boundless space, and finer states. At each step, one notes calmly: 'This field of perception is empty of that; there is only this non-emptiness.' Eventually, even subtle mental constructions fall away into unburdened, signless peace."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Mindfulness in Ordinary Daily Routines",
+      "content": "The Brahmāyu-sutta (MN 91 / MĀ 161) shows that an awakened mind is tested in the smallest habits of everyday life. A young observer watched the Buddha closely for months, noting how he walked, sat, ate, and spoke. When the Buddha looked back, he turned his whole body smoothly like an elephant rather than jerking his neck. While eating, he tasted the flavor clearly (rasapaṭisaṃvedī) without any greed or obsession. True freedom shows up as unhurried clarity in ordinary postures, not dramatic displays."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Early Discourses vs. Later Royal Legends",
+      "content": "Popular biographies of the Buddha rely on texts written centuries later, filled with cosmic omens and staged chariot rides past the 'four sights.' Bhikkhu Anālayo sets those later layers aside and compares the early Pāli Nikāyas with parallel Chinese, Sanskrit, and Tibetan Āgamas. Where these separate ancient collections agree, we see a much simpler and more human story. In MN 26 and AN 3.38, Gotama's turning point happens quietly inside his own mind while reflecting on mortality. Some traditionalists miss the devotional drama, yet this early core makes his struggle reachable for modern meditators."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Do the Five Senses Shut Down in Jhāna?",
+      "content": "Buddhist commentators and modern teachers actively debate how deep absorption (jhāna) functions. Later commentarial works like the Visuddhimagga often define jhāna as a state of total sensory withdrawal where outer sounds and physical sensations vanish completely. Anālayo points out that the early discourses describe the four jhānas with vivid bodily similes, such as cool water soaking every part of the body. They also keep mindful awareness wide awake throughout all four stages. Rather than arguing over labels, Anālayo stresses that steady, pliable stillness is what prepares the mind for liberating insight."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Forceful Willpower vs. Unforced Breath Awareness",
+      "content": "Modern meditators sometimes wonder whether intense willpower helps or harms practice, given Gotama's fierce pre-awakening determination. In MN 36 / EĀ 31.8, Gotama tried crushing thoughts by clenching his teeth and holding his breath until his head felt split open—and he explicitly rejected both methods as painful failures. By comparing MN 36 with the Vitakkasaṇṭhāna-sutta (MN 20 / MĀ 101), Anālayo shows the Buddha later taught gentle, skillful ways to redirect thoughts. Steady determination (adhiṭṭhāna) means patient persistence without self-harm, letting breath awareness settle naturally."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Order of the Three Turnings in Pāli vs. Chinese Āgamas",
+      "content": "Comparing the Pāli Dhammacakkappavattana-sutta (SN 56.11) with its Chinese Saṃyukta-āgama parallel (SĀ 379) reveals an interesting structural difference. The Pāli version walks through all three turnings for the first truth, then all three for the second truth, and so on. By contrast, SĀ 379 presents the first turning for all four truths together, followed by the second turning for all four, and finally the third turning for all four. Anālayo notes that despite this difference in oral arrangement, both early streams preserve the exact same twelvefold meditative progression."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Sequence of Brahmā's Request to Teach",
+      "content": "In the Ariyapariyesanā-sutta (MN 26), the newly awakened Buddha hesitates to teach because the truth of letting go runs against human craving, and Brahmā Sahampati arrives to urge him onward. When Anālayo compares MN 26 with MĀ 204 and Ekottarika-āgama parallels, he finds small variations in the exact sequence and details of Brahmā's visit. Some later traditions even turn this moment into a cosmic drama. Yet every early version agrees on the core human point: compassion moved the Buddha to look with the 'Buddha-eye' and see that some people were ready to learn."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Reflection on Mortality: Buddhist Saṃvega and Stoic Memento Mori",
+      "content": "Gotama's daily contemplation of aging, sickness, and death (AN 3.38 / AN 5.57) closely parallels Stoic memento mori practice. Both traditions train practitioners to face mortality honestly rather than hiding behind distractions or false safety. Stoics use this clarity to act with virtue, courage, and gratitude in the present moment. Gotama takes the reflection a step further by using saṃvega to dismantle blind pride and seek complete release from craving and rebirth."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Breath Retention vs. Gentle Observation: Yoga Prāṇāyāma and Ānāpānasati",
+      "content": "Both classical Yoga and early Buddhism recognize a close link between the breath and mental stillness. In Gotama's time, extreme breath retention (appānaka jhāna) was widely practiced, resembling forceful forms of prāṇāyāma. After testing breath-holding to the point of severe physical agony, Gotama abandoned it completely. Instead, he developed ānāpānasati—mindful, unforced observation of the breath as it naturally comes and goes, allowing tension to relax."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Conditioned Formless States vs. Kashmir Shaivism's Spacious Awareness",
+      "content": "Both Kashmir Shaivism and the early Buddhist practice of emptiness (MN 121) train awareness to rest openly without clinging to narrow mental constructs. In Kashmir Shaivism, seeing through conceptual thought-constructs (vikalpa) reveals all experience as the creative play of one supreme consciousness. By contrast, Gotama discovered under his early teachers that even the highest formless states (arūpa-samāpatti) are conditioned and temporary. Early Buddhist insight therefore points not to an eternal cosmic self, but to quiet release through seeing all things as not-self."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Working with Fear and Intensity: Early Buddhism and Tantra",
+      "content": "Unlike paths that avoid uncomfortable emotions, both early Buddhism and Tantra treat strong feelings like fear as direct material for awakening. In the Bhayabherava-sutta (MN 4), Gotama refuses to flee forest terror and instead watches it steadily until it dissolves. Both traditions also recognize that embodied joy and pleasant stillness can support concentration rather than hinder it. However, Tantra often harnesses desire and vivid visualization actively, whereas Anālayo's early-discourse path relies on calm observation and letting go of craving."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Skillful Teaching Without a Closed Fist: Upāya and Stoic Patience",
+      "content": "Over forty-five years of teaching, the Buddha adapted his language to each listener's readiness without hiding any secret doctrine (ācariyamuṭṭhi, DN 16). In the Upāli-sutta (MN 56) and Kesi-sutta (AN 4.111), he listened patiently to rivals and refused to react to insults with anger. This mirrors Stoic patience with difficult people and the later Buddhist idea of upāya (skillful means). Rather than demanding blind faith, he invited listeners like the Kālāmas (AN 3.65) to verify every teaching in direct experience."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Cowherd in Rainy Season and After Harvest (MN 19)",
+      "explanation": "In the Dvedhāvitakka-sutta (MN 19), Gotama compares training the mind to tending cattle across two seasons. During the rainy season when crops grow thick in the fields, a cowherd must stay alert and tap straying cows with a stick so they do not ruin the harvest. Once the crops are cut, the cows can roam freely while the cowherd rests under a tree and simply keeps an eye on them—illustrating how effort shifts from sharp vigilance to relaxed awareness."
+    },
+    {
+      "title": "The Three Fire-Stick Similes (MN 36)",
+      "explanation": "In the Mahāsaccaka-sutta (MN 36), Gotama illustrates why neither sensual indulgence nor harsh self-mortification can spark awakening using three fire-sticks. A wet, sappy stick soaking in water cannot produce fire no matter how hard you rub it (minds soaked in craving); a wet stick pulled onto dry land still fails because inner sap remains (living in solitude while still attached); only a dry stick on dry ground can catch fire when rubbed—representing a mind free of clinging and balanced in effort."
+    },
+    {
+      "title": "The Crystal-Clear Mountain Pool (MN 4 / MN 36)",
+      "explanation": "To describe the clarity of the mind just before awakening in the fourth jhāna, the early discourses compare it to a sharp-eyed person standing beside a crystal-clear mountain pool. Because the water is completely still and transparent, one can clearly see every pebble, shell, and darting fish at the bottom without distortion. In the same way, unshakeable equanimity allowed Gotama to see the arising and passing of suffering and mental influxes directly."
+    },
+    {
+      "title": "The Lotus Pond of Varied Readiness (MN 26)",
+      "explanation": "When deciding whether to teach after awakening in the Ariyapariyesanā-sutta (MN 26), the Buddha surveyed humanity with the 'Buddha-eye' and saw them like flowers in a lotus pond. Some lotuses stay deep underwater in the mud, others grow up to reach the surface, and still others rise completely above the water, standing clean and untouched. This showed him that people have different levels of mental dust and openness, and that some would understand the Dharma if taught clearly."
+    },
+    {
+      "title": "The Two Arrows and the Worn-Out Cart (SN 36.6 & DN 16)",
+      "explanation": "In the Sallatha-sutta (SN 36.6), the Buddha compares physical pain to being hit by a first arrow, and mental grief or anger to shooting yourself with a second arrow—showing that a trained meditator feels bodily pain without adding mental suffering. In the Mahāparinibbāna-sutta (DN 16), the eighty-year-old Buddha also compares his aging body to a worn-out cart (jarasakaṭa) held together only with leather straps, kept moving calmly until final nirvana."
+    }
+  ]
+}
