@@ -250,8 +250,17 @@ export function BookReader({
       if (rect.width > 0 || rect.height > 0) {
         const cx = Math.min(Math.max(rect.left + rect.width / 2, 130), window.innerWidth - 130);
         const isMobile = window.innerWidth <= 900;
+        const isTouchTabletLandscape =
+          !isMobile &&
+          (window.matchMedia?.("(pointer: coarse)").matches || navigator.maxTouchPoints > 0);
         let y: number;
-        if (isMobile) {
+        if (isTouchTabletLandscape) {
+          // Android/tablet horizontal view: position ~3 lines (~95px) above selection, clearing native Copy/Search bar
+          y =
+            rect.top >= 152
+              ? rect.top - 140
+              : Math.min(rect.bottom + 88, window.innerHeight - 64);
+        } else if (isMobile) {
           // Keep clear of Chrome/Safari native Copy/Search popup (~55-65px above/below selection)
           y =
             rect.bottom + 135 < window.innerHeight
