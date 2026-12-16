@@ -970,7 +970,13 @@ export function BookReader({
                       <ul style={{ margin: "8px 0 0", paddingLeft: 18, fontSize: "0.85rem" }}>
                         {book.onePageSummary.strengths.map((s, i) => (
                           <li key={i} style={{ marginBottom: 4 }}>
-                            {s}
+                            {typeof s === "string" ? (
+                              s
+                            ) : (
+                              <>
+                                <strong>{s.title || s.name}:</strong> {s.description || s.summary}
+                              </>
+                            )}
                           </li>
                         ))}
                       </ul>
@@ -987,7 +993,13 @@ export function BookReader({
                           []
                         ).map((d, i) => (
                           <li key={i} style={{ marginBottom: 4 }}>
-                            {d}
+                            {typeof d === "string" ? (
+                              d
+                            ) : (
+                              <>
+                                <strong>{d.title || d.name}:</strong> {d.description || d.summary}
+                              </>
+                            )}
                           </li>
                         ))}
                       </ul>

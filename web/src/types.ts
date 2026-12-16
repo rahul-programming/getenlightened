@@ -130,9 +130,9 @@ export interface BookDetail {
     frameworkSummary?: string;
     frameworkSteps?: { step: number; name: string; summary: string }[];
     readingRoadmap?: { goalOrAudience: string; recommendedChapters: string; rationale: string }[];
-    strengths?: string[];
-    internalTensionsAndDebates?: string[];
-    blindSpotsAndCounterarguments?: string[];
+    strengths?: (string | { title?: string; name?: string; description?: string; summary?: string })[];
+    internalTensionsAndDebates?: (string | { title?: string; name?: string; description?: string; summary?: string })[];
+    blindSpotsAndCounterarguments?: (string | { title?: string; name?: string; description?: string; summary?: string })[];
   };
   blinks: BookChapter[];
   ideaCards?: { id: string; type: string; title: string; content: string }[];
