@@ -1,0 +1,78 @@
+{
+  "id": "ch-15",
+  "order": 15,
+  "headline": "Piṅgiya's Question and the Far Shore Epilogue (Pārāyanavagga End)",
+  "sectionScope": "SNP 5.17 (Questions of Piṅgiya) – SNP 5.19 (Preserving the Way to the Far Shore)",
+  "content": "The final three discourses of the Suttanipāta close the Pārāyana (the Way to the Far Shore) with an urgent, personal exchange. In SNP 5.17, the elderly brahmin student Piṅgiya approaches the Buddha with deep saṁvega (a sharp sense of spiritual urgency). He says he is old, weak, and pale, with dim eyes and fading hearing. He begs the Buddha not to let him die in confusion, and asks how to give up rebirth and old age right here in this life.\n\nThe Buddha answers Piṅgiya by pointing directly to the body and senses. He says careless people suffer because they are infatuated with rūpa (visible form and physical objects). When we cling to attractive shapes or to our own physical form, we set ourselves up for harm and repeated birth. So the Buddha urges Piṅgiya to be diligent and let go of form.\n\nPiṅgiya then praises the Buddha's vast clarity across all ten directions—above, below, and around the world. Nothing in human experience is hidden from the Buddha's direct seeing. Yet Piṅgiya asks his question a second time. According to the classical Pāli commentary Paramatthajotikā, Piṅgiya's mind is still pulled by anxious worry over his aged teacher Bāvarī back home, so he has not yet cut the last subtle ties.\n\nIn reply, the Buddha goes deeper than outer form to name the inner driver of suffering. He sees humanity sunk in taṇhā (craving), trapped and tormented by aging. Therefore, he tells Piṅgiya to be diligent and give up craving itself. By noticing desire arise and pass in open first-person awareness without acting on it or identifying with it, the fuel for future becoming runs out.\n\nSNP 5.18 steps back to honor the entire sixteen-part dialogue at the Pāsāṇaka Shrine in Magadha. It names all sixteen brahmin seekers—from Ajita and Tissametteyya to Mogharāja and Piṅgiya—who brought their subtle questions to the Buddha. The Buddha answered each one in line with truth, satisfying them so they could live the spiritual life. This section explains why the collection is called the Way to the Far Shore: anyone who understands these teachings and practices them crosses from the near shore of aging and death to the far shore of nibbāna (unshakeable peace).\n\nIn SNP 5.19, Piṅgiya returns south to report to his old teacher Bāvarī and recites the Way to the Far Shore in verse. He compares leaving his earlier teachers for the Buddha to a bird leaving a small grove for a fruit-rich forest, or a swan reaching a great river. Before meeting Gotama, his teachers only passed down hearsay—claims about how things were or would be—which only bred endless speculation. By contrast, the Buddha's Dhamma (teaching and truth) is visible right in the present life, immediately effective, and brings the end of craving.\n\nHearing this praise, Bāvarī asks why Piṅgiya would live apart from such a teacher for even an hour. Piṅgiya replies that he never dwells apart from the Buddha in his heart. Though his old body cannot walk back to Sāvatthī, his saddhā (grounded confidence), joy, intent, and sati (mindfulness) keep the Buddha present in his mind's eye day and night. He bows in whatever direction the Buddha travels, remembering how he once floundered in mud and drifted from island to island before meeting the one who crossed the flood.\n\nAt the close of SNP 5.19, the Buddha speaks directly to Piṅgiya to steady his final step. In the commentary's account, the Buddha projects a golden ray of light from afar so Piṅgiya sees him standing right before him. The Buddha tells Piṅgiya to commit to faith just as Vakkali, Bhadrāvudha, and Gotama of Āḷavī did, promising he will go beyond death's reach. Filled with unshakeable confidence, Piṅgiya declares he has no doubt he will reach that deathless peace—and tradition holds that both Piṅgiya and Bāvarī attained full liberation at that moment.",
+  "keyTerms": [
+    {
+      "term": "Pārāyana",
+      "meaning": "Literally 'the Way to the Far Shore,' the title of the final book of the Suttanipāta leading from aging and death to nibbāna."
+    },
+    {
+      "term": "Rūpa",
+      "meaning": "Visible form and physical materiality; clinging to forms binds careless minds to repeated suffering and rebirth."
+    },
+    {
+      "term": "Taṇhā",
+      "meaning": "Craving or thirst for sense pleasures, existence, or non-existence; the root driver that keeps beings trapped in old age."
+    },
+    {
+      "term": "Saddhā",
+      "meaning": "Grounded confidence or trust born from directly seeing the truth of the Dhamma, rather than blind belief in hearsay."
+    },
+    {
+      "term": "Sati",
+      "meaning": "Steady mindfulness that keeps the mind anchored in wholesome awareness and prevents it from drifting back into craving."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Vairāgya (non-attachment) and Abhyāsa (steady practice)",
+      "relation": "Both traditions teach that seeing the harm in sensory craving and letting go of attachment to forms, paired with diligent daily mindfulness, frees the mind from bondage."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Memento mori and freedom from external appearances",
+      "relation": "Like Piṅgiya facing old age with urgency and looking past outer forms, Stoics reflect on mortality to release attachment to the body and rest in inner steadiness."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Pratyabhijñā (direct recognition) over secondhand doctrine",
+      "relation": "Piṅgiya rejects old hearsay that breeds speculation in favor of truth visible right now, echoing Kashmir Shaivism's emphasis on direct inner recognition over mere scripture."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Gurubhakti (inner devotion to the awakened teacher)",
+      "relation": "Piṅgiya's unbroken mental connection to the Buddha across physical distance parallels Tantric contemplative devotion, where steady mindfulness of the teacher anchors awareness."
+    }
+  ],
+  "keyTakeaway": "By seeing through secondhand speculation and letting go of both outer forms and inner craving, steady mindfulness and grounded confidence carry a seeker across old age and death to unshakeable peace.",
+  "diagram": {
+    "type": "flow",
+    "title": "Crossing to the Far Shore (SNP 5.17–5.19)",
+    "nodes": [
+      {
+        "label": "Sense of Urgency",
+        "sublabel": "Seeing old age and failing senses clearly (SNP 5.17)"
+      },
+      {
+        "label": "Release Form & Craving",
+        "sublabel": "Letting go of rūpa and taṇhā with diligence"
+      },
+      {
+        "label": "Practice in This Life",
+        "sublabel": "Replacing hearsay with direct, present-moment Dhamma (SNP 5.18–5.19)"
+      },
+      {
+        "label": "Steady Faith & Mindfulness",
+        "sublabel": "Keeping the mind anchored day and night (saddhā and sati)"
+      },
+      {
+        "label": "The Far Shore",
+        "sublabel": "Crossing beyond death into unshakeable nibbāna"
+      }
+    ]
+  }
+}

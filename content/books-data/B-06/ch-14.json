@@ -1,0 +1,69 @@
+{
+  "id": "ch-14",
+  "order": 14,
+  "headline": "Seeing the World as Empty (Pārāyanavagga Part 4)",
+  "sectionScope": "SNP 5.12 (Questions of Jatukaṇṇī) – SNP 5.16 (Questions of Mogharāja)",
+  "content": "In the closing dialogues of the Pārāyanavagga, five more students approach the Buddha with urgent questions about peace, death, and how to see reality clearly. The Buddha's answers move from letting go of past, present, and future to seeing the entire world as empty of a permanent self.\n\nIn the Questions of Jatukaṇṇī (SNP 5.12), Jatukaṇṇī praises the Buddha as a hero who shines like the blazing sun after mastering sensual desires. He asks how to find peace and give up rebirth and old age. The Buddha tells him to dispel sensual desire and see renunciation (nekkhamma) as true safety. He gives a sharp instruction: do not take up or put down anything at all. Let what came before wither away, let there be nothing after, and do not grasp at the middle (the present moment). Free from greed for the whole realm of name and form (nāmarūpa, mind and body), a person has no defilements left by which Death can claim them.\n\nIn the Questions of Bhadrāvudha (SNP 5.13), Bhadrāvudha speaks on behalf of people gathered from many nations to hear the Buddha. He calls the Buddha one who has left behind craving, delight, and mental formulations. The Buddha delivers a direct message for everyone listening: dispel all craving for attachments—above, below, all around, and in between. Whatever a person grasps in the world, Māra (the force of death and delusion) pursues them right there. A mindful mendicant therefore grasps nothing in the entire world, seeing that clinging to attachments means clinging to the realm of death.\n\nIn the Questions of Udaya (SNP 5.14), Udaya asks about liberation by enlightenment (aññāvimokkha) and the shattering of ignorance (avijjā). The Buddha lays out a clear, step-by-step meditative path. First, give up both sensual desires and displeasures. Second, cast aside dullness (thīna) and prevent remorse (kukkucca). Third, rest in pure equanimity (upekkhā) and mindfulness (sati), preceded by investigation of principles (dhammavicaya). This balanced, clear awareness is what smashes ignorance.\n\nUdaya then asks two more questions: what binds the world, and how does consciousness cease for one living mindfully? The Buddha answers that delight (nandi) binds the world, and the world wanders about through thought (vitakka). Extinguishment happens when craving is given up. As for consciousness ceasing, it happens by not taking pleasure in feeling (vedanā), whether inside the body or outside in the senses.\n\nIn the Question of Posāla (SNP 5.15), Posāla asks about an advanced meditator who perceives that form has vanished, has completely given up the body, and sees nothing at all internally or externally. How should such a person be guided? The Buddha explains that he directly knows all planes of consciousness (viññāṇaṭṭhiti). He sees that this meditator is still clinging to the dimension of nothingness as a final goal. Realizing that desire for rebirth in nothingness is still a subtle fetter (saṁyojana) brings true knowledge.\n\nFinally, in the Questions of Mogharāja (SNP 5.16), Mogharāja asks his question for the third time: how should one look upon the world so that the King of Death cannot see them? The Buddha gives his famous instruction: look upon the world as empty (suñña), ever mindful. Uproot the theory of a fixed self (attānudiṭṭhi), and in this way cross over death. In open first-person awareness, when there is no 'me' or 'mine' to grasp, Death has nothing left to find.",
+  "keyTerms": [
+    {
+      "term": "Nāmarūpa (Name and Form)",
+      "meaning": "The combined mental and physical processes that make up personal experience, free from greed for which one escapes Death."
+    },
+    {
+      "term": "Aññāvimokkha (Liberation by Enlightenment)",
+      "meaning": "Freedom won by dropping desire, displeasure, dullness, and remorse, and resting in pure equanimity and mindfulness."
+    },
+    {
+      "term": "Nandi (Delight)",
+      "meaning": "Relishing or taking pleasure in feelings and experiences, which binds the mind to the cycle of wandering."
+    },
+    {
+      "term": "Suñña (Empty)",
+      "meaning": "Void of a permanent, independent self or anything worth clinging to as 'me' or 'mine.'"
+    },
+    {
+      "term": "Attānudiṭṭhi (Theory of Self)",
+      "meaning": "The deep-seated view that a fixed self exists inside experience; uprooting it puts one beyond the sight of Death."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Upekṣā and Samādhi (Equanimity and Absorption)",
+      "relation": "Both traditions clear away dullness and restlessness to reach equanimity, though the Buddha warns in Posāla's question against clinging even to the highest formless absorption."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Memento Mori and Non-Attachment to Externals",
+      "relation": "Both Stoicism and the Buddha's advice to Jatukaṇṇī urge releasing past regrets and future worries to live steadily without clinging to the present."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Dissolving the Limited Ego (Āṇava Mala)",
+      "relation": "Both agree that the root of bondage is the contracted sense of a separate self; Buddhism dissolves it by seeing the world as empty."
+    }
+  ],
+  "keyTakeaway": "By dropping delight in feelings, releasing even subtle meditative states, and seeing the world as empty of self, one steps beyond the reach of Death.",
+  "diagram": {
+    "type": "flow",
+    "title": "Stepping Beyond the Reach of Death",
+    "nodes": [
+      {
+        "label": "Drop Past, Future, Present",
+        "sublabel": "Neither take up nor push away anything"
+      },
+      {
+        "label": "Clear Mental Obstacles",
+        "sublabel": "Remove desire, displeasure, dullness, and remorse"
+      },
+      {
+        "label": "Do Not Delight in Feeling",
+        "sublabel": "Release even subtle attachment to nothingness"
+      },
+      {
+        "label": "See the World as Empty",
+        "sublabel": "Uproot the view of self so Death cannot see you"
+      }
+    ]
+  }
+}
