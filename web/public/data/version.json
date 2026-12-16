@@ -1,7 +1,7 @@
 {
-  "buildVersion": "9a76ae20a3b89b6b",
-  "generatedAt": "2026-12-16T06:17:35.393752+00:00",
-  "verifiedBooks": 19,
+  "buildVersion": "61f950f591c1e19a",
+  "generatedAt": "2026-12-16T06:27:51.461779+00:00",
+  "verifiedBooks": 21,
   "totalBooks": 350,
   "files": {
     "books/Y-22.json": "a1734958b5fb",
@@ -23,7 +23,9 @@
     "books/B-05.json": "f784f50c1e4f",
     "books/B-06.json": "1003a7aa4c0c",
     "books/B-32.json": "6a12d2b5e231",
-    "catalog.json": "b188abe45b02",
+    "books/B-33.json": "4d2bd2b9c385",
+    "books/B-34.json": "83edf8d7559f",
+    "catalog.json": "15c50ab84d70",
     "protocols.json": "9f15758df90a",
     "strategy.json": "34749c3defe9",
     "diagrams": "9101f0bc9a59"

@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "The Noble Eightfold Path",
+    "description": "In neutral first-person awareness, suffering is noticed directly as the subtle restlessness of clinging to passing experience rather than an external curse. The Noble Eightfold Path trains ethical restraint, steady attention, and clear insight together so that reactive craving settles and the mind sees impermanence, unsatisfactoriness, and non-self without inventing a permanent ego at the center. Guided by early Pāli suttas and Buddhaghosa's Visuddhimagga, all eight factors operate as one interlocking system leading to Nibbāna.",
+    "children": [
+      {
+        "label": "The Problem of Suffering & Path Architecture",
+        "description": "Bhikkhu Bodhi opens by pairing doctrine (dhamma) and discipline (vinaya) as one practical medicine for human distress (dukkha). Rather than swinging between sensory indulgence and harsh self-punishment, the Buddha's Middle Way organizes eight interdependent factors into the threefold training of moral discipline, concentration, and wisdom.",
+        "children": [
+          {
+            "label": "Dukkha & the Four Noble Truths",
+            "description": "In the Dhammacakkappavattana Sutta (SN 56.11), the Buddha diagnoses suffering like a skilled physician: naming dukkha, tracing its origin to craving (taṇhā) and ignorance (avijjā), affirming its cessation in Nibbāna, and prescribing the eightfold path. Paralleling Yoga's fourfold vyūha and Stoic therapy of the soul, this framework turns abstract philosophy into direct relief from inner turmoil."
+          },
+          {
+            "label": "The Middle Way (Majjhimā Paṭipadā)",
+            "description": "The Noble Eightfold Path rejects both sensual indulgence (kāmasukhallikānuyoga) and harsh self-mortification (attakilamathānuyoga) as ignoble dead ends. It cares sensibly for bodily needs without pampering craving, shifting the work of liberation from punishing the flesh to purifying the mind."
+          },
+          {
+            "label": "The Threefold Training (Tisso Sikkhā)",
+            "description": "In Chapter I, Bodhi groups the eight factors into moral discipline (sīla: speech, action, livelihood), concentration (samādhi: effort, mindfulness, concentration), and wisdom (paññā: view, intention). Like Patañjali's Aṣṭāṅga Yoga and Stoic interdependence of the virtues, these three trainings support one another rather than acting as isolated steps."
+          },
+          {
+            "label": "Preliminary vs. Consummate Right View",
+            "description": "Although wisdom appears first in the path sequence, Bodhi explains that initial Right View and Right Intention serve as conceptual guides that launch moral and meditative training. Once sīla and samādhi mature, wisdom returns at the summit as direct, liberating realization of truth."
+          },
+          {
+            "label": "Dhamma-Vinaya & Commentarial Method",
+            "description": "In the Preface, Bodhi anchors his exposition in the early Pāli suttas while drawing on Buddhaghosa's fifth-century Visuddhimagga for detailed meditation stages. Doctrine supplies what must be understood, while discipline supplies how to live and train the mind, keeping theory and practice inseparable."
+          }
+        ]
+      },
+      {
+        "label": "Initial Wisdom: Right View & Right Intention",
+        "description": "Chapters II and III unpack the wisdom pair that launches the path: Right View (sammā diṭṭhi) and Right Intention (sammā saṅkappa). Drawing on the Mahācattārīsaka Sutta (MN 117), Bodhi distinguishes mundane understanding of kamma from supramundane insight into the Four Noble Truths, then translates view into three daily mental directions.",
+        "children": [
+          {
+            "label": "Mundane Right View & Law of Kamma",
+            "description": "Mundane Right View (lokiya sammā diṭṭhi) recognizes that intentional actions (cetanā) of body, speech, and mind plant moral seeds whose fruits we inherit. Rooted in non-greed, non-hatred, and non-delusion—rather than greed, hatred, and delusion—wholesome kamma parallels Stoic prohairesis and Yoga's karma-āśaya in grounding personal moral responsibility."
+          },
+          {
+            "label": "Supramundane Right View & Cessation",
+            "description": "Supramundane Right View (lokuttara sammā diṭṭhi) penetrates the Four Noble Truths directly, seeing conditioned phenomena as dukkha, craving as its fuel, and Nibbāna as unconditioned peace. Unlike Kashmir Shaivism's recognition of a universal Śiva, this insight liberates by seeing through every conditioned thing as empty of a permanent self."
+          },
+          {
+            "label": "Intellectual vs. Penetrative Understanding",
+            "description": "Bodhi distinguishes anubodha (conceptual understanding gathered from study and reflection) from paṭivedha (direct, experiential penetration achieved in meditation). Anubodha points the compass at the start of practice, while paṭivedha cuts off greed, hatred, and delusion at the root."
+          },
+          {
+            "label": "Threefold Right Intention (Sammā Saṅkappa)",
+            "description": "Right Intention turns Right View into active mental direction through renunciation (nekkhamma), good will (abyāpāda), and harmlessness (avihiṃsā). Together they counter the three wrong intentions of sensual desire, ill will, and cruelty before those impulses spill into speech or action."
+          },
+          {
+            "label": "Sorting Thoughts (Dvedhāvitakka Sutta)",
+            "description": "Following the Dvedhāvitakka Sutta (MN 19), Bodhi shows how noticing thoughts in two columns—unwholesome versus wholesome—weakens reactive habits. Like Yoga's pratipakṣa-bhāvanā (cultivating the opposite), repeatedly turning away from craving and anger starves them of momentum."
+          }
+        ]
+      },
+      {
+        "label": "Moral Discipline: Speech, Action & Livelihood",
+        "description": "Chapter IV gathers Right Speech, Right Action, and Right Livelihood into the moral discipline aggregate (sīlakkhandha). Far from mere social etiquette, ethical restraint protects others from harm and frees the practitioner's mind from guilt and agitation so concentration can settle.",
+        "children": [
+          {
+            "label": "Fourfold Right Speech (Sammā Vācā)",
+            "description": "Right Speech abstains from false speech (musāvādā), divisive slander (pisuṇāya vācāya), harsh abuse (pharusāya vācāya), and idle chatter (samphappalāpā). Echoing Epictetus's discipline of speech and Yoga's satya, it replaces harmful talk with words that are true, timely, gentle, and unifying."
+          },
+          {
+            "label": "Threefold Right Action (Sammā Kammanta)",
+            "description": "Right Action restrains bodily conduct by abstaining from taking life, taking what is not given, and sexual misconduct. In positive terms, it cultivates active respect for the safety, property, and personal dignity of all living beings."
+          },
+          {
+            "label": "Right Livelihood & Five Wrong Trades",
+            "description": "Right Livelihood (sammā ājīva) requires earning a living honestly without deceit, coercion, or harm. The suttas specifically bar five trades—weapons, human beings, meat/slaughter, intoxicants, and poisons—mirroring Stoic justice and Yoga's yamas in daily economic life."
+          },
+          {
+            "label": "Freedom from Remorse (Avippaṭisāra)",
+            "description": "Bodhi emphasizes that sīla is the indispensable soil for meditation because clean conduct produces avippaṭisāra—freedom from guilt and regret. When speech, deeds, and work create no inner conflict, joy and steady attention arise naturally on the cushion."
+          },
+          {
+            "label": "Mental Abstinences (Virati) in the Path",
+            "description": "In the supramundane path moment analyzed in the Epilogue and Appendix, ethical factors operate internally as mental abstinences (virati). Rather than requiring an external occasion to refrain, the mind itself stands purified from the inclination to harm."
+          }
+        ]
+      },
+      {
+        "label": "Mental Training: Effort, Mindfulness & Concentration",
+        "description": "Chapters V through VII map the inner training of samādhi: Right Effort, Right Mindfulness, and Right Concentration. Together they guard the sense doors, observe experience without bias across the four foundations of mindfulness, clear the five hindrances, and unify attention in the four jhānas.",
+        "children": [
+          {
+            "label": "The Four Great Efforts (Sammappadhāna)",
+            "description": "Right Effort applies balanced energy—tuned neither too tight nor too loose—across four tasks: preventing unwholesome states (saṃvara), abandoning arisen ones (pahāna), cultivating wholesome states (bhāvanā), and maintaining them (anurakkhaṇā). Sense restraint (indriya-saṃvara) and replacing unwholesome thoughts with wholesome opposites form its daily core."
+          },
+          {
+            "label": "Mindfulness of Body & Feelings",
+            "description": "Under the Satipaṭṭhāna Sutta (MN 10), Right Mindfulness (sammā sati) anchors clear comprehension (sampajañña) in breath, posture, thirty-two bodily parts, and the four elements, then tracks pleasant, painful, and neutral feelings (vedanā). Watching bare feeling tones exposes the exact moment craving or aversion tries to hook onto sensation."
+          },
+          {
+            "label": "Mindfulness of Mind & Dhammas",
+            "description": "Contemplation of mind (cittānupassanā) notes shifting states of greed, anger, and delusion without identifying with them, while contemplation of dhammas sorts experience through five frameworks including the five hindrances, five aggregates, sense bases, enlightenment factors, and Four Noble Truths. This parallels Stoic prosochē and Yoga's observation of citta-vṛtti."
+          },
+          {
+            "label": "Clearing the Five Hindrances (Nīvaraṇa)",
+            "description": "Right Concentration (sammā samādhi) is wholesome unification of mind (cittass'ekaggatā) achieved by clearing sensual desire, ill will, sloth and torpor, restlessness and worry, and skeptical doubt. As the practitioner nurtures the counterpart sign (paṭibhāga-nimitta), access concentration (upacāra-samādhi) ripens into full absorption."
+          },
+          {
+            "label": "The Four Jhānas & Two Vehicles",
+            "description": "Across the four jhānas, the mind sheds coarser factors step by step—from applied and sustained thought (vitakka, vicāra) and rapture (pīti) down to pure equanimity (upekkhā) and one-pointedness. Bodhi also notes the classic commentarial distinction between the serenity vehicle (samatha-yānika) using full jhāna and the dry-insight vehicle (vipassanā-yānika) relying on momentary concentration."
+          }
+        ]
+      },
+      {
+        "label": "Liberating Wisdom & Organic Integration",
+        "description": "Chapter VIII, the Epilogue, and the Appendix show how calm concentration becomes the lens for liberating insight (vipassanā). Investigating the five aggregates reveals the three marks of existence, opening the four supramundane paths to Nibbāna while uniting all eight factors simultaneously.",
+        "children": [
+          {
+            "label": "Five Aggregates & Three Marks (Tilakkhaṇa)",
+            "description": "Turning a steady mind onto the five aggregates of clinging (pañcupādānakkhandhā)—form, feeling, perception, mental formations, and consciousness—reveals impermanence (anicca), unsatisfactoriness (dukkha), and non-self (anattā). Unlike Yoga's eternal puruṣa or Kashmir Shaivism's supreme Śiva, Theravāda insight sees no permanent witness behind the changing stream."
+          },
+          {
+            "label": "Corruptions of Insight (Vipassanupakkilesa)",
+            "description": "As vipassanā deepens, bright lights, rapture, and profound peace can tempt the meditator into thinking awakening has already arrived. Drawing on the Visuddhimagga, Bodhi warns that mistaking these ten corruptions of insight for the goal stalls progress until they too are seen as impermanent."
+          },
+          {
+            "label": "Four Stages of Awakening & Ten Fetters",
+            "description": "Mature insight crosses into the supramundane path across four progressive stages of liberation. The Stream-Enterer (Sotāpanna) severs identity view, doubt, and clinging to rites; the Once-Returner (Sakadāgāmī) weakens greed and hatred; the Non-Returner (Anāgāmī) ends sensual desire and ill will; and the Arahant uproots all remaining fetters including ignorance."
+          },
+          {
+            "label": "Nibbāna as Unconditioned Peace",
+            "description": "Nibbāna is the direct cessation of greed, hatred, and delusion—experienced here and now as unshakable freedom (sa-upādisesa Nibbāna) and completed without remainder at the Arahant's passing (anupādisesa Nibbāna). As in the Aggivacchagotta Sutta (MN 72), it transcends ordinary existence and non-existence."
+          },
+          {
+            "label": "Organic Integration & Factorial Analysis",
+            "description": "In the Epilogue and Appendix (citing SN 45.8, the Magga-vibhaṅga Sutta), Bodhi stresses that the eight factors are not climbed like a ladder and discarded, but converge simultaneously in the supramundane path moment. Like strands twisted into one strong rope, every factor supports and completes the rest."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Buddha as Physician of Dukkha",
+      "content": "In Chapter I, Bhikkhu Bodhi explains that the Buddha approached suffering like a practical doctor rather than a speculative philosopher. A skilled physician does not debate abstract theories about where a poison came from while the patient is still in pain. Instead, the doctor names the illness (dukkha), finds its root cause (craving and ignorance), confirms a cure is possible (Nibbāna), and writes a clear prescription (the Noble Eightfold Path). This medical model keeps spiritual practice focused on what directly relieves inner tension."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "The Eight Factors as a Twisted Rope",
+      "content": "People often imagine the Noble Eightfold Path as a ladder where you finish Step 1 and leave it behind for Step 2. In Chapter I and the Epilogue, Bodhi rejects that linear picture and compares the eight factors to strands twisted into a single strong rope. Early wisdom guides ethical conduct, ethical conduct calms the mind for meditation, and meditation sharpens wisdom into direct insight. Every strand strengthens the others until all eight converge at once in the moment of awakening."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "Sorting Thoughts into Two Columns",
+      "content": "Chapter III draws on the Dvedhāvitakka Sutta (MN 19) to offer a simple mental model for training Right Intention. Whenever a thought arises, you sort it into one of two columns: unwholesome thoughts of desire, ill will, or cruelty, versus wholesome thoughts of letting go, kindness, or harmlessness. Simply noticing which column a thought belongs to weakens its automatic grip. Over time, the mind naturally inclines toward whatever pattern you notice and nourish most often."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Tuning the Lute of Right Effort",
+      "content": "In Chapter V, Bodhi recalls the Buddha's advice to the monk Sona Kolivisa, who practiced so fiercely that his feet bled without bringing peace. Asking about the lute Sona used to play, the Buddha pointed out that strings tuned too tightly snap, while strings left too loose cannot hold a note. Right Effort works the same way: it avoids both harsh straining and lazy drifting. Balanced, steady energy keeps the mind alert, supple, and ready for stillness."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "Guarding the Sense Doors",
+      "content": "For the first of the Four Great Efforts—preventing unwholesome states from arising—Chapter V highlights sense restraint (indriya-saṃvara). Normally, seeing a pleasant or irritating sight immediately triggers a chain of stories, craving, or anger. Guarding the sense doors means pausing at the bare contact of eye, ear, nose, tongue, body, and mind. You register seeing simply as seeing without adding greed or resistance, cutting off disturbance before it takes root."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Mundane vs. Supramundane Right View",
+      "content": "Following the Mahācattārīsaka Sutta (MN 117), Chapter II divides Right View into two distinct tiers. Mundane Right View understands the law of kamma—that our intentional actions of body, speech, and mind shape future experience and carry real moral weight. Supramundane Right View goes deeper by directly seeing the Four Noble Truths in meditation. Mundane view stabilizes daily ethical life, while supramundane view uproots ignorance and opens the door to Nibbāna."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Threefold Training: Sīla, Samādhi, Paññā",
+      "content": "Chapter I shows that the eight path factors are not a random checklist, but three tightly linked trainings. Moral discipline (sīla) groups Right Speech, Right Action, and Right Livelihood to calm outer conduct and free the heart from guilt. Concentration (samādhi) unites Right Effort, Right Mindfulness, and Right Concentration to gather scattered attention into stillness. Wisdom (paññā) pairs Right View and Right Intention to guide the path at the start and liberate the mind at the end."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Four Foundations of Mindfulness (Satipaṭṭhāna)",
+      "content": "Chapters VI and VII detail how Right Mindfulness observes experience across four domains: body, feelings, mind, and mental phenomena (dhammas). Starting with breath, posture, and bodily elements anchors attention in immediate physical reality. Tracking pleasant, painful, and neutral feelings exposes where craving or resistance begins, while watching moods and analytical frameworks like the five aggregates reveals that no permanent self sits behind experience."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "The Five Hindrances (Nīvaraṇa)",
+      "content": "In Chapter VII, Bhikkhu Bodhi identifies five mental obstacles that block deep concentration: sensual desire, ill will, sloth and torpor, restlessness and worry, and skeptical doubt. Like mud stirred up in a pond, these hindrances cloud awareness and prevent the mind from settling onto a single object. Clearing them requires specific antidotes, steady mindfulness, and balanced effort. Once they subside, joy and unification arise naturally in access concentration and the jhānas."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Three Marks of Existence (Tilakkhaṇa)",
+      "content": "Chapter VIII explains that deep calm alone does not end suffering unless it is turned toward insight into the five aggregates. Observing form, feeling, perception, mental formations, and consciousness closely reveals three universal marks. Every conditioned phenomenon is impermanent (anicca), incapable of giving lasting security (dukkha), and devoid of a fixed owner or core (anattā). Seeing these three marks directly breaks the illusion of a solid ego."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Why Wisdom Stands Both First and Last",
+      "content": "A classic puzzle in the path's structure is why Right View and Right Intention are listed first even though full wisdom only ripens at the end. In Chapter I, Bodhi resolves this by distinguishing initial conceptual understanding (anubodha) from direct meditative penetration (paṭivedha). You need a working map of reality at the start to know why ethical restraint and meditation matter. Once moral discipline and concentration mature, that early map transforms into firsthand realization."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Full Jhāna vs. Momentary Concentration",
+      "content": "Theravāda commentators have long debated how deep concentration must be before insight meditation can break the fetters of awakening. In Chapter VII, Bodhi outlines two recognized approaches from the Visuddhimagga. The serenity vehicle (samatha-yānika) develops full jhāna absorption first and then turns that powerful stillness toward insight. The dry-insight vehicle (vipassanā-yānika) moves straight into observing impermanence using strong momentary concentration without entering formal jhāna."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Kamma Responsibility vs. Non-Self (Anattā)",
+      "content": "Chapter II and Chapter VIII highlight a subtle tension between mundane Right View and supramundane insight. Mundane Right View affirms kamma and personal moral responsibility, which can sound like there is a lasting soul reaping rewards or punishments. Yet supramundane wisdom sees non-self (anattā), showing no permanent ego exists inside the five aggregates. Bodhi resolves this by showing that kamma operates through a continuous causal stream of intentional moments, not a fixed metaphysical self."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "The Ten Corruptions of Insight",
+      "content": "Drawing on the Visuddhimagga in Chapter VIII, Bodhi warns meditators about a subtle trap known as the corruptions of insight (vipassanupakkilesa). When vipassanā deepens, practitioners often experience brilliant inner light, intense rapture, effortless calm, and crystal-clear mindfulness. Beginners may mistake these dazzling states for final awakening and cling to them with pride. A wise teacher reminds them that even bliss and light are impermanent phenomena to be observed, not the goal itself."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Householder Life vs. Monastic Renunciation",
+      "content": "Chapters III and IV raise a practical tension between ideal renunciation and everyday responsibilities. While the monastic life removes many external distractions, Bodhi makes clear that Right Intention and Right Livelihood are not reserved for monks and nuns. Householders practice renunciation (nekkhamma) by loosening greedy clinging to possessions and roles while fulfilling duties honestly. By avoiding the five wrong trades and harmful speech, daily work itself becomes part of the path."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Eightfold Path vs. Patañjali's Aṣṭāṅga Yoga",
+      "content": "Both Bhikkhu Bodhi's exposition and Patañjali's Yoga Sūtras organize liberation into eight progressive limbs moving from ethics to concentration and discernment. Right Speech, Action, and Livelihood closely mirror Yoga's yamas, while Right Concentration parallels dhāraṇā and dhyāna. However, Patañjali aims to isolate an eternal, unchanging witness-self (puruṣa) from nature. By contrast, Bodhi's Theravāda path uses concentration to see through any witness-self as empty and conditioned (anattā)."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Mindfulness and Stoic Prosochē",
+      "content": "Across Chapters V to VII, Right Effort and Right Mindfulness show a striking parallel to the Stoic practice of prosochē—watchful attention to impressions. Both Epictetus and the Pāli suttas train practitioners to pause before reacting to pleasant or painful events, examining whether an impulse is wholesome or destructive. Yet Stoicism seeks harmony with cosmic reason (Logos) within this world. The Noble Eightfold Path aims further: uprooting craving and ignorance completely to step beyond conditioned rebirth into Nibbāna."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Non-Self vs. Kashmir Shaivism's Universal Self",
+      "content": "Both Kashmir Shaivism and the Satipaṭṭhāna training in Chapters VI and VIII prize sharp, moment-to-moment awareness of shifting thoughts and sensations. Both traditions also trace human distress to a fundamental misreading of reality rather than external fate. However, Kashmir Shaivism sees all passing phenomena as the creative play of one supreme consciousness (Śiva). Bhikkhu Bodhi's Theravāda path instead treats all conditioned phenomena as impermanent, unsatisfactory, and empty of any universal self."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Theravāda Renunciation vs. Tantric Transformation",
+      "content": "In Chapters III and VII, Bodhi presents a path of careful restraint, sense-guarding, and renunciation (nekkhamma) to quiet sensual desire. Tantric traditions also work deeply with intention, breath, and subtle meditative absorption, yet many Tantric systems transform desire itself through ritual or deity yoga. Bodhi's sutta-based approach treats sense-desire as fuel that feeds suffering like salt water feeds thirst. Rather than channeling craving, the Noble Eightfold Path cools and extinguishes it at the root."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "The Four Noble Truths and Yoga's Fourfold Vyūha",
+      "content": "Chapter I's presentation of the Four Noble Truths as a medical diagnosis shares the exact four-part structure of classical Indian medicine and Yoga's vyūha model. Both systems identify the disease (dukkha), its underlying cause (craving and ignorance), the state of health (cessation), and the practical remedy (the eightfold path). Where Yoga prescribes discriminative discernment (viveka-khyāti) to separate soul from matter, the Buddha's path prescribes vipassanā insight into the three marks to end clinging altogether."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Skilled Physician and the Poisoned Patient",
+      "explanation": "In Chapter I, Bhikkhu Bodhi compares the Buddha's approach to dukkha to a skilled physician treating a dying patient. A doctor does not waste time speculating about where a poison originated; instead, the doctor diagnoses the illness, identifies its cause, confirms a cure exists, and prescribes the medicine—mirroring the Four Noble Truths."
+    },
+    {
+      "title": "Eight Strands Twisted into One Strong Rope",
+      "explanation": "In Chapter I and the Epilogue, Bodhi explains that the eight factors of the path are not separate rungs climbed and abandoned one by one. Instead, they grow together and reinforce one another like eight strands twisted into a single strong rope that pulls the mind toward freedom."
+    },
+    {
+      "title": "The Well-Tuned Lute of Sona Kolivisa",
+      "explanation": "In Chapter V, drawing on the Vinaya and Anguttara Nikaya (AN 6.55), the Buddha asks the overly strenuous monk Sona about his lute. Strings pulled too tight snap, while strings left too loose cannot hold a tune; only evenly tuned strings make clear music, illustrating the balanced energy of Right Effort."
+    },
+    {
+      "title": "The Skilled Butcher Dividing a Cow",
+      "explanation": "In Chapter VI, citing the Satipaṭṭhāna Sutta (MN 10), the Buddha compares contemplating the body's four elements—earth, water, fire, and wind—to a skilled butcher who kills a cow, cuts it into portions, and sits at a crossroads. Once divided, it no longer looks like a living cow, just as element analysis dissolves the illusion of a solid self."
+    },
+    {
+      "title": "Bath Attendant, Spring-Fed Lake, and Submerged Lotuses",
+      "explanation": "In Chapter VII, citing the Sāmaññaphala Sutta (DN 2) and MN 119, the Buddha illustrates the jhānas with water similes: the first jhāna saturates the mind like a bath attendant kneading soap powder with water; the second wells up from within like a lake fed by an underground cool spring; and the third immerses the mind in quiet bliss like lotuses growing completely beneath a cool pond."
+    },
+    {
+      "title": "The Extinguished Flame of Nibbāna",
+      "explanation": "In Chapter VIII, citing the Aggivacchagotta Sutta (MN 72), the Buddha compares Nibbāna to a fire whose fuel is exhausted. One cannot say an extinguished flame went north, south, east, or west—it simply went out—showing that Nibbāna transcends ordinary categories of existence and non-existence once craving and ignorance end."
+    }
+  ]
+}
