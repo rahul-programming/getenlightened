@@ -271,12 +271,12 @@
           }
         }
       },
-      "origChars": 18597,
-      "minTargetChars": 5580,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 7505,
       "generatedTotalChars": 9908,
-      "pctOfOriginal": 40.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 49.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-02",
@@ -355,12 +355,12 @@
           }
         ]
       },
-      "origChars": 17124,
-      "minTargetChars": 5138,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 6536,
       "generatedTotalChars": 8720,
-      "pctOfOriginal": 38.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 42.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-03",
@@ -439,12 +439,12 @@
           }
         ]
       },
-      "origChars": 11391,
-      "minTargetChars": 3418,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 6481,
       "generatedTotalChars": 8735,
-      "pctOfOriginal": 56.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 42.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-04",
@@ -523,12 +523,12 @@
           }
         ]
       },
-      "origChars": 12032,
-      "minTargetChars": 3610,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 5541,
       "generatedTotalChars": 7753,
-      "pctOfOriginal": 46.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 36.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-05",
@@ -602,12 +602,12 @@
           }
         ]
       },
-      "origChars": 9602,
-      "minTargetChars": 2881,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 4695,
       "generatedTotalChars": 6433,
-      "pctOfOriginal": 48.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-06",
@@ -679,12 +679,12 @@
           }
         }
       },
-      "origChars": 20950,
-      "minTargetChars": 6285,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 6751,
       "generatedTotalChars": 8676,
-      "pctOfOriginal": 32.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 44.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-07",
@@ -761,12 +761,12 @@
           }
         }
       },
-      "origChars": 41750,
-      "minTargetChars": 12525,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 13231,
       "generatedTotalChars": 15597,
-      "pctOfOriginal": 31.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 86.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-08",
@@ -845,12 +845,12 @@
           }
         ]
       },
-      "origChars": 31651,
-      "minTargetChars": 9496,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 10203,
       "generatedTotalChars": 12577,
-      "pctOfOriginal": 32.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 66.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-09",
@@ -920,12 +920,12 @@
           }
         ]
       },
-      "origChars": 7759,
-      "minTargetChars": 2328,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 5805,
       "generatedTotalChars": 7636,
-      "pctOfOriginal": 74.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 38.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-10",
@@ -995,12 +995,12 @@
           }
         ]
       },
-      "origChars": 12957,
-      "minTargetChars": 3888,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 6571,
       "generatedTotalChars": 8427,
-      "pctOfOriginal": 50.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 43.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-11",
@@ -1079,12 +1079,12 @@
           }
         ]
       },
-      "origChars": 21194,
-      "minTargetChars": 6359,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 9192,
       "generatedTotalChars": 11243,
-      "pctOfOriginal": 43.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 60.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-12",
@@ -1154,19 +1154,19 @@
           }
         ]
       },
-      "origChars": 7449,
-      "minTargetChars": 2235,
+      "origChars": 15255,
+      "minTargetChars": 4577,
       "generatedContentChars": 4710,
       "generatedTotalChars": 6410,
-      "pctOfOriginal": 63.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-13",
       "order": 13,
       "headline": "Release From Craving and Support (Pārāyanavagga Part 3)",
       "sectionScope": "SNP 5.7 (Questions of Upasīva) – SNP 5.11 (Questions of Kappa)",
-      "content": "In these five dialogues from the Pārāyanavagga (Chapter on the Way to the Beyond), young brahmin students ask the Buddha how to cross the flood of suffering. Each question probes a deeper layer of letting go. Together, they show that true peace comes from dropping every mental and sensory anchor, not from holding onto special views or rituals.\n\nIn the Questions of Upasīva (SNP 5.7), Upasīva admits he cannot cross the great flood (ogha, the torrent of craving and rebirth) alone. He asks the Buddha for a support to rely on. The Buddha gives a concrete meditative instruction: mindfully contemplate nothingness (ākiñcañña), relying on the perception that 'there is nothing.' To practice this, one must give up sensual pleasures, stop idle chatter, and watch day and night for the ending of craving.\n\nUpasīva then asks if a person freed in this highest liberation of perception can remain there without falling back. The Buddha confirms that they can. Upasīva presses further: if they stay there for countless years and grow cool, does their consciousness pass away? The Buddha answers with a classic simile. Just as a flame blown out by a gust of wind goes out and cannot be traced, a sage freed from the set of mental phenomena goes to rest and cannot be counted.\n\nUpasīva wonders if this means the liberated sage no longer exists, or instead lives forever free of disease. The Buddha refuses both extremes. One who has disappeared cannot be defined, because there is nothing left by which others might describe them. When all things (dhamma) are uprooted, all ways of speaking about them are uprooted as well.\n\nIn the Questions of Nanda (SNP 5.8), Nanda asks what truly makes someone a sage (muni). Is it their intellectual knowledge, or their way of life? The Buddha replies that wise people do not measure a sage by views (diṭṭhi), learning, or knowledge. True sages live apart from the crowd, untroubled, and free from the need to hope or long for anything.\n\nNanda then asks about ascetics and brahmins who claim purity through what is seen or heard, or through strict precepts and vows (sīlavata). Even if they live with great self-control, have they crossed over birth and old age? The Buddha declares plainly that they have not. Those who rely on outer rules or sensory experiences are still caught in the flood.\n\nWhen Nanda asks who has crossed over, the Buddha explains the real mark of freedom. It belongs to those who have let go of everything seen, heard, and thought, as well as all precepts and vows. By fully understanding craving (taṇhā) and freeing themselves from defilements (āsava), they cross the flood. Nanda rejoices in this teaching of non-attachment.\n\nIn the Questions of Hemaka (SNP 5.9), Hemaka shares his frustration with earlier teachers. Before meeting the Buddha, he only heard claims like 'thus it was' or 'so it shall be.' All of that was hearsay that merely fed speculation. Hemaka asks for the teaching that actually destroys craving.\n\nThe Buddha points directly to immediate experience. Removing desire and lust (chandarāga) for pleasant things that are seen, heard, thought, or cognized right here is extinguishment (nibbāna), the state that does not pass away. Those who understand this in open first-person awareness are quenched in this very life. Always at peace, they cross beyond clinging to the world.\n\nIn the Questions of Todeyya (SNP 5.10), Todeyya asks about the freedom of one in whom sensual pleasures do not dwell, who has no craving, and who has crossed over doubt. The Buddha states that there is no higher liberation beyond this. When Todeyya asks whether such a sage still hopes or is still forming wisdom, the Buddha replies that the sage is free of hope and already possesses complete wisdom. A true sage owns nothing and is unattached to sensual existence.\n\nFinally, in the Questions of Kappa (SNP 5.11), Kappa speaks for those overwhelmed by old age and death, caught mid-stream in a terrifying flood. He begs for an island (dīpa) of safety so this suffering occurs no more. The Buddha names that island: having nothing and taking nothing (akiñcanaṁ anādānaṁ). He calls this extinguishment, the ending of old age and death, where mindful ones are quenched in this life and no longer fall under the power of Māra (the personification of death and delusion).",
+      "content": "In these five dialogues from the Pārāyanavagga (Chapter on the Way to the Beyond), young brahmin students ask the Buddha how to cross the flood of suffering. Each question probes a deeper layer of letting go. Together, they show that true peace comes from dropping every mental and sensory anchor, not from holding onto special views or rituals.\n\nIn the Questions of Upasīva (SNP 5.7), Upasīva admits he cannot cross the great flood (ogha, the torrent of craving and rebirth) alone. He asks the Buddha for a support to rely on. The Buddha gives a concrete meditative instruction: mindfully contemplate nothingness (ākiñcañña), relying on the perception that 'there is nothing.' To practice this, one must give up sensual pleasures, stop idle chatter, and watch day and night for the ending of craving. Classical commentaries like the Cūḷaniddesa and Paramatthajotikā explain that this refers to the deep meditative base of nothingness, used here as a stepping stone rather than a final goal.\n\nUpasīva then asks if a person freed in this highest liberation of perception can remain there without falling back. The Buddha confirms that they can. Upasīva presses further: if they stay there for countless years and grow cool, does their consciousness pass away? The Buddha answers with a classic simile. Just as a flame blown out by a gust of wind goes out and cannot be traced—neither north, south, east, nor west—a sage freed from the mental body (nāmakāya, the group of feelings, perceptions, and intentions) goes to rest and cannot be counted.\n\nUpasīva wonders if this means the liberated sage no longer exists, or instead lives forever free of disease. The Buddha refuses both extremes. One who has disappeared cannot be defined, because there is nothing left by which others might describe them. When all phenomena (dhamma) and mental labels are uprooted, all ways of speaking about them are uprooted as well.\n\nIn the Questions of Nanda (SNP 5.8), Nanda asks what truly makes someone a sage (muni). Is it their intellectual knowledge, or their way of life? The Buddha replies that wise people do not measure a sage by views (diṭṭhi), learning, or knowledge. True sages live apart from the crowd, untroubled, and free from the need to hope or long for anything.\n\nNanda then asks about ascetics and brahmins who claim purity through what is seen or heard, or through strict precepts and vows (sīlavata). Even if they live with great self-control, have they crossed over birth and old age? The Buddha declares plainly that they have not. Those who rely on outer rules or sensory experiences are still caught in the flood. As the Paramatthajotikā notes, even strict ascetics remain bound when they take pride in their own purity.\n\nWhen Nanda asks who has crossed over, the Buddha explains the real mark of freedom. It belongs to those who have let go of everything seen, heard, and thought (including smell, taste, touch, and ideas), as well as all precepts and vows. By fully understanding craving (taṇhā) and freeing themselves from defilements (āsava), they cross the flood. Nanda rejoices in this teaching of non-attachment.\n\nIn the Questions of Hemaka (SNP 5.9), Hemaka shares his frustration with earlier teachers. Before meeting the Buddha, he only heard claims like 'thus it was' or 'so it shall be' (itihītiha, tradition passed down by rumor). All of that was hearsay that merely fed speculation. Hemaka asks for the teaching that actually destroys craving.\n\nThe Buddha points directly to immediate experience. Removing desire and lust (chandarāga) for pleasant things that are seen, heard, thought, or cognized right here is extinguishment (nibbāna), the state that does not pass away. Those who understand this in open first-person awareness are quenched in this very life. Always at peace, they cross beyond clinging to the world. Both Yoga and Kashmir Shaivism also prize direct inner seeing over secondhand doctrine, though the Buddha roots this seeing in the simple fading of lust.\n\nIn the Questions of Todeyya (SNP 5.10), Todeyya asks about the freedom of one in whom sensual pleasures do not dwell, who has no craving, and who has crossed over doubt. The Buddha states that there is no higher liberation beyond this. When Todeyya asks whether such a sage still hopes or is still forming wisdom (paññāpakappī), the Buddha replies that the sage is free of hope and already possesses complete wisdom. A true sage owns nothing and is unattached to sensual existence, having finished all training.\n\nFinally, in the Questions of Kappa (SNP 5.11), Kappa speaks for those overwhelmed by old age and death, caught mid-stream in a terrifying flood with no dry ground in sight. He begs for an island (dīpa) of safety so this suffering occurs no more. The Buddha names that island: having nothing and taking nothing (akiñcanaṁ anādānaṁ). The commentaries explain that this means dropping both outer grasping and inner clinging to mind and body. He calls this extinguishment, the ending of old age and death, where mindful ones are quenched in this life and no longer fall under the power of Māra (the personification of death and delusion).",
       "keyTerms": [
         {
           "term": "Ākiñcañña (Nothingness)",
@@ -1229,19 +1229,19 @@
           }
         ]
       },
-      "origChars": 6228,
-      "minTargetChars": 1869,
-      "generatedContentChars": 4318,
-      "generatedTotalChars": 6161,
-      "pctOfOriginal": 69.3,
-      "origBasis": "measured_web_source"
+      "origChars": 15255,
+      "minTargetChars": 4577,
+      "generatedContentChars": 5144,
+      "generatedTotalChars": 6987,
+      "pctOfOriginal": 33.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-14",
       "order": 14,
       "headline": "Seeing the World as Empty (Pārāyanavagga Part 4)",
       "sectionScope": "SNP 5.12 (Questions of Jatukaṇṇī) – SNP 5.16 (Questions of Mogharāja)",
-      "content": "In the closing dialogues of the Pārāyanavagga, five more students approach the Buddha with urgent questions about peace, death, and how to see reality clearly. The Buddha's answers move from letting go of past, present, and future to seeing the entire world as empty of a permanent self.\n\nIn the Questions of Jatukaṇṇī (SNP 5.12), Jatukaṇṇī praises the Buddha as a hero who shines like the blazing sun after mastering sensual desires. He asks how to find peace and give up rebirth and old age. The Buddha tells him to dispel sensual desire and see renunciation (nekkhamma) as true safety. He gives a sharp instruction: do not take up or put down anything at all. Let what came before wither away, let there be nothing after, and do not grasp at the middle (the present moment). Free from greed for the whole realm of name and form (nāmarūpa, mind and body), a person has no defilements left by which Death can claim them.\n\nIn the Questions of Bhadrāvudha (SNP 5.13), Bhadrāvudha speaks on behalf of people gathered from many nations to hear the Buddha. He calls the Buddha one who has left behind craving, delight, and mental formulations. The Buddha delivers a direct message for everyone listening: dispel all craving for attachments—above, below, all around, and in between. Whatever a person grasps in the world, Māra (the force of death and delusion) pursues them right there. A mindful mendicant therefore grasps nothing in the entire world, seeing that clinging to attachments means clinging to the realm of death.\n\nIn the Questions of Udaya (SNP 5.14), Udaya asks about liberation by enlightenment (aññāvimokkha) and the shattering of ignorance (avijjā). The Buddha lays out a clear, step-by-step meditative path. First, give up both sensual desires and displeasures. Second, cast aside dullness (thīna) and prevent remorse (kukkucca). Third, rest in pure equanimity (upekkhā) and mindfulness (sati), preceded by investigation of principles (dhammavicaya). This balanced, clear awareness is what smashes ignorance.\n\nUdaya then asks two more questions: what binds the world, and how does consciousness cease for one living mindfully? The Buddha answers that delight (nandi) binds the world, and the world wanders about through thought (vitakka). Extinguishment happens when craving is given up. As for consciousness ceasing, it happens by not taking pleasure in feeling (vedanā), whether inside the body or outside in the senses.\n\nIn the Question of Posāla (SNP 5.15), Posāla asks about an advanced meditator who perceives that form has vanished, has completely given up the body, and sees nothing at all internally or externally. How should such a person be guided? The Buddha explains that he directly knows all planes of consciousness (viññāṇaṭṭhiti). He sees that this meditator is still clinging to the dimension of nothingness as a final goal. Realizing that desire for rebirth in nothingness is still a subtle fetter (saṁyojana) brings true knowledge.\n\nFinally, in the Questions of Mogharāja (SNP 5.16), Mogharāja asks his question for the third time: how should one look upon the world so that the King of Death cannot see them? The Buddha gives his famous instruction: look upon the world as empty (suñña), ever mindful. Uproot the theory of a fixed self (attānudiṭṭhi), and in this way cross over death. In open first-person awareness, when there is no 'me' or 'mine' to grasp, Death has nothing left to find.",
+      "content": "In the closing dialogues of the Pārāyanavagga, five more students approach the Buddha with urgent questions about peace, death, and how to see reality clearly. The Buddha's answers move step by step from letting go of past, present, and future to seeing the entire world as empty of a permanent self.\n\nIn the Questions of Jatukaṇṇī (SNP 5.12), Jatukaṇṇī praises the Buddha as a hero who shines like the blazing sun after mastering sensual desires. He asks how to find the state of supreme peace and give up birth and old age. The Buddha tells him to dispel sensual desire and see renunciation (nekkhamma, letting go of worldly craving) as true safety. He then gives a sharp three-part instruction: do not take up or put down anything at all. Let what came before wither away, let there be nothing after, and do not grasp at the middle.\n\nClassical commentaries like the Cūḷaniddesa and Paramatthajotikā unpack these three phrases in plain terms. 'What came before' means past habits and clinging to old deeds. 'Nothing after' means not building fresh craving for future lives. 'Not grasping in the middle' means not clinging to pleasant or painful feelings right now. Free from greed for the whole realm of name and form (nāmarūpa, mind and body), a person has no defilements left by which Death can claim them.\n\nIn the Questions of Bhadrāvudha (SNP 5.13), Bhadrāvudha speaks on behalf of people gathered from many nations to hear the Buddha. He calls the Buddha one who has left home, cut off craving, and crossed the flood. The Buddha delivers a direct message for everyone listening: dispel all craving for attachments—above, below, across, and in between. According to the commentary, 'above, below, and across' cover all realms of existence: future, past, and present, as well as the sensual, fine-material, and formless worlds. Whatever a person grasps in the world, Māra (the force of death and delusion) pursues them right there. As soon as the mind claims something as 'mine,' it steps into Death's territory. A mindful mendicant therefore grasps nothing in any realm.\n\nIn the Questions of Udaya (SNP 5.14), Udaya asks about liberation by full knowing (aññāvimokkha) and the shattering of ignorance (avijjā). The Buddha lays out a clear, step-by-step meditative path. First, give up both sensual desires and mental distress (domanassa, sorrow or frustration). Second, cast aside dullness (thīna) and prevent remorse (kukkucca, nagging regret over past actions). Third, rest in pure equanimity (upekkhā) and mindfulness (sati), preceded by investigation of principles (dhammavicaya). The Paramatthajotikā notes that this describes the fourth deep absorption (jhāna) turned into clear insight, which is what smashes ignorance.\n\nUdaya then asks two more questions: what binds the world, what makes it wander, and how does consciousness cease for one living mindfully? The Buddha answers that delight (nandi, relishing experience) binds the world, and the world wanders about through thought (vitakka, restless mental chatter). Extinguishment happens when craving is given up. As for consciousness ceasing, it happens by not taking pleasure in feeling (vedanā), whether inside the body or outside in the senses. Without delight, consciousness finds no fuel to land and grow again.\n\nIn the Question of Posāla (SNP 5.15), Posāla asks about an advanced meditator who sees that form has vanished, has completely given up the body, and perceives 'there is nothing' internally or externally. How should such a person be guided? The Buddha explains that he directly knows all stations of consciousness (viññāṇaṭṭhiti) and sees exactly where this meditator stands. Even someone resting in the base of nothingness can still cling to delight in that subtle peace. Realizing that desire for nothingness is still a subtle fetter (saṁyojana) brings true insight. Both Yoga and Buddhism prize deep absorption, yet the Buddha warns here that even the calmest formless state becomes a trap if taken as the final goal.\n\nFinally, in the Questions of Mogharāja (SNP 5.16), Mogharāja asks his question for the third time after waiting twice in silence. The commentary explains that the Buddha waited so Mogharāja's pride in his own learning would soften into readiness. Mogharāja asks how one should look upon the world so that the King of Death cannot see them. The Buddha gives his famous instruction: look upon the world as empty (suñña), ever mindful. Uproot the theory of a fixed self (attānudiṭṭhi), and in this way cross over death. 'Empty' here means empty of a permanent self or anything belonging to a self. In open first-person awareness, when there is no 'me' or 'mine' to grasp, Death has nothing left to find.",
       "keyTerms": [
         {
           "term": "Nāmarūpa (Name and Form)",
@@ -1304,19 +1304,19 @@
           }
         ]
       },
-      "origChars": 4617,
-      "minTargetChars": 1386,
-      "generatedContentChars": 3426,
-      "generatedTotalChars": 5246,
-      "pctOfOriginal": 74.2,
-      "origBasis": "measured_web_source"
+      "origChars": 15255,
+      "minTargetChars": 4577,
+      "generatedContentChars": 4707,
+      "generatedTotalChars": 6527,
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-15",
       "order": 15,
       "headline": "Piṅgiya's Question and the Far Shore Epilogue (Pārāyanavagga End)",
       "sectionScope": "SNP 5.17 (Questions of Piṅgiya) – SNP 5.19 (Preserving the Way to the Far Shore)",
-      "content": "The final three discourses of the Suttanipāta close the Pārāyana (the Way to the Far Shore) with an urgent, personal exchange. In SNP 5.17, the elderly brahmin student Piṅgiya approaches the Buddha with deep saṁvega (a sharp sense of spiritual urgency). He says he is old, weak, and pale, with dim eyes and fading hearing. He begs the Buddha not to let him die in confusion, and asks how to give up rebirth and old age right here in this life.\n\nThe Buddha answers Piṅgiya by pointing directly to the body and senses. He says careless people suffer because they are infatuated with rūpa (visible form and physical objects). When we cling to attractive shapes or to our own physical form, we set ourselves up for harm and repeated birth. So the Buddha urges Piṅgiya to be diligent and let go of form.\n\nPiṅgiya then praises the Buddha's vast clarity across all ten directions—above, below, and around the world. Nothing in human experience is hidden from the Buddha's direct seeing. Yet Piṅgiya asks his question a second time. According to the classical Pāli commentary Paramatthajotikā, Piṅgiya's mind is still pulled by anxious worry over his aged teacher Bāvarī back home, so he has not yet cut the last subtle ties.\n\nIn reply, the Buddha goes deeper than outer form to name the inner driver of suffering. He sees humanity sunk in taṇhā (craving), trapped and tormented by aging. Therefore, he tells Piṅgiya to be diligent and give up craving itself. By noticing desire arise and pass in open first-person awareness without acting on it or identifying with it, the fuel for future becoming runs out.\n\nSNP 5.18 steps back to honor the entire sixteen-part dialogue at the Pāsāṇaka Shrine in Magadha. It names all sixteen brahmin seekers—from Ajita and Tissametteyya to Mogharāja and Piṅgiya—who brought their subtle questions to the Buddha. The Buddha answered each one in line with truth, satisfying them so they could live the spiritual life. This section explains why the collection is called the Way to the Far Shore: anyone who understands these teachings and practices them crosses from the near shore of aging and death to the far shore of nibbāna (unshakeable peace).\n\nIn SNP 5.19, Piṅgiya returns south to report to his old teacher Bāvarī and recites the Way to the Far Shore in verse. He compares leaving his earlier teachers for the Buddha to a bird leaving a small grove for a fruit-rich forest, or a swan reaching a great river. Before meeting Gotama, his teachers only passed down hearsay—claims about how things were or would be—which only bred endless speculation. By contrast, the Buddha's Dhamma (teaching and truth) is visible right in the present life, immediately effective, and brings the end of craving.\n\nHearing this praise, Bāvarī asks why Piṅgiya would live apart from such a teacher for even an hour. Piṅgiya replies that he never dwells apart from the Buddha in his heart. Though his old body cannot walk back to Sāvatthī, his saddhā (grounded confidence), joy, intent, and sati (mindfulness) keep the Buddha present in his mind's eye day and night. He bows in whatever direction the Buddha travels, remembering how he once floundered in mud and drifted from island to island before meeting the one who crossed the flood.\n\nAt the close of SNP 5.19, the Buddha speaks directly to Piṅgiya to steady his final step. In the commentary's account, the Buddha projects a golden ray of light from afar so Piṅgiya sees him standing right before him. The Buddha tells Piṅgiya to commit to faith just as Vakkali, Bhadrāvudha, and Gotama of Āḷavī did, promising he will go beyond death's reach. Filled with unshakeable confidence, Piṅgiya declares he has no doubt he will reach that deathless peace—and tradition holds that both Piṅgiya and Bāvarī attained full liberation at that moment.",
+      "content": "The final three discourses of the Suttanipāta close the Pārāyana (the Way to the Far Shore) with an urgent, personal exchange. In SNP 5.17, the elderly brahmin student Piṅgiya approaches the Buddha with deep saṁvega (a sobering wake-up shock at seeing aging and death). He says he is old, weak, and pale, with dim eyes and fading hearing. He begs the Buddha not to let him die in confusion along the way, and asks how to give up rebirth and old age right here in this life.\n\nThe Buddha answers Piṅgiya by pointing directly to the body and senses. He says careless people (pamattā) suffer because they are infatuated with rūpa (visible form and physical objects) and get struck down by it. When we cling to attractive shapes or to our own physical body, we set ourselves up for harm and repeated birth. So the Buddha urges Piṅgiya to be heedful and diligent, letting go of form so he will not be reborn.\n\nPiṅgiya then praises the Buddha's vast clarity across all ten directions—the four main directions, the four corners, above, and below. Nothing in human experience is hidden from the Buddha's direct seeing. Yet Piṅgiya asks his question a second time. According to the classical Pāli commentaries Paramatthajotikā and Mahāniddesa, the other fifteen students became fully awakened right away, while Piṅgiya reached the stage of a Non-Returner (anāgāmī). His mind was still pulled by loving worry over his aged teacher Bāvarī back home, so he had not yet cut the last subtle tie.\n\nIn reply, the Buddha goes deeper than outer form to name the inner driver of suffering. He sees humanity sunk in taṇhā (craving), trapped and tormented by aging and decay. Therefore, he tells Piṅgiya to be diligent and give up craving itself. By noticing desire arise and pass in open first-person awareness without acting on it or identifying with it, the fuel for future becoming runs out.\n\nSNP 5.18 steps back to honor the entire sixteen-part dialogue at the Pāsāṇaka Shrine (Rock Shrine) in Magadha. It names all sixteen brahmin seekers—from Ajita and Tissametteyya to Mogharāja and Piṅgiya—who traveled north from Bāvarī's hermitage on the Godhāvarī River to test the Buddha's wisdom. The Buddha answered each one in line with truth, satisfying them so they could live the spiritual life. This section explains the name Pārāyana: 'pāra' means the far shore of nibbāna (unshakeable peace beyond death), and 'ayana' means the path leading there. Anyone who understands even a single verse of these teachings and puts it into practice crosses from the near shore of aging and death to that far shore.\n\nIn SNP 5.19, Piṅgiya returns south to Bāvarī's hermitage and recites the Way to the Far Shore in verse. He compares leaving his earlier teachers for the Buddha to a bird leaving a sparse little woods for a fruit-rich forest, or a swan reaching a great river. Before meeting Gotama, his teachers only passed down itihītiha (hearsay—claims about how things were or would be), which only bred endless doubt and speculation. By contrast, the Buddha's Dhamma (teaching and truth) is visible right in the present life (sandiṭṭhika), immediately effective, and brings the end of craving. Both Kashmir Shaivism and early Buddhism reject secondhand talk in favor of direct inner recognition.\n\nHearing this praise, Bāvarī asks why Piṅgiya would live apart from such a teacher for even a moment. Piṅgiya replies that he never dwells apart from the Buddha in his heart. Though his old body cannot walk back to Sāvatthī, his saddhā (grounded confidence), joy, intent, and sati (mindfulness) keep the Buddha present in his mind's eye day and night. He bows in whatever direction the Buddha travels, remembering how he once floundered in mud and drifted from island to island before meeting the one who crossed the flood. As the commentary notes, this means Piṅgiya had wandered from one teacher and doctrine to another without ever finding dry land.\n\nAt the close of SNP 5.19, the Buddha speaks directly to Piṅgiya to steady his final step. In the commentary's account, the Buddha projects a golden ray of light from afar so Piṅgiya sees him standing right before him. The Buddha tells Piṅgiya to commit to faith just as Vakkali, Bhadrāvudha, and Gotama of Āḷavī did, promising he will go beyond death's reach. As the commentary explains, these three disciples were classic examples of seekers freed through strong grounded confidence paired with clear insight. Filled with unshakeable confidence, Piṅgiya declares he has no doubt he will reach that deathless peace—and tradition holds that Piṅgiya attained full liberation at that moment while Bāvarī reached deep awakening as well.",
       "keyTerms": [
         {
           "term": "Pārāyana",
@@ -1388,12 +1388,12 @@
           }
         ]
       },
-      "origChars": 5523,
-      "minTargetChars": 1657,
-      "generatedContentChars": 3803,
-      "generatedTotalChars": 6066,
-      "pctOfOriginal": 68.9,
-      "origBasis": "measured_web_source"
+      "origChars": 15255,
+      "minTargetChars": 4577,
+      "generatedContentChars": 4655,
+      "generatedTotalChars": 6918,
+      "pctOfOriginal": 30.5,
+      "origBasis": "calibrated_page_estimate"
     }
   ],
   "mindMap": {
@@ -1680,8 +1680,8 @@
       "explanation": "When Upasīva asks whether a liberated sage ceases to exist or lives forever, the Buddha replies with the simile of a flame blown out by a gust of wind. Once extinguished, the flame cannot be tracked as having gone east, west, north, or south—showing that a sage freed from clinging cannot be measured or described by ordinary categories."
     }
   ],
-  "actualChars": 170016,
-  "contentChars": 98768,
-  "pctOfOriginal": 43.2,
-  "totalPctOfOriginal": 74.3
+  "actualChars": 173050,
+  "contentChars": 101727,
+  "pctOfOriginal": 44.5,
+  "totalPctOfOriginal": 75.6
 }

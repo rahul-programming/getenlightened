@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "Mindfulness in Early Buddhism: Characteristics and Functions",
+    "description": "In first-person awareness, mindfulness (sati) is not a strained stare at a tiny object, but an open, unhurried breadth of mind anchored in the living body. By remembering what is wholesome and clearly noticing sensations, feelings, and moods as they arise and pass, this steady presence guards the senses, balances the heart, and supports calm and insight toward liberation from clinging.",
+    "children": [
+      {
+        "label": "Comparative Method, Memory & Breadth of Mind",
+        "description": "Drawing on the Forewords by Mark Allon and Rupert Gethin, the Introduction, and Chapter 1, Bhikkhu Anālayo uses cross-school textual comparison to recover the earliest Buddhist model of mindfulness. He resolves the apparent tension between sati as memory of the past and sati as open, present-moment awareness.",
+        "children": [
+          {
+            "label": "Comparative Nikāya–Āgama Method & Forewords",
+            "description": "Mark Allon and Rupert Gethin introduce Anālayo's method of placing Pāli Nikāya discourses side by side with their Chinese Āgama parallels, alongside Gāndhārī, Sanskrit, and Tibetan witnesses. This cross-lineage comparison mirrors how historians compare Epictetus, Seneca, and Marcus Aurelius to separate shared early Stoic practice from later school developments."
+          },
+          {
+            "label": "Sati as Memory & Recollection (Smṛti / Anussati)",
+            "description": "In early discourses such as SN 48.10, AN 5.14, and MN 53, sati-indriya (the faculty of mindfulness) is defined as remembering what was done and said long ago as well as recalling wholesome teachings (anussati). While Pātañjala Yoga lists smṛti as one of five mental fluctuations (vṛtti) to be stilled, early Buddhism trains sati as an active aid to liberation."
+          },
+          {
+            "label": "Apilāpana & Not Floating Away",
+            "description": "In the post-canonical Milindapañha, Nāgasena describes mindfulness through two marks: apilāpana (not floating away or calling to mind) and upagaṇhana (taking hold). Later Theravāda commentators like Buddhaghosa in the Visuddhimagga and Atthasālinī compared this to a stone sinking rather than a hollow gourd floating, a reading Anālayo refines to preserve openness."
+          },
+          {
+            "label": "Breadth of Mind & Present-Moment Receptivity",
+            "description": "Anālayo shows that when awareness stays wide, unhurried, and receptive in the present, it registers experience clearly without bias, which naturally strengthens accurate memory. This spacious quality parallels Kashmir Shaivism's emphasis on open reflective awareness (vimarśa) rather than tense, narrow fixation."
+          },
+          {
+            "label": "The Gatekeeper Simile & Remembering to Return",
+            "description": "In the Nagaropama Sutta (AN 7.67 / AN 7.63), mindfulness acts like a wise gatekeeper at a border town who stays alert to every arrival and remembers who belongs inside. Like Stoic prosochē (keeping core ethical maxims ready at hand), sati remembers the meditation anchor and returns kindly whenever attention wanders (muṭṭhassati)."
+          }
+        ]
+      },
+      {
+        "label": "Mindfulness of the Body & Embodied Grounding",
+        "description": "Chapter 2 examines kāyagatāsati (mindfulness of the body) in Majjhima Nikāya 119 and its Chinese parallel Madhyama Āgama 81. Rather than splitting mind from matter, early Buddhist meditation grounds awareness in physical posture, breathing, and bodily sensation as a stable home base.",
+        "children": [
+          {
+            "label": "Four Postures (Iriyāpatha) & Natural Breathing",
+            "description": "Kāyagatāsati begins with simple awareness of the four postures—walking, standing, sitting, and lying down (iriyāpatha)—paired with unforced observation of the natural breath (ānāpānasati). Unlike tantric practices that actively channel subtle breath-energies, early discourses let the body breathe on its own while awareness stays quietly beside it."
+          },
+          {
+            "label": "Anatomy, Elements (Dhātu) & Impermanence",
+            "description": "MN 119 and MĀ 81 guide meditators through contemplating anatomical parts, the four physical elements (earth, water, fire, air), and stages of bodily decay to loosen pride and attachment. This direct inspection of physical impermanence contrasts with Pātañjala Yoga's aim of separating eternal witnessing consciousness (puruṣa) from material nature (prakṛti)."
+          },
+          {
+            "label": "Beyond Mind-Body Dualism (Nāma-rūpa & Viññāṇa)",
+            "description": "Early Pāli and Chinese discourses treat mental processes (nāma), physical form (rūpa), and consciousness (viññāṇa) as mutually dependent rather than two separate worlds. Grounding attention in physical weight, warmth, and contact interrupts mental proliferation right at the level of bodily sensation."
+          },
+          {
+            "label": "Bodily Permeation in Jhāna (MN 119 vs. MĀ 81)",
+            "description": "MN 119 pairs full standard jhāna formulas with four vivid similes of physical permeation—such as underwater lotus flowers and a clean white cloth—whereas MĀ 81 gives the similes without the formal jhāna wording. Addressing later commentarial debates over whether kāya here means a subtle mental body, Anālayo argues the context favors embodied physical experience."
+          },
+          {
+            "label": "Protective Similes Against Māra & Sense Anchoring",
+            "description": "Both MN 119 and MĀ 81 compare an embodied mind to a ball of string bouncing off a hardwood door, wet sappy wood refusing to burn, and a full water jar leaving no room for Māra's distractions. Grounded in the body like a strong post tying down six wild animals, the six senses settle before reactive habits take over."
+          }
+        ]
+      },
+      {
+        "label": "Establishing Mindfulness: Satipaṭṭhāna Frameworks",
+        "description": "Chapters 3 and 4 analyze the four satipaṭṭhānas in the Satipaṭṭhāna Sutta (MN 10), Mahāsatipaṭṭhāna Sutta (DN 22), and their Chinese parallels (MĀ 98 and EĀ 12.1). Anālayo clarifies what mindfulness is as a neutral mental faculty and how it contemplates body, feelings, mind states, and mental phenomena.",
+        "children": [
+          {
+            "label": "Satipaṭṭhāna & Ekāyana Magga (The Direct Path)",
+            "description": "Comparing Pāli satipaṭṭhāna with Sanskrit smṛty-upasthāna and Chinese parallels, Anālayo shows the term means 'attending with mindfulness' rather than merely four static objects as later Abhidhamma readings suggest. Guided by MN 12 and Chinese parallels, he renders ekāyana magga as 'the direct path' uniting ardent effort (ātāpī) with balanced observation internally and externally (ajjhattaṃ bahiddhā)."
+          },
+          {
+            "label": "Ethically Neutral Faculty vs. Right Mindfulness",
+            "description": "Theravāda Abhidhamma manuals and Buddhaghosa classify sati as strictly wholesome (sobhana-cetasika), whereas Sarvāstivāda Abhidharma and early parallels like MN 117 / MĀ 189 recognize both Right Mindfulness (sammā-sati) and wrong mindfulness (micchā-sati). On its own, sati is an ethically neutral mirror that requires clear comprehension (sampajañña) and right effort to subdue greed and distress (abhijjhā-domanassa)."
+          },
+          {
+            "label": "Contemplating Feelings (Vedanā) & the Two Darts",
+            "description": "In MN 10, MĀ 98, and EĀ 12.1, contemplating vedanā means noticing pleasant, unpleasant, and neutral feeling tones—both worldly (sāmisa) and unworldly (nirāmisa)—before craving or aversion builds. As the Salla Sutta (SN 36.6) illustrates with two darts, noticing raw feeling separates unavoidable discomfort from added mental resistance, echoing Stoic distinction between raw impressions and assent."
+          },
+          {
+            "label": "Mirroring Mind States (Citta) Like Passing Weather",
+            "description": "Contemplating citta observes whether the current mood is gripped by lust, anger, or delusion, or is calm, contracted, or spacious, without identifying with it as 'me'. While Pātañjala Yoga observes mental fluctuations (citta-vṛtti) to isolate a separate witness, early Buddhism uses cittānupassanā to see conditioned moods arise and pass (anattā)."
+          },
+          {
+            "label": "Contemplating Mental Phenomena (Dhammā)",
+            "description": "Comparing MN 10 with MĀ 98 and EĀ 12.1 highlights the Five Hindrances (nīvaraṇa) and Seven Factors of Awakening (bojjhaṅga) as the shared core of dhammānupassanā, alongside aggregates (khandha) and sense spheres (āyatana). Like a doctor studying symptoms or Yoga's pratipakṣa-bhāvanā, awareness diagnoses hindrances without guilt and nurtures awakening factors."
+          }
+        ]
+      },
+      {
+        "label": "Clear Comprehension, Ethics & Emotional Balance",
+        "description": "Chapter 5 explores how mindfulness extends into daily conduct, ethical restraint, and intense emotions like fear and anger. Anālayo shows that early Buddhist mindfulness is never cold detachment; it pairs situational wisdom (sampajañña) with the boundless warmth of the brahmavihāras.",
+        "children": [
+          {
+            "label": "Clear Comprehension (Sampajañña) & Mindful Eating",
+            "description": "Throughout MN 10 and MĀ 98, sati pairs with sampajañña—knowing what is happening and why—which Buddhaghosa later divides into purpose, suitability, meditation domain, and non-delusion. In daily life, this includes knowing the right measure in eating (bhojane mattaññutā), echoing Stoic moderation and contrasting with tantric ritual consecration of food."
+          },
+          {
+            "label": "Ethical Conduct (Sīla) & Guarding the Sense Doors",
+            "description": "Because sati alone is neutral, ethical conduct (sīla) and sense-restraint (indriya-saṃvara) keep mindfulness aligned with non-harming in body, speech, and mind. Like Pātañjala Yoga's yama and niyama, ethical discipline protects awareness at the six sense doors before greedy or angry reactions take root."
+          },
+          {
+            "label": "Facing Fear Steadily in Posture (MN 4 / EĀ Parallel)",
+            "description": "In the Bhayabherava Sutta (MN 4) and its Ekottarika Āgama parallel, the Buddha faces sudden forest terror by staying in the exact posture—walking, standing, sitting, or lying down—until fear subsides. Rather than fleeing or suppressing, steady bodily presence lets fear show itself as passing physical sensation."
+          },
+          {
+            "label": "Stilling Unwholesome Thoughts (MN 20 & MN 21)",
+            "description": "When greed, anger, or fear persist, the Vitakkasaṇṭhāna Sutta (MN 20) and its Madhyama Āgama parallel teach five graded methods, beginning with replacing a coarse peg with a fine wholesome peg—directly paralleling Yoga Sūtra 2.33 (pratipakṣa-bhāvanā). The Kakacūpama Sutta (MN 21) deepens this patience even under extreme provocation."
+          },
+          {
+            "label": "Brahmavihāras: Boundless Care & Warmth",
+            "description": "Early discourses pair mindfulness with the four boundless heart qualities (brahmavihāras / appamāṇa): loving-kindness (mettā), compassion (karuṇā), sympathetic joy (muditā), and equanimity (upekkhā). Like Kashmir Shaivism's expansion beyond narrow contraction (saṅkoca), radiating boundless goodwill softens anger and keeps practice deeply humane."
+          }
+        ]
+      },
+      {
+        "label": "Calm, Insight, Liberation & Āgama Parallels",
+        "description": "Chapter 6, the Conclusions, and Part II trace how mindfulness unifies calm stillness (samatha) and liberating insight (vipassanā) along the Noble Eightfold Path toward nibbāna. Anālayo synthesizes the intrinsic characteristics and dynamic functions of sati and provides annotated Chinese Āgama translations.",
+        "children": [
+          {
+            "label": "Yoking Calm (Samatha) and Insight (Vipassanā)",
+            "description": "Drawing on AN 4.170 and MN 117 / MĀ 189, Anālayo shows that calm stillness (samatha) and clear insight (vipassanā) develop yoked together (yuganaddha) rather than in separate compartments. Against later claims that mindfulness disappears in deep absorption, Right Mindfulness supports Right Concentration (sammā-samādhi) throughout, foreshadowing later Mahāyāna śamatha-vipaśyanā."
+          },
+          {
+            "label": "Sixteen Steps of Ānāpānasati (MN 118 / SĀ Parallel)",
+            "description": "In the Ānāpānasati Sutta (MN 118) and its Saṃyukta Āgama parallel, sixteen steps of breath mindfulness mature seamlessly into all four satipaṭṭhānas, the seven awakening factors, and liberation. Like tending a fire in the Aggi Sutta (SN 46.53), mindfulness balances energizing factors (investigation, energy, joy) with calming ones (tranquility, concentration, equanimity)."
+          },
+          {
+            "label": "Awakening Factors, Letting Go (Vossagga) & Nibbāna",
+            "description": "As the seven awakening factors (bojjhaṅga) mature in seclusion, dispassion, and cessation, they culminate in letting go (vossagga) of control and underlying tendencies (anusaya). Unlike Stoic ataraxia grounded in cosmic Reason or Kashmir Shaivism's Śāmbhavopāya, early Buddhist liberation realizes unconditioned nibbāna by seeing all phenomena as impermanent and non-self."
+          },
+          {
+            "label": "Lakkhaṇa & Kicca: Intrinsic Nature vs. Dynamic Function",
+            "description": "In his Conclusions, Anālayo distinguishes the intrinsic characteristics (lakkhaṇa) of sati—memory, open breadth, and non-reactive receptivity—from its dynamic functions (kicca) of bodily grounding, sense restraint, emotional balance, and wise attention (yoniso manasikāra). He critiques misreadings of commentarial apilāpanatā as forceful plunging into an object."
+          },
+          {
+            "label": "Part II: Annotated Chinese Āgama Translations & Parallels",
+            "description": "Part II presents annotated English translations from the Chinese Madhyama-āgama (MĀ), Saṃyukta-āgama (SĀ), and Ekottarika-āgama (EĀ)—where nien (念) renders smṛti/sati—paired directly with Pāli MN, SN, and AN counterparts. Just as comparing Vyāsa's Bhāṣya with root Yoga Sūtras clarifies textual layers, these primary sources let readers verify shared early Buddhist foundations."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "The Wise Gatekeeper at the Border Town",
+      "content": "Early discourses in the Aṅguttara Nikāya (AN 7.63 / AN 7.67) compare mindfulness to a sharp-eyed gatekeeper guarding a frontier fortress. The gatekeeper does not brick up the gates or shut down the six senses. Instead, he stays wide awake to every sight, sound, and thought arriving right now. Because he also remembers who belongs inside the town and who is an enemy, he welcomes helpful states and turns away harmful ones. This single image unites present-moment alertness with memory in daily practice."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Checking the Weather of the Mind",
+      "content": "In contemplating states of mind (cittānupassanā), Anālayo compares noticing moods to checking the weather in the sky. You simply recognize whether anger, greed, dullness, or calm is present right now without arguing with it. You do not claim that a storm cloud is who you are, nor do you force the sky to be blue. When a mood is seen clearly as passing weather, it loses its grip and fades on its own. This keeps awareness steady and honest rather than judgmental."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Two Darts of Experience",
+      "content": "The Salla Sutta (SN 36.6) explains unpleasant feelings through the image of being struck by two darts. The first dart is the raw physical discomfort or unpleasant feeling tone (vedanā) itself, which is often unavoidable. The second dart is the mental resistance, worry, or anger we shoot into ourselves afterward. Mindfulness of feeling spots the first dart immediately before reactive stories begin. By dropping the second dart, ordinary pain no longer multiplies into prolonged suffering."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Tending the Fire of Awakening",
+      "content": "In the Aggi Sutta (SN 46.53), the Buddha compares balancing the seven awakening factors to tending a fire. When a mind is sluggish or sleepy, adding calming factors is like throwing wet grass onto a dying flame; it needs energizing qualities like investigation, energy, and joy. When a mind is restless or agitated, adding more effort is like fanning a blaze; it needs tranquility, concentration, and equanimity. Mindfulness acts as the skilled caretaker who sees what the mind needs in each moment."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "Characteristics (Lakkhaṇa) vs. Functions (Kicca)",
+      "content": "Anālayo organizes his entire study around two classical analytical terms: lakkhaṇa (what mindfulness is in itself) and kicca (what mindfulness does in action). Its core characteristics are non-forgetfulness, open breadth of mind, and quiet receptivity. Its dynamic functions include grounding attention in the body, guarding the sense doors, balancing emotions, and supporting calm and insight. Separating nature from function clears up modern confusion between basic attention and full spiritual training."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Sati as Memory and Present-Moment Breadth",
+      "content": "The Pāli word sati (Sanskrit smṛti) literally means memory, recollection, or keeping something in mind. Early texts like SN 48.10 define the mindfulness faculty as recalling past words and deeds, yet meditation instructions clearly point to present-moment awareness. Anālayo resolves this puzzle by showing that open, unhurried presence lets experience register clearly without distraction. When the mind is wide and steady right now, memory works accurately and remembers helpful instructions when needed."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "Kāyagatāsati: Grounding Beyond Mind-Body Dualism",
+      "content": "In Majjhima Nikāya 119 and Madhyama Āgama 81, mindfulness begins with the physical body (kāyagatāsati) through postures, natural breathing, anatomy, and elements. Early Buddhism does not treat mind and body as two disconnected worlds; instead, mental processes (nāma) and physical form (rūpa) shape each other continuously. Anchoring attention in physical weight, warmth, and breath interrupts anxious daydreaming at the bodily level. The living body becomes a reliable home base for steady awareness."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Sampajañña: Clear Comprehension in Action",
+      "content": "Across MN 10 and MĀ 98, mindfulness (sati) works hand in hand with clear comprehension (sampajañña). While sati notices what is happening with open receptivity, sampajañña understands why it is happening and whether it is appropriate. This partnership turns ordinary activities—like walking, speaking, and eating in the right measure (bhojane mattaññutā)—into conscious practice. Without clear comprehension, bare attention could remain passive or miss ethical consequences."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Yuganaddha: Yoking Calm and Insight Together",
+      "content": "Drawing on AN 4.170 and the sixteen steps of Ānāpānasati (MN 118 / SĀ parallel), Anālayo shows that calm stillness (samatha) and liberating insight (vipassanā) grow together like two oxen yoked side by side. Calm steadies the mind so it can see impermanence clearly without getting scattered. Insight loosens clinging, which allows stillness to deepen naturally without force. Right Mindfulness weaves both qualities together along the Noble Eightfold Path toward nibbāna."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Brahmavihāras and Facing Fear or Anger",
+      "content": "Early Buddhist mindfulness does not make a person cold or emotionally numb. In MN 4, the Buddha meets sudden forest fear by staying steady in his exact physical posture until the reaction passes. In MN 20 and MN 21, persistent anger or craving is met with graded mental cooling and patience. Pairing mindfulness with the four brahmavihāras—loving-kindness, compassion, sympathetic joy, and equanimity—keeps awareness warm, resilient, and free of ill will."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Is Mindfulness Always Wholesome or Ethically Neutral?",
+      "content": "Later Theravāda Abhidhamma manuals and commentators like Buddhaghosa classify sati as an exclusively wholesome mental factor (sobhana-cetasika). However, when Anālayo compares early Pāli discourses like MN 117 with their Chinese Madhyama Āgama parallel (MĀ 189) and Sarvāstivāda Abhidharma, a different view emerges. The earliest texts speak of both Right Mindfulness (sammā-sati) and wrong mindfulness (micchā-sati), showing that focused attention can serve harmful aims. On its own, sati is an ethically neutral mirror that needs right view and ethical restraint to become liberating."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Apilāpanatā: Open Breadth vs. Plunging Like a Stone",
+      "content": "In the Milindapañha and later commentaries like the Visuddhimagga and Vibhaṅga commentary, mindfulness is characterized by the term apilāpanatā, often translated as 'not floating'. Buddhaghosa compares it to a heavy stone sinking to the riverbed rather than a hollow gourd floating on water, which some modern teachers read as plunging hard into a narrow object. Anālayo shows that apilāpanatā also carries the sense of 'recounting' or keeping in mind, and that early discourses favor wide, open receptivity over tense fixation."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Does Satipaṭṭhāna Mean Objects or Establishing Presence?",
+      "content": "Later Theravāda commentators often broke the compound satipaṭṭhāna into sati + paṭṭhāna, treating it mainly as the four foundations or objects on which mindfulness is placed. Anālayo compares the Pāli term with Sanskrit smṛty-upasthāna and Chinese Āgama parallels to show the earlier derivation is sati + upaṭṭhāna. This earlier reading emphasizes the active verb of 'establishing' or 'attending with' mindfulness rather than static objects. Similarly, he reads ekāyana magga in MN 10 as 'the direct path' rather than 'the only way'."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Physical Body vs. Mental Body in Third Jhāna (MN 119)",
+      "content": "When describing the third jhāna, the Kāyagatāsati Sutta says the meditator experiences pleasure 'with the body' (kāyena). Some later Buddhist schools debated whether kāya here refers to the physical body or to a subtle mental body of collected mental factors. Anālayo points out that these four jhāna similes sit inside a discourse dedicated specifically to mindfulness of the physical body, alongside Madhyama Āgama 81. That placement strongly supports understanding deep concentration as grounded, embodied physical ease rather than an out-of-body escape."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Pāli Nikāyas vs. Chinese Āgamas on Dhammānupassanā",
+      "content": "Comparing the Pāli Satipaṭṭhāna Sutta (MN 10) with its Chinese parallels in Madhyama Āgama 98 and Ekottarika Āgama 12.1 reveals both deep agreement and small oral variations. While MN 10 lists five categories under dhammānupassanā, the Chinese parallels vary in which lists they include around the core. Across all versions, however, the Five Hindrances (nīvaraṇa) and Seven Factors of Awakening (bojjhaṅga) stand out as the shared practical heart of contemplating mental phenomena. Part II provides annotated translations so readers can inspect these parallels directly."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Early Buddhist Sati vs. Stoic Prosochē",
+      "content": "Stoic philosophers like Epictetus and Marcus Aurelius practice prosochē—constant watchful attention that pauses before giving assent to raw impressions. This closely resembles how early Buddhist sati guards the sense doors and spots unpleasant feelings before reactive anger or craving takes over. Both traditions also insist that attention cannot be separated from ethics and remembering core principles in daily life. However, Stoicism aligns judgment with cosmic Reason (Logos) and civic duty, whereas early Buddhism observes impermanence to uproot craving altogether."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Buddhist Sati vs. Pātañjala Yoga's Smṛti and Pratipakṣa",
+      "content": "Both early Buddhism and Pātañjala Yoga use the Sanskrit term smṛti, value ethical foundations (sīla vs. yama/niyama), and replace harmful thoughts with wholesome opposites (MN 20 vs. Yoga Sūtra 2.33, pratipakṣa-bhāvanā). Yet Pātañjala Yoga classifies smṛti as a mental modification (vṛtti) to be stilled through one-pointed absorption so pure witnessing consciousness (puruṣa) separates from nature (prakṛti). Early Buddhist sati stays wide, embodied, and observant to see impermanence and non-self (anattā) rather than an eternal Self."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Open Receptivity vs. Kashmir Shaivism's Vimarśa",
+      "content": "Both early Buddhist mindfulness and Kashmir Shaivism warn against turning meditation into a tight, strained stare, favoring wide, unhurried awareness in daily life. Kashmir Shaivism views this open reflective awareness (vimarśa) as the luminous play of one supreme consciousness (Śiva) expanding beyond narrow contraction (saṅkoca). Early Buddhism shares the experiential value of spacious, non-reactive presence and boundless goodwill. However, it treats awareness as a conditioned, trainable faculty that frees the mind from clinging without claiming a cosmic Self."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Cooling Observation vs. Tantric Transformation",
+      "content": "Both tantric manuals and Anālayo's chapters connect philosophical principles directly to embodied, step-by-step practice. In daily emotions, Śākta and Vajrayāna Tantra often channel fierce desires or fear through ritual consecration and sacred visualization. Early Buddhist mindfulness takes a simpler, cooling approach at the sense doors and in body sensation. Rather than transforming intense emotion into ritual energy, sati notices greed, anger, or fear as passing conditioned events so they lose fuel and fade."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Early Nikāya–Āgama Roots vs. Later Buddhist Traditions",
+      "content": "By reading Pāli Nikāyas alongside Chinese Āgamas—where nien (念) translates smṛti/sati—Anālayo uncovers the shared pre-sectarian root behind Theravāda and Northern Indian Buddhism. Later Abhidharma systems turned sati into a technical mental factor and debated its ethical status, while Mahāyāna schools built on the early yuganaddha model of śamatha and vipaśyanā. Seeing this shared foundation shows how gradual satipaṭṭhāna training underlies later Buddhist developments."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "The Wise Gatekeeper in a Border Town (AN 7.63 / AN 7.67)",
+      "explanation": "In the Nagaropama Sutta, the mind is compared to a royal frontier fortress protected by a sharp-eyed gatekeeper who represents mindfulness. Rather than shutting the gates, the gatekeeper stays alert to everyone arriving at the threshold, using memory to recognize citizens and turn away enemies—illustrating how present awareness and recall work together to guard the six sense doors."
+    },
+    {
+      "title": "The Hollow Gourd vs. The Heavy Stone (Milindapañha & Visuddhimagga)",
+      "explanation": "To explain the commentarial quality of apilāpana ('not floating'), Buddhaghosa contrasts ordinary distracted attention—which bobs lightly on the surface like a hollow gourd on water—with mindfulness that sinks in and stays anchored like a heavy stone. Anālayo notes this metaphor while cautioning against misreading it as narrow, forceful fixation."
+    },
+    {
+      "title": "Six Wild Animals Tied to a Strong Post (Chappāṇakopama Context)",
+      "explanation": "Early discourses compare the six sense doors (eye, ear, nose, tongue, body, and mind) to six wild animals—each pulling toward its own habitat—tied to a strong post driven deep into the earth. When anchored to the solid post of mindfulness of the body (kāyagatāsati), the restless senses eventually tire of pulling and lie down calmly beside it."
+    },
+    {
+      "title": "Ball of String, Wet Wood, and Full Water Jar (MN 119 / MĀ 81)",
+      "explanation": "Both the Pāli Kāyagatāsati Sutta and its Chinese parallel use three protective pairs to show how embodied mindfulness resists Māra's distractions. A mind grounded in the body is like a light ball of string bouncing off a solid hardwood door, wet sappy wood refusing to catch fire, and a full water jar leaving no room for extra liquid—unlike a heavy stone sinking into wet clay, dry wood, or an empty jar."
+    },
+    {
+      "title": "The Two Darts (Salla Sutta, SN 36.6)",
+      "explanation": "In contemplating feelings (vedanā), the Buddha compares unavoidable physical discomfort to being struck by a first dart, and the added mental worry, resistance, and grief to shooting oneself with a second dart. Clear mindfulness of feeling tone stops the second dart before reactive stories take over."
+    },
+    {
+      "title": "The Carpenter's Fine Wooden Peg (Vitakkasaṇṭhāna Sutta, MN 20 / MĀ Parallel)",
+      "explanation": "When persistent unwholesome thoughts of greed, anger, or fear keep returning, the first of five graded strategies compares replacing them with a wholesome thought to a skilled carpenter knocking out a coarse, stuck wooden peg by driving in a fine new peg."
+    }
+  ]
+}

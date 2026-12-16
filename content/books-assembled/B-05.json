@@ -393,12 +393,12 @@
           }
         }
       },
-      "origChars": 8036,
-      "minTargetChars": 2411,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4296,
       "generatedTotalChars": 6389,
-      "pctOfOriginal": 53.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 39.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-02",
@@ -472,12 +472,12 @@
           }
         ]
       },
-      "origChars": 10994,
-      "minTargetChars": 3299,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4801,
       "generatedTotalChars": 6843,
-      "pctOfOriginal": 43.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 43.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-03",
@@ -555,12 +555,12 @@
           }
         }
       },
-      "origChars": 11151,
-      "minTargetChars": 3346,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5213,
       "generatedTotalChars": 7605,
-      "pctOfOriginal": 46.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 47.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-04",
@@ -630,12 +630,12 @@
           }
         ]
       },
-      "origChars": 4828,
-      "minTargetChars": 1449,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4072,
       "generatedTotalChars": 6181,
-      "pctOfOriginal": 84.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 37.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-05",
@@ -714,12 +714,12 @@
           }
         ]
       },
-      "origChars": 2843,
-      "minTargetChars": 853,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3538,
       "generatedTotalChars": 5786,
-      "pctOfOriginal": 124.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-06",
@@ -800,12 +800,12 @@
           }
         }
       },
-      "origChars": 6927,
-      "minTargetChars": 2079,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3948,
       "generatedTotalChars": 6268,
-      "pctOfOriginal": 57.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 36.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-07",
@@ -879,12 +879,12 @@
           }
         }
       },
-      "origChars": 13209,
-      "minTargetChars": 3963,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5929,
       "generatedTotalChars": 8060,
-      "pctOfOriginal": 44.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 54.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-08",
@@ -954,12 +954,12 @@
           }
         ]
       },
-      "origChars": 21374,
-      "minTargetChars": 6413,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 7715,
       "generatedTotalChars": 9959,
-      "pctOfOriginal": 36.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 70.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-09",
@@ -1040,12 +1040,12 @@
           }
         }
       },
-      "origChars": 39985,
-      "minTargetChars": 11996,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 13156,
       "generatedTotalChars": 15735,
-      "pctOfOriginal": 32.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 120.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-10",
@@ -1120,12 +1120,12 @@
           }
         ]
       },
-      "origChars": 11671,
-      "minTargetChars": 3502,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5016,
       "generatedTotalChars": 6912,
-      "pctOfOriginal": 43.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 45.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-11",
@@ -1197,12 +1197,12 @@
           }
         }
       },
-      "origChars": 14098,
-      "minTargetChars": 4230,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5600,
       "generatedTotalChars": 7453,
-      "pctOfOriginal": 39.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 51.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-12",
@@ -1276,12 +1276,12 @@
           }
         ]
       },
-      "origChars": 8835,
-      "minTargetChars": 2651,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4035,
       "generatedTotalChars": 5800,
-      "pctOfOriginal": 45.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 36.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-13",
@@ -1351,19 +1351,19 @@
           }
         }
       },
-      "origChars": 6411,
-      "minTargetChars": 1924,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3596,
       "generatedTotalChars": 5452,
-      "pctOfOriginal": 56.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-14",
       "order": 14,
       "headline": "Three Marks of a Fool: Thinking, Mistakes, and Unskillful Deeds",
       "sectionScope": "AN 3.3 to AN 3.6 (Book of the Threes, Ch. 1: Fools)",
-      "content": "In suttas AN 3.3 through AN 3.6, the Buddha gives four practical checklists to help anyone recognize foolishness and wisdom in everyday behavior. Rather than treating wisdom as a hidden trait, each sutta points to three clear, observable signs.\n\nAN 3.3 focuses on thinking, speaking, and acting. A fool (bāla) is marked by three signs: thinking poorly, speaking poorly, and acting poorly. The Buddha notes that if a fool did not show these three signs, wise people would have no way to know them as an untrue person (asappurisa). By contrast, an astute person (paṇḍita), a true person (sappurisa), is known by thinking well, speaking well, and acting well.\n\nAN 3.4 turns to how people handle mistakes. A fool is known by three failures: they do not recognize when they have made a mistake; when they do recognize it, they do not deal with it properly; and when someone else confesses a mistake to them, they do not accept it properly. Refusing to see or repair errors keeps a person stuck.\n\nAn astute person handles errors in the exact opposite way. They recognize when they have made a mistake. When they see it, they deal with it properly and make amends. And when someone else confesses a mistake to them, they accept the confession gracefully rather than holding a grudge.\n\nAN 3.5 examines how people ask and answer questions. A fool asks questions irrationally (ayoniso, without grounded or careful attention) and answers questions irrationally. Worse, when someone else answers a question rationally—using well-rounded, coherent, and relevant words—the fool disagrees with it.\n\nAn astute person does the opposite in conversation. They ask questions rationally and answer them rationally. When another person gives a clear, well-rounded, and relevant answer, the astute person recognizes its truth and agrees with it. Honest inquiry values clarity over winning an argument.\n\nAN 3.6 closes this group by summarizing conduct as skillful or unskillful. A fool is known by three things: unskillful (akusala) deeds by way of body, speech, and mind. An astute person is known by skillful (kusala) deeds by way of body, speech, and mind.\n\nIn open first-person awareness, these four checklists act like a mirror for daily life. Whenever we notice poor thinking, defensiveness around mistakes, or unfair disagreement, we can pause and step back. Each sutta ends with the same call to train: let go of the three marks of a fool and practice the three marks of the wise.",
+      "content": "In suttas AN 3.3 through AN 3.6, the Buddha gives four practical tests to tell foolishness from wisdom. Rather than treating wisdom as a hidden trait, each sutta points to three clear, observable signs. Together, they open the Book of the Threes by grounding spiritual growth in ordinary conduct.\n\nAN 3.3, the Thinking Sutta, focuses on how a person thinks, speaks, and acts. A fool (bāla) is marked by three signs: thinking poorly, speaking poorly, and acting poorly. The Buddha notes that if a fool lacked these three signs, wise people would have no way to know them as an untrue person (asappurisa). By contrast, an astute person (paṇḍita), a true person (sappurisa), is known by thinking well, speaking well, and acting well. In his commentary Manorathapūraṇī, Buddhaghosa explains that bāla means someone immature who cannot tell gain from harm. Inner thoughts ripen into speech and bodily action, so all three doors reveal character.\n\nAN 3.4, the Transgressions Sutta, turns to how people handle mistakes (accaya). A fool is known by three failures. First, they do not see a mistake as a mistake. Second, when they do see it, they do not deal with it properly according to the teaching. Third, when someone else confesses a mistake to them, they do not accept it properly. Refusing to see or repair errors keeps a person stuck in harm.\n\nAn astute person handles errors in the exact opposite way. They recognize when they have made a mistake. When they see it, they deal with it properly and make amends. And when someone else confesses a mistake to them, they accept the confession gracefully rather than holding a grudge. Classical commentaries note that accepting an apology restores trust and keeps peace within a community.\n\nAN 3.5, the Irrational Attention Sutta, examines how people ask and answer questions. A fool asks questions irrationally (ayoniso) and answers questions irrationally. Worse, when someone else answers a question rationally—using well-rounded, coherent, and relevant words—the fool disagrees with it. Here, ayoniso means careless, surface-level attention that misses the root of a matter. By contrast, yoniso means grounded attention that traces a question back to its true origin.\n\nAn astute person does the opposite in conversation. They ask questions rationally and answer them rationally. When another person gives a clear, well-rounded, and relevant answer, the astute person recognizes its truth and agrees with it. Honest inquiry values clarity and truth over winning an argument.\n\nAN 3.6 closes this group by summarizing conduct as skillful or unskillful. A fool is known by three things: unskillful (akusala) deeds by way of body, speech, and mind. An astute person is known by skillful (kusala) deeds by way of body, speech, and mind. In plain English, akusala means unhealthy and harmful, while kusala means wholesome, blameless, and leading to well-being.\n\nEach sutta ends with the same call to train: let go of the three marks of a fool and practice the three marks of the wise. Across traditions, this pattern is clear. Stoicism, like Epictetus, tests wisdom by examining impressions and admitting errors in rational dialogue. Patañjali's Yoga advises replacing unwholesome thoughts with their opposite (pratipakṣa-bhāvanā). Both early Buddhism and Tantra organize inner purification around the three doors of body, speech, and mind.",
       "keyTerms": [
         {
           "term": "Asappurisa / Sappurisa",
@@ -1422,19 +1422,19 @@
           }
         ]
       },
-      "origChars": 2948,
-      "minTargetChars": 885,
-      "generatedContentChars": 2464,
-      "generatedTotalChars": 4073,
-      "pctOfOriginal": 83.6,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3381,
+      "generatedTotalChars": 4990,
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-15",
       "order": 15,
       "headline": "Blameworthy, Hurtful, Broken, and Stained Conduct",
       "sectionScope": "AN 3.7 to AN 3.10 (Book of the Threes, Ch. 1: Fools)",
-      "content": "In these four short discourses, the Buddha shows how character becomes visible through everyday choices. You do not need a hidden test to tell a *bāla* (fool) from a *paṇḍita* (astute or wise person). You simply look at three doors of action: body, speech, and mind.\n\nIn AN 3.7, the Buddha defines a fool by blameworthy deeds of body, speech, and mind. An astute person is known by blameless deeds across those same three doors. Conduct is not judged by status or clever words. It is judged by whether an action stands up to honest inspection.\n\nAN 3.8 sharpens this test by focusing on harm. A fool acts, speaks, and thinks in ways that hurt others and oneself. An astute person acts, speaks, and thinks with kindness. The Buddha turns this observation into a direct training rule. A practitioner vows to shun the three hurtful habits of a fool and actively take up the three kind habits of the wise.\n\nAN 3.9 explains what bad conduct does to the person who practices it. When an incompetent, untrue person engages in bad conduct of body, speech, and mind, they keep themselves broken and damaged. They invite criticism from sensible people and build up a heavy load of *apuñña* (demerit or unwholesome kamma). In contrast, a competent, true person who practices good conduct keeps themselves healthy and whole. They remain free from blame and accumulate *puñña* (merit).\n\nAN 3.10 shifts from outer actions to three inner stains (*mala*) that block ethical growth. Anyone who remains unethical, jealous, and stingy—without giving up these three stains—is headed for hell as surely as if placed there. Anyone who practices *sīla* (ethical conduct) and lets go of jealousy and stinginess is headed for heaven. Each discourse repeats the same clear rule: inner stains and repeated habits of body, speech, and mind steadily shape your future.",
+      "content": "In these four short discourses, AN 3.7 through AN 3.10, the Buddha shows how character becomes visible through everyday choices. You do not need a hidden test to tell a fool (bāla) from an astute person (paṇḍita). You simply look at three doors of action: body (kāya), speech (vācā), and mind (mano). Each sutta pairs three qualities of a fool against three qualities of the wise.\n\nIn AN 3.7, the Blameworthy Sutta, the Buddha defines a fool by blameworthy (sāvajja) deeds of body, speech, and mind. An astute person is known by blameless (anavajja) deeds across those same three doors. In plain English, sāvajja means carrying a fault that wise people rightly criticize. Anavajja means clean and free from fault. Conduct is not judged by social status or clever words. It is judged by whether an action stands up to honest inspection.\n\nAN 3.8, the Hurtful Sutta, sharpens this test by focusing on harm. A fool acts, speaks, and thinks in ways that are hurtful (sabyābajjha) to others and oneself. An astute person acts, speaks, and thinks in ways that are non-hurtful and kind (abyābajjha). The Buddha turns this observation into a direct training vow. A practitioner resolves to shun the three hurtful habits of a fool and take up the three kind habits of the wise. Harming others also wounds the doer's own mind, while kindness protects both sides.\n\nAN 3.9, the Broken Sutta, explains what bad conduct (duccarita) does to the person who practices it. When an incompetent, untrue person (abyatta asappurisa) engages in bad conduct of body, speech, and mind, they keep themselves broken (khata) and damaged (upahata). The Pāli phrase attānaṃ pariharati means they carry themselves around in a ruined state. They invite criticism from sensible people and build up much demerit (apuñña). In contrast, a competent, true person (byatta sappurisa) who practices good conduct (sucarita) keeps themselves unharmed (akkhata) and whole (anupahata). They remain free from blame and accumulate much merit (puñña).\n\nIn the Manorathapūraṇī commentary, Buddhaghosa explains these vivid Pāli terms. Khata means hollowed out or cracked by greed, hate, and delusion, like a damaged vessel. Upahata means struck down or ruined in one's spiritual foundation. By carrying around broken habits, a fool sabotages their own peace. Good conduct protects the mind and keeps it whole.\n\nAN 3.10, the Stains Sutta, shifts from outer actions to three inner stains (mala) that block ethical growth. Those three stains are being unethical (dussīla), jealous (issukī), and stingy (maccharī). Being unethical breaks basic trust, jealousy resents another's good fortune, and stinginess clings tightly to what one has. Anyone who does not give up these three stains is headed for a painful rebirth, as surely as if carried and placed there. Anyone who keeps ethical conduct (sīla) and lets go of jealousy and stinginess is headed for a bright, heavenly rebirth. Here, mala means rust or dirt that covers a clean surface. Sīla means keeping body and speech free from harm, while puñña and apuñña name the wholesome or unwholesome weight built by repeated choices.\n\nOther spiritual streams echo these same tests. Stoicism judges character by deliberate moral choice (prohairesis), not by birth or fame. Patañjali's Yoga places non-harming (ahiṃsā) and non-covetousness at the base of ethical restraint (yama). Kashmir Shaivism likewise describes inner impurities (mala) that cloud clear awareness until they are seen and released.",
       "keyTerms": [
         {
           "term": "Bāla",
@@ -1499,12 +1499,12 @@
           }
         }
       },
-      "origChars": 2702,
-      "minTargetChars": 811,
-      "generatedContentChars": 1838,
-      "generatedTotalChars": 3542,
-      "pctOfOriginal": 68.0,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3494,
+      "generatedTotalChars": 5198,
+      "pctOfOriginal": 31.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-16",
@@ -1575,12 +1575,12 @@
           }
         ]
       },
-      "origChars": 8461,
-      "minTargetChars": 2539,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3771,
       "generatedTotalChars": 5596,
-      "pctOfOriginal": 44.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 34.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-17",
@@ -1655,12 +1655,12 @@
           }
         ]
       },
-      "origChars": 6959,
-      "minTargetChars": 2088,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3519,
       "generatedTotalChars": 5427,
-      "pctOfOriginal": 50.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-18",
@@ -1735,12 +1735,12 @@
           }
         }
       },
-      "origChars": 10138,
-      "minTargetChars": 3042,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4043,
       "generatedTotalChars": 5903,
-      "pctOfOriginal": 39.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 37.0,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-19",
@@ -1810,12 +1810,12 @@
           }
         ]
       },
-      "origChars": 6998,
-      "minTargetChars": 2100,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3617,
       "generatedTotalChars": 5547,
-      "pctOfOriginal": 51.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-20",
@@ -1887,12 +1887,12 @@
           }
         }
       },
-      "origChars": 12481,
-      "minTargetChars": 3745,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4805,
       "generatedTotalChars": 6855,
-      "pctOfOriginal": 38.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 43.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-21",
@@ -1964,12 +1964,12 @@
           }
         }
       },
-      "origChars": 8935,
-      "minTargetChars": 2681,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4545,
       "generatedTotalChars": 6243,
-      "pctOfOriginal": 50.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 41.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-22",
@@ -2039,12 +2039,12 @@
           }
         ]
       },
-      "origChars": 13229,
-      "minTargetChars": 3969,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5053,
       "generatedTotalChars": 6857,
-      "pctOfOriginal": 38.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 46.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-23",
@@ -2119,19 +2119,19 @@
           }
         ]
       },
-      "origChars": 10019,
-      "minTargetChars": 3006,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3935,
       "generatedTotalChars": 5830,
-      "pctOfOriginal": 39.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 36.0,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-24",
       "order": 24,
       "headline": "Good Reasons, Flowing Conversation, and What the Wise Recommend",
       "sectionScope": "AN 3.43 to AN 3.46 (Book of the Threes, Ch. 5: The Lesser Chapter)",
-      "content": "In AN 3.43, the Buddha lists three reasons that make it worthwhile to teach the Dhamma (the true teaching) to someone else. First, the teacher understands both the words of the teaching and their deeper meaning. Second, the listener understands both the teaching and its meaning. Third, both the teacher and the listener understand the teaching and its meaning together.\n\nAN 3.44 repeats the exact same three conditions to explain when conversation flows smoothly. A real dialogue does not stall when at least one side grasps both the letter and the lived sense of the words. When both sides share that clarity, conversation becomes effortless and fruitful. Together, these two short discourses show that genuine understanding—not clever debate—gives teaching its purpose.\n\nIn AN 3.45, the Buddha names three practices recommended by astute, true persons (sappurisa, people of integrity and wisdom). Those three practices are giving, going forth into the spiritual life, and taking care of your mother and father. The Buddha treats family care and renunciation not as opposites, but as two honored expressions of gratitude and wisdom.\n\nThe closing verses of AN 3.45 widen this praise to a full code of noble living. Virtuous people recommend generosity, harmlessness (ahiṃsā), restraint, and self-control. They also praise caring for parents and supporting peaceful spiritual practitioners. Anyone who cultivates these habits with clear vision moves toward a world of grace and lasting peace.\n\nFinally, AN 3.46 shows how a whole community benefits from supporting ethical renunciates. When a town or village looks after practitioners who keep clean conduct, the villagers themselves brim with merit (puñña, wholesome karma) in three ways. They generate good through the body by offering food and care, through speech by speaking kindly and respectfully, and through the mind by holding goodwill and appreciation.",
+      "content": "In AN 3.43, the Good Reasons Sutta (Atthavasa Sutta), the Buddha lists three reasons that make it worthwhile to teach the Dhamma to someone else. First, the teacher experiences both the meaning (attha) and the teaching (dhamma). Second, the listener experiences both the meaning and the teaching. Third, both the teacher and the listener experience the meaning and the teaching together. In plain English, dhamma refers to the words and structure of the truth, while attha refers to its lived purpose and direct insight.\n\nAN 3.44, the Smooth Flow Sutta (Kathāpavatti Sutta), repeats the exact same three conditions to explain when conversation flows smoothly. Notice the symmetry between these two discourses. AN 3.43 asks when teaching is worthwhile, while AN 3.44 asks when dialogue runs without friction. A real conversation does not stall when the speaker grasps both the letter and the lived sense of the words. It also flows when the listener grasps both, and best of all when both sides share that clarity. In his commentary Manorathapūraṇī, Buddhaghosa notes that knowing both dhamma and attha keeps talk grounded in truth. When either side misses the meaning, speech turns into empty debate.\n\nIn AN 3.45, the Astute Sutta (Paṇḍita Sutta), the Buddha names three practices recommended by astute, true persons (paṇḍita, sappurisa). Those three practices are giving (dāna), going forth into the spiritual life (pabbajjā), and taking care of your mother and father (mātāpitūnaṃ upaṭṭhānaṃ). The Buddha treats family care and monastic renunciation not as opposites, but as two honored expressions of gratitude and wisdom.\n\nThe closing verses of AN 3.45 widen this praise into a full code of noble living. First, the wise praise generosity, harmlessness (ahiṃsā), restraint (saṃyama), and self-control (dama). Next, the verses highlight caring for mother and father and supporting peaceful, ethical practitioners (samaṇas) who live the spiritual life. Finally, the verses promise that a wise person who cultivates these noble ways with clear vision reaches a blessed, peaceful state (sivaṃ padaṃ) free from grief.\n\nFinally, AN 3.46, the Ethical Practitioners Sutta (Sīlavanta Sutta), shows how a whole community benefits from supporting virtuous renunciates. When a village or town (gāmo vā nigamo vā) looks after practitioners who keep clean ethical conduct (sīla), the villagers themselves brim with much merit (puñña) in three ways. First, they generate good through the body by offering food, robes, and shelter with care. Second, they generate good through speech by speaking kindly and respectfully. Third, they generate good through the mind by holding goodwill, trust, and appreciation. In plain English, sīla means keeping body and speech free from harm, while merit (puñña) is the wholesome strength built by generous, respectful choices. Buddhaghosa notes that this mutual support binds laypeople and practitioners in shared goodwill.\n\nThese four suttas connect clear understanding with warm community life. Other traditions share this link. Yoga places harmlessness (ahiṃsā) and restraint (brahmacarya) at the very root of spiritual growth. Stoicism honors family duty and generosity to one's community as core duties of a wise person. Kashmir Shaivism also stresses direct transmission, where teacher and student meet in shared, lived insight rather than mere words.",
       "keyTerms": [
         {
           "term": "Dhamma",
@@ -2190,19 +2190,19 @@
           }
         }
       },
-      "origChars": 1914,
-      "minTargetChars": 575,
-      "generatedContentChars": 1912,
-      "generatedTotalChars": 3586,
-      "pctOfOriginal": 99.9,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3382,
+      "generatedTotalChars": 5056,
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-25",
       "order": 25,
       "headline": "Marks of Conditioned Things, the Himalaya King, and the Master Thief",
       "sectionScope": "AN 3.47 to AN 3.50 (Book of the Threes, Ch. 5: The Lesser Chapter)",
-      "content": "These four discourses move from the basic laws of change to the practical habits that protect or ruin a life. In AN 3.47, the Buddha defines what it means to be conditioned (saṅkhata), meaning formed and held together by causes. Every conditioned thing shows three clear marks. First, its arising (uppāda) is plain to see. Second, its vanishing (vaya) is plain to see. Third, its change while persisting (ṭhitassa aññathatta)—aging or shifting even while it still exists—is plain to see.\n\nBy contrast, the unconditioned (asaṅkhata), which points to Nibbāna, has the opposite three marks. No arising is evident in it. No vanishing is evident in it. No change while persisting is evident in it. Seeing this contrast helps a practitioner stop expecting lasting security from things that are always changing.\n\nAN 3.48 shifts from physics of the mind to family and community life. Great sal trees grow in three ways when supported by the Himalayas, the king of mountains. They grow in their branches, leaves, and foliage; in their bark and shoots; and in their softwood and heartwood. In the same way, a household grows in three ways when supported by a family head who has faith (saddhā), meaning steady trust in the path. The family grows in faith, in ethics (sīla, moral conduct), and in wisdom (paññā).\n\nThe closing verses of AN 3.48 show how virtue spreads outward. Just as a mountain-fed tree becomes lord of the forest, an ethical and faithful householder supports children, partners, kin, colleagues, relatives, and workers. Seeing that person's honesty, generosity, and good deeds, clear-sighted people follow their example. By walking this path here, they move toward a good destination and joy.\n\nAN 3.49 turns to inner effort and lists three places where a practitioner must be keen (ātāpī), meaning steadily energetic without laziness. First, be keen to stop bad, unskillful qualities from arising in the mind. Second, be keen to bring up and nourish skillful qualities. Third, be keen to endure physical pain, even when it is sharp, severe, acute, unpleasant, and life-threatening. Combining this keen effort with alertness (sampajāna) and mindfulness (sati) in open first-person awareness brings suffering to an end.\n\nFinally, AN 3.50 compares a corrupt practitioner to a master thief. A master thief pulls off robberies by relying on three things: uneven ground like rugged mountains or inaccessible riverlands; thick cover like dense grass, trees, or a blind spot; and powerful rulers or chief ministers who will defend him in court. A bad mendicant uses the exact same three supports to hide corruption. Their uneven ground is unethical conduct of body, speech, and mind. Their thick cover is wrong view (micchā-diṭṭhi) and clinging to extreme opinions. Their powerful protection is cozying up to rulers and ministers to escape accountability. Such a person stays broken inside and earns blame from sensible people.",
+      "content": "These four discourses move from the basic laws of change to the practical habits that protect or ruin a life. In AN 3.47 (*Saṅkhatalakkhaṇa Sutta*), the Buddha defines what it means to be conditioned (*saṅkhata*), meaning formed and held together by causes. Every conditioned thing shows three clear marks. First, its arising (*uppāda*) is plain to see. Second, its vanishing (*vaya*) is plain to see. Third, its change while persisting (*ṭhitassa aññathatta*)—aging or shifting even while it still exists—is plain to see. In *Manorathapūraṇī*, the commentator Buddhaghosa explains these three as the moment of birth, the moment of breakup, and the steady decay (*jaratā*) between them.\n\nBy contrast, the unconditioned (*asaṅkhata*), which points to Nibbāna, has the opposite three marks. No arising is evident in it. No vanishing is evident in it. No change while persisting is evident in it. Seeing this contrast helps a practitioner stop expecting lasting security from things that are always changing. Other Indian streams, such as Kashmir Shaivism, also contrast shifting appearances with a changeless ground, though early Buddhism defines that ground as total cessation rather than universal consciousness.\n\nAN 3.48 (*Pabbatarāja Sutta*) shifts from the nature of conditioned things to family and community life. Great sal trees grow in three ways when supported by the Himalayas, the king of mountains. They grow in their branches, leaves, and foliage; in their bark and shoots; and in their softwood and heartwood. In the same way, a household grows in three ways when supported by a family head who has faith (*saddhā*), meaning steady trust in the path. The family grows in faith, in ethics (*sīla*, moral conduct), and in wisdom (*paññā*).\n\nThe closing verses of AN 3.48 show how virtue spreads outward. Just as a mountain-fed tree becomes lord of the forest, an ethical and faithful householder supports children, partners, kin, colleagues, relatives, and workers. Buddhaghosa notes that a householder grounded in the five precepts acts like a protective mountain anchoring the whole household. Seeing that person's honesty, generosity, and good deeds, clear-sighted people follow their example and move toward joy.\n\nAN 3.49 (*Ātappakaraṇīya Sutta*) turns to inner effort and lists three places where a practitioner must be keen (*ātāpī*), meaning steadily energetic without laziness. First, be keen to stop bad, unskillful qualities from arising in the mind. Second, be keen to bring up and nourish skillful qualities. Third, be keen to endure physical pain, even when it is sharp, severe, acute, unpleasant, and life-threatening. The commentary links this keenness to the faculty of energy (*viriya-indriya*), the inner force that burns through mental defilements. Combining this effort with alertness (*sampajāna*) and mindfulness (*sati*) in open first-person awareness brings suffering to an end. This disciplined heat parallels *tapas* in Yoga and physical endurance in Stoicism, though Buddhism aims it at ending rebirth.\n\nFinally, AN 3.50 (*Mahācora Sutta*) compares a corrupt practitioner to a master thief. A master thief pulls off robberies by relying on three things: uneven ground like rugged mountains or inaccessible riverlands; thick cover like dense grass, trees, or a blind spot; and powerful rulers or chief ministers who will defend him in court. A bad mendicant (*pāpabhikkhu*) uses the exact same three supports to hide corruption. Their uneven ground is unethical conduct of body, speech, and mind. Their thick cover is wrong view (*micchā-diṭṭhi*) and clinging to extreme opinions. Their powerful protection is cozying up to rulers and ministers to escape accountability. Buddhaghosa observes that social insulation and clever excuses shield moral decay just like a dense forest hides an outlaw. Such a person stays broken inside and earns blame from sensible people.",
       "keyTerms": [
         {
           "term": "Saṅkhata (Conditioned)",
@@ -2267,12 +2267,12 @@
           }
         }
       },
-      "origChars": 4851,
-      "minTargetChars": 1456,
-      "generatedContentChars": 2927,
-      "generatedTotalChars": 4874,
-      "pctOfOriginal": 60.3,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3903,
+      "generatedTotalChars": 5850,
+      "pctOfOriginal": 35.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-26",
@@ -2342,12 +2342,12 @@
           }
         ]
       },
-      "origChars": 7132,
-      "minTargetChars": 2140,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3378,
       "generatedTotalChars": 5444,
-      "pctOfOriginal": 47.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-27",
@@ -2421,12 +2421,12 @@
           }
         ]
       },
-      "origChars": 14250,
-      "minTargetChars": 4275,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 6035,
       "generatedTotalChars": 7911,
-      "pctOfOriginal": 42.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 55.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-28",
@@ -2499,12 +2499,12 @@
           }
         }
       },
-      "origChars": 26041,
-      "minTargetChars": 7813,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 8568,
       "generatedTotalChars": 10775,
-      "pctOfOriginal": 32.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 78.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-29",
@@ -2583,12 +2583,12 @@
           }
         ]
       },
-      "origChars": 29633,
-      "minTargetChars": 8890,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 9151,
       "generatedTotalChars": 11653,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 83.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-30",
@@ -2665,12 +2665,12 @@
           }
         }
       },
-      "origChars": 33118,
-      "minTargetChars": 9936,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 10146,
       "generatedTotalChars": 12599,
-      "pctOfOriginal": 30.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 92.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-31",
@@ -2740,12 +2740,12 @@
           }
         ]
       },
-      "origChars": 11104,
-      "minTargetChars": 3332,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 5123,
       "generatedTotalChars": 6922,
-      "pctOfOriginal": 46.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 46.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-32",
@@ -2811,12 +2811,12 @@
           }
         ]
       },
-      "origChars": 6406,
-      "minTargetChars": 1922,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3362,
       "generatedTotalChars": 5012,
-      "pctOfOriginal": 52.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-33",
@@ -2884,12 +2884,12 @@
           }
         }
       },
-      "origChars": 5932,
-      "minTargetChars": 1780,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4125,
       "generatedTotalChars": 5982,
-      "pctOfOriginal": 69.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 37.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-34",
@@ -2955,12 +2955,12 @@
           }
         ]
       },
-      "origChars": 5244,
-      "minTargetChars": 1574,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 3889,
       "generatedTotalChars": 5618,
-      "pctOfOriginal": 74.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 35.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-35",
@@ -3030,12 +3030,12 @@
           }
         ]
       },
-      "origChars": 8502,
-      "minTargetChars": 2551,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4351,
       "generatedTotalChars": 6407,
-      "pctOfOriginal": 51.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 39.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-36",
@@ -3105,12 +3105,12 @@
           }
         }
       },
-      "origChars": 8204,
-      "minTargetChars": 2462,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4207,
       "generatedTotalChars": 6235,
-      "pctOfOriginal": 51.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 38.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-37",
@@ -3180,12 +3180,12 @@
           }
         ]
       },
-      "origChars": 7715,
-      "minTargetChars": 2315,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 4134,
       "generatedTotalChars": 5774,
-      "pctOfOriginal": 53.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 37.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-38",
@@ -3255,19 +3255,19 @@
           }
         ]
       },
-      "origChars": 16942,
-      "minTargetChars": 5083,
+      "origChars": 10938,
+      "minTargetChars": 3282,
       "generatedContentChars": 6844,
       "generatedTotalChars": 8601,
-      "pctOfOriginal": 40.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 62.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-39",
       "order": 39,
       "headline": "Before Awakening: Gratification, Danger, and Escape in the World",
       "sectionScope": "AN 3.103 to AN 3.106 (Book of the Threes, Ch. 11: Awakening)",
-      "content": "In these four discourses, the Buddha shares the exact inquiry that led to his awakening. Before he was fully awake, he did not guess at the nature of life. He asked three direct questions about the world: what is its gratification, what is its drawback, and what is its escape?\n\nIn AN 3.103, the Buddha defines each of these three terms clearly. The gratification (*assāda*, the pleasant reward) of the world is the pleasure and happiness that arise from it. He does not deny that worldly experiences can feel good.\n\nYet pleasure is only one part of the picture. The drawback (*ādīnava*, the danger or flaw) of the world is that everything in it is impermanent, bound up with suffering, and perishable. Whatever brings worldly joy will eventually change, fade, or break.\n\nThe escape (*nissaraṇa*, the way out) from the world is not running to another place. It is removing and giving up desire and greed (*chanda-rāga*, craving and attachment) for the world. Freedom comes from changing how the mind relates to experience, not from erasing the world itself.\n\nThe Buddha makes a strict claim about this three-part insight. As long as he did not understand gratification, drawback, and escape as they truly are, he did not claim supreme perfect awakening. Only when he saw all three clearly did unshakable freedom arise, ending future rebirth.\n\nIn AN 3.104, he describes this inquiry as a personal search. He went looking for the world's gratification, its drawbacks, and its escape, and he found all three. Seeing their full extent with wisdom gave him certainty that this was his last birth.\n\nIn AN 3.105, the Buddha explains why all three factors must be real in human experience. If there were no gratification in the world, beings would never be drawn to it or aroused by it. Because real pleasure exists, beings get hooked.\n\nAt the same time, if the world had no drawback, beings would never grow disillusioned (*nibbidā*, sobered and ready to turn away) with it. Because impermanence and suffering are real, beings eventually tire of chasing unstable things. And because a real escape exists, beings can actually break free and live detached, liberated, and with a mind free of boundaries.\n\nIn AN 3.106, the Buddha turns this insight into a test for spiritual teachers. He says that ascetics and brahmins who do not truly understand gratification, drawback, and escape are not true practitioners. They have not reached the real goal of spiritual life.\n\nBy contrast, those who see all three clearly in open first-person awareness are true ascetics and brahmins. They realize the goal of the spiritual path through their own direct insight in this very life.",
+      "content": "In these four discourses from the Chapter on Awakening (*Sambodha Vagga*), the Buddha shares the exact inquiry that led to his awakening. Before he was fully awake, he did not guess at the nature of life. He asked three direct questions about the world: what is its gratification, what is its drawback, and what is its escape?\n\nIn AN 3.103 (*Pubbeva Sambodhā Sutta*), the Buddha defines each of these three terms clearly. The gratification (*assāda*, the pleasant reward) of the world is the pleasure and happiness that arise from it. He does not deny that worldly experiences can feel good. In *Manorathapūraṇī*, the commentator Buddhaghosa notes that ordinary beings (*puthujjana*) see only this sweet surface and mistake a brief pleasant feeling for lasting safety.\n\nYet pleasure is only one part of the picture. The drawback (*ādīnava*, the danger or flaw) of the world is that everything in it is impermanent, bound up with suffering, and perishable. Whatever brings worldly joy will eventually change, fade, or break. The commentary stresses that seeing this drawback means recognizing dependency: any joy built on shifting conditions must bring trouble when those conditions fail.\n\nThe escape (*nissaraṇa*, the way out) from the world is not running to another place. It is removing and giving up desire and greed (*chanda-rāga*, craving and attachment) for the world. Freedom comes from changing how the mind relates to experience, not from erasing the world itself.\n\nThe Buddha makes a strict claim about this three-part insight. As long as he did not understand gratification, drawback, and escape as they truly are, he did not claim supreme perfect awakening. Only when he saw all three clearly did unshakable release (*akuppā cetovimutti*) arise, ending future rebirth.\n\nIn AN 3.104 (*Assāda Sutta* I), he describes this inquiry as a personal search. As a seeker before awakening, he went looking for the world's gratification, its drawbacks, and its escape. He did not stop at theory; he followed each thread to its end and saw all three clearly with wisdom (*paññā*). Seeing their full extent gave him certainty that knowledge and vision had arisen and that this was his last birth.\n\nIn AN 3.105 (*Assāda Sutta* II), the Buddha explains why all three factors must be real in human experience. If there were no gratification in the world, beings would never be drawn to it or aroused by it. Because real pleasure exists, beings get hooked.\n\nAt the same time, if the world had no drawback, beings would never grow disillusioned (*nibbidā*, sobered and ready to turn away) with it. Because impermanence and suffering are real, beings eventually tire of chasing unstable things. And because a real escape exists, beings can actually break free and live detached, liberated, and with a mind free of boundaries (*vimariyādīkatena cetasā*). Buddhaghosa explains that true renunciation is not forced suppression. When direct insight shows that the danger outweighs the pleasure, craving lets go on its own.\n\nIn AN 3.106 (*Samaṇabrāhmaṇa Sutta*), the Buddha turns this insight into a test for spiritual teachers. He says that ascetics and brahmins who do not truly understand gratification, drawback, and escape are not true practitioners. They have not reached the real goal of spiritual life.\n\nBy contrast, those who see all three clearly in open first-person awareness are true ascetics and brahmins. They realize the goal of the spiritual path through their own direct insight in this very life. This matches *vairāgya* (dispassion) in Yoga and Stoic detachment from external things, while differing from Tantra, which often seeks to transform desire rather than step out of it.",
       "keyTerms": [
         {
           "term": "Assāda (Gratification)",
@@ -3330,19 +3330,19 @@
           }
         ]
       },
-      "origChars": 4337,
-      "minTargetChars": 1302,
-      "generatedContentChars": 2661,
-      "generatedTotalChars": 4375,
-      "pctOfOriginal": 61.4,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3687,
+      "generatedTotalChars": 5401,
+      "pctOfOriginal": 33.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-40",
       "order": 40,
       "headline": "Singing as Wailing, Three Insatiables, and the Guarded Mind",
       "sectionScope": "AN 3.107 to AN 3.110 (Book of the Threes, Ch. 11: Awakening)",
-      "content": "These four short discourses shift from high insight to everyday restraint and mental care. They show how small habits of speech, indulgence, and attention protect or ruin a person's life.\n\nIn AN 3.107, the Buddha states how the Noble One's training (*ariyassa vinaya*, the discipline of awakened ones) views loud entertainment. Singing is seen as wailing, and dancing is seen as madness. Too much laughter that bares the teeth is seen as childish.\n\nThis does not mean a practitioner must be grim or cold. The Buddha advises giving up singing and dancing, and simply smiling when appropriately pleased. Calm, measured joy replaces noisy excitement.\n\nIn AN 3.108, the Buddha lists three indulgences (*paṭisevanā*, habitual pursuits) that never bring lasting satisfaction. They are sleep, drinking beer and wine, and sexual intercourse. No matter how often a person repeats them, the appetite returns.\n\nBecause these three never truly satisfy, chasing them keeps the mind hungry. Recognizing their endless loop helps a practitioner step back from compulsion.\n\nIn AN 3.109, the Buddha speaks to the lay supporter Anāthapiṇḍika about an unprotected mind (*arakkhita citta*, a mind left unguarded). When the mind is unprotected, deeds of body, speech, and mind are also unprotected. Unprotected deeds begin to fester (*avassuta*, soaked with greed and defilement) and eventually become rotten.\n\nThe Buddha illustrates this with a bungalow that has a bad roof. When the roof is poor, the roof peak, rafters, and walls are exposed to rain. They get soaked, fester, and rot away. In the same way, a person whose deeds are rotten will not have a good death.\n\nThe opposite is also true. When the mind is protected by mindfulness and restraint, bodily, verbal, and mental deeds are protected. Like a bungalow with a good roof, the structure stays dry and sound, leading to a good death.\n\nIn AN 3.110, the Buddha gives Anāthapiṇḍika a parallel teaching on the fallen mind (*byāpanna citta*, a mind corrupted or collapsed by ill will and negligence). When the mind falls, deeds of body, speech, and mind fall with it. Like a bungalow with a bad roof whose peak, rafters, and walls cave in, a fallen life ends poorly.\n\nWhen the mind is not fallen, deeds stay upright and intact. Just as a well-roofed bungalow stands firm without collapsing, an uncorrupted mind supports a peaceful and good death.",
+      "content": "These four short discourses in the Chapter on Awakening (*Sambodha Vagga*) shift from high insight to everyday restraint and mental care. They show how small habits of speech, indulgence, and attention protect or ruin a person's life.\n\nIn AN 3.107 (*Ruṇṇa Sutta*), the Buddha states how the Noble One's training (*ariyassa vinaya*, the discipline of awakened ones) views loud entertainment. Singing (*gīta*) is seen as wailing (*ruṇṇa*), and dancing (*nacca*) is seen as madness (*ummattaka*). Too much laughter that bares the teeth is seen as childishness (*komāraka*).\n\nThis does not mean a practitioner must be grim or cold. The Buddha advises cutting off singing and dancing, and simply smiling gently when appropriately pleased by something wholesome. Calm, measured joy replaces noisy excitement, and the commentary *Manorathapūraṇī* notes that such restraint keeps the senses steady.\n\nIn AN 3.108 (*Atitti Sutta*), the Buddha lists three indulgences (*paṭisevanā*, habitual pursuits) that never bring lasting satisfaction (*atitti*). They are sleep (*nidda*), drinking fermented and distilled liquor (*majjapāna*), and sexual intercourse (*methuna*). No matter how often a person repeats them, the appetite returns.\n\nBecause these three never truly satisfy, chasing them keeps the mind hungry and restless. Recognizing their endless loop helps a practitioner step back from compulsion. Classical Yoga teaches a similar lesson through *brahmacharya* (restraint) and *pratyāhāra* (turning the senses inward), noting that sensory indulgence only feeds craving instead of ending it.\n\nIn AN 3.109 (*Arakkhita Sutta*), the Buddha speaks at Sāvatthī to the lay supporter Anāthapiṇḍika about an unprotected mind (*arakkhita citta*, a mind left unguarded). When the mind is unprotected, deeds of body, speech, and mind are also unprotected. Unprotected deeds begin to fester (*avassuta*, soaked with greed and defilement) and eventually become rotten.\n\nThe Buddha illustrates this with a peaked-roof bungalow (*kūṭāgāra*, a house with a central roof ridge). When the roof is badly thatched, the roof peak, rafters, and walls are exposed to rain. They get soaked, fester, and rot away. In the same way, a person whose deeds are soaked with greed and rotten will not have a good death.\n\nThe opposite is also true. When the mind is protected by mindfulness and restraint, bodily, verbal, and mental deeds are protected. Like a bungalow with a well-thatched roof, the structure stays dry and sound, leading to a good death and a peaceful passing.\n\nIn AN 3.110 (*Byāpanna Sutta*), the Buddha gives Anāthapiṇḍika a parallel teaching on the fallen mind (*byāpanna citta*, a mind corrupted or collapsed by ill will and negligence). When the mind falls, deeds of body, speech, and mind fall with it. Like a bungalow with a bad roof whose peak, rafters, and walls cave in, a fallen life ends poorly. In *Manorathapūraṇī*, Buddhaghosa explains that a corrupted mind weakens the whole frame of conduct until it gives way.\n\nWhen the mind is not fallen, deeds stay upright and intact. Just as a well-roofed bungalow stands firm without collapsing, an uncorrupted mind supports a peaceful and good death. Stoicism likewise teaches that guarding the ruling center (*hēgemonikon*) is the root of right action, since speech and conduct collapse if the inner center fails.",
       "keyTerms": [
         {
           "term": "Ariyassa Vinaya (Training of the Noble One)",
@@ -3403,12 +3403,12 @@
           }
         }
       },
-      "origChars": 2950,
-      "minTargetChars": 885,
-      "generatedContentChars": 2382,
-      "generatedTotalChars": 4101,
-      "pctOfOriginal": 80.7,
-      "origBasis": "measured_web_source"
+      "origChars": 10938,
+      "minTargetChars": 3282,
+      "generatedContentChars": 3351,
+      "generatedTotalChars": 5070,
+      "pctOfOriginal": 30.6,
+      "origBasis": "calibrated_page_estimate"
     }
   ],
   "mindMap": {
@@ -3720,8 +3720,8 @@
       "explanation": "Intact seeds planted in rich soil and watered with moisture sprout and grow, whereas seeds burned in fire, ground to ash, and winnowed in the wind can never sprout again. The Buddha uses this image in two ways: actions rooted in greed, hate, and delusion are like live seeds watered by craving in the field of kamma, while uprooting those three poisons burns the seeds so suffering cannot regrow."
     }
   ],
-  "actualChars": 311200,
-  "contentChars": 191700,
-  "pctOfOriginal": 43.8,
-  "totalPctOfOriginal": 71.1
+  "actualChars": 318414,
+  "contentChars": 198714,
+  "pctOfOriginal": 45.4,
+  "totalPctOfOriginal": 72.8
 }

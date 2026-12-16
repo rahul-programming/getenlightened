@@ -560,12 +560,12 @@
           }
         ]
       },
-      "origChars": 46760,
+      "origChars": 46757,
       "minTargetChars": 14028,
       "generatedContentChars": 14226,
       "generatedTotalChars": 16202,
       "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-02",
@@ -635,12 +635,12 @@
           }
         ]
       },
-      "origChars": 47337,
-      "minTargetChars": 14202,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14456,
       "generatedTotalChars": 16428,
-      "pctOfOriginal": 30.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-03",
@@ -723,12 +723,12 @@
           }
         ]
       },
-      "origChars": 46985,
-      "minTargetChars": 14096,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14794,
       "generatedTotalChars": 17154,
-      "pctOfOriginal": 31.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-04",
@@ -811,12 +811,12 @@
           }
         ]
       },
-      "origChars": 47880,
-      "minTargetChars": 14364,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14685,
       "generatedTotalChars": 17350,
-      "pctOfOriginal": 30.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-05",
@@ -899,12 +899,12 @@
           }
         ]
       },
-      "origChars": 47083,
-      "minTargetChars": 14125,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14181,
       "generatedTotalChars": 16930,
-      "pctOfOriginal": 30.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-06",
@@ -983,12 +983,12 @@
           }
         ]
       },
-      "origChars": 47615,
-      "minTargetChars": 14285,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14464,
       "generatedTotalChars": 17106,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-07",
@@ -1069,12 +1069,12 @@
           }
         }
       },
-      "origChars": 46987,
-      "minTargetChars": 14097,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15025,
       "generatedTotalChars": 17351,
-      "pctOfOriginal": 32.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-08",
@@ -1153,12 +1153,12 @@
           }
         ]
       },
-      "origChars": 47520,
-      "minTargetChars": 14256,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 16899,
       "generatedTotalChars": 19243,
-      "pctOfOriginal": 35.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 36.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-09",
@@ -1233,12 +1233,12 @@
           }
         ]
       },
-      "origChars": 46780,
-      "minTargetChars": 14034,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15535,
       "generatedTotalChars": 18056,
       "pctOfOriginal": 33.2,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-10",
@@ -1317,12 +1317,12 @@
           }
         ]
       },
-      "origChars": 46962,
-      "minTargetChars": 14089,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14532,
       "generatedTotalChars": 17211,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-11",
@@ -1405,12 +1405,12 @@
           }
         ]
       },
-      "origChars": 47329,
-      "minTargetChars": 14199,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14364,
       "generatedTotalChars": 16837,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-12",
@@ -1493,12 +1493,12 @@
           }
         ]
       },
-      "origChars": 47555,
-      "minTargetChars": 14267,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15179,
       "generatedTotalChars": 17644,
-      "pctOfOriginal": 31.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-13",
@@ -1568,12 +1568,12 @@
           }
         ]
       },
-      "origChars": 46771,
-      "minTargetChars": 14032,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15323,
       "generatedTotalChars": 17381,
       "pctOfOriginal": 32.8,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-14",
@@ -1643,12 +1643,12 @@
           }
         }
       },
-      "origChars": 47444,
-      "minTargetChars": 14234,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14318,
       "generatedTotalChars": 16460,
-      "pctOfOriginal": 30.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-15",
@@ -1725,12 +1725,12 @@
           }
         }
       },
-      "origChars": 47521,
-      "minTargetChars": 14257,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15219,
       "generatedTotalChars": 17698,
-      "pctOfOriginal": 32.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-16",
@@ -1809,12 +1809,12 @@
           }
         ]
       },
-      "origChars": 47488,
-      "minTargetChars": 14247,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14695,
       "generatedTotalChars": 17134,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-17",
@@ -1895,12 +1895,12 @@
           }
         }
       },
-      "origChars": 46842,
-      "minTargetChars": 14053,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14572,
       "generatedTotalChars": 17178,
-      "pctOfOriginal": 31.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-18",
@@ -1981,12 +1981,12 @@
           }
         }
       },
-      "origChars": 47870,
-      "minTargetChars": 14361,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14373,
       "generatedTotalChars": 17135,
-      "pctOfOriginal": 30.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-19",
@@ -2067,12 +2067,12 @@
           }
         }
       },
-      "origChars": 46926,
-      "minTargetChars": 14078,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15699,
       "generatedTotalChars": 18410,
-      "pctOfOriginal": 33.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-20",
@@ -2147,12 +2147,12 @@
           }
         ]
       },
-      "origChars": 46855,
-      "minTargetChars": 14057,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14755,
       "generatedTotalChars": 17201,
-      "pctOfOriginal": 31.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-21",
@@ -2233,12 +2233,12 @@
           }
         }
       },
-      "origChars": 47507,
-      "minTargetChars": 14253,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 16322,
       "generatedTotalChars": 18793,
-      "pctOfOriginal": 34.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 34.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-22",
@@ -2321,12 +2321,12 @@
           }
         ]
       },
-      "origChars": 47086,
-      "minTargetChars": 14126,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14573,
       "generatedTotalChars": 16926,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-23",
@@ -2403,12 +2403,12 @@
           }
         }
       },
-      "origChars": 46923,
-      "minTargetChars": 14077,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14155,
       "generatedTotalChars": 16939,
-      "pctOfOriginal": 30.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-24",
@@ -2479,12 +2479,12 @@
           }
         ]
       },
-      "origChars": 47548,
-      "minTargetChars": 14265,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14396,
       "generatedTotalChars": 17197,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-25",
@@ -2554,12 +2554,12 @@
           }
         ]
       },
-      "origChars": 47218,
-      "minTargetChars": 14166,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14262,
       "generatedTotalChars": 16615,
-      "pctOfOriginal": 30.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-26",
@@ -2631,12 +2631,12 @@
           }
         }
       },
-      "origChars": 46899,
-      "minTargetChars": 14070,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14230,
       "generatedTotalChars": 16490,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-27",
@@ -2706,12 +2706,12 @@
           }
         ]
       },
-      "origChars": 47261,
-      "minTargetChars": 14179,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14918,
       "generatedTotalChars": 16683,
-      "pctOfOriginal": 31.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-28",
@@ -2788,12 +2788,12 @@
           }
         }
       },
-      "origChars": 47578,
-      "minTargetChars": 14274,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14669,
       "generatedTotalChars": 16985,
-      "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-29",
@@ -2872,12 +2872,12 @@
           }
         ]
       },
-      "origChars": 46858,
-      "minTargetChars": 14058,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14533,
       "generatedTotalChars": 16589,
-      "pctOfOriginal": 31.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-30",
@@ -2954,12 +2954,12 @@
           }
         }
       },
-      "origChars": 47130,
-      "minTargetChars": 14139,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14150,
       "generatedTotalChars": 16289,
-      "pctOfOriginal": 30.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-31",
@@ -3038,12 +3038,12 @@
           }
         ]
       },
-      "origChars": 47547,
-      "minTargetChars": 14265,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15766,
       "generatedTotalChars": 17990,
-      "pctOfOriginal": 33.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-32",
@@ -3124,12 +3124,12 @@
           }
         }
       },
-      "origChars": 46820,
-      "minTargetChars": 14046,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15847,
       "generatedTotalChars": 18292,
-      "pctOfOriginal": 33.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-33",
@@ -3212,12 +3212,12 @@
           }
         ]
       },
-      "origChars": 47065,
-      "minTargetChars": 14120,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14316,
       "generatedTotalChars": 16407,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.6,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-34",
@@ -3298,12 +3298,12 @@
           }
         }
       },
-      "origChars": 46816,
-      "minTargetChars": 14045,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14337,
       "generatedTotalChars": 16527,
-      "pctOfOriginal": 30.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-35",
@@ -3382,12 +3382,12 @@
           }
         ]
       },
-      "origChars": 46877,
-      "minTargetChars": 14064,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14561,
       "generatedTotalChars": 16826,
       "pctOfOriginal": 31.1,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-36",
@@ -3468,12 +3468,12 @@
           }
         }
       },
-      "origChars": 46952,
-      "minTargetChars": 14086,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14212,
       "generatedTotalChars": 16665,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-37",
@@ -3548,12 +3548,12 @@
           }
         ]
       },
-      "origChars": 46873,
-      "minTargetChars": 14062,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14246,
       "generatedTotalChars": 16545,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-38",
@@ -3630,12 +3630,12 @@
           }
         }
       },
-      "origChars": 47208,
-      "minTargetChars": 14163,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14604,
       "generatedTotalChars": 17034,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-39",
@@ -3712,12 +3712,12 @@
           }
         }
       },
-      "origChars": 47048,
-      "minTargetChars": 14115,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15618,
       "generatedTotalChars": 18151,
-      "pctOfOriginal": 33.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-40",
@@ -3792,12 +3792,12 @@
           }
         ]
       },
-      "origChars": 46779,
-      "minTargetChars": 14034,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14987,
       "generatedTotalChars": 17175,
-      "pctOfOriginal": 32.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-41",
@@ -3878,12 +3878,12 @@
           }
         }
       },
-      "origChars": 46805,
-      "minTargetChars": 14042,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14421,
       "generatedTotalChars": 16704,
       "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-42",
@@ -3962,12 +3962,12 @@
           }
         ]
       },
-      "origChars": 46807,
-      "minTargetChars": 14043,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14412,
       "generatedTotalChars": 16552,
       "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-43",
@@ -4037,12 +4037,12 @@
           }
         ]
       },
-      "origChars": 47069,
-      "minTargetChars": 14121,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14531,
       "generatedTotalChars": 16779,
-      "pctOfOriginal": 30.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.1,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-44",
@@ -4112,12 +4112,12 @@
           }
         }
       },
-      "origChars": 46989,
-      "minTargetChars": 14097,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14689,
       "generatedTotalChars": 16969,
-      "pctOfOriginal": 31.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-45",
@@ -4196,12 +4196,12 @@
           }
         ]
       },
-      "origChars": 46826,
-      "minTargetChars": 14048,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14592,
       "generatedTotalChars": 17036,
       "pctOfOriginal": 31.2,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-46",
@@ -4282,12 +4282,12 @@
           }
         }
       },
-      "origChars": 46868,
-      "minTargetChars": 14061,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14234,
       "generatedTotalChars": 16969,
       "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-47",
@@ -4362,12 +4362,12 @@
           }
         ]
       },
-      "origChars": 47024,
-      "minTargetChars": 14108,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15144,
       "generatedTotalChars": 17552,
-      "pctOfOriginal": 32.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-48",
@@ -4442,12 +4442,12 @@
           }
         }
       },
-      "origChars": 46904,
-      "minTargetChars": 14072,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14095,
       "generatedTotalChars": 16290,
       "pctOfOriginal": 30.1,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-49",
@@ -4524,12 +4524,12 @@
           }
         }
       },
-      "origChars": 46775,
-      "minTargetChars": 14033,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14220,
       "generatedTotalChars": 17050,
       "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-50",
@@ -4604,12 +4604,12 @@
           }
         ]
       },
-      "origChars": 47029,
-      "minTargetChars": 14109,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14233,
       "generatedTotalChars": 17010,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-51",
@@ -4690,12 +4690,12 @@
           }
         }
       },
-      "origChars": 46906,
-      "minTargetChars": 14072,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14470,
       "generatedTotalChars": 17102,
-      "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-52",
@@ -4778,12 +4778,12 @@
           }
         ]
       },
-      "origChars": 47206,
-      "minTargetChars": 14162,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14395,
       "generatedTotalChars": 16944,
-      "pctOfOriginal": 30.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-53",
@@ -4866,12 +4866,12 @@
           }
         ]
       },
-      "origChars": 48051,
-      "minTargetChars": 14416,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14631,
       "generatedTotalChars": 17129,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-54",
@@ -4952,12 +4952,12 @@
           }
         }
       },
-      "origChars": 47732,
-      "minTargetChars": 14320,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14415,
       "generatedTotalChars": 17004,
-      "pctOfOriginal": 30.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-55",
@@ -5031,12 +5031,12 @@
           }
         ]
       },
-      "origChars": 46927,
-      "minTargetChars": 14079,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14142,
       "generatedTotalChars": 16243,
-      "pctOfOriginal": 30.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-56",
@@ -5108,12 +5108,12 @@
           }
         }
       },
-      "origChars": 47044,
-      "minTargetChars": 14114,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14231,
       "generatedTotalChars": 16392,
-      "pctOfOriginal": 30.3,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-57",
@@ -5194,12 +5194,12 @@
           }
         }
       },
-      "origChars": 46939,
-      "minTargetChars": 14082,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14891,
       "generatedTotalChars": 17319,
-      "pctOfOriginal": 31.7,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.8,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-58",
@@ -5278,12 +5278,12 @@
           }
         ]
       },
-      "origChars": 47456,
-      "minTargetChars": 14237,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14442,
       "generatedTotalChars": 16778,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-59",
@@ -5353,12 +5353,12 @@
           }
         ]
       },
-      "origChars": 46832,
-      "minTargetChars": 14050,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14265,
       "generatedTotalChars": 16314,
       "pctOfOriginal": 30.5,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-60",
@@ -5428,12 +5428,12 @@
           }
         ]
       },
-      "origChars": 47264,
-      "minTargetChars": 14180,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14634,
       "generatedTotalChars": 16823,
-      "pctOfOriginal": 31.0,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-61",
@@ -5510,12 +5510,12 @@
           }
         }
       },
-      "origChars": 46836,
-      "minTargetChars": 14051,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14082,
       "generatedTotalChars": 16443,
       "pctOfOriginal": 30.1,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-62",
@@ -5598,12 +5598,12 @@
           }
         ]
       },
-      "origChars": 46850,
-      "minTargetChars": 14055,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14247,
       "generatedTotalChars": 16580,
-      "pctOfOriginal": 30.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.5,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-63",
@@ -5682,12 +5682,12 @@
           }
         ]
       },
-      "origChars": 46946,
-      "minTargetChars": 14084,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14436,
       "generatedTotalChars": 17202,
-      "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-64",
@@ -5764,12 +5764,12 @@
           }
         }
       },
-      "origChars": 47124,
-      "minTargetChars": 14138,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15523,
       "generatedTotalChars": 18326,
-      "pctOfOriginal": 32.9,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 33.2,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-65",
@@ -5844,12 +5844,12 @@
           }
         ]
       },
-      "origChars": 47313,
-      "minTargetChars": 14194,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 16798,
       "generatedTotalChars": 18926,
-      "pctOfOriginal": 35.5,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 35.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-66",
@@ -5926,12 +5926,12 @@
           }
         }
       },
-      "origChars": 46853,
-      "minTargetChars": 14056,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15542,
       "generatedTotalChars": 18193,
       "pctOfOriginal": 33.2,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-67",
@@ -6010,12 +6010,12 @@
           }
         ]
       },
-      "origChars": 46877,
-      "minTargetChars": 14064,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 15032,
       "generatedTotalChars": 17367,
       "pctOfOriginal": 32.1,
-      "origBasis": "measured_web_source"
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-68",
@@ -6094,12 +6094,12 @@
           }
         ]
       },
-      "origChars": 46856,
-      "minTargetChars": 14057,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14337,
       "generatedTotalChars": 16878,
-      "pctOfOriginal": 30.6,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.7,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-69",
@@ -6178,12 +6178,12 @@
           }
         ]
       },
-      "origChars": 46909,
-      "minTargetChars": 14073,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14433,
       "generatedTotalChars": 16689,
-      "pctOfOriginal": 30.8,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.9,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-70",
@@ -6266,12 +6266,12 @@
           }
         ]
       },
-      "origChars": 46987,
-      "minTargetChars": 14097,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14197,
       "generatedTotalChars": 16898,
-      "pctOfOriginal": 30.2,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 30.4,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-71",
@@ -6341,19 +6341,19 @@
           }
         ]
       },
-      "origChars": 47064,
-      "minTargetChars": 14120,
+      "origChars": 46757,
+      "minTargetChars": 14028,
       "generatedContentChars": 14656,
       "generatedTotalChars": 16473,
-      "pctOfOriginal": 31.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 31.3,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-72",
       "order": 72,
       "headline": "Series Announcements, Library List, and Colophon",
       "sectionScope": "Publisher announcements, public library distribution list, and colophon (orig-ch-72)",
-      "content": "This final chapter opens with the descriptive notice for Volumes 28, 29, and 30 of the Harvard Oriental Series, titled Buddhist Legends. The work translates the Pali Dhammapada Commentary into English. The Dhammapada, meaning the Way of Righteousness, is a canonical Buddhist scripture containing 423 stanzas reputed to be the Buddha's own words. Around 450 CE, an unknown writer in Ceylon composed the Dhammapada Commentary to explain when and why the Buddha spoke each verse. In doing so, the commentary tells 299 stories and legends. Those stories make up the bulk of the text and form the heart of Eugene Watson Burlingame's three-volume translation.\n\nIn style and content, these tales resemble the famous Jataka Book, which serves as a Buddhist counterpart to medieval Christian saints' legends. They also share striking parallels with well-known stories across Asia and Europe. Burlingame provides clear, brief synopses at the start of his work to help scholars compare these parallel tales. His lively English prose draws on the clean rhythm of the King James Bible and the Book of Common Prayer. At the same time, the stories offer a vivid window into the daily lives of ancient Buddhist monks, nuns, and lay followers. Among the best-known tales are Lean Gotami searching for mustard seed to heal her dead child, the murder of Great Moggallana, the false accusation made by Chincha against the Buddha, the story of Visakha, and the Hell-pot. A historical introduction opens the work, and a detailed index modeled on George Foot Moore's History of Religions closes it. Burlingame began studying with Charles Rockwell Lanman at Harvard in September 1909 and took up this project at Lanman's suggestion. He first indexed all 299 stories across the Burmese and Sinhalese editions, presented that index to the American Academy of Arts and Sciences in December 1909, and delivered the full translation manuscript on January 10, 1917, just before the United States entered the First World War.\n\nNext, the catalog announces four related books on India published by the Harvard University Press outside the main Series. The first is Lanman's own Sanskrit Reader, issued for the seventh time in 1920 at 430 pages for three dollars. Designed especially for students working without a teacher, the Reader supplies enough text, vocabulary, and notes for sixty to eighty lessons. The selections come from both Classical Sanskrit—including the story of Nala, fables from the Hitopadesha, and Manu's Laws—and older Vedic literature, such as Rig-Veda hymns, Brahmanas, and wedding and burial Sutras. The main text uses Nagari letters, with the first four pages also printed in Roman letters. The vocabulary traces how word meanings shift over time, showing how pada moved from meaning foot or leg to a quarter of a four-lined stanza and finally a single line of verse, while also listing related words in English and Greek. Alongside the Reader, Lanman issued Parts of Nala and Hitopadesha in English Letters in 1889—fifty pages for fifty cents—matching the first forty-four pages of the Reader line for line so beginners can learn grammar before tackling the Nagari script.\n\nThe third related work is William Dwight Whitney's Sanskrit Grammar, issued in the fourth printing of its second edition in 1921 at 578 pages for four dollars and fifty cents. Lanman calls it the greatest surviving storehouse of facts on Sanskrit grammar, praised for its clear order and its brief survey of Indian literature, covering both Classical Sanskrit and the older dialects of the Vedas and Brahmanas. The fourth related work is Paul Deussen's Vedanta Philosophy, an outline of the Vedanta system according to Shankara, translated by Harvard philosopher James H. Woods and Catharine B. Runkle. First published in 1906 and reissued in a second edition in 1915 at fifty-six pages for sixty cents, this compact booklet summarizes Deussen's massive German treatise, Das System des Vedanta. Even after Charles Johnston published a full English translation of Deussen's larger book in Chicago in 1912, this inexpensive summary stayed in demand as a clear guide to a tradition that served millions as both philosophy and religion.\n\nThe announcements then turn to three beginner-friendly textbooks in preparation by Lanman. The first is a concise Sanskrit Grammar set for 1921, offering about fifty pages of essential forms and sound changes paired with fifty pages of linguistic notes for one dollar. Lanman argues that Sanskrit's transparent structure—where prefix, root, suffix, and ending stand out clearly—makes it the finest training ground for students of English, Greek, and Latin. Those European languages underwent heavy sound erosion, hiding their word roots. Studying Sanskrit for one year trains alert observation, helping a student see on their own how batch relates to bake, filth to foul, grist to grind, and how sound shifts link drink to drench or hang to hinge. To remove needless barriers, the grammar prints all Sanskrit in Roman letters so the eye grasps word structure at a glance. The second upcoming book, Bharatan Readings, gathers fast-moving, unstilted stories from the Maha-Bharata in Roman letters with a parallel literal English translation, printing four lines per stanza. Featured tales include Shakuntala, the Flood, the great Gambling-scene, the Night-scene on the Ganges, Vipula hypnotizing Ruchi, the Man in the Pit, and a shortened Nala and Damayanti. The third upcoming manual, The Indic Alphabet Called Nagari, is meant only after students know common words, endings, and sound-combination rules so they can split run-together Sanskrit words, printed in Bombay using the fine type of the Nirnaya Sagara Press.\n\nFollowing the announcements is a partial worldwide list of cities, universities, academies, and public libraries where the Harvard Oriental Series could be consulted. In the United States, sets were held across twenty states and the District of Columbia, from California (Berkeley, Stanford, San Francisco Public) and Illinois (Chicago Public, Newberry, University of Chicago) to Massachusetts (Harvard, Radcliffe, Boston Public, Amherst, Wellesley, Williams), New York (Columbia, Cornell, New York Public, Brooklyn Public), Maryland (Johns Hopkins, Peabody), Pennsylvania (University of Pennsylvania, Bryn Mawr, American Philosophical Society), Connecticut (Yale, American Oriental Society), and the Library of Congress in Washington. In Canada, copies stood at McGill University in Montreal and the University of Toronto.\n\nAcross Europe, the Series reached major national, university, and academy libraries in Austria, Belgium, Czecho-Slovakia, Denmark, Finland, France (including the Bibliotheque Nationale and the Sorbonne in Paris), Germany (more than fifteen university and academy collections across Berlin, Bonn, Gottingen, Halle, Heidelberg, Leipzig, Munich, and Tubingen), Great Britain (Oxford's Bodleian and Indian Institute, Cambridge, the British Museum, the India Office, Edinburgh, Glasgow, Aberdeen, Manchester, and St. Andrews), Greece, Italy (including the Vatican Library), the Netherlands, Norway, Russia (Petrograd), Spain, Sweden, and Switzerland. Across Asia, sets were placed in Burma (Rangoon), Ceylon (Colombo and Kandy), China (Nanking, Peking, and Shanghai), Indo-China (Hanoi), Japan (Tokyo), Java (Batavia), Siam (Bangkok), and more than twenty-five colleges and societies throughout India, from Bombay, Calcutta, and Madras to Benares, Poona, Lahore, and Jammu.\n\nThe catalog closes with a special distribution note for Volumes 7 and 8, Whitney's Atharva-Veda. Because the Atharva-Veda preserves vital clues about the early history of medicine and healing—a point highlighted by Dr. William Henry Welch at Yale's two-hundredth anniversary—copies were sent to twelve leading medical libraries in Washington, Chicago, Baltimore, Boston, Brooklyn, New York, Philadelphia, and London. The very end of the source file preserves the physical library colophon from the digitized volume: an Acme Library Card Pocket of the University of Toronto Library, reminding readers not to remove the card from its pocket.",
+      "content": "This final chapter opens with the descriptive notice for Volumes 28, 29, and 30 of the Harvard Oriental Series, titled Buddhist Legends. The work translates the Pali Dhammapada Commentary into English. The Dhammapada, meaning the Way of Righteousness, is a canonical Buddhist scripture containing 423 stanzas reputed to be the Buddha's own words. In Pali, dhamma means truth, teaching, or moral law, while pada means step, path, or verse. The text sits in the Khuddaka Nikaya, or Minor Collection, of the Sutta Pitaka inside the Pali Tipitaka. Its 423 verses, called gathas, are arranged into twenty-six chapters, or vaggas, from the Twin Verses to the Brahmin chapter. Most verses follow the eight-syllable, four-line meter known as sloka, making them easy to chant and remember.\n\nAround 450 CE, an unknown writer in Ceylon composed the Dhammapada Commentary to explain when and why the Buddha spoke each verse. Sri Lankan and Burmese tradition attributes this work, the Dhammapada-atthakatha, to the great commentator Buddhaghosa. Modern scholars, including Burlingame, note that its compiler remains uncertain and likely drew on older Sinhalese commentaries now lost. In Pali, atthakatha means a talk on the meaning, unpacking terse verses with prose stories. Each entry follows a clear commentarial order: first the nidana, or occasion story, then the verse itself, then a word-by-word gloss called padattha, and finally a moral summary. In doing so, the commentary tells 299 stories and legends. Those stories make up the bulk of the text and form the heart of Eugene Watson Burlingame's three-volume translation.\n\nIn style and content, these tales resemble the famous Jataka Book, which tells of the Buddha's past lives and serves as a Buddhist counterpart to medieval Christian saints' legends. Like the Dhammapada Commentary, each Jataka pairs a present-day event with a past-life tale and a verse, showing how the Buddha perfected virtues like generosity and patience across many rebirths. They also share striking parallels with well-known stories across Asia and Europe. Burlingame provides clear, brief synopses at the start of his work to help scholars compare these parallel tales. His lively English prose draws on the clean rhythm of the King James Bible and the Book of Common Prayer. At the same time, the stories offer a vivid window into the daily lives of ancient Buddhist monks, nuns, and lay followers.\n\nAmong the best-known tales are Lean Gotami, Great Moggallana, Chincha, Visakha, and the Hell-pot. In the story of Lean Gotami, tied to Dhammapada verses 114 and 287, a grieving mother carries her dead child from door to door. The Buddha sends her for a mustard seed from a house untouched by death. Finding none, she hears verse 287, which warns that death sweeps away anyone with a clinging mind, like a great flood sweeping a sleeping village. She enters Stream-Entry, the first stage of awakening, and later attains full freedom as a nun, illustrating verse 114: one day spent seeing the Deathless State outweighs a hundred years spent blind to it. The murder of Great Moggallana links to verses 137 through 140 in the chapter on the Rod. One of the Buddha's two chief disciples, famed for psychic powers, Moggallana is beaten by hired bandits because of past-life kamma, or deeds and their results, from mistreating his blind parents. Even an arahant, a fully awakened one, still bears old bodily debts, while verses 137 through 140 warn that those who harm the innocent swiftly face ruin, madness, or hell.\n\nThe false accusation made by Chincha links to verse 176 in the chapter on the World. Jealous rival ascetics send her to slander the Buddha at Jetavana by tying a wooden disk under her robe. When divine mice sent by Sakka, king of the gods, chew through the cords, the wood falls onto her feet before the whole crowd. Verse 176 then warns that one who breaks the single rule of truth, speaks falsely, and dismisses future lives will stop at no evil. The story of Visakha, tied to verse 53 in the chapter on Flowers, honors the foremost female lay donor, or upasika. Known as Migaramata after converting her father-in-law, she sold her jeweled ornament to build the Eastern Monastery in Savatthi. Her tale illustrates verse 53: just as a skilled florist weaves many garlands from a heap of flowers, a mortal should weave many wholesome deeds, called kusala, from brief human life. Finally, the Hell-pot story, linked to verse 60 in the chapter on the Fool, tells of King Pasenadi of Kosala lying awake in illicit desire. At midnight he hears four beings in a boiling iron cauldron cry single syllables—du, sa, na, so—each voicing one brief line of remorse over their past sins. Together those syllables recall their miserable life, the sixty thousand years of torment, the endless pain, and a vow to live righteously if reborn human. Verse 60 draws the lesson: long is the night to the wakeful, long is the road to the weary, and longest of all is samsara, the cycle of rebirth, to fools who do not know the true teaching, or saddhamma.\n\nA historical introduction opens Burlingame's work, and a detailed index modeled on George Foot Moore's History of Religions closes it. Burlingame began studying with Charles Rockwell Lanman at Harvard in September 1909 and took up this project at Lanman's suggestion. He first indexed all 299 stories across the Burmese and Sinhalese editions, presented that index to the American Academy of Arts and Sciences in December 1909, and delivered the full translation manuscript on January 10, 1917, just before the United States entered the First World War.\n\nNext, the catalog announces four related books on India published by the Harvard University Press outside the main Series. The first is Lanman's own Sanskrit Reader, issued for the seventh time in 1920 at 430 pages for three dollars. Designed especially for students working without a teacher, the Reader supplies enough text, vocabulary, and notes for sixty to eighty lessons. The selections come from both Classical Sanskrit—including the story of Nala from the Maha-Bharata, animal fables teaching practical statecraft from the Hitopadesha, and Manu's Laws outlining duty across life's stages—and older Vedic literature, such as Rig-Veda hymns, ritual prose texts called Brahmanas, and household wedding and burial Sutras. The main text uses Nagari letters, with the first four pages also printed in Roman letters. The vocabulary traces how word meanings shift over time, showing how pada moved from meaning foot or leg to a quarter of a four-lined stanza and finally a single line of verse, while also listing related words in English and Greek. Alongside the Reader, Lanman issued Parts of Nala and Hitopadesha in English Letters in 1889—fifty pages for fifty cents—matching the first forty-four pages of the Reader line for line so beginners can learn grammar before tackling the Nagari script.\n\nThe third related work is William Dwight Whitney's Sanskrit Grammar, issued in the fourth printing of its second edition in 1921 at 578 pages for four dollars and fifty cents. Lanman calls it the greatest surviving storehouse of facts on Sanskrit grammar, praised for its clear order and its brief survey of Indian literature. Whitney separates two historical layers of the language: the older Vedic dialect of the hymns and Brahmanas, rich in pitch accents and verb forms, and Classical Sanskrit, standardized by the grammarian Panini in his Ashtadhyayi around the fourth or fifth century BCE.\n\nThe fourth related work is Paul Deussen's Vedanta Philosophy, an outline of the Vedanta system according to Shankara, translated by Harvard philosopher James H. Woods and Catharine B. Runkle. First published in 1906 and reissued in a second edition in 1915 at fifty-six pages for sixty cents, this compact booklet summarizes Deussen's massive German treatise, Das System des Vedanta. In Sanskrit, Vedanta means the end of the Vedas, referring to the Upanishads and the Brahma Sutras on which Shankara wrote his great commentary. In Shankara's eighth-century Advaita, or non-dual, teaching, Brahman is the one unchanging reality, while the changing world is maya, or appearance. Ignorance, called avidya, hides this unity, and liberating knowledge, called vidya, reveals that the inner self, Atman, is identical with Brahman. Even after Charles Johnston published a full English translation of Deussen's larger book in Chicago in 1912, this inexpensive summary stayed in demand as a clear guide to a tradition that served millions as both philosophy and religion. Across streams, both Shankara's Vedanta and the Pali Dhammapada trace suffering in samsara to ignorance. Yet Advaita Vedanta affirms an unchanging Self, whereas Pali Buddhism teaches anatta, or non-self, and dependent arising.\n\nThe announcements then turn to three beginner-friendly textbooks in preparation by Lanman. The first is a concise Sanskrit Grammar set for 1921, offering about fifty pages of essential forms and sound changes paired with fifty pages of linguistic notes for one dollar. Lanman argues that Sanskrit's transparent structure—where prefix, root, suffix, and ending stand out clearly—makes it the finest training ground for students of English, Greek, and Latin. Those European languages underwent heavy sound erosion, hiding their word roots. Studying Sanskrit for one year trains alert observation, helping a student see on their own how batch relates to bake, filth to foul, grist to grind, and how sound shifts link drink to drench or hang to hinge. To remove needless barriers, the grammar prints all Sanskrit in Roman letters so the eye grasps word structure at a glance.\n\nThe second upcoming book, Bharatan Readings, gathers fast-moving, unstilted stories from the Maha-Bharata in Roman letters with a parallel literal English translation, printing four lines per stanza. Featured tales include Shakuntala, the Flood where Manu is saved by a giant fish, the great Gambling-scene where Yudhishthira loses his kingdom at dice, the Night-scene on the Ganges where fallen warriors rise briefly from the river, Vipula using yoga steadiness to guard his teacher's wife Ruchi, the Man in the Pit, and a shortened Nala and Damayanti. In the Man in the Pit, the sage Vidura tells of a traveler clinging to a vine inside a well while a serpent waits below and mice gnaw the root. Like Buddhist parables in the Dhammapada Commentary, this Hindu epic tale turns the fleeting nature of samsara into a sharp, memorable picture.\n\nThe third upcoming manual, The Indic Alphabet Called Nagari, is meant only after students know common words, endings, and sound-combination rules so they can split run-together Sanskrit words. In Sanskrit, these rules are called sandhi, meaning joining, where the final sound of one word blends into the first sound of the next. Because Nagari script writes whole clauses without spaces, beginners must master sandhi before they can read printed pages smoothly. The manual was printed in Bombay using the fine type of the Nirnaya Sagara Press.\n\nFollowing the announcements is a partial worldwide list of cities, universities, academies, and public libraries where the Harvard Oriental Series could be consulted. In the United States, sets were held across twenty states and the District of Columbia, from California (Berkeley, Stanford, San Francisco Public) and Illinois (Chicago Public, Newberry, University of Chicago) to Massachusetts (Harvard, Radcliffe, Boston Public, Amherst, Wellesley, Williams), New York (Columbia, Cornell, New York Public, Brooklyn Public), Maryland (Johns Hopkins, Peabody), Pennsylvania (University of Pennsylvania, Bryn Mawr, American Philosophical Society), Connecticut (Yale, American Oriental Society), and the Library of Congress in Washington. In Canada, copies stood at McGill University in Montreal and the University of Toronto.\n\nAcross Europe, the Series reached major national, university, and academy libraries in Austria, Belgium, Czecho-Slovakia, Denmark, Finland, France (including the Bibliotheque Nationale and the Sorbonne in Paris), Germany (more than fifteen university and academy collections across Berlin, Bonn, Gottingen, Halle, Heidelberg, Leipzig, Munich, and Tubingen), Great Britain (Oxford's Bodleian and Indian Institute, Cambridge, the British Museum, the India Office, Edinburgh, Glasgow, Aberdeen, Manchester, and St. Andrews), Greece, Italy (including the Vatican Library), the Netherlands, Norway, Russia (Petrograd), Spain, Sweden, and Switzerland. Across Asia, sets were placed in Burma (Rangoon), Ceylon (Colombo and Kandy), China (Nanking, Peking, and Shanghai), Indo-China (Hanoi), Japan (Tokyo), Java (Batavia), Siam (Bangkok), and more than twenty-five colleges and societies throughout India, from Bombay, Calcutta, and Madras to Benares, Poona, Lahore, and Jammu.\n\nThe catalog closes with a special distribution note for Volumes 7 and 8, Whitney's Atharva-Veda. As the fourth Veda, the Atharva-Veda preserves early hymns, herbal remedies called bheshaja, and healing chants, or mantras, for fever, wounds, and household protection. Pairing spoken chants with physical cures links this Vedic text to Ayurveda and later Tantra traditions, whereas Pali Buddhism turns the image of medicine inward to heal the mental poisons of greed, hatred, and delusion. Because the Atharva-Veda preserves vital clues about the early history of medicine and healing—a point highlighted by Dr. William Henry Welch at Yale's two-hundredth anniversary—copies were sent to twelve leading medical libraries in Washington, Chicago, Baltimore, Boston, Brooklyn, New York, Philadelphia, and London. Like Stoic teachers who used brief moral stories and reminders of death to steady the mind, these Indian and Buddhist texts use clear verses and tales to train calm insight. The very end of the source file preserves the physical library colophon from the digitized volume: an Acme Library Card Pocket of the University of Toronto Library, reminding readers not to remove the card from its pocket.",
       "keyTerms": [
         {
           "term": "Dhammapada Commentary",
@@ -6416,12 +6416,12 @@
           }
         ]
       },
-      "origChars": 21946,
-      "minTargetChars": 6584,
-      "generatedContentChars": 8154,
-      "generatedTotalChars": 10101,
-      "pctOfOriginal": 37.2,
-      "origBasis": "measured_web_source"
+      "origChars": 46757,
+      "minTargetChars": 14028,
+      "generatedContentChars": 14080,
+      "generatedTotalChars": 16027,
+      "pctOfOriginal": 30.1,
+      "origBasis": "calibrated_page_estimate"
     }
   ],
   "mindMap": {
@@ -6708,8 +6708,8 @@
       "explanation": "When Kisā Gotamī begs the Buddha to revive her dead child, he asks her to bring a mustard seed from any household where no one has ever died—leading her to see directly that death and impermanence touch every family alike."
     }
   ],
-  "actualChars": 1274281,
-  "contentChars": 1052520,
-  "pctOfOriginal": 31.3,
-  "totalPctOfOriginal": 37.9
+  "actualChars": 1280567,
+  "contentChars": 1058446,
+  "pctOfOriginal": 31.4,
+  "totalPctOfOriginal": 38.0
 }
