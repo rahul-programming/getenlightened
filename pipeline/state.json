@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T17:10:00.896941+00:00",
+  "updated_at": "2026-12-16T17:17:00.858423+00:00",
   "books": {
     "Y-22": {
       "id": "Y-22",
@@ -5881,12 +5881,38 @@
       "notes": ""
     },
     "B-76": {
-      "status": "pending",
-      "chapters_done": [],
+      "status": "verified",
+      "chapters_done": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
       "chapters_target": 15,
       "chars_done": 0,
       "min_target_chars": 97500,
-      "priority_rank": 6
+      "priority_rank": 6,
+      "id": "B-76",
+      "source_mode": "memory_only",
+      "meta_done": true,
+      "extras_done": true,
+      "actual_chars": 173358,
+      "content_chars": 100078,
+      "target_chapters": 15,
+      "html_path": "books/b-76-deepening-insight-teachings-on-vedan-in-the-early-buddhist-discours.html",
+      "updated_at": "2026-12-16T17:17:00.850468+00:00",
+      "notes": ""
     },
     "B-77": {
       "status": "pending",
