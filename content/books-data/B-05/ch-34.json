@@ -1,0 +1,65 @@
+{
+  "id": "ch-34",
+  "order": 34,
+  "headline": "Three Fields, the Vajjian Monk, and Entering the Threefold Training",
+  "sectionScope": "AN 3.83 to AN 3.86 (Book of the Threes, Ch. 9: Ascetics)",
+  "content": "These four discourses turn the threefold training from an ideal into a practical, encouraging path. They show how the entire monastic code fits inside three simple areas, how overwhelmed beginners can start without fear, and how partial practice still yields real freedom.\n\nIn AN 3.83, the Buddha compares a practitioner to a farmer. A farmer has three main duties: first, plough and till the field well; next, plant seeds in the right season; and finally, irrigate and drain the field at the proper time. In the same way, a mendicant has three main duties: training in the higher ethics (adhisīla), the higher mind (adhicitta), and the higher wisdom (adhipaññā). Just as a harvest depends on preparing the soil, sowing, and managing water in order, awakening grows when conduct, mental stillness, and insight support one another.\n\nAN 3.84 brings this principle to life in a personal meeting near Vesālī. A monk from the Vajjian clan comes to the Buddha feeling overwhelmed. Every two weeks, more than a hundred and fifty training rules (pātimokkha, the monastic code of conduct) are recited aloud, and he feels he cannot keep up with all of them. Rather than scolding him, the Buddha simplifies the task. He asks if the monk can train in just three things: higher ethics, higher mind, and higher wisdom. The Vajjian monk says yes, he can. The Buddha tells him to focus on those three. As he trains in them, greed (rāga), hate (dosa), and delusion (moha) will fall away, and he will stop doing anything unskillful. Following this advice, the monk practices the three trainings, lets go of those three root poisons, and overcomes unskillful behavior.\n\nIn AN 3.85, another mendicant asks what defines a \"trainee\" (sekha, a noble disciple still progressing toward full awakening). The Buddha answers directly: a trainee is someone who trains—specifically in higher ethics, higher mind, and higher wisdom. The closing verse describes the trajectory of this practice. Walking this straight road, the trainee first understands the ending of suffering, and liberating knowledge (aññā) follows in the same lifetime. Once the mental chains called fetters (saṃyojana) are broken, the freed mind knows directly: \"My freedom is unshakable.\"\n\nIn AN 3.86, the Buddha returns to those more than one hundred and fifty training rules and explains that every single one of them is contained within the threefold training. He then maps out four stages of attainment to show that progress is never wasted, even when a practitioner is still imperfect in some areas.\n\nAt the first level, a mendicant fulfills ethics, yet has only limited mental immersion (samādhi, steady focus) and limited wisdom. They may occasionally slip on minor rules and have to restore their standing, yet they stay rock-solid in the fundamental precepts of the spiritual life. By ending three fetters, they become a stream-enterer (sotāpanna), safe from lower rebirth and certain of awakening. At the second level, a mendicant with the same balance of fulfilled ethics and limited immersion and wisdom ends three fetters and weakens greed, hate, and delusion. They become a once-returner (sakadāgāmī), returning to this world only once more before ending suffering.\n\nAt the third level, a mendicant fulfills both ethics and mental immersion, while wisdom remains limited. Steady in the core precepts, they end the five lower fetters and become a non-returner (anāgāmī), reborn in a pure realm where they reach final extinguishment without coming back. At the fourth level, a mendicant fulfills ethics, immersion, and wisdom completely. They realize the undefiled freedom of heart and freedom by wisdom in this very life, ending all mental taints (āsava). The Buddha closes with a reassuring rule of cause and effect: partial practice brings partial success, full practice brings full success, and these training rules are never barren.",
+  "keyTerms": [
+    {
+      "term": "Pātimokkha (Training Rules)",
+      "meaning": "The code of over 150 monastic precepts recited fortnightly, all of which are summarized by the threefold training."
+    },
+    {
+      "term": "Sekha (Trainee)",
+      "meaning": "A noble practitioner on the path who actively trains in higher ethics, higher mind, and higher wisdom."
+    },
+    {
+      "term": "Saṃyojana (Fetters)",
+      "meaning": "Mental bonds such as greed, hate, delusion, and wrong views that tie beings to repeated suffering and rebirth."
+    },
+    {
+      "term": "Four Noble Attainments",
+      "meaning": "Stream-enterer, once-returner, non-returner, and perfected one—progressive stages of freedom based on ethics, immersion, and wisdom."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Abhyāsa and Vairāgya",
+      "relation": "Yoga pairs steady practice with non-attachment to uproot mental afflictions, matching AN 3.84's promise that the threefold training dissolves greed, hate, and delusion."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prokopē (Moral Progress)",
+      "relation": "Stoics recognize that learners make real, worthwhile progress before reaching sagehood, just as AN 3.86 affirms that partial mastery of the training still bears fruit."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Gradual Refining of Action, Energy, and Insight",
+      "relation": "Tantric systems often organize practice from outer conduct to inner concentration and liberating insight, mirroring the farmer's sequence of tilling, sowing, and irrigating in AN 3.83."
+    }
+  ],
+  "keyTakeaway": "All 150+ training rules boil down to ethics, mind, and wisdom, and every sincere step in them brings measurable freedom rather than wasted effort.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Stages of Progress in the Threefold Training (AN 3.86)",
+    "nodes": [
+      {
+        "label": "1. Stream-Enterer",
+        "sublabel": "Ethics fulfilled; 3 fetters ended"
+      },
+      {
+        "label": "2. Once-Returner",
+        "sublabel": "Ethics fulfilled; greed, hate, delusion weakened"
+      },
+      {
+        "label": "3. Non-Returner",
+        "sublabel": "Ethics & immersion fulfilled; 5 lower fetters ended"
+      },
+      {
+        "label": "4. Perfected One",
+        "sublabel": "Ethics, immersion & wisdom fulfilled; all taints ended"
+      }
+    ]
+  }
+}

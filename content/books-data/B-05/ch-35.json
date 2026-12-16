@@ -1,0 +1,69 @@
+{
+  "id": "ch-35",
+  "order": 35,
+  "headline": "Degrees of Freedom and Maturing in Ethics, Mind, and Wisdom",
+  "sectionScope": "AN 3.87 to AN 3.90 (Book of the Threes, Ch. 9: Ascetics)",
+  "content": "Every two weeks, monastics gather to recite over one hundred and fifty training rules (*pātimokkha*, the monastic code of conduct). In AN 3.87, the Buddha explains that every single rule fits inside three core trainings (*sikkhā*): the training in higher ethics (*adhisīla*), the training in the higher mind (*adhicitta*), and the training in higher wisdom (*adhipaññā*). Together, these three trainings form a complete path for anyone who desires deep self-knowledge.\n\nThe Buddha then shows how different levels of effort bring different degrees of freedom. First, consider someone who fulfills ethics completely, yet has only limited mental stillness (*samādhi*, steady, unified attention) and limited wisdom. They may slip on minor rules and later restore their standing, yet they stay firm in the fundamental rules of spiritual life. By ending the first three fetters (*saṃyojana*, mental bonds that tie beings to rebirth), they secure freedom within at most seven rebirths, two or three family rebirths, or just one human rebirth. If they also weaken greed, hate, and delusion, they become a once-returner (*sakadāgāmī*) who comes back to this world only once before ending suffering.\n\nNext, consider someone who fulfills both ethics and mental stillness, while their wisdom remains limited. Like the first person, they keep the core rules steady even if they occasionally stumble on minor ones. Because their stillness is strong, they cut the five lower fetters and become a non-returner (*anāgāmī*). They will not return to the sensual world and instead reach final peace in one of five ways: heading upstream to the highest pure realm (*Akaniṭṭha*), becoming extinguished between lives, upon landing, without extra effort, or with extra effort.\n\nFinally, consider someone who fulfills all three trainings: ethics, mental stillness, and wisdom. They realize the undefiled freedom of heart and freedom by wisdom right in this very life. Because all mental defilements (*āsava*, deep-rooted outflows of craving and ignorance) have ended, nothing binds them any longer. The Buddha concludes with a clear rule of cause and effect: partial practice brings partial success, and full practice brings full success. In no case are the training rules ever barren.\n\nIn AN 3.88, the Buddha repeats this exact teaching in reverse order, starting from the highest goal and stepping down. First comes full awakening in this very life through the ending of defilements. If a practitioner does not penetrate that far, the text steps down through the five kinds of non-returner, then the once-returner, the one-seeder, the family-to-family traveler, and the stream-enterer with at most seven rebirths. Telling the list from top to bottom highlights the same promise: every honest step along the three trainings produces real, reliable fruit.\n\nAN 3.89 defines each of the three trainings in concrete, practical terms. Higher ethics means living cleanly, following the monastic code, acting with dignity, going for alms in suitable places, and seeing danger even in the slightest fault. Higher mind means stepping back from sensual pleasures and unskillful mental states to enter and stay in the four absorptions (*jhāna*, progressively quieter states of meditative stillness). Higher wisdom means directly understanding the Four Noble Truths: suffering, its origin, its cessation, and the path leading to its cessation.\n\nAN 3.90 gives the same definitions for higher ethics and the four absorptions, then frames higher wisdom as living in direct freedom of heart and wisdom here and now. When a practitioner sits in open first-person awareness, noticing thoughts and impulses come and go without identifying with them, guarded senses and steady mindfulness protect that inner quiet. The sutta closes in verse, urging practitioners to be energetic, steadfast, and resolute in practicing absorption.\n\nThe closing verses describe a mind that has mastered every direction with limitless stillness: as before, so behind; as below, so above; as by day, so by night. Someone who walks this path is called a trainee on the path and one living a pure life. A wise one who reaches the very end of the path is called a Buddha. With the cessation of clinging consciousness and the ending of craving, the liberation of their heart is quiet and complete, like a lamp going out.",
+  "keyTerms": [
+    {
+      "term": "Three trainings (sikkhā)",
+      "meaning": "The complete Buddhist training framework consisting of higher ethics (adhisīla), higher mind or mental stillness (adhicitta), and higher wisdom (adhipaññā)."
+    },
+    {
+      "term": "Fetters (saṃyojana)",
+      "meaning": "Mental bonds, such as self-view, doubt, and sensual craving, that keep a person tied to the cycle of rebirth and suffering."
+    },
+    {
+      "term": "Absorption (jhāna)",
+      "meaning": "Four progressive states of deep meditative stillness entered by stepping away from sensual pleasures and unskillful thoughts."
+    },
+    {
+      "term": "Non-returner (anāgāmī)",
+      "meaning": "A practitioner who has fulfilled ethics and mental stillness and broken the five lower fetters, so they never return to the sensual world."
+    },
+    {
+      "term": "Defilements (āsava)",
+      "meaning": "Deep-rooted mental pollutants—sensual desire, craving for existence, and ignorance—whose complete ending brings liberation in this life."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Aṣṭāṅga Yoga (ethical restraints, concentration, and wisdom)",
+      "relation": "Both traditions organize liberation into an ordered sequence where ethical discipline (yama and niyama) stabilizes the mind for deep absorption (samādhi) and liberating insight."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prokopē (moral progress) and mastery of impressions",
+      "relation": "Stoicism agrees that partial discipline still yields real moral progress, though it focuses on rational assent rather than meditative absorptions and rebirth."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Upāyas (graduated means to realization)",
+      "relation": "Like the three trainings, Kashmir Shaivism recognizes different levels of readiness and practice, though it frames liberation as recognizing innate awareness rather than extinguishing consciousness."
+    }
+  ],
+  "keyTakeaway": "Every honest degree of training in ethics, mental stillness, and wisdom yields a matching degree of freedom, from fewer rebirths to complete liberation in this life.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Three Trainings and Degrees of Freedom",
+    "nodes": [
+      {
+        "label": "Higher Ethics (Adhisīla)",
+        "sublabel": "Restraint, clean conduct, guarding against faults"
+      },
+      {
+        "label": "Higher Mind (Adhicitta)",
+        "sublabel": "Seclusion from craving, four jhāna absorptions"
+      },
+      {
+        "label": "Higher Wisdom (Adhipaññā)",
+        "sublabel": "Four Noble Truths, ending of defilements"
+      },
+      {
+        "label": "Graduated Freedom",
+        "sublabel": "Stream-entry, non-return, or full awakening now"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ch-20",
+  "order": 20,
+  "headline": "Disgust with Harm, Speech Like Dung, Blindness, and Upside-Down Views",
+  "sectionScope": "AN 3.27 to AN 3.30 (Book of the Threes, Ch. 3: Individuals)",
+  "content": "These four discourses offer sharp, practical metaphors for judging character, speech, moral vision, and how well we listen to spiritual teaching. Each sutta contrasts careless habits that lead to ruin with steady awareness that leads to peace.\n\nIn the first discourse (AN 3.27), the Buddha describes three people you meet and how to respond to them. The first is someone you should be disgusted by and avoid. This person is unethical, filthy in conduct, suspicious, and deceitful—claiming to be a spiritual practitioner while rotten and festering inside. Even if you never copy their behavior, their company ruins your reputation. They are like a snake living in a pile of dung: even if it does not bite you, its filth still rubs off on you.\n\nThe second person is irritable and bad-tempered, someone you should regard with equanimity (*upekkhā*, balanced detachment) while keeping your distance. Even gentle criticism makes them flare up with hostility and bitterness. The Buddha gives three vivid images for this reactivity: a festering sore that oozes more when hit with a stick or stone, a pale-moon ebony firebrand that sizzles and crackles when struck, and a sewer that stinks worse when stirred. You step back calmly so they do not insult or harm you.\n\nThe third person is ethical and of good character, whom you should closely associate with and attend. Even without imitating them, you earn a good reputation simply by keeping their company. As the closing verse repeats, inferior company pulls you downhill, equal company keeps you from falling, and following the best lifts you quickly.\n\nThe second discourse (AN 3.28) classifies people by their speech: speech like dung, speech like flowers, and speech like honey. Someone with speech like dung (*gūthabhāṇī*) is called as a witness before a council, assembly, family meeting, guild, or royal court. When asked what they know, they lie on purpose—claiming to know what they do not know, denying what they saw, and twisting the truth for themselves, for another, or for some trivial worldly gain.\n\nBy contrast, someone with speech like flowers (*pupphabhāṇī*) tells the exact truth in those same public and family settings. They say \"I don't know\" when they do not know, \"I know\" when they know, and accurately report what they did or did not see, refusing to lie for any selfish or trivial reason. Higher still is someone with speech like honey (*madhubhāṇī*). They give up harsh speech (*pharusāvācā*) and speak in a way that is mellow, pleasing to the ear, endearing, heartfelt, polite, and agreeable to others.\n\nThe third discourse (AN 3.29) uses eyesight to measure both practical skill and moral wisdom. The blind (*andha*) person lacks the vision to earn or grow material wealth, and also lacks the inner vision to tell skillful (*kusala*) qualities from unskillful (*akusala*) ones, blameless from blameworthy, or dark from bright. As the verse puts it, they neither earn suitable wealth nor make merit (*puñña*, wholesome goodness), holding a losing hand on both counts.\n\nThe one-eyed (*ekacakkhu*) person has sharp vision for making and growing money, yet lacks moral vision. Using both honest and crooked means—fraud, theft, and lies—they pile up wealth and chase sensual pleasures, which ruins them and leads to hell. Only the two-eyed (*dvicakkhu*) person has complete sight. They earn a living honestly through their own hard work, give generously with a peaceful heart, and reach a sorrow-free state, making them the companion to keep close.\n\nThe final discourse (AN 3.30) examines three kinds of listeners who regularly visit a monastery to hear the *Dhamma* (the teaching that is good in the beginning, middle, and end, and reveals a pure spiritual life). The person with upside-down wisdom (*avakujjapañña*) does not pay attention while sitting in the hall, nor reflect on the teaching after standing up. Like a pot tipped upside down, water pours straight off and nothing stays inside; even frequent visits leave them unable to learn.\n\nThe person with wisdom on their lap (*ucchaṅgapañña*) listens carefully to the beginning, middle, and end while seated, but drops the teaching the moment they stand up. They are like someone holding sesame, rice, sweets, and jujube fruit in their lap who rises without mindfulness (*sati*, clear present-moment awareness), scattering all the food on the ground. They grasp only the phrasing while seated, and their understanding vanishes when they leave.\n\nOnly the person with widespread wisdom (*puthupañña*) listens closely while seated and keeps reflecting on the teaching after rising. Like an upright pot that holds all the water poured into it, they remember the meaning with good intentions. Practicing in line with the teaching with a peaceful heart, they bring suffering to an end.",
+  "keyTerms": [
+    {
+      "term": "Upekkhā (Equanimity)",
+      "meaning": "Balanced, calm detachment toward irritable people so you neither react with anger nor invite harm."
+    },
+    {
+      "term": "Gūthabhāṇī, Pupphabhāṇī, Madhubhāṇī",
+      "meaning": "Speech like dung (deliberate lying), speech like flowers (truthful testimony), and speech like honey (gentle, heartfelt words)."
+    },
+    {
+      "term": "Dvicakkhu (The Two-Eyed Person)",
+      "meaning": "Someone who possesses both practical skill for honest livelihood and moral vision to tell skillful from unskillful qualities."
+    },
+    {
+      "term": "Avakujjapañña (Upside-Down Wisdom)",
+      "meaning": "A listener who hears the teaching without paying attention, like an overturned pot that cannot hold water."
+    },
+    {
+      "term": "Ucchaṅgapañña and Puthupañña",
+      "meaning": "Wisdom on the lap (remembered only while seated) versus widespread wisdom (retained and practiced after rising)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prosoche (Attention) and Precepts Put into Action",
+      "relation": "Epictetus similarly warns that hearing philosophy without applying it after leaving the lecture hall is useless—echoing the Buddha's distinction between wisdom on the lap and widespread wisdom."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Satya (Truthfulness) and Upekṣā (Equanimity)",
+      "relation": "Both traditions treat truthful, non-harming speech as foundational ethics and recommend equanimity toward harmful or disorderly people to protect inner stillness."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Adhikāra (Receptivity of the Vessel)",
+      "relation": "Classical Tantric texts also classify students by how well they hold teachings—comparing inattentive listeners to cracked or inverted vessels, much like the overturned pot in AN 3.30."
+    }
+  ],
+  "keyTakeaway": "True maturity requires honest, gentle speech, both practical and moral vision, and holding onto wisdom after you stand up and walk away.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Three Ways of Hearing the Teaching (AN 3.30)",
+    "comparison": {
+      "sideA": {
+        "title": "Failing to Hold Wisdom",
+        "items": [
+          "Upside-down pot: water drains off at once",
+          "Inattentive while seated and after rising",
+          "Food on lap: scatters when standing up",
+          "Grasps phrasing only; forgets in daily life"
+        ]
+      },
+      "sideB": {
+        "title": "Widespread Wisdom",
+        "items": [
+          "Upright pot: holds every drop of water",
+          "Applies mind while seated and after rising",
+          "Remembers meaning with best intentions",
+          "Practices the teaching to end suffering"
+        ]
+      }
+    }
+  }
+}

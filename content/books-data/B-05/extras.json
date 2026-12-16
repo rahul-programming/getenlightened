@@ -1,0 +1,311 @@
+{
+  "mindMap": {
+    "label": "The Numerical Discourses of the Buddha (*Aṅguttara Nikāya*)",
+    "description": "In open first-person awareness, these discourses serve as a clear mirror showing how suffering and freedom grow step by step from observable habits of attention, intention, speech, and conduct. Arranged in ascending numerical lists from ones to elevens, the text turns the path of awakening into practical, memorable patterns anyone can inspect right in lived experience.",
+    "children": [
+      {
+        "label": "The Trainable & Radiant Mind (Book of the Ones: AN 1.1–393)",
+        "description": "The Book of the Ones isolates single mental factors—such as wise attention, heedfulness, and loving-kindness—to show how one decisive habit shapes the entire trajectory of a life. It reveals that the mind is naturally radiant yet easily clouded by passing hindrances unless deliberately guarded and trained.",
+        "children": [
+          {
+            "label": "The Naturally Radiant Mind (Pabhassara Citta)",
+            "description": "In AN 1.49–52, the Buddha declares that the mind is naturally radiant (pabhassara), though defiled by passing greed, hate, and delusion. Buddhaghosa's Manorathapūraṇī identifies this with the clear baseline of bhavaṅga consciousness, a doctrine later echoed in Mahāyāna Buddha-nature and contrasted with Kashmir Shaivism's cosmic Śiva.",
+            "children": []
+          },
+          {
+            "label": "Wise vs. Unwise Attention (Yoniso Manasikāra)",
+            "description": "AN 1.11–20 and AN 1.306–315 show that unwise attention (ayoniso manasikāra) feeds the five hindrances, while wise attention—examining experience from its root—starves them and nourishes right view. This single shift in how awareness meets a thought parallels Stoic scrutiny of impressions before assent.",
+            "children": []
+          },
+          {
+            "label": "Finger-Snap of Loving-Kindness (Mettā)",
+            "description": "AN 1.53–55 teaches that cultivating a heart of loving-kindness for even the length of a finger-snap (accharāsaṅghāta) makes a practitioner worthy of offerings. Rather than demanding instant perfection, the text values brief, sincere moments of goodwill that redirect mental momentum.",
+            "children": []
+          },
+          {
+            "label": "Heedfulness & Good Friendship (Appamāda & Kalyāṇamittatā)",
+            "description": "Across AN 1.71–97, diligence (appamāda) and good friendship (kalyāṇamittatā) stand out as the foremost external and internal conditions for awakening. Bhikkhu Bodhi notes that early Buddhism treats inner cultivation as deeply relational, shaped by the companions and teachings we keep.",
+            "children": []
+          },
+          {
+            "label": "Foremost Disciples Across All Walks (Etadagga)",
+            "description": "AN 1.188–267 honors foremost monks, nuns, laymen, and laywomen for distinct strengths in wisdom, absorption (jhāna), generosity, and care. This affirms that awakening belongs to varied temperaments and social roles, bridging monastic renunciation and householder life.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Body Mindfulness & The Power of Pairs (AN 1.394–2.309)",
+        "description": "Moving from the end of the Ones into the Book of the Twos, the teaching pairs contrasting forces—fools against wise people, inner calm against restlessness, and literal meaning against interpretive meaning. Grounding awareness in the body and balancing paired qualities trains discernment in both meditation and community life.",
+        "children": [
+          {
+            "label": "Mindfulness of the Body & the Deathless",
+            "description": "AN 1.394–574 declares that those who neglect mindfulness of the body (kāyagatāsati) neglect the Deathless (amata), while those who cultivate it taste freedom. Anchoring attention in bodily sensations parallels Pātañjala Yoga's embodied steadiness while aiming at insight into impermanence.",
+            "children": []
+          },
+          {
+            "label": "Two Powers: Reflection & Cultivation",
+            "description": "In AN 2.11–20, the power of reflection (paṭisaṅkhānabala) weighs the harm of unskillful acts, while the power of cultivation (bhāvanābala) develops the seven awakening factors. Together with conscience (hiri) and prudence (ottappa), these two powers protect the mind from careless action.",
+            "children": []
+          },
+          {
+            "label": "Explicit vs. Interpretive Meaning (Nītattha & Neyyattha)",
+            "description": "AN 2.23–25 warns against confusing teachings whose meaning is already explicit (nītattha) with those requiring interpretation (neyyattha). This pair became a cornerstone of Buddhist hermeneutics, sparking lively commentarial debate over literalism and skillful pedagogy.",
+            "children": []
+          },
+          {
+            "label": "Two Kinds of Happiness & Generosity",
+            "description": "AN 2.64–76 and AN 2.141–150 contrast worldly pleasure with the happiness of renunciation, and material giving with the gift of the Dhamma. The Buddha consistently ranks inner calm and sharing liberating understanding above external possessions.",
+            "children": []
+          },
+          {
+            "label": "Serenity & Insight Together (Samatha & Vipassanā)",
+            "description": "In AN 2.30–31, serenity (samatha) tames lust to yield liberation of mind (cetovimutti), while insight (vipassanā) dismantles ignorance to yield liberation by wisdom (paññāvimutti). Both wings are required rather than treating calm or analysis as sufficient alone.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Character, Kamma, and the Threefold Root (Book of the Threes: AN 3.1–40)",
+        "description": "The opening chapters of the Book of the Threes map human character through triads of thought, speech, and bodily action. They show how intention drives kamma, why facing aging, sickness, and death sobers the mind, and how three governing principles keep conduct upright.",
+        "children": [
+          {
+            "label": "Three Marks of the Fool vs. the Wise",
+            "description": "AN 3.1–10 defines a fool not by social rank but by bad thinking, bad speech, and bad deeds, along with refusing to own mistakes. By contrast, the wise person recognizes faults, makes amends, and welcomes clear reasoning.",
+            "children": []
+          },
+          {
+            "label": "Precision of Conduct: The Chariot-Maker",
+            "description": "In AN 3.15 (King Pacetana), crookedness in body, speech, and mind makes a life wobble like a defective wheel. Defect-free conduct—supported by sense restraint, measured eating, and wakefulness—creates a balanced, reliable life.",
+            "children": []
+          },
+          {
+            "label": "Three Roots of Action & Burned Seeds",
+            "description": "AN 3.34 identifies greed, hate, and delusion as the three roots that generate binding kamma, whereas non-greed, non-hate, and non-delusion uproot future suffering like seeds burned in fire. This emphasis on intention parallels Stoic focus on moral choice over external fortune.",
+            "children": []
+          },
+          {
+            "label": "Messengers of the Gods (Aging, Sickness, Death)",
+            "description": "AN 3.36 and AN 3.39 depict aging, sickness, and death as three messengers reminding us that youth and health are borrowed. Heeding these messengers strips away intoxication with status and turns attention toward lasting peace.",
+            "children": []
+          },
+          {
+            "label": "Three Governing Principles (Adhipateyya)",
+            "description": "AN 3.40 teaches three anchors for ethical integrity: self-respect (attādhipateyya), respect for the wise world (lokādhipateyya), and respect for the Dhamma itself (dhammādhipateyya). Together they form an internal compass when external supervision is absent.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Verification, Dialogue, and True Nobility (Book of the Threes: AN 3.41–82)",
+        "description": "In the middle chapters of the Threes, the Buddha engages skeptics, brahmins, and rival ascetics, shifting spiritual authority from birth, ritual, or dogma to direct verification. He explains how conditioned things change, how craving fuels continued existence, and how anyone can test what reduces harm.",
+        "children": [
+          {
+            "label": "Three Marks of Conditioned Things (Saṅkhata)",
+            "description": "AN 3.47 states that every conditioned phenomenon displays three marks: arising, passing away, and change while it persists. Seeing this directly undercuts clinging to permanent states, marking early Buddhism's departure from eternalist metaphysics.",
+            "children": []
+          },
+          {
+            "label": "Cooling the Three Fires & True Brahminhood",
+            "description": "In AN 3.55–59, the Buddha redefines true nobility and the three sacred fires as cooling greed, hate, and delusion rather than tending ritual flames or claiming high birth. Ethical purity and jhāna insight replace hereditary privilege.",
+            "children": []
+          },
+          {
+            "label": "Testing by Direct Experience: The Kālāma Sutta",
+            "description": "AN 3.65 urges the Kālāmas not to accept teachings blindly on hearsay, scripture, or logic alone, but to test whether practices uproot greed, hate, and delusion in their own experience. Classical commentators like Buddhaghosa note this still assumes moral cause and effect rather than unguided relativism.",
+            "children": []
+          },
+          {
+            "label": "The Noble Sabbath & Experiential Confidence",
+            "description": "AN 3.70 and AN 3.75 contrast mechanical fasting with the Noble Sabbath (uposatha), which pairs ethical precepts with joyful recollection (anussati). This cultivates experiential confidence (aveccappasāda) rooted in verified inner change.",
+            "children": []
+          },
+          {
+            "label": "Craving Watering the Seed of Existence (Bhava)",
+            "description": "In AN 3.76–77, Ānanda and the Buddha explain that kamma is the field, consciousness is the seed, and craving is the moisture that sprouts continued existence (bhava). Drying up craving stops the cycle of rebirth at its root.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "The Threefold Training, Mental Breadth, and Awakening (Book of the Threes: AN 3.83–110)",
+        "description": "The closing chapters of our scope synthesize over 150 monastic rules into the threefold training of ethics, mind, and wisdom. Vivid similes of salt, gold panning, and a well-roofed house illustrate how patient purification transforms a narrow, reactive heart into an unshakable, awakened mind.",
+        "children": [
+          {
+            "label": "The Threefold Training (Sīla, Samādhi, Paññā)",
+            "description": "AN 3.83–90 condenses the entire path into higher ethics (adhisīla), higher mind (adhicitta), and higher wisdom (adhipaññā). Every sincere degree of mastery yields a matching degree of freedom from fetters, from stream-entry to full liberation.",
+            "children": []
+          },
+          {
+            "label": "The Lump of Salt & Mental Breadth",
+            "description": "In AN 3.100, a small bad deed overwhelms an undeveloped mind like a lump of salt ruining a small cup of water, yet barely affects a vast, loving heart like salt dissolved in the Ganges. Kamma thus operates dynamically with mental maturity rather than mechanically.",
+            "children": []
+          },
+          {
+            "label": "Refining the Mind Like Gold",
+            "description": "AN 3.101–102 compares meditation to panning and smelting gold: coarse bodily, verbal, and mental misconduct are washed away first, followed by subtler restlessness and clinging. Balanced effort—neither too tight nor too loose—makes the mind supple and bright.",
+            "children": []
+          },
+          {
+            "label": "Gratification, Drawback, and Escape",
+            "description": "AN 3.103–106 recounts how the Buddha awakened by seeing three aspects of the world: its gratification (assāda), its drawback or impermanence (ādīnava), and the escape from it (nissaraṇa) through releasing desire and greed.",
+            "children": []
+          },
+          {
+            "label": "The Guarded Mind Like a Well-Roofed House",
+            "description": "AN 3.109–110 closes the Book of the Threes by comparing an unguarded mind to a poorly roofed house whose rafters rot in the rain. Guarding awareness protects every bodily and verbal action from corruption until death.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "Wise Attention as the Root Filter (Yoniso Manasikāra)",
+      "content": "In AN 1.11–20 and AN 1.306–315, the Buddha points to how we direct attention as the single hinge between suffering and freedom. Unwise attention (ayoniso manasikāra) latches onto surface triggers of attraction, irritation, or doubt, feeding the five mental hindrances. Wise attention looks beneath the surface to see how a thought arises, changes, and depends on conditions. Because right view grows from wise attention, this mental filter determines whether daily experiences tighten craving or loosen it."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "The Lump of Salt and Mental Breadth",
+      "content": "In AN 3.100, the Buddha dismantles a rigid, fatalistic view of past deeds. The exact same harmful act feels crushing to a narrow, fearful, and untrained mind, just as a lump of salt makes a small cup of water undrinkable. Yet in a person whose heart is vast through ethical restraint and loving-kindness, that same fault is absorbed like salt dropped into the Ganges River. You cannot erase the past, but you can widen the vessel of awareness that carries it."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "Three Governing Principles (Adhipateyya)",
+      "content": "AN 3.40 offers a three-part compass for staying steady when tempted to cut corners. First is self-respect (attādhipateyya): refusing to betray your own dignity just because no one is watching. Second is respect for the wise world (lokādhipateyya): remembering that clear-eyed teachers and companions can see through excuses. Third is respect for the Dhamma (dhammādhipateyya): honoring truth and the path of freedom above personal comfort."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Gratification, Drawback, and Escape",
+      "content": "In AN 3.103–106, the Buddha explains the three-step lens that led to his own awakening. First, he honestly acknowledged gratification (assāda): worldly pleasures really do feel pleasant for a moment. Second, he saw the drawback (ādīnava): those pleasures are unstable, impermanent, and bring anxiety when they fade. Third, seeing both clearly revealed the escape (nissaraṇa)—simply letting go of desire and greed rather than fighting pleasure or pretending it is ugly."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "The Kālāma Criterion of Direct Testing",
+      "content": "When the Kālāmas are confused by rival preachers in AN 3.65, the Buddha gives them a practical test instead of another dogma. Do not accept a teaching merely from hearsay, tradition, scripture, logic, or respect for a teacher. Instead, test it in your own experience: does acting on this teaching increase greed, hate, and delusion, or does it cultivate contentment, goodwill, and clarity? Whatever consistently reduces harm and brings peace is worth adopting."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "The Naturally Radiant Mind (Pabhassara Citta)",
+      "content": "In AN 1.49–52, the Buddha states that the mind is naturally radiant (pabhassara), while greed, anger, and confusion are passing visitors that cloud it. An untaught person does not even notice this radiance and therefore fails to develop the mind. A trained person recognizes that defilements are adventitious rather than the mind's permanent core. That recognition makes mental cultivation possible because clarity is uncovered rather than manufactured from nothing."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "A Finger-Snap of Loving-Kindness (Accharāsaṅghāta)",
+      "content": "AN 1.53–55 measures the value of goodwill not by hours on a cushion, but by genuine sincerity. Even if someone develops a heart's release by loving-kindness (mettā) for the duration of a single finger-snap, the Buddha calls them worthy of support. Every brief moment of non-ill-will weakens entrenched habits of resentment. Small, repeated shifts in intention gradually reshape the entire stream of awareness."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Serenity and Insight Working Together",
+      "content": "AN 2.30–31 pairs two essential meditative strengths: serenity (samatha) and insight (vipassanā). Developing serenity steadies the mind and washes away lust, resulting in liberation of mind (cetovimutti). Developing insight penetrates how things arise and pass, dissolving ignorance and yielding liberation by wisdom (paññāvimutti). The discourses treat both as complementary partners rather than rival paths."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "Three Marks of Conditioned Things (Saṅkhata)",
+      "content": "In AN 3.47, the Buddha summarizes every conditioned phenomenon with three observable traits. First, its arising is evident; second, its vanishing is evident; third, change while it persists is evident. Nothing built out of causes—whether a mood, a body, or a stellar system—stands still for two consecutive moments. Recognizing these three marks loosens the habit of clinging to passing states as a permanent self."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Craving as Moisture for Future Existence (Bhava)",
+      "content": "In AN 3.76–77, Ānanda asks how continued existence (bhava) comes to be, and the Buddha answers with an agricultural image. Intentional deeds (kamma) are the field, consciousness is the seed, and craving is the moisture that makes the seed sprout. Without ethical restraint and wisdom, intention keeps planting consciousness in new realms of becoming. When craving dries up, the cycle of rebirth ceases naturally."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Is the Radiant Mind a Permanent Essence?",
+      "content": "AN 1.49–52's statement that the mind is naturally radiant (pabhassara) sparked centuries of debate across Buddhist schools. Later Mahāyāna thinkers often read it as pointing toward an innate, luminous Buddha-nature. By contrast, Buddhaghosa's Theravada commentary (Manorathapūraṇī) interprets the radiant mind strictly as the resting subliminal stream (bhavaṅga), which is momentarily free of active greed and hate rather than an eternal soul. Bhikkhu Bodhi's notes preserve this tension without flattening either reading."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "Explicit vs. Interpretive Teachings (Nītattha vs. Neyyattha)",
+      "content": "AN 2.23–25 warns that misrepresenting the Buddha happens in two ways: treating an interpretive teaching (neyyattha) as literal, or treating an explicit teaching (nītattha) as needing hidden interpretation. The text itself does not list which suttas belong to which category, leaving later commentators to draw the boundary. Theravada exegetes generally treat discourses using conventional terms like 'person' or 'self' as interpretive, while analyses of aggregates and conditionality are explicit."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Does the Kālāma Sutta Reject Tradition Entirely?",
+      "content": "Modern readers often quote the Kālāma Sutta (AN 3.65) as a charter for pure secular rationalism that discards all tradition. However, traditional commentators like Buddhaghosa and modern scholars like Bhikkhu Bodhi point out a key detail in the text. The Buddha still asks the Kālāmas to consult what the wise praise and censure, and he assumes a moral framework where greed, hate, and delusion cause harm. It rejects blind dogma, not ethical accountability or experienced guidance."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Early Monastic Audience vs. Universal Awakening",
+      "content": "The very first ten discourses (AN 1.1–10) warn male monastics about how powerfully a woman's sight, voice, and touch can capture the mind. Read in isolation, those lines reflect an ancient celibate male audience wrestling with sensory pull. Yet just a few chapters later (AN 1.235–267), the Buddha equally celebrates foremost nuns and laywomen for supreme wisdom, meditative absorption, and teaching skill. Together, these sections show both the historical audience of the texts and their universal view of awakening."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Oral Repetition (Peyyāla) as Memory Architecture",
+      "content": "Large stretches of the Book of the Ones and Twos—such as AN 1.394–574 and AN 2.230–309—use dense abbreviated repetition series called peyyāla. To a modern silent reader, swapping one term at a time across dozens of formulas can feel mechanical. Yet scholars emphasize that this structure was engineered for communal oral chanting before writing existed. Repetition ensured that thousands of psychological distinctions survived intact across generations."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Radiant Mind vs. Kashmir Shaivism's Pure Consciousness",
+      "content": "The Book of the Ones (AN 1.49–52) describes a naturally radiant mind (pabhassara citta) veiled by passing stains, which on the surface sounds close to Kashmir Shaivism. In Shaiva philosophy, pure awareness is obscured by contractions of limitation yet remains one supreme, playful Consciousness (Śiva). The Numerical Discourses draw a sharp metaphysical line here: they analyze the mind as a conditioned stream of arising and passing events without a cosmic creator or eternal Self."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "The Threefold Training vs. Pātañjala Yoga",
+      "content": "Both the Aṅguttara Nikāya (AN 3.83–90) and Pātañjala Yoga organize awakening as a gradual discipline of ethical restraint, steady concentration, and liberating insight. Both traditions insist that mental stillness cannot mature without moral integrity and sense restraint first. Their ultimate destinations diverge, however: Yoga aims to isolate a permanent, unchanging witness-self (puruṣa), whereas the Numerical Discourses train insight to see all conditioned things as impermanent and not-self (anattā)."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Guarding Intention vs. Stoic Moral Choice (Prohairesis)",
+      "content": "Stoic philosophers like Epictetus and Marcus Aurelius share the Buddha's sharp focus on intention, inner freedom, and separating what we control from what we do not. In AN 3.34 and AN 3.40, happiness depends on uprooting greed, hate, and delusion in our own choices rather than chasing outer status. Where Stoicism grounds peace in accepting a rational cosmic providence (Logos), the Numerical Discourses ground peace in understanding kamma and releasing craving for existence."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Cooling the Fires vs. Tantric Transmutation",
+      "content": "In AN 3.55 and AN 3.103, the Buddha compares greed, hate, and delusion to burning fires that must be cooled through sense restraint and dispassion. Both early Buddhism and Tantra agree that everyday speech, relationships, and body awareness are the real arena of practice. Yet while later Tantric streams often harness intense desire and ritual imagery as direct fuel for transformation, the Numerical Discourses emphasize cooling desire so awareness settles in unconditioned peace."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Early Pāli Radiance and Later Mahāyāna Practice",
+      "content": "Within the Pāli Canon, the Aṅguttara Nikāya stands beside the Dīgha, Majjhima, and Saṁyutta Nikāyas as an encyclopedia of practical psychology. Later Mahāyāna traditions such as Yogācāra and Zen drew heavily on its 'radiant mind' passages (AN 1.49–52) and its insistence on direct verification over book-learning (AN 3.65). Even when their philosophical vocabularies expanded, the core diagnostic of watching greed, hate, and delusion in present experience remained shared."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Muddy Water vs. A Clear Lake (AN 1.45–46)",
+      "explanation": "The Buddha compares a stirred-up, muddied pool—where a sharp-eyed person standing on the bank cannot see shells, pebbles, or fish—to an undirected, untrained mind that cannot see its own welfare. When the water settles and becomes transparent, everything beneath the surface is clearly visible, just as a steady, well-directed mind pierces through confusion to see reality."
+    },
+    {
+      "title": "King Pacetana's Two Chariot Wheels (AN 3.15)",
+      "explanation": "A master wheelwright builds two chariot wheels: one in six days and one in six months. When rolled, the hastily made wheel wobbles and falls flat because of hidden defects in its rim, spokes, and hub, while the patiently crafted wheel rolls smoothly and stands upright. The Buddha explains that crookedness in body, speech, and mind makes a spiritual life wobble, whereas defect-free conduct keeps it steady."
+    },
+    {
+      "title": "A Lump of Salt in a Cup vs. the Ganges River (AN 3.100)",
+      "explanation": "Dropping a lump of salt into a small cup of water makes it too salty to drink, yet dropping that exact same lump of salt into the vast Ganges River barely changes the taste of the water. In the same way, a minor unskillful deed overwhelms a narrow, undeveloped mind, while a mind widened by ethics, concentration, and loving-kindness absorbs small faults without collapsing."
+    },
+    {
+      "title": "The Gold Panner Refining Coarse Impurities (AN 3.101)",
+      "explanation": "A gold panner washes away coarse gravel, sand, and grit first, then fine black dust, before smelting the gold until it is pure, soft, workable, and radiant. Likewise, a practitioner first washes away gross misconduct of body, speech, and mind, then clears subtler restlessness and distracting thoughts, until the mind becomes supple and ready for higher insight."
+    },
+    {
+      "title": "A Well-Roofed House vs. a Poorly Roofed House (AN 3.109–110)",
+      "explanation": "When a house is poorly roofed, rain leaks in and rots the peak, rafters, and walls together; when a house is well roofed, all those parts stay dry and protected. In the same way, an unguarded mind lets greed soak and corrupt bodily, verbal, and mental actions, whereas a guarded mind keeps every action sound until death."
+    },
+    {
+      "title": "Burned Seeds vs. Seeds Watered in a Field (AN 3.34 & AN 3.76–77)",
+      "explanation": "Intact seeds planted in rich soil and watered with moisture sprout and grow, whereas seeds burned in fire, ground to ash, and winnowed in the wind can never sprout again. The Buddha uses this image in two ways: actions rooted in greed, hate, and delusion are like live seeds watered by craving in the field of kamma, while uprooting those three poisons burns the seeds so suffering cannot regrow."
+    }
+  ]
+}

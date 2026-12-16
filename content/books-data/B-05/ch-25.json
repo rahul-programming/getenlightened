@@ -1,0 +1,71 @@
+{
+  "id": "ch-25",
+  "order": 25,
+  "headline": "Marks of Conditioned Things, the Himalaya King, and the Master Thief",
+  "sectionScope": "AN 3.47 to AN 3.50 (Book of the Threes, Ch. 5: The Lesser Chapter)",
+  "content": "These four discourses move from the basic laws of change to the practical habits that protect or ruin a life. In AN 3.47, the Buddha defines what it means to be conditioned (saṅkhata), meaning formed and held together by causes. Every conditioned thing shows three clear marks. First, its arising (uppāda) is plain to see. Second, its vanishing (vaya) is plain to see. Third, its change while persisting (ṭhitassa aññathatta)—aging or shifting even while it still exists—is plain to see.\n\nBy contrast, the unconditioned (asaṅkhata), which points to Nibbāna, has the opposite three marks. No arising is evident in it. No vanishing is evident in it. No change while persisting is evident in it. Seeing this contrast helps a practitioner stop expecting lasting security from things that are always changing.\n\nAN 3.48 shifts from physics of the mind to family and community life. Great sal trees grow in three ways when supported by the Himalayas, the king of mountains. They grow in their branches, leaves, and foliage; in their bark and shoots; and in their softwood and heartwood. In the same way, a household grows in three ways when supported by a family head who has faith (saddhā), meaning steady trust in the path. The family grows in faith, in ethics (sīla, moral conduct), and in wisdom (paññā).\n\nThe closing verses of AN 3.48 show how virtue spreads outward. Just as a mountain-fed tree becomes lord of the forest, an ethical and faithful householder supports children, partners, kin, colleagues, relatives, and workers. Seeing that person's honesty, generosity, and good deeds, clear-sighted people follow their example. By walking this path here, they move toward a good destination and joy.\n\nAN 3.49 turns to inner effort and lists three places where a practitioner must be keen (ātāpī), meaning steadily energetic without laziness. First, be keen to stop bad, unskillful qualities from arising in the mind. Second, be keen to bring up and nourish skillful qualities. Third, be keen to endure physical pain, even when it is sharp, severe, acute, unpleasant, and life-threatening. Combining this keen effort with alertness (sampajāna) and mindfulness (sati) in open first-person awareness brings suffering to an end.\n\nFinally, AN 3.50 compares a corrupt practitioner to a master thief. A master thief pulls off robberies by relying on three things: uneven ground like rugged mountains or inaccessible riverlands; thick cover like dense grass, trees, or a blind spot; and powerful rulers or chief ministers who will defend him in court. A bad mendicant uses the exact same three supports to hide corruption. Their uneven ground is unethical conduct of body, speech, and mind. Their thick cover is wrong view (micchā-diṭṭhi) and clinging to extreme opinions. Their powerful protection is cozying up to rulers and ministers to escape accountability. Such a person stays broken inside and earns blame from sensible people.",
+  "keyTerms": [
+    {
+      "term": "Saṅkhata (Conditioned)",
+      "meaning": "Anything formed by causes and conditions, marked by arising, vanishing, and change while it lasts."
+    },
+    {
+      "term": "Asaṅkhata (Unconditioned)",
+      "meaning": "The unformed state of freedom (Nibbāna) in which no arising, vanishing, or alteration occurs."
+    },
+    {
+      "term": "Saddhā (Faith)",
+      "meaning": "Grounded confidence in ethical living and the Buddha's path that supports growth in a household."
+    },
+    {
+      "term": "Ātāpī (Keen / Ardent)",
+      "meaning": "Steady, energetic effort applied to blocking unskillful states, building skillful states, and enduring pain."
+    },
+    {
+      "term": "Micchā-diṭṭhi (Wrong view)",
+      "meaning": "Distorted or extremist beliefs that act like thick forest cover to hide unethical behavior."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Dichotomy of control and endurance of pain",
+      "relation": "Both traditions train the student to accept changing external conditions and endure sharp physical pain without mental collapse, though Buddhism pairs endurance with uprooting the causes of rebirth."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Tapas (disciplined heat) and yama (ethical restraint)",
+      "relation": "Being keen (ātāpī) to guard against unskillful states and endure discomfort parallels tapas in Patañjali's Yoga, while ethics as the foundation of growth mirrors yama."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "The changeless ground behind changing phenomena",
+      "relation": "Both recognize a stark contrast between conditioned, shifting appearances and an unconditioned reality, though Kashmir Shaivism frames that ground as dynamic universal consciousness rather than unconditioned cessation."
+    }
+  ],
+  "keyTakeaway": "Everything built from conditions arises, changes, and vanishes, so lasting growth and freedom depend on keen ethical effort, clear view, and steady endurance rather than hidden compromises.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Conditioned vs. The Unconditioned (AN 3.47)",
+    "comparison": {
+      "sideA": {
+        "title": "Conditioned (Saṅkhata)",
+        "items": [
+          "Arising is evident",
+          "Change while persisting is evident",
+          "Vanishing is evident",
+          "Driven by causes and habits"
+        ]
+      },
+      "sideB": {
+        "title": "Unconditioned (Asaṅkhata)",
+        "items": [
+          "No arising is evident",
+          "No change while persisting is evident",
+          "No vanishing is evident",
+          "Free from all compounded causes"
+        ]
+      }
+    }
+  }
+}

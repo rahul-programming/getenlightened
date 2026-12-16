@@ -1,0 +1,67 @@
+{
+  "id": "ch-40",
+  "order": 40,
+  "headline": "Singing as Wailing, Three Insatiables, and the Guarded Mind",
+  "sectionScope": "AN 3.107 to AN 3.110 (Book of the Threes, Ch. 11: Awakening)",
+  "content": "These four short discourses shift from high insight to everyday restraint and mental care. They show how small habits of speech, indulgence, and attention protect or ruin a person's life.\n\nIn AN 3.107, the Buddha states how the Noble One's training (*ariyassa vinaya*, the discipline of awakened ones) views loud entertainment. Singing is seen as wailing, and dancing is seen as madness. Too much laughter that bares the teeth is seen as childish.\n\nThis does not mean a practitioner must be grim or cold. The Buddha advises giving up singing and dancing, and simply smiling when appropriately pleased. Calm, measured joy replaces noisy excitement.\n\nIn AN 3.108, the Buddha lists three indulgences (*paṭisevanā*, habitual pursuits) that never bring lasting satisfaction. They are sleep, drinking beer and wine, and sexual intercourse. No matter how often a person repeats them, the appetite returns.\n\nBecause these three never truly satisfy, chasing them keeps the mind hungry. Recognizing their endless loop helps a practitioner step back from compulsion.\n\nIn AN 3.109, the Buddha speaks to the lay supporter Anāthapiṇḍika about an unprotected mind (*arakkhita citta*, a mind left unguarded). When the mind is unprotected, deeds of body, speech, and mind are also unprotected. Unprotected deeds begin to fester (*avassuta*, soaked with greed and defilement) and eventually become rotten.\n\nThe Buddha illustrates this with a bungalow that has a bad roof. When the roof is poor, the roof peak, rafters, and walls are exposed to rain. They get soaked, fester, and rot away. In the same way, a person whose deeds are rotten will not have a good death.\n\nThe opposite is also true. When the mind is protected by mindfulness and restraint, bodily, verbal, and mental deeds are protected. Like a bungalow with a good roof, the structure stays dry and sound, leading to a good death.\n\nIn AN 3.110, the Buddha gives Anāthapiṇḍika a parallel teaching on the fallen mind (*byāpanna citta*, a mind corrupted or collapsed by ill will and negligence). When the mind falls, deeds of body, speech, and mind fall with it. Like a bungalow with a bad roof whose peak, rafters, and walls cave in, a fallen life ends poorly.\n\nWhen the mind is not fallen, deeds stay upright and intact. Just as a well-roofed bungalow stands firm without collapsing, an uncorrupted mind supports a peaceful and good death.",
+  "keyTerms": [
+    {
+      "term": "Ariyassa Vinaya (Training of the Noble One)",
+      "meaning": "The ethical and mental discipline practiced by awakened ones. It favors quiet composure over loud excitement."
+    },
+    {
+      "term": "Three Insatiables",
+      "meaning": "Sleep, alcohol (beer and wine), and sexual intercourse. The Buddha notes that indulging in them never produces permanent satisfaction."
+    },
+    {
+      "term": "Arakkhita Citta (Unprotected Mind)",
+      "meaning": "A mind left unguarded against greed and carelessness. Like a leaking roof, it lets deeds soak and rot."
+    },
+    {
+      "term": "Byāpanna Citta (Fallen Mind)",
+      "meaning": "A mind corrupted or collapsed through ill will and negligence. It causes bodily, verbal, and mental actions to cave in."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Brahmacharya and Pratyahara",
+      "relation": "Like AN 3.108, Yoga teaches that sensory indulgences cannot satisfy craving, so energy must be conserved and turned inward."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Guarding the Ruling Center (Hēgemonikon)",
+      "relation": "Both traditions teach that protecting the mind is the root of right action; if the inner center collapses, speech and behavior decay."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Prakāśa and Inner Composure",
+      "relation": "While Kashmir Shaivism celebrates aesthetic joy more freely than early monastic Buddhism, both value steady inner awareness over scattered or compulsive indulgence."
+    }
+  ],
+  "keyTakeaway": "Just as a strong roof keeps a house from rotting or collapsing, a guarded and uncorrupted mind protects every action until death.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Bungalow Simile: Guarded vs. Unguarded Mind (AN 3.109–110)",
+    "comparison": {
+      "sideA": {
+        "title": "Unprotected or Fallen Mind",
+        "items": [
+          "Like a bungalow with a bad roof",
+          "Body, speech, and mind deeds are exposed",
+          "Deeds fester, rot, or collapse inward",
+          "Leads to a bad death"
+        ]
+      },
+      "sideB": {
+        "title": "Protected and Unfallen Mind",
+        "items": [
+          "Like a bungalow with a good roof",
+          "Body, speech, and mind deeds are shielded",
+          "Deeds stay dry, sound, and upright",
+          "Leads to a good death"
+        ]
+      }
+    }
+  }
+}

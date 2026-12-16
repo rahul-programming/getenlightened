@@ -1,0 +1,74 @@
+{
+  "id": "ch-18",
+  "order": 18,
+  "headline": "The Shopkeeper's Skill, Saviṭṭha, and Three Kinds of Patients",
+  "sectionScope": "AN 3.19 to AN 3.22 (Book of the Threes, Ch. 2–3)",
+  "content": "These four discourses use everyday work, friendly debate, and medical care to show how spiritual growth actually happens. Awakening is not reserved for one personality type, and teaching is never wasted even when listeners respond differently.\n\nAN 3.19 compares meditation practice to running a shop. A shopkeeper who neglects work in the morning, at midday, and in the afternoon cannot earn new wealth or grow what they already have. In the same way, a practitioner who neglects their meditation subject—the basis for *samādhi* (calm, collected immersion)—in the morning, at midday, and in the afternoon cannot gain or expand skillful qualities.\n\nWhen the shopkeeper focuses carefully on work at all three parts of the day, wealth grows steadily. Likewise, a practitioner who attends carefully to their meditation object morning, noon, and afternoon builds and strengthens wholesome states of mind. Steady, repeated attention throughout the day matters more than rare bursts of effort.\n\nAN 3.20 deepens the shopkeeper simile by naming three traits that bring rapid success. First, a good shopkeeper sees clearly: they know what an item costs, what it sells for, and what profit an investment will yield. Second, they are tireless and skilled in buying and selling. Third, they have strong supporters—wealthy patrons who trust them to care for their family and repay loans on time, so they deposit funds with them.\n\nA practitioner thrives by the exact same three qualities. Seeing clearly means truly understanding the Four Noble Truths: suffering (*dukkha*), its origin, its ending, and the path that leads to its ending. Being tireless means keeping *vīriya* (roused energy) alive to drop unskillful habits and build skillful ones without slacking off.\n\nHaving supporters means regularly visiting learned elders who have memorized the teachings (*dhamma*), the monastic training rules (*vinaya*), and the summary outlines. By asking what specific passages mean, the practitioner lets those teachers reveal what is hidden, clarify what is unclear, and remove nagging doubts. Wise teachers and steady effort work together like capital and skill.\n\nAN 3.21 shifts to a conversation among three senior disciples at Jeta's Grove: Saviṭṭha, Mahākoṭṭhita, and Sāriputta. Sāriputta names three kinds of noble practitioners: the direct witness (*kāyasakkhī*, who experiences deep peaceful states directly), the one attained to view (*diṭṭhippatta*, who sees the teachings through clear wisdom), and the one freed by faith (*saddhāvimutta*, who is liberated through trust).\n\nWhen asked who is finest, each monk praises a different strength. Saviṭṭha chooses the one freed by faith because their trust is extraordinary. Mahākoṭṭhita chooses the direct witness because their *samādhi* (immersion) is extraordinary. Sāriputta chooses the one attained to view because their *paññā* (wisdom) is extraordinary.\n\nThey bring the question to the Buddha, who refuses to rank one type above the others in every case. Any of the three—whether led by faith, immersion, or wisdom—may already be walking the final path to *arahatta* (complete perfection), while the other two may still be once-returners or non-returners. Growth in open first-person awareness does not follow one rigid mold.\n\nAN 3.22 closes with a medical comparison of three kinds of patients. The first patient will not recover even with good food, medicine, and a skilled carer. The second will recover even without them. The third will recover only if they receive suitable food, medicine, and a capable carer.\n\nDoctors prescribe food, medicine, and care because of that third patient—and for their sake, all three patients should be looked after. People hearing the *Dhamma* fall into the same three groups. Some will not enter the sure path even if they meet a *Tathāgata* (Realized One), some will enter it regardless, and some will enter it only if they meet the Buddha and hear his teaching. The teaching is shared widely for the sake of that third group, so no one who could heal is missed.",
+  "keyTerms": [
+    {
+      "term": "Samādhi",
+      "meaning": "Calm, collected mental immersion developed by returning steadily to a meditation subject across the day."
+    },
+    {
+      "term": "Vīriya",
+      "meaning": "Roused, steady energy used to let go of unskillful habits and cultivate skillful qualities without slacking."
+    },
+    {
+      "term": "Kāyasakkhī (Direct Witness)",
+      "meaning": "A practitioner who experiences deep states of peaceful immersion directly in their own person."
+    },
+    {
+      "term": "Diṭṭhippatta (Attained to View)",
+      "meaning": "A practitioner who has penetrated the teachings through clear, direct wisdom."
+    },
+    {
+      "term": "Saddhāvimutta (Freed by Faith)",
+      "meaning": "A practitioner whose liberation is anchored in extraordinary trust and confidence."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Abhyāsa and Vairāgya",
+      "relation": "The shopkeeper's morning, midday, and afternoon focus in AN 3.19 parallels Yoga's call for unbroken, long-term practice."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Philosophical Counsel and Endurance",
+      "relation": "Consulting learned elders to clear up doubts in AN 3.20 echoes how Stoics seek wise teachers to test and sharpen their understanding."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Multiple Paths to Recognition",
+      "relation": "Just as the Buddha refuses to rank faith, immersion, and wisdom over one another in AN 3.21, Shaiva traditions recognize distinct temperaments leading to the same awakening."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Guru and Spiritual Readiness",
+      "relation": "The third patient in AN 3.22 mirrors Tantric emphasis on meeting a qualified teacher and receiving the right method when the student is ready."
+    }
+  ],
+  "keyTakeaway": "Spiritual qualities grow through all-day steadiness, clear understanding, and wise guidance, and the teaching is offered to everyone because different people awaken through different strengths and timing.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Shopkeeper and the Practitioner (AN 3.20)",
+    "comparison": {
+      "sideA": {
+        "title": "Skilled Shopkeeper",
+        "items": [
+          "Knows cost, selling price, and profit",
+          "Works tirelessly at buying and selling",
+          "Trusted by wealthy backers who invest"
+        ]
+      },
+      "sideB": {
+        "title": "Skilled Practitioner",
+        "items": [
+          "Understands the Four Noble Truths",
+          "Keeps steady energy to drop flaws",
+          "Questions learned elders to clear doubts"
+        ]
+      }
+    }
+  }
+}

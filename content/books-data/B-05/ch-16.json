@@ -1,0 +1,70 @@
+{
+  "id": "ch-16",
+  "order": 16,
+  "headline": "Fame, Commemoration, Three Hopes, and the Wheel-Turning Monarch",
+  "sectionScope": "AN 3.11 to AN 3.14 (Book of the Threes, Ch. 2: The Chariot-Maker)",
+  "content": "This group of four discourses examines influence, memory, aspiration, and rightful authority. Together, they show how spiritual training mirrors—and surpasses—the highest ideals of worldly kingship.\n\nIn AN 3.11, the Buddha warns about the responsibility of fame. A well-known *bhikkhu* (mendicant) has wide reach, so their example shapes many lives. If a famous teacher encourages bodily deeds, verbal deeds, and *dhamma* (principles or teachings) that stray from wholesome qualities, they act for the harm and suffering of gods and humans. If that same teacher encourages bodily deeds, speech, and principles aligned with wholesome qualities, they act for the welfare and happiness of the world.\n\nAN 3.12 turns to what a practitioner should remember for life. An anointed *khattiya* (aristocratic) king commemorates three turning points: where he was born, where he was crowned, and where he won victory in battle. In the same way, a mendicant should commemorate three places as long as they live.\n\nFirst is the place where they shaved their hair and beard, put on ocher robes, and went forth from household life into homelessness. Second is the place where they truly understood the Four Noble Truths: suffering (*dukkha*), its origin, its ending, and the path that leads to its ending. Third is the place where they realized the undefiled freedom of heart (*cetovimutti*) and freedom by wisdom (*paññāvimutti*) in this very life by ending all *āsava* (defilements or mental outflows). These three milestones mark spiritual birth, spiritual coronation, and final victory.\n\nIn AN 3.13, the Buddha classifies people into three types based on aspiration: the hopeless (*nirāsa*), the hopeful (*āsa*), and the one who has done away with hope (*vigatāsa*). He illustrates this first with a royal simile. A person born into a poor, despised family—such as corpse-workers, bamboo-workers, hunters, chariot-makers, or scavengers—who is also sickly and lacks basic comforts hears that a noble has been crowned king. They never imagine being crowned themselves; they are hopeless.\n\nBy contrast, the eldest son of an anointed king, confirmed in the line of succession, hears the same news and thinks, \"When will they anoint me too?\" He is hopeful. Meanwhile, a king who is already anointed feels no such longing, because his former hope has already been fulfilled and died down. He has done away with hope.\n\nThe Buddha applies this exact pattern to spiritual life. A mendicant who is unethical, deceitful, and rotten inside hears that another practitioner has attained liberation, yet never aspires to it. They are hopeless. An ethical mendicant of good character hears the same news and feels a living wish to realize freedom too; they are hopeful. Finally, an *arahant* (perfected one) who has ended all defilements feels no further longing for freedom, because their earlier hope has reached its goal and settled.\n\nAN 3.14 closes with a striking question about power. Even a *cakkavattin* (wheel-turning monarch), a just and principled king, does not rule without a king above him. When a monk asks who that king is, the Buddha answers that his king is *dhamma* (principle or righteousness).\n\nThe monarch honors principle as his flag, banner, and authority. Guided by it, he provides just protection for his court, nobles, troops, householders, ascetics, and even beasts and birds, so no human enemy can topple his rule. In the same way, a *Tathāgata* (Realized One) honors principle as his sole authority. He provides just protection for actions of body, speech, and mind by clearly teaching which actions to cultivate and which to avoid. Having established that protection, he rolls forth the supreme Wheel of Dhamma, which no god, Māra, or anyone in the world can turn back.",
+  "keyTerms": [
+    {
+      "term": "Cetovimutti / Paññāvimutti",
+      "meaning": "Freedom of heart and freedom by wisdom; the twin aspects of liberation realized when all mental defilements end."
+    },
+    {
+      "term": "Āsava",
+      "meaning": "Mental defilements or outflows that cloud the mind and keep a person bound to suffering."
+    },
+    {
+      "term": "Vigatāsa",
+      "meaning": "One who has done away with hope; an arahant whose aspiration for liberation has been fulfilled and has settled."
+    },
+    {
+      "term": "Cakkavattin",
+      "meaning": "A wheel-turning monarch; an ideal just king who rules by principle rather than force."
+    },
+    {
+      "term": "Dhammacakka",
+      "meaning": "The Wheel of Dhamma; the Buddha's irreversible teaching that protects and guides body, speech, and mind."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Cosmopolis and Natural Law",
+      "relation": "Just as the wheel-turning monarch answers to dhamma as his true king, Stoic rulers and citizens answer to universal reason rather than personal whim."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Śraddhā and Vīrya (Faith and Energy)",
+      "relation": "The ethical mendicant's hopeful aspiration in AN 3.13 parallels the Yoga Sūtra's emphasis on steady faith and effort as fuel for realization."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Abhiṣeka (Consecration)",
+      "relation": "AN 3.12 compares spiritual awakening to royal anointment; tantric initiation similarly uses royal consecration imagery to mark inner sovereignty."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Pūrṇatā (Fullness)",
+      "relation": "The arahant who has done away with hope reflects a state of completeness where striving ceases because nothing is lacking."
+    }
+  ],
+  "keyTakeaway": "Ethical conduct keeps spiritual aspiration alive, and true authority—whether in a just monarch or an awakened Buddha—rests entirely on honoring principle in body, speech, and mind.",
+  "diagram": {
+    "type": "flow",
+    "title": "Three Milestones of Spiritual Sovereignty (AN 3.12)",
+    "nodes": [
+      {
+        "label": "Going Forth (Pabbajjā)",
+        "sublabel": "Parallel to royal birth; leaving household life for training"
+      },
+      {
+        "label": "Understanding the Four Truths",
+        "sublabel": "Parallel to royal anointment; seeing suffering and its end"
+      },
+      {
+        "label": "Ending Defilements",
+        "sublabel": "Parallel to victory in battle; freedom of heart and wisdom"
+      }
+    ]
+  }
+}

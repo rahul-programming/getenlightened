@@ -1,0 +1,69 @@
+{
+  "id": "ch-19",
+  "order": 19,
+  "headline": "Choices, Helpful People, the Diamond-Like Mind, and Associates",
+  "sectionScope": "AN 3.23 to AN 3.26 (Book of the Threes, Ch. 3: Individuals)",
+  "content": "In these four discourses, the Buddha groups people into threes to show how daily habits shape our experience, our relationships, and our capacity for freedom. Rather than treating character as fixed, each teaching points to observable patterns of intention, reactivity, and company.\n\nThe first discourse (AN 3.23) sorts people by the quality of their choices, or intentional actions (*saṅkhāra*, volitional deeds of body, speech, and mind). One person repeatedly makes hurtful choices. As a result, they are reborn in a hurtful world where painful sensory contacts (*phassa*) strike them, leading to unmixed suffering like beings in hell.\n\nA second person repeatedly makes pleasing, unharmful choices by body, speech, and mind. They are reborn in a pleasing world where gentle contacts strike them, producing pure happiness like the gods of universal beauty. A third person makes a mix of hurtful and pleasing choices. They meet a mixed world of both pleasant and painful contacts, experiencing a blend of pleasure and pain like humans, some gods, and some beings in the underworld.\n\nThe next discourse (AN 3.24) identifies the three most helpful people anyone can meet. The first is the person who helps you go for refuge (*saraṇa*) to the Buddha, the *Dhamma* (the awakened teaching), and the *Saṅgha* (the community of noble practitioners). The second is the person who helps you clearly understand the Four Noble Truths: suffering (*dukkha*), its origin, its cessation, and the path leading to its end.\n\nThe third is the person who helps you realize undefiled freedom of heart (*cetovimutti*) and freedom by wisdom (*paññāvimutti*) in this very life by ending mental defilements (*āsava*). The Buddha states that no one is more helpful than these three. You cannot easily repay them with outward respect—such as bowing, rising, greeting with joined palms, or proper etiquette—or with material support like robes, almsfood, lodging, and medicine.\n\nIn the third discourse (AN 3.25), the Buddha compares three states of mind to physical objects. The first is a mind like an open, festering sore. This person is irritable and quick to anger; even light criticism makes them hostile, bitter, and hard-hearted. Just as a sore discharges more pus when struck with a stick or stone, their mind erupts with resentment at the slightest touch.\n\nThe second is a mind like a flash of lightning. This person clearly sees the Four Noble Truths—suffering, its cause, its ending, and the path—like a sharp-eyed traveler in the dark who suddenly sees the terrain by lightning. The third is a mind like a diamond. Having ended all defilements, this person lives in unshakable freedom of heart and wisdom, impossible to cut or damage like a diamond that no stone or gem can scratch.\n\nThe final discourse (AN 3.26) explains how to choose companions based on three pillars of training: ethics (*sīla*, moral conduct), immersion (*samādhi*, steady meditative concentration), and wisdom (*paññā*, clear insight). You should not closely associate with someone inferior in these three qualities, except out of kindness and sympathy.\n\nBy contrast, you should associate with those equal in ethics, immersion, and wisdom, because shared values make conversation flow naturally and put both people at ease. Better still, you should honor and attend those superior in these three qualities. Keeping company with wiser people helps you complete the training you lack and strengthen what you already have—just as the closing verse warns that inferior company pulls you down, equal company keeps you steady, and the best company lifts you quickly.",
+  "keyTerms": [
+    {
+      "term": "Saṅkhāra (Intentional Choices)",
+      "meaning": "Volitional actions of body, speech, and mind that shape future worlds, sensory contacts, and feelings."
+    },
+    {
+      "term": "Cetovimutti and Paññāvimutti",
+      "meaning": "Freedom of heart and freedom by wisdom, achieved in this life when mental defilements are completely ended."
+    },
+    {
+      "term": "Arukūpamacitta (Mind Like an Open Sore)",
+      "meaning": "An irritable, defensive mind that reacts to even gentle criticism with hostility, hate, and bitterness."
+    },
+    {
+      "term": "Vajirūpamacitta (Mind Like Diamond)",
+      "meaning": "An awakened mind free of defilements that nothing can cut, shake, or corrupt."
+    },
+    {
+      "term": "Sīla, Samādhi, and Paññā",
+      "meaning": "The threefold Buddhist training in ethical conduct, deep meditative immersion, and liberating wisdom."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prohairesis (Moral Choice) and Good Company",
+      "relation": "Both traditions teach that intentional choices shape inner peace and warn that keeping company with undisciplined people drags down character, while associating with wiser people strengthens virtue."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Karmāśaya (Imprints of Action) and Citta-prasādana",
+      "relation": "Patañjali's Yoga Sūtra agrees that past intentional deeds ripen into future experience, and both systems advise cultivating friendliness and wise association to keep the mind clear."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Pratibhā (Sudden Flash of Insight)",
+      "relation": "The lightning-like mind that suddenly sees the Four Noble Truths resembles the sudden flash of recognition in Kashmir Shaivism, though Buddhism pairs it with gradual training to reach diamond-like stability."
+    }
+  ],
+  "keyTakeaway": "Intentional choices build the world you experience, while wise companions and freedom from defilements turn a reactive mind into an unshakable diamond.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Reactive Sore to Diamond-Like Mind (AN 3.25–3.26)",
+    "nodes": [
+      {
+        "label": "Open-Sore Mind",
+        "sublabel": "Reacts to light criticism with anger and bitterness"
+      },
+      {
+        "label": "Wise Association",
+        "sublabel": "Learn ethics, immersion, and wisdom from superiors"
+      },
+      {
+        "label": "Lightning Mind",
+        "sublabel": "Suddenly sees the Four Noble Truths clearly"
+      },
+      {
+        "label": "Diamond Mind",
+        "sublabel": "Ends defilements; unshakable freedom of heart"
+      }
+    ]
+  }
+}

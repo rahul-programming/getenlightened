@@ -1,0 +1,74 @@
+{
+  "id": "ch-17",
+  "order": 17,
+  "headline": "King Pacetana's Wheels, Sure Bets, and Harming Oneself",
+  "sectionScope": "AN 3.15 to AN 3.18 (Book of the Threes, Ch. 2: The Chariot-Maker)",
+  "content": "These four discourses show that lasting spiritual stability comes from patient, honest work on body, speech, and mind. Shortcuts look fine on the surface, yet they collapse as soon as life puts them under pressure.\n\nIn AN 3.15, the Buddha tells a story from Varanasi about King Pacetana and his chariot-maker. Six months before a battle, the king orders a new pair of wheels. With only six days left, the craftsman has finished just one wheel. Pressed for time, he builds the second wheel in six days and presents both to the king.\n\nTo the king's eye, the two wheels look identical. The craftsman rolls the six-day wheel across the floor, and it wobbles and falls down as soon as its push runs out. He then rolls the wheel made over nearly six months, and it stops upright as if fixed to an axle.\n\nThe craftsman explains that the rushed wheel has hidden crooks, flaws, and defects in its rim, spoke, and hub. The patient wheel has none. The Buddha reveals that he himself was that chariot-maker in a past life. Back then he knew the flaws of wood, whereas now, as a fully awakened Buddha, he knows the flaws of body, speech, and mind. Any practitioner who keeps those flaws falls from the training like the wobbly wheel, while one who removes them stands firm.\n\nAN 3.16 lays out three habits that make practice a sure bet and prepare the ground for ending *āsava* (mental defilements or outflows). The first habit is guarding the sense doors (*indriya-saṃvara*). When seeing a sight, hearing a sound, smelling an odor, tasting a flavor, feeling a touch, or knowing an idea (*dhamma*) with the mind, the practitioner does not get caught up in attractive features or minor details.\n\nLeft unguarded, the senses are quickly overwhelmed by greed and displeasure. By watching each sense door steadily, the practitioner keeps a calm, open first-person awareness instead of chasing or fighting every impression. Notice how thoughts and feelings come and go without identifying with them.\n\nThe second habit is eating in moderation. Before eating, the practitioner reflects clearly: food is not for fun, indulgence, or physical beauty. It is taken solely to keep the body going, prevent harm, and support spiritual practice. This simple reflection ends the pain of hunger without creating the heaviness of overeating.\n\nThe third habit is dedication to wakefulness (*jāgariyānuyoga*), a full day-and-night training routine. By day, the practitioner alternates between walking and sitting meditation to clear the mind of obstacles. In the first watch of the night, they continue walking and sitting meditation. In the middle watch, they lie down in the lion's posture—on the right side with one foot resting on the other—staying mindful and aware of when to wake. In the final watch, they rise and resume walking and sitting meditation.\n\nAN 3.17 boils ethical cause and effect down to a direct test of harm. Bad conduct of body, speech, and mind leads to hurting yourself, hurting others, and hurting both at once. Good conduct of body, speech, and mind avoids harm to yourself, to others, and to both.\n\nAN 3.18 closes with a sharp check on motivation. The Buddha asks the mendicants if they would feel horrified and disgusted should outsiders accuse them of practicing merely to be reborn in the realm of the gods (*devaloka*). They agree that they would. He then points out that if even heavenly lifespan, beauty, and glory are beneath their aim, they should feel far greater disgust toward bad conduct of body, speech, and mind.",
+  "keyTerms": [
+    {
+      "term": "Indriya-saṃvara",
+      "meaning": "Guarding the sense doors; restraining the six senses so greed and displeasure do not overwhelm the mind."
+    },
+    {
+      "term": "Jāgariyānuyoga",
+      "meaning": "Dedication to wakefulness; alternating walking and sitting meditation by day and night with mindful rest in the middle watch."
+    },
+    {
+      "term": "Āsava",
+      "meaning": "Mental defilements or outflows that cloud clarity and keep a person bound to suffering."
+    },
+    {
+      "term": "Sīhaseyyā (Lion's Posture)",
+      "meaning": "Lying on the right side with one foot placed atop the other, maintaining clear awareness and the intention to rise."
+    },
+    {
+      "term": "Devaloka",
+      "meaning": "The realm of the gods; a heavenly rebirth that the Buddha treats as an inferior goal compared to ending defilements."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prosochē (Watchful Attention)",
+      "relation": "Guarding the six sense doors against features and details closely matches Stoic attention to impressions before assenting to desire or aversion."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Pratyāhāra and Mitāhāra",
+      "relation": "Sense restraint and eating in moderation in AN 3.16 mirror the yogic disciplines of withdrawing the senses and taking measured, non-indulgent food."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Purity of Intention and Witnessing",
+      "relation": "Noticing sensory impressions without getting caught in them aligns with resting in clear, uncontracted awareness rather than reacting."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Posture and Night Practice",
+      "relation": "Using a deliberate sleeping posture with clear intention in AN 3.16 anticipates later contemplative traditions that bring awareness directly into rest and sleep."
+    }
+  ],
+  "keyTakeaway": "Patient, defect-free conduct across body, speech, and mind—supported by sense restraint, measured eating, and wakefulness—creates a steady spiritual life that does not wobble under pressure.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Sure Bet Groundwork (AN 3.16)",
+    "nodes": [
+      {
+        "label": "Guard Sense Doors",
+        "sublabel": "Watch sights, sounds, and thoughts without clinging"
+      },
+      {
+        "label": "Eat in Moderation",
+        "sublabel": "Take food only to sustain practice and ease"
+      },
+      {
+        "label": "Stay Wakeful",
+        "sublabel": "Walk, sit, and rest mindfully across day and night"
+      },
+      {
+        "label": "End Defilements",
+        "sublabel": "Stand firm in training like the well-built wheel"
+      }
+    ]
+  }
+}

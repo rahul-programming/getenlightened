@@ -1,0 +1,309 @@
+{
+  "verifiedUrls": [
+    "https://suttacentral.net/an",
+    "https://www.wisdomexperience.org/product/numerical-discourses-buddha/"
+  ],
+  "webVerificationSummary": "Verified the structure of the Aṅguttara Nikāya (eleven numerical books, or nipātas, from Ones to Elevens) and Bhikkhu Bodhi's 2012 translation (The Numerical Discourses of the Buddha) via web search and SuttaCentral. Confirmed that the 40 grounded source slices in B-05 (from Bhikkhu Sujato's public-domain SuttaCentral translation) span AN 1.1–10 through AN 3.110, covering the entire Book of the Ones, the entire Book of the Twos, and the first eleven chapters of the Book of the Threes.",
+  "onePageSummary": {
+    "elevatorPitch": "The Aṅguttara Nikāya gathers thousands of the Buddha's practical teachings into eleven ascending numerical lists, from groups of one to groups of eleven. It turns the path of awakening into clear, memorable steps for both ordinary householders and dedicated monastics.",
+    "executiveSummary": "The Aṅguttara Nikāya, translated by Bhikkhu Bodhi as The Numerical Discourses of the Buddha, is the fourth major collection of the Pāli Sutta Piṭaka (the basket of discourses in early Theravada Buddhism). Unlike collections grouped by length or topic, this book arranges teachings by number. It begins with single qualities in the Book of the Ones (Ekakanipāta) and climbs steadily through twos, threes, and so on up to elevens. This numerical design helped early reciters remember thousands of short talks before writing was common.\n\nIn our grounded source slices (AN 1.1–10 through AN 3.110), the text opens with a sharp look at the human mind. The Book of the Ones shows how a single unfocused habit can cloud awareness, while a single moment of loving-kindness (mettā) or mindfulness of the body can shift the whole direction of a life. It famously declares that the mind is naturally radiant (pabhassara), though often clouded by passing defilements. It also lists the Buddha's foremost monastic and lay disciples, showing that awakening belongs to many different temperaments and walks of life.\n\nThe Book of the Twos (Dukanipāta) pairs contrasting forces to teach discernment. It weighs fools against wise people, inner peace against restlessness, and worldly praise against lasting integrity. It also explains two kinds of happiness, two kinds of generosity, and the difference between literal and interpretive teachings. By placing opposites side by side, these short discourses train the listener to spot subtle traps in daily speech, ambition, and spiritual pride.\n\nThe Book of the Threes (Tikanipāta) expands into three-part patterns of action, character, and freedom. Here we find the three roots of harm (greed, hatred, and delusion) and their three healing opposites. It also includes landmark talks for laypeople and seekers, such as the Kālāma Sutta (AN 3.65), which urges people to test any teaching against their own direct experience of what reduces harm. Another famous discourse, the Lump of Salt (AN 3.100), shows that the weight of a past bad deed depends on the breadth and maturity of the mind that carries it.\n\nAcross these sections, classical Theravada commentary—most notably Buddhaghosa's Manorathapūraṇī—helps clarify how terse numerical lists connect to the wider Buddhist path. Bhikkhu Bodhi's notes draw on this tradition to explain how ethical conduct (sīla), mental steadiness (samādhi), and clear seeing (paññā) work together. Even when a sutta is only three lines long, it fits into a larger architecture of cause and effect, known as kamma (intentional action and its results).\n\nTaken as a whole, the Numerical Discourses offer a down-to-earth handbook for living well and waking up. Rather than presenting abstract theory, the Buddha speaks directly to farmers, kings, parents, merchants, skeptics, and monks. Each numbered list acts like a diagnostic mirror, helping the reader see what causes suffering right now and what practical shift brings lasting ease.",
+    "coreThesis": "Suffering and freedom are not accidents of fate; they grow step by step from observable habits of intention, speech, and attention, which anyone can train using clear, numbered checklists of cause and effect.",
+    "keyPillars": [
+      {
+        "title": "The Trainable and Radiant Mind (Citta)",
+        "description": "In the Book of the Ones (AN 1.21–52), the Buddha compares an untrained mind to murky water and a trained mind to a clear lake. He states that the mind is naturally radiant (pabhassara), but passing greed, anger, and confusion cloud it. Because the mind changes faster than anything else, even a finger-snap of loving-kindness or steady attention begins to reshape it. Training the mind is therefore the root of all ethical and spiritual growth."
+      },
+      {
+        "title": "Good Friendship and Wise Attention",
+        "description": "Throughout AN 1.71–81 and AN 3.26, the text emphasizes the company we keep and how we direct our thoughts. Wise attention (yoniso manasikāra—looking at things clearly from the root) prevents mental hindrances from growing. Good friendship (kalyāṇamittatā) supports this clarity, while careless companions pull the mind toward greed and blame. The Buddha treats inner cultivation as something deeply shaped by our social and mental environment."
+      },
+      {
+        "title": "Intentional Action (Kamma) and Character",
+        "description": "In AN 3.34 and AN 3.100 (A Lump of Salt), the Buddha explains that kamma is driven by intention, not by mechanical fate. A small harmful act feels overwhelming in a narrow, untrained mind, just as a lump of salt ruins a small mug of water. In a vast, compassionate, and well-trained mind, that same small flaw dissolves like salt in the Ganges River. This teaching gives practitioners real agency over how their past and present actions ripen."
+      },
+      {
+        "title": "Direct Inquiry Over Blind Belief",
+        "description": "In the Kālāma Sutta (AN 3.65), the Buddha advises skeptical villagers not to accept claims based on tradition, rumor, scripture, or a teacher's charisma. Instead, he asks them to test a teaching by seeing whether its practice leads to greed, hatred, and delusion, or to peace and harmlessness. Buddhaghosa's commentary notes that this is not a rejection of wisdom, but an invitation to verify truth through lived moral results. Freedom rests on personal clarity, not borrowed authority."
+      },
+      {
+        "title": "The Threefold Training (Tisikkhā)",
+        "description": "In AN 3.83–90, the Buddha organizes the entire spiritual life into three linked trainings: higher ethics (adhisīla), higher mind or concentration (adhicitta), and higher wisdom (adhipaññā). Ethics steadies daily conduct in body and speech so remorse does not disturb meditation. Concentration gathers the scattered mind into calm focus, which then allows wisdom to see things as impermanent and free of clinging. Each stage supports the next in a steady upward spiral."
+      }
+    ],
+    "frameworkName": "The Graduated Numerical Training (Nipāta & Tisikkhā Architecture)",
+    "frameworkSummary": "The Aṅguttara Nikāya pairs an ascending memory structure (the eleven nipātas, from Ones to Elevens) with a progressive inner path: grounding conduct in harmlessness, steadying attention against hindrances, and testing every view against direct experience until clinging ends.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Spot the Single Root (Book of the Ones)",
+        "summary": "Notice the single mental habit—such as careless attention, laziness, or loving-kindness—that either clouds or clears awareness right now."
+      },
+      {
+        "step": 2,
+        "name": "Weigh Opposites Clearly (Book of the Twos)",
+        "summary": "Compare two contrasting paths in daily life—such as foolish blame versus wise restraint, or material gifts versus sharing the teaching—to choose what leads to lasting peace."
+      },
+      {
+        "step": 3,
+        "name": "Purify Intention and Speech (Book of the Threes)",
+        "summary": "Align body, speech, and mind by uprooting greed, hatred, and delusion while cultivating generosity, friendliness, and clear understanding."
+      },
+      {
+        "step": 4,
+        "name": "Test Truth in Experience (Kālāma Principle)",
+        "summary": "Verify any spiritual claim by observing whether putting it into practice reduces inner agitation and harm to others."
+      },
+      {
+        "step": 5,
+        "name": "Mature the Threefold Training (Tisikkhā)",
+        "summary": "Integrate higher ethics, steady mental absorption, and liberating wisdom so the mind becomes vast, unshakeable, and free from suffering."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Beginners wanting short, memorable daily reflections on the mind",
+        "recommendedChapters": "Sections 1–2 (AN 1.1–81)",
+        "rationale": "These opening chapters use vivid images—like murky water, a rice spike, and a finger-snap of love—to show how small shifts in attention change the heart."
+      },
+      {
+        "goalOrAudience": "Readers seeking practical lay ethics and healthy relationships",
+        "recommendedChapters": "Sections 9–11 (AN 2.11–150) and Sections 21–24 (AN 3.31–46)",
+        "rationale": "These sections cover generosity, gratitude to parents, handling assemblies, and how to recognize trustworthy friends and teachers."
+      },
+      {
+        "goalOrAudience": "Skeptical thinkers interested in testing spiritual claims without dogma",
+        "recommendedChapters": "Sections 28–30 (AN 3.59–70)",
+        "rationale": "Includes the famous Kālāma Sutta (AN 3.65) and dialogues with brahmins and wanderers on how to judge teachings by their real-world results."
+      },
+      {
+        "goalOrAudience": "Dedicated meditators studying kamma, mental breadth, and the threefold training",
+        "recommendedChapters": "Sections 34–40 (AN 3.83–110)",
+        "rationale": "Details the three trainings (ethics, mind, wisdom), the Lump of Salt simile on kamma (AN 3.100), and the Buddha's own path to awakening (AN 3.103)."
+      }
+    ],
+    "strengths": [
+      "Turns complex Buddhist psychology into crisp, memorable numerical checklists that are easy to recall in daily life.",
+      "Speaks directly to both lay householders and monastics without treating ordinary family or work life as spiritually worthless.",
+      "Uses vivid, everyday similes—clear lakes, chariot wheels, gold panning, and a lump of salt in a river—to make subtle mental laws concrete.",
+      "Encourages healthy skepticism and personal verification, especially in the Kālāma Sutta (AN 3.65), rather than blind faith.",
+      "Bhikkhu Bodhi's translation and notes (and Bhikkhu Sujato's clear phrasing in the source slices) keep Pāli terms accurate while remaining readable."
+    ],
+    "internalTensionsAndDebates": [
+      "The Book of the Ones opens with passages warning men about the pull of women's sights and sounds (AN 1.1–10), which reflects an ancient male monastic audience even though the text also honors many awakened women disciples (AN 1.235–267).",
+      "AN 1.49–52 describes the mind as naturally 'radiant' (pabhassara), which sparked long debates among later Buddhist schools over whether this means an innate pure nature or simply a mind free of active defilements.",
+      "AN 2.23–25 distinguishes between teachings whose meaning is already explicit (nītattha) and those requiring interpretation (neyyattha), creating ongoing debate over which passages are literal.",
+      "The Kālāma Sutta (AN 3.65) is often read by modern readers as pure rationalism, yet traditional commentators like Buddhaghosa stress that it still assumes trust in ethical cause and effect and the guidance of wise teachers.",
+      "Many sections in the Book of the Ones and Twos use heavy oral repetition (peyyāla, or abbreviated series), which can feel mechanical to modern silent readers even though it was essential for group chanting."
+    ]
+  },
+  "neutralAwarenessFraming": "In open first-person awareness, the Numerical Discourses act as a quiet mirror for how experience unfolds moment by moment. Instead of treating thoughts or moods as solid facts, the text invites us to notice what occupies the knowing space in which phenomena appear—whether a passing cloud of irritation, a habit of comparison, or a brief flash of friendliness. By quietly noticing without clinging to either pleasant states or self-criticism, awareness naturally becomes clearer, steadier, and more spacious, like muddy water settling into a transparent lake.",
+  "crossStreamSynthesis": {
+    "yoga": "Both the Aṅguttara Nikāya and Pātañjala Yoga treat ethical restraint, steady attention, and mental clarity as a step-by-step training. However, Yoga aims to unite or isolate a permanent witness-self (puruṣa), whereas the Numerical Discourses train the mind to see all conditioned things as impermanent and not-self (anattā).",
+    "tantra": "Both traditions recognize that everyday habits, speech, and relationships are the raw material of awakening rather than obstacles to be fled. Yet early Pāli discourses emphasize cooling desire and guarding the senses, while Tantra often harnesses intense desire and ritual imagery as direct fuel for transformation.",
+    "kashmirShaivism": "The Book of the Ones speaks of a naturally radiant mind (pabhassara citta) clouded by passing stains, which superficially echoes Kashmir Shaivism's teaching of pure consciousness veiled by contraction. The key difference is metaphysical: Shaivism sees all phenomena as the playful vibration of one supreme Consciousness (Śiva), while the Aṅguttara Nikāya analyzes experience as arising and passing conditions without a cosmic creator.",
+    "buddhism": "Within Buddhism, the Aṅguttara Nikāya stands beside the Dīgha, Majjhima, and Saṁyutta Nikāyas as the practical encyclopedia of the Pāli Canon. Later Mahāyāna schools like Yogācāra and Zen drew heavily on its 'radiant mind' passages and its emphasis on direct insight over mere book-learning.",
+    "stoicism": "Stoic thinkers like Epictetus and Marcus Aurelius share the Buddha's focus on intention, inner freedom, and distinguishing what is up to us from what is not. Where Stoicism grounds peace in accepting a rational cosmic providence (Logos), the Numerical Discourses ground peace in understanding cause and effect (kamma) and releasing all craving for existence."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "What Occupies the Mind, Hindrances, and the Untamed Mind",
+      "sectionScope": "AN 1.1–10 to AN 1.31–40 (Ch. 1–4 of the Book of the Ones)"
+    },
+    {
+      "order": 2,
+      "headline": "The Radiant Mind, Finger-Snap of Love, and Good Friendship",
+      "sectionScope": "AN 1.41–50 to AN 1.71–81 (Ch. 5–8 of the Book of the Ones)"
+    },
+    {
+      "order": 3,
+      "headline": "Heedlessness, Diligence, and Distinguishing True Teaching",
+      "sectionScope": "AN 1.82–97 to AN 1.150–169 (Ch. 9–12 of the Book of the Ones)"
+    },
+    {
+      "order": 4,
+      "headline": "The Unique Teacher and Foremost Monk Disciples",
+      "sectionScope": "AN 1.170–187 to AN 1.209–218 (Ch. 13–14, Subchapters 1–3)"
+    },
+    {
+      "order": 5,
+      "headline": "Foremost Monks, Nuns, and Laymen and Laywomen",
+      "sectionScope": "AN 1.219–234 to AN 1.258–267 (Ch. 14, Subchapters 4–7)"
+    },
+    {
+      "order": 6,
+      "headline": "The Impossible, Mental Conduct, and One-Thing Reflections",
+      "sectionScope": "AN 1.268–277 to AN 1.296–305 (Ch. 15–16)"
+    },
+    {
+      "order": 7,
+      "headline": "Right View, Wrong View, Rare Qualities, and Inspiring Traits",
+      "sectionScope": "AN 1.306–315 to AN 1.378–393 (Ch. 16–17)"
+    },
+    {
+      "order": 8,
+      "headline": "Mindfulness of the Body, the Deathless, and Twofold Punishments",
+      "sectionScope": "AN 1.394–574 to AN 2.1–10 (End of Ones; Beginning of Twos)"
+    },
+    {
+      "order": 9,
+      "headline": "Settling Disputes, Fools vs. Wise, and Types of Assemblies",
+      "sectionScope": "AN 2.11–20 to AN 2.42–51 (Book of the Twos, Ch. 2–5)"
+    },
+    {
+      "order": 10,
+      "headline": "Extraordinary People, Two Happinesses, and Pairs of Qualities",
+      "sectionScope": "AN 2.52–63 to AN 2.87–97 (Book of the Twos, Ch. 6–9)"
+    },
+    {
+      "order": 11,
+      "headline": "Fools, Hard-to-Drop Hopes, Aspiration, and Two Ways of Giving",
+      "sectionScope": "AN 2.98–117 to AN 2.141–150 (Book of the Twos, Ch. 10–13)"
+    },
+    {
+      "order": 12,
+      "headline": "Welcoming, Attainments, and Abbreviated Pairs on Anger and Harm",
+      "sectionScope": "AN 2.151–162 to AN 2.230–279 (Book of the Twos, Ch. 14–17)"
+    },
+    {
+      "order": 13,
+      "headline": "Monastic Law Summaries, Greed Series, and Perils of the Fool",
+      "sectionScope": "AN 2.280–309 to AN 3.2 (End of Twos; Book of the Threes, Suttas 1–2)"
+    },
+    {
+      "order": 14,
+      "headline": "Three Marks of a Fool: Thinking, Mistakes, and Unskillful Deeds",
+      "sectionScope": "AN 3.3 to AN 3.6 (Book of the Threes, Ch. 1: Fools)"
+    },
+    {
+      "order": 15,
+      "headline": "Blameworthy, Hurtful, Broken, and Stained Conduct",
+      "sectionScope": "AN 3.7 to AN 3.10 (Book of the Threes, Ch. 1: Fools)"
+    },
+    {
+      "order": 16,
+      "headline": "Fame, Commemoration, Three Hopes, and the Wheel-Turning Monarch",
+      "sectionScope": "AN 3.11 to AN 3.14 (Book of the Threes, Ch. 2: The Chariot-Maker)"
+    },
+    {
+      "order": 17,
+      "headline": "King Pacetana's Wheels, Sure Bets, and Harming Oneself",
+      "sectionScope": "AN 3.15 to AN 3.18 (Book of the Threes, Ch. 2: The Chariot-Maker)"
+    },
+    {
+      "order": 18,
+      "headline": "The Shopkeeper's Skill, Saviṭṭha, and Three Kinds of Patients",
+      "sectionScope": "AN 3.19 to AN 3.22 (Book of the Threes, Ch. 2–3)"
+    },
+    {
+      "order": 19,
+      "headline": "Choices, Helpful People, the Diamond-Like Mind, and Associates",
+      "sectionScope": "AN 3.23 to AN 3.26 (Book of the Threes, Ch. 3: Individuals)"
+    },
+    {
+      "order": 20,
+      "headline": "Disgust with Harm, Speech Like Dung, Blindness, and Upside-Down Views",
+      "sectionScope": "AN 3.27 to AN 3.30 (Book of the Threes, Ch. 3: Individuals)"
+    },
+    {
+      "order": 21,
+      "headline": "Honoring Parents as Divinity, Peace with Ānanda, and Sources of Action",
+      "sectionScope": "AN 3.31 to AN 3.34 (Book of the Threes, Ch. 4: Messengers of the Gods)"
+    },
+    {
+      "order": 22,
+      "headline": "Hatthaka's Peaceful Sleep, Messengers of the Gods, and the Four Kings",
+      "sectionScope": "AN 3.35 to AN 3.38 (Book of the Threes, Ch. 4: Messengers of the Gods)"
+    },
+    {
+      "order": 23,
+      "headline": "A Delicate Youth, Three Governing Principles, and Three Grounds of Faith",
+      "sectionScope": "AN 3.39 to AN 3.42 (Book of the Threes, Ch. 4–5)"
+    },
+    {
+      "order": 24,
+      "headline": "Good Reasons, Flowing Conversation, and What the Wise Recommend",
+      "sectionScope": "AN 3.43 to AN 3.46 (Book of the Threes, Ch. 5: The Lesser Chapter)"
+    },
+    {
+      "order": 25,
+      "headline": "Marks of Conditioned Things, the Himalaya King, and the Master Thief",
+      "sectionScope": "AN 3.47 to AN 3.50 (Book of the Threes, Ch. 5: The Lesser Chapter)"
+    },
+    {
+      "order": 26,
+      "headline": "Dialogues with Aging Brahmins and the Directly Visible Teaching",
+      "sectionScope": "AN 3.51 to AN 3.54 (Book of the Threes, Ch. 6: Brahmins)"
+    },
+    {
+      "order": 27,
+      "headline": "Cooling the Fires, True Brahminhood, and Giving Without Harm",
+      "sectionScope": "AN 3.55 to AN 3.58 (Book of the Threes, Ch. 6: Brahmins)"
+    },
+    {
+      "order": 28,
+      "headline": "The Three Knowledges, Sectarian Tenets, and Three Real Perils",
+      "sectionScope": "AN 3.59 to AN 3.62 (Book of the Threes, Ch. 6–7)"
+    },
+    {
+      "order": 29,
+      "headline": "The Kālāma Sutta: Testing Teachings by Direct Experience",
+      "sectionScope": "AN 3.63 to AN 3.66 (Book of the Threes, Ch. 7: The Great Chapter)"
+    },
+    {
+      "order": 30,
+      "headline": "Topics of Talk, Roots of Harm, and the Noble Sabbath Practice",
+      "sectionScope": "AN 3.67 to AN 3.70 (Book of the Threes, Ch. 7: The Great Chapter)"
+    },
+    {
+      "order": 31,
+      "headline": "Channa's Question, Ājīvaka Disciples, Mahānāma, and Jain Views",
+      "sectionScope": "AN 3.71 to AN 3.74 (Book of the Threes, Ch. 8: Ānanda)"
+    },
+    {
+      "order": 32,
+      "headline": "Support for Others, Continued Existence, and Fruitful Precepts",
+      "sectionScope": "AN 3.75 to AN 3.78 (Book of the Threes, Ch. 8: Ānanda)"
+    },
+    {
+      "order": 33,
+      "headline": "Fragrance Going Against the Wind, World-Systems, and the Donkey Simile",
+      "sectionScope": "AN 3.79 to AN 3.82 (Book of the Threes, Ch. 8–9)"
+    },
+    {
+      "order": 34,
+      "headline": "Three Fields, the Vajjian Monk, and Entering the Threefold Training",
+      "sectionScope": "AN 3.83 to AN 3.86 (Book of the Threes, Ch. 9: Ascetics)"
+    },
+    {
+      "order": 35,
+      "headline": "Degrees of Freedom and Maturing in Ethics, Mind, and Wisdom",
+      "sectionScope": "AN 3.87 to AN 3.90 (Book of the Threes, Ch. 9: Ascetics)"
+    },
+    {
+      "order": 36,
+      "headline": "At Paṅkadhā, Three Urgent Tasks, Seclusion, and Autumn Sunshine",
+      "sectionScope": "AN 3.91 to AN 3.94 (Book of the Threes, Ch. 9–10)"
+    },
+    {
+      "order": 37,
+      "headline": "Three Assemblies and Three Kinds of Thoroughbred Horses",
+      "sectionScope": "AN 3.95 to AN 3.98 (Book of the Threes, Ch. 10: A Lump of Salt)"
+    },
+    {
+      "order": 38,
+      "headline": "The Lump of Salt, the Gold Panner, and Refining the Mind",
+      "sectionScope": "AN 3.99 to AN 3.102 (Book of the Threes, Ch. 10: A Lump of Salt)"
+    },
+    {
+      "order": 39,
+      "headline": "Before Awakening: Gratification, Danger, and Escape in the World",
+      "sectionScope": "AN 3.103 to AN 3.106 (Book of the Threes, Ch. 11: Awakening)"
+    },
+    {
+      "order": 40,
+      "headline": "Singing as Wailing, Three Insatiables, and the Guarded Mind",
+      "sectionScope": "AN 3.107 to AN 3.110 (Book of the Threes, Ch. 11: Awakening)"
+    }
+  ]
+}

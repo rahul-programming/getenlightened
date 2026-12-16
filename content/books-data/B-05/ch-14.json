@@ -1,0 +1,65 @@
+{
+  "id": "ch-14",
+  "order": 14,
+  "headline": "Three Marks of a Fool: Thinking, Mistakes, and Unskillful Deeds",
+  "sectionScope": "AN 3.3 to AN 3.6 (Book of the Threes, Ch. 1: Fools)",
+  "content": "In suttas AN 3.3 through AN 3.6, the Buddha gives four practical checklists to help anyone recognize foolishness and wisdom in everyday behavior. Rather than treating wisdom as a hidden trait, each sutta points to three clear, observable signs.\n\nAN 3.3 focuses on thinking, speaking, and acting. A fool (bāla) is marked by three signs: thinking poorly, speaking poorly, and acting poorly. The Buddha notes that if a fool did not show these three signs, wise people would have no way to know them as an untrue person (asappurisa). By contrast, an astute person (paṇḍita), a true person (sappurisa), is known by thinking well, speaking well, and acting well.\n\nAN 3.4 turns to how people handle mistakes. A fool is known by three failures: they do not recognize when they have made a mistake; when they do recognize it, they do not deal with it properly; and when someone else confesses a mistake to them, they do not accept it properly. Refusing to see or repair errors keeps a person stuck.\n\nAn astute person handles errors in the exact opposite way. They recognize when they have made a mistake. When they see it, they deal with it properly and make amends. And when someone else confesses a mistake to them, they accept the confession gracefully rather than holding a grudge.\n\nAN 3.5 examines how people ask and answer questions. A fool asks questions irrationally (ayoniso, without grounded or careful attention) and answers questions irrationally. Worse, when someone else answers a question rationally—using well-rounded, coherent, and relevant words—the fool disagrees with it.\n\nAn astute person does the opposite in conversation. They ask questions rationally and answer them rationally. When another person gives a clear, well-rounded, and relevant answer, the astute person recognizes its truth and agrees with it. Honest inquiry values clarity over winning an argument.\n\nAN 3.6 closes this group by summarizing conduct as skillful or unskillful. A fool is known by three things: unskillful (akusala) deeds by way of body, speech, and mind. An astute person is known by skillful (kusala) deeds by way of body, speech, and mind.\n\nIn open first-person awareness, these four checklists act like a mirror for daily life. Whenever we notice poor thinking, defensiveness around mistakes, or unfair disagreement, we can pause and step back. Each sutta ends with the same call to train: let go of the three marks of a fool and practice the three marks of the wise.",
+  "keyTerms": [
+    {
+      "term": "Asappurisa / Sappurisa",
+      "meaning": "An untrue person (fool) versus a true person (wise and virtuous), distinguished by how they think, speak, and act."
+    },
+    {
+      "term": "Ayoniso / Yoniso",
+      "meaning": "Irrational or ungrounded versus rational and careful attention when asking, answering, or judging ideas."
+    },
+    {
+      "term": "Akusala",
+      "meaning": "Unskillful or unwholesome actions of body, speech, and mind that lead to harm."
+    },
+    {
+      "term": "Kusala",
+      "meaning": "Skillful or wholesome actions of body, speech, and mind that lead to well-being and freedom from harm."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prohairesis (Moral Choice) and Rational Inquiry",
+      "relation": "Like Epictetus's emphasis on examining impressions and admitting errors, AN 3.4–3.5 defines wisdom by honest self-correction and rational dialogue."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Vitarka-bādhane Pratipakṣa-bhāvanam (Cultivating the Opposite)",
+      "relation": "Patañjali advises replacing unwholesome thoughts with their opposite, matching the Buddha's instruction to shun unskillful deeds of body, speech, and mind and train in skillful ones."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Tri-kāya / Body, Speech, and Mind Purification",
+      "relation": "Both early Buddhism in AN 3.3–3.6 and later Tantric practice organize transformation around the three doors of body, speech, and mind."
+    }
+  ],
+  "keyTakeaway": "Wisdom is not an abstract label; it is proven by thinking, speaking, and acting skillfully, owning your mistakes, and welcoming clear reasoning.",
+  "diagram": {
+    "type": "flow",
+    "title": "Four Tests of Wisdom (AN 3.3–3.6)",
+    "nodes": [
+      {
+        "label": "1. Expression (AN 3.3)",
+        "sublabel": "Think well, speak well, act well"
+      },
+      {
+        "label": "2. Mistakes (AN 3.4)",
+        "sublabel": "Spot errors, repair them, accept apologies"
+      },
+      {
+        "label": "3. Reasoning (AN 3.5)",
+        "sublabel": "Ask rationally, answer clearly, agree with truth"
+      },
+      {
+        "label": "4. Conduct (AN 3.6)",
+        "sublabel": "Choose skillful deeds in body, speech, and mind"
+      }
+    ]
+  }
+}

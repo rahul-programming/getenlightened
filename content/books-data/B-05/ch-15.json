@@ -1,0 +1,71 @@
+{
+  "id": "ch-15",
+  "order": 15,
+  "headline": "Blameworthy, Hurtful, Broken, and Stained Conduct",
+  "sectionScope": "AN 3.7 to AN 3.10 (Book of the Threes, Ch. 1: Fools)",
+  "content": "In these four short discourses, the Buddha shows how character becomes visible through everyday choices. You do not need a hidden test to tell a *bāla* (fool) from a *paṇḍita* (astute or wise person). You simply look at three doors of action: body, speech, and mind.\n\nIn AN 3.7, the Buddha defines a fool by blameworthy deeds of body, speech, and mind. An astute person is known by blameless deeds across those same three doors. Conduct is not judged by status or clever words. It is judged by whether an action stands up to honest inspection.\n\nAN 3.8 sharpens this test by focusing on harm. A fool acts, speaks, and thinks in ways that hurt others and oneself. An astute person acts, speaks, and thinks with kindness. The Buddha turns this observation into a direct training rule. A practitioner vows to shun the three hurtful habits of a fool and actively take up the three kind habits of the wise.\n\nAN 3.9 explains what bad conduct does to the person who practices it. When an incompetent, untrue person engages in bad conduct of body, speech, and mind, they keep themselves broken and damaged. They invite criticism from sensible people and build up a heavy load of *apuñña* (demerit or unwholesome kamma). In contrast, a competent, true person who practices good conduct keeps themselves healthy and whole. They remain free from blame and accumulate *puñña* (merit).\n\nAN 3.10 shifts from outer actions to three inner stains (*mala*) that block ethical growth. Anyone who remains unethical, jealous, and stingy—without giving up these three stains—is headed for hell as surely as if placed there. Anyone who practices *sīla* (ethical conduct) and lets go of jealousy and stinginess is headed for heaven. Each discourse repeats the same clear rule: inner stains and repeated habits of body, speech, and mind steadily shape your future.",
+  "keyTerms": [
+    {
+      "term": "Bāla",
+      "meaning": "A fool; someone known by blameworthy, hurtful, and damaging actions of body, speech, and mind."
+    },
+    {
+      "term": "Paṇḍita",
+      "meaning": "An astute or wise person; someone known by blameless, kind, and wholesome actions."
+    },
+    {
+      "term": "Mala",
+      "meaning": "An inner stain or defilement; here specifically immorality, jealousy, and stinginess."
+    },
+    {
+      "term": "Sīla",
+      "meaning": "Ethical conduct; keeping body and speech free from harm and immorality."
+    },
+    {
+      "term": "Puñña / Apuñña",
+      "meaning": "Merit and demerit; the wholesome or unwholesome weight accumulated through repeated intentional actions."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prohairesis (Moral Choice)",
+      "relation": "Both traditions judge a person not by birth or reputation, but by the quality of their deliberate choices in thought, word, and deed."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Yama (Ethical Restraints)",
+      "relation": "Patañjali's yamas—especially non-harming (ahiṃsā) and non-covetousness—mirror the Buddha's call to drop hurtful deeds, jealousy, and stinginess."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Āṇava and Kārma Mala (Impurities)",
+      "relation": "Like the three stains in AN 3.10, Kashmir Shaivism identifies inner impurities that obscure clarity and bind awareness until they are recognized and released."
+    }
+  ],
+  "keyTakeaway": "A person's wisdom or foolishness is revealed through blameworthy or blameless habits of body, speech, and mind, and letting go of immorality, jealousy, and stinginess keeps the mind whole.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Fool vs. The Astute Person (AN 3.7–3.10)",
+    "comparison": {
+      "sideA": {
+        "title": "The Fool (Bāla)",
+        "items": [
+          "Blameworthy deeds of body, speech, and mind",
+          "Hurtful and unkind conduct",
+          "Keeps oneself broken, damaged, and full of demerit",
+          "Holds onto immorality, jealousy, and stinginess"
+        ]
+      },
+      "sideB": {
+        "title": "The Astute Person (Paṇḍita)",
+        "items": [
+          "Blameless deeds of body, speech, and mind",
+          "Kind and non-hurtful conduct",
+          "Keeps oneself healthy, whole, and full of merit",
+          "Gives up the stains of immorality, jealousy, and stinginess"
+        ]
+      }
+    }
+  }
+}

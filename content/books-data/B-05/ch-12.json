@@ -1,0 +1,73 @@
+{
+  "id": "ch-12",
+  "order": 12,
+  "headline": "Welcoming, Attainments, and Abbreviated Pairs on Anger and Harm",
+  "sectionScope": "AN 2.151–162 to AN 2.230–279 (Book of the Twos, Ch. 14–17)",
+  "content": "The fourteenth chapter, on Welcome (AN 2.151–162), continues the comparison between material goods ('things of the flesh', *āmisa*) and the teaching (*Dhamma*). Across twelve short suttas, the Buddha pairs material and Dhamma forms of welcome, hospitality, quest, search, seeking, worship, serving guests, success, growth, treasure, accumulation, and increase. In every pair, the Dhamma form is declared superior. Offering a guest food or shelter is kind, yet welcoming them into the teaching offers lasting clarity and freedom from suffering.\n\nThe fifteenth chapter, on Attainment (AN 2.163–179), gathers seventeen concise pairs that map out meditative skill and ethical stability. It opens with a practical training rule in AN 2.163: a practitioner needs both skill in entering meditative attainments (*samāpatti*, deep states of absorbed stillness) and skill in emerging from them. Entering stillness without knowing how to exit cleanly leaves a meditator disoriented or attached to quiet states. Next, AN 2.164–167 list four pairs of relational virtues: integrity and tenderness, patience and gentleness, camaraderie and hospitality, and harmlessness and purity.\n\nFrom AN 2.168 to 2.172, the text turns to daily discipline and mental power. Failing to guard the sense doors and eating too much (AN 2.168) undermine practice, whereas guarding the sense doors (*indriya-saṃvara*) and moderation in eating (*bhojane mattaññutā*) protect it (AN 2.169). Guarding the sense doors means noticing sights, sounds, and other impressions in open first-person awareness without letting greed or irritation latch onto them. Eating in moderation means taking just enough food to sustain the body without sluggishness or craving. These physical habits support four pairs of inner strength: reflection and development (*bhāvanā*, AN 2.170), mindfulness (*sati*) and immersion (*samādhi*, steady collectedness, AN 2.171), and serenity (*samatha*, calming the mind) paired with discernment (*vipassanā*, clear insight into change, AN 2.172).\n\nThe final suttas of the Attainment chapter (AN 2.173–179) link ethics, view, and moment-to-moment awareness. Failure in ethical conduct (*sīla*) and view (*diṭṭhi*) leads to ruin, while accomplishment and purification in both lead to growth (AN 2.173–175). Right view must also be paired with effort that matches that view (AN 2.176), plus never settling for partial progress or stopping one's effort (AN 2.177). The chapter ends by contrasting lack of mindfulness and lack of situational awareness (*sampajañña*, clear comprehension of what one is doing right now) with their presence (AN 2.178–179).\n\nChapters sixteen and seventeen use a compressed mnemonic style called *peyyāla* (abbreviated repetition) to drive home the moral weight of five pairs of destructive habits and their opposites. In AN 2.180–229, the five negative pairs are: anger and acrimony (*kodha* and *upanāha*), disdain and contempt, jealousy and stinginess, deceit and deviousness, and lack of conscience and prudence (*ahirika* and *anottappa*). Their five healthy opposites are freedom from those four pairs, plus conscience and prudence (*hiri* and *ottappa*, moral shame and fear of doing wrong). Across fifty suttas, the Buddha states that the negative pairs bring present suffering, cause a trainee to decline, and lead to a bad rebirth, while the positive pairs bring happiness, stability, and a good rebirth.\n\nIn the final chapter (AN 2.230–279), the same five negative pairs and five positive pairs are tested against five moral verdicts across fifty more abbreviated suttas. The negative pairs are unskillful (*akusala*), blameworthy, have suffering as their outcome, result in suffering, and are hurtful. The positive pairs are skillful (*kusala*), blameless, have happiness as their outcome, result in happiness, and are not hurtful. By repeating these pairs across every angle, the Book of the Twos leaves no doubt that inner habits of anger, deceit, or conscience directly shape both present peace and future results.",
+  "keyTerms": [
+    {
+      "term": "Samāpatti",
+      "meaning": "Deep meditative attainments; the text stresses skill in both entering these calm states and emerging from them."
+    },
+    {
+      "term": "Indriya-saṃvara",
+      "meaning": "Guarding the sense doors by noticing sights, sounds, and impressions without letting greed or aversion take hold."
+    },
+    {
+      "term": "Samatha & Vipassanā",
+      "meaning": "Serenity (calming and steadying the mind) and discernment (seeing experience clearly as changing and conditioned)."
+    },
+    {
+      "term": "Sampajañña",
+      "meaning": "Situational awareness or clear comprehension of what one is doing, thinking, and intending in the present moment."
+    },
+    {
+      "term": "Hiri & Ottappa",
+      "meaning": "Conscience (inner self-respect that shrinks from wrongdoing) and prudence (wise concern for the harmful results of actions)."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Pratyāhāra (withdrawal of the senses)",
+      "relation": "Both guarding the sense doors in AN 2.169 and pratyāhāra in Yoga train the mind not to chase every passing sensory impression."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prosochē (moral attention)",
+      "relation": "Both mindfulness with situational awareness (AN 2.179) and Stoic prosochē require watching one's intentions and reactions in real time."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Skillful energy and restraint",
+      "relation": "While Tantra often works with transforming intense states rather than avoiding sense objects, both streams agree that anger, jealousy, and deceit cloud clarity."
+    }
+  ],
+  "keyTakeaway": "Lasting happiness grows from guarding the senses, balancing serenity with discernment, and replacing anger, jealousy, and deceit with conscience and prudence.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Daily Restraint to Skillful Outcomes (AN 2.163–279)",
+    "nodes": [
+      {
+        "label": "Guard Senses & Eat Moderately",
+        "sublabel": "Protect attention in daily life"
+      },
+      {
+        "label": "Mindfulness & Awareness",
+        "sublabel": "Stay present with clear comprehension"
+      },
+      {
+        "label": "Serenity & Discernment",
+        "sublabel": "Enter and exit calm insight"
+      },
+      {
+        "label": "Conscience & Prudence",
+        "sublabel": "Drop anger, jealousy, and deceit"
+      },
+      {
+        "label": "Blameless Happiness",
+        "sublabel": "Non-hurtful results here and ahead"
+      }
+    ]
+  }
+}

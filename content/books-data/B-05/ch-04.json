@@ -1,0 +1,69 @@
+{
+  "id": "ch-04",
+  "order": 4,
+  "headline": "The Unique Teacher and Foremost Monk Disciples",
+  "sectionScope": "AN 1.170–187 to AN 1.209–218 (Ch. 13–14, Subchapters 1–3)",
+  "content": "The Chapter on One Individual (AN 1.170–187) focuses on the rare appearance of a fully awakened Buddha. The Buddha states that one individual arises in the world out of sympathy for all beings, for the welfare and happiness of gods and humans. That one individual is the Realized One (Tathāgata), the perfected one (arahant), the fully awakened Buddha. His appearance is rare in the world, he is an incredible human being, and his death is regretted by many people. He is described as unique, without peer or rival, matchless, and the best of men.\n\nIn AN 1.175–186, the text lists what enters the world when this one individual appears. His arising brings a great eye, a great light, and a great radiance. It also brings the six unsurpassable things, the realization of the four kinds of textual analysis (paṭisambhidā, deep analytical insight into meaning, teaching, language, and quick wit), and the penetration of many diverse elements. Most importantly, it opens the realization of the fruit of knowledge and freedom, including the four stages of awakening: stream-entry, once-return, non-return, and perfection. In AN 1.187, the Buddha adds one more single-person praise: no other individual keeps rolling the supreme Wheel of Dhamma set in motion by the Realized One as rightly as Sāriputta.\n\nAfter honoring the unique teacher, Chapter 14 turns to the foremost monk disciples, showing how awakening expresses itself through many different strengths. In Subchapter One (AN 1.188–197), ten monks are named. Koṇḍañña Who Understood is foremost in long standing, having been the first to grasp the teaching. Sāriputta is foremost in great wisdom, and Mahāmoggallāna is foremost in psychic power. Mahākassapa leads among those who advocate austerities, while Anuruddha is foremost in clairvoyance (the divine eye).\n\nThe remaining five disciples in Subchapter One highlight family background, speech, and teaching skill. Bhaddiya son of Kāḷīgodhā is foremost among those from eminent families, and Bhaddiya the Dwarf is foremost for his charming voice. Bhāradvāja the Alms-Gatherer is foremost for his lion's roar, meaning fearless proclamation of attainment. Puṇṇa son of Mantāṇī is foremost among speakers on the teaching, and Mahākaccāna is foremost at explaining in detail the meaning of a brief statement.\n\nSubchapter Two (AN 1.198–208) lists eleven honors across nine monks. Cūḷapanthaka is praised twice: as foremost in creating a mind-made body and as foremost in being skilled in the turning away of the mind. Mahāpanthaka is foremost in being skilled in turning away through perception. Subhūti is also praised twice: as foremost among those who live without strife and among those worthy of a religious donation.\n\nThe rest of Subchapter Two honors quiet endurance, energy, speech, generosity, and devotion. Revata of the Acacia Wood is foremost among those who stay in the wilderness, while Revata the Doubter is foremost among those who practice absorption (jhāna, deep meditative stillness). Soṇa Koḷivisa is foremost in energy, and Soṇa of the Sharp Ears is foremost in enunciating well. Sīvali is foremost among those who receive many offerings, and Vakkalī is foremost among those committed to faith.\n\nSubchapter Three (AN 1.209–218) names ten more foremost monks, covering discipline, poetry, service, and insight. Rāhula is foremost among those who want to train, and Raṭṭhapāla is foremost among those who went forth out of faith. Kuṇḍadhāna is foremost among those who are first to vote, and Vaṅgīsa is foremost among eloquent poets. Upasena son of Vaṅgantā is foremost for being impressive all around.\n\nThe final five in Subchapter Three show how practical care and sharp wisdom both belong on the path. Dabba the Mallian is foremost among those who assign lodgings for the community, and Pilindavaccha is foremost among those beloved of the deities. Bāhiya of the Bark Cloth is foremost for swift insight, Kassapa the Prince is foremost for brilliant speech, and Mahākoṭṭhita is foremost among those who have attained the methods of textual analysis.",
+  "keyTerms": [
+    {
+      "term": "Tathāgata (Realized One)",
+      "meaning": "A title for the fully awakened Buddha, the unique individual who discovers and teaches the path to freedom out of sympathy for the world."
+    },
+    {
+      "term": "Wheel of Dhamma",
+      "meaning": "The Buddha's teaching and path of practice, first set in motion by the Buddha and kept rolling rightly by Sāriputta."
+    },
+    {
+      "term": "Paṭisambhidā (Textual analysis)",
+      "meaning": "Four kinds of analytical insight into meaning, teaching, language, and quick understanding, mastered by Mahākoṭṭhita and opened by the Buddha's arising."
+    },
+    {
+      "term": "Jhāna (Absorption)",
+      "meaning": "Deep, steady meditative stillness practiced notably by Revata the Doubter."
+    },
+    {
+      "term": "Lion's roar",
+      "meaning": "A fearless, confident declaration of truth or spiritual attainment, for which Bhāradvāja the Alms-Gatherer was foremost."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "The Sage and Diverse Virtuous Roles",
+      "relation": "Like the Buddha as a rare, peerless teacher, Stoicism views the true Sage as exceedingly rare, while ordinary practitioners fulfill different roles in the community according to their distinct strengths."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Īśvara / Ādi-Guru and Samādhi",
+      "relation": "The Buddha's role as the rare teacher who opens the path of freedom parallels Yoga's view of the primal teacher, while Revata's practice of absorption (jhāna) corresponds to steady meditative absorption (samādhi)."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Guru Principle and Diverse Siddhis",
+      "relation": "Both traditions honor the awakened teacher as the indispensable source of light and recognize that realized disciples display varied strengths, from psychic power and mind-made bodies to devotion, poetry, and swift insight."
+    }
+  ],
+  "keyTakeaway": "The rare arising of one awakened teacher opens the path to freedom for all beings, and that single path flourishes through disciples with widely varied strengths in wisdom, meditation, service, speech, and faith.",
+  "diagram": {
+    "type": "flow",
+    "title": "From One Awakened Teacher to Many Foremost Strengths",
+    "nodes": [
+      {
+        "label": "The One Individual",
+        "sublabel": "The Buddha arises rarely and opens the light of awakening"
+      },
+      {
+        "label": "Rolling the Wheel",
+        "sublabel": "Sāriputta rightly keeps the teaching moving forward"
+      },
+      {
+        "label": "Wisdom & Meditation",
+        "sublabel": "Disciples excel in insight, jhāna, analysis, and psychic power"
+      },
+      {
+        "label": "Conduct & Service",
+        "sublabel": "Others lead in faith, training, poetry, speech, and community care"
+      }
+    ]
+  }
+}
