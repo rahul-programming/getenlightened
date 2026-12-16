@@ -1,7 +1,7 @@
-"""Resumable Antigravity `run_workflow` script for synthesizing the 324-book canon at >=30% real original content.
+"""Resumable Antigravity `run_workflow` script for synthesizing the 350-book canon at >=30% real original content.
 
 Usage via `run_workflow`:
-  ScriptPath="/Users/rahulsharma/Documents/coding/myapps/getenlightened/pipeline/workflow_batch.py"
+  ScriptPath="<repo>/pipeline/workflow_batch.py"
   Args={"batch_size": 1, "chapters_per_chunk": 3}
 
 Strict Fidelity & Readability Rules:
@@ -20,11 +20,24 @@ import math
 import subprocess
 from pathlib import Path
 
-ROOT = (
-    Path(WORKSPACES[0])
-    if WORKSPACES
-    else Path("/Users/rahulsharma/Documents/coding/myapps/getenlightened")
-)
+def _resolve_repo_root() -> Path:
+    candidates: list[Path] = []
+    if "__file__" in globals():
+        candidates.append(Path(__file__).resolve().parent.parent)
+    cwd = Path.cwd().resolve()
+    candidates.extend([cwd, cwd / "getenlightened", *cwd.parents])
+    for ws in WORKSPACES or ():
+        wpath = Path(ws).resolve()
+        candidates.extend([wpath, wpath / "getenlightened"])
+    for cand in candidates:
+        if (cand / "pipeline" / "manifest.json").exists():
+            return cand
+    raise FileNotFoundError(
+        "Could not locate repository root containing pipeline/manifest.json"
+    )
+
+
+ROOT = _resolve_repo_root()
 MANIFEST_PATH = ROOT / "pipeline" / "manifest.json"
 STATE_PATH = ROOT / "pipeline" / "state.json"
 CATALOG_PATH = ROOT / "pipeline" / "sources_catalog.json"
@@ -64,7 +77,7 @@ else:
     targets = unfinished[:batch_size]
 
 if not targets:
-    log("All 324 books are verified!")
+    log(f"All {len(manifest['books'])} books are verified!")
 else:
     log(f"Selected {len(targets)} book(s) for this batch: {[b['id'] for b in targets]}")
 

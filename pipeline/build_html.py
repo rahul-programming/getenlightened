@@ -334,7 +334,7 @@ def render_shell(title: str, rel_root: str, active_nav: str, body_html: str) -> 
     <aside class="sidebar">
       <div>
         <h2 class="brand-title serif">Liberation Studio</h2>
-        <div class="brand-sub">Neutral First-Person Awareness · 324 Texts</div>
+        <div class="brand-sub">Neutral First-Person Awareness · 350 Texts</div>
       </div>
 
       <div>
@@ -349,7 +349,7 @@ def render_shell(title: str, rel_root: str, active_nav: str, body_html: str) -> 
         <a class="{nav_cls("yoga")}" href="{rel_root}streams/yoga.html"><span>Yoga</span><span class="mono">68</span></a>
         <a class="{nav_cls("tantra")}" href="{rel_root}streams/tantra.html"><span>Tantra</span><span class="mono">64</span></a>
         <a class="{nav_cls("kashmir-shaivism")}" href="{rel_root}streams/kashmir-shaivism.html"><span>Kashmir Shaivism</span><span class="mono">60</span></a>
-        <a class="{nav_cls("buddhism")}" href="{rel_root}streams/buddhism.html"><span>Buddhism</span><span class="mono">72</span></a>
+        <a class="{nav_cls("buddhism")}" href="{rel_root}streams/buddhism.html"><span>Buddhism</span><span class="mono">98</span></a>
         <a class="{nav_cls("stoicism")}" href="{rel_root}streams/stoicism.html"><span>Stoicism</span><span class="mono">60</span></a>
       </div>
 
@@ -400,7 +400,7 @@ def build_protocols(protocols_data: dict) -> None:
     <div class="card">
       <div class="badge">2h WEEKDAY · 6h WEEKEND · NEUTRAL FIRST-PERSON AWARENESS</div>
       <h1 style="margin:8px 0 6px">Practical Liberation Protocols</h1>
-      <p style="color:var(--muted);margin:0">Exact daily &amp; weekend procedures, autonomic &amp; cognitive neuroscience mechanisms, clinical contraindications, and scriptural anchors across all 324 books.</p>
+      <p style="color:var(--muted);margin:0">Exact daily &amp; weekend procedures, autonomic &amp; cognitive neuroscience mechanisms, clinical contraindications, and scriptural anchors across all 350 books.</p>
     </div>
     <div class="grid-2">{"".join(cards)}</div>
     """
@@ -895,7 +895,7 @@ def build_index(manifest: dict, state_books: dict, protocols_data: dict) -> None
     body = f"""
     <div class="card">
       <div class="badge">LAY LIBERATION KNOWLEDGE BASE · PRE-APP STATIC BUILD</div>
-      <h1 style="margin:8px 0 6px">Unified Liberation Practice &amp; 324-Book Canon</h1>
+      <h1 style="margin:8px 0 6px">Unified Liberation Practice &amp; {total}-Book Canon</h1>
       <p style="color:var(--muted);margin:0 0 14px">
         Synthesizing Yoga, Tantra, Kashmir Shaivism, Buddhism, and Stoicism around a <strong>2h weekday / 6h weekend</strong> schedule using <strong>neutral first-person awareness phrasing</strong>.
       </p>
@@ -922,7 +922,7 @@ def build_index(manifest: dict, state_books: dict, protocols_data: dict) -> None
       <p style="font-size:0.9rem;color:var(--muted);margin:0">Macro-to-sub-node causal architectures, Near-Enemy guardrails, and ontological reconciliation across all five streams.</p>
     </div>
 
-    <h2 style="margin:18px 0 10px">Streams (324 Verified Sources)</h2>
+    <h2 style="margin:18px 0 10px">Streams ({total} Verified Sources)</h2>
     <div class="grid-5">{stream_cards_html}</div>
 
     <div class="card" style="margin-top:18px">

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:51:20.652931+00:00",
+  "updated_at": "2026-12-16T12:25:49.794716+00:00",
   "books": {
     "Y-22": {
       "sourceMode": "memory_only",
@@ -1877,6 +1877,136 @@
       "target_chapters": 72,
       "format": "txt",
       "note": "E.W. Burlingame 1921 Buddhist Legends (HOS 28-30, complete 3-vol Dhammapada Commentary with all 299+ stories)"
+    },
+    "B-73": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-74": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-75": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-76": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-77": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-78": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-79": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-80": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-81": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-82": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-83": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-84": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-85": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-86": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-87": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-88": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-89": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-90": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-91": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-92": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-93": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-94": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-95": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-96": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-97": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-98": {
+      "sourceMode": "memory_only",
+      "provider": "none_free_legal_verified",
+      "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
     }
   }
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print live progress across the 324-book synthesis pipeline and list next priority batch."""
+"""Print live progress across the synthesis pipeline and list next priority batch."""
 
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ def main() -> None:
         total_chars += st.get("actual_chars", 0)
         total_target += b["min_target_chars"]
 
-    print(f"=== 324-Book Synthesis Pipeline Status ===")
+    print(f"=== {total}-Book Synthesis Pipeline Status ===")
     print(f"Verified: {counts['verified']}/{total} | In Progress: {counts['in_progress']} | Pending: {counts['pending']}")
     print(f"Volume:   {total_chars:,} / {total_target:,} target chars ({(total_chars / max(total_target,1))*100:.2f}%)\n")
 

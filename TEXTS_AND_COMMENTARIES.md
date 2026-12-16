@@ -11,9 +11,9 @@
 | **1. Yoga** | Upaniṣads, Sāṃkhya, Pātañjala Rāja Yoga, Gītās, Advaita Vedānta, Haṭha/Nātha, Bhakti | **68** | Disidentification from *citta-vṛtti*, selfless action (*niṣkāma karma*), inquiry (*ātma-vicāra*), subtle-body mastery |
 | **2. Tantra** | Śaiva Āgamas, Kaula & Śrī Vidyā, Śākta Purāṇas/Hymns, Kuṇḍalinī, Buddhist Vajrayāna, Mahāmudrā, Dzogchen | **64** | Awakening *through* embodied sensory life, mantra/energy transmutation, sacred perception of ordinary experience |
 | **3. Kashmir Shaivism** | Trika & Bhairava Āgamas, Spanda, Pratyabhijñā, Krama, Aesthetic Mysticism, Living Oral Lineage | **60** | Instantaneous *Pratyabhijñā* (Recognition) & *Spanda* (pulsation) affirming householder *jīvanmukti* |
-| **4. Buddhism** | Pāli Nikāyas & Lay Suttas, Abhidhamma, Theravāda/Vipassanā, Mahāyāna Sūtras, Madhyamaka, Yogācāra, Chán/Zen, Mind Training | **72** | Cessation of craving (*taṇhā*), 4 Foundations of Mindfulness (*Satipaṭṭhāna*), emptiness (*śūnyatā*), bodhicitta |
+| **4. Buddhism** | Pāli Nikāyas & Lay Suttas, Abhidhamma, Theravāda/Vipassanā, Mahāyāna Sūtras, Madhyamaka, Yogācāra, Chán/Zen, Mind Training | **98** | Cessation of craving (*taṇhā*), 4 Foundations of Mindfulness (*Satipaṭṭhāna*), emptiness (*śūnyatā*), bodhicitta |
 | **5. Stoicism** | Imperial Roman Stoa, Early/Middle Stoa & Cicero, Classical Commentators, Academic Synthesis, CBT & Modern Practice | **60** | Moral agency (*prohairesis*), assent discipline, dichotomy of control, *apatheia*, cosmopolitan duty (*oikeiōsis*) |
-| **Total** | **5 Convergent Streams** | **324** | **Integrated Lay Path to Awakening & Inner Freedom** |
+| **Total** | **5 Convergent Streams** | **350** | **Integrated Lay Path to Awakening & Inner Freedom** |
 
 ---
 
@@ -306,7 +306,7 @@
 
 ---
 
-## 4. Buddhism — Early Canon, Mahāyāna, Zen & Vajrayāna (72 Works)
+## 4. Buddhism — Early Canon, Mahāyāna, Zen & Vajrayāna (98 Works)
 
 ### 4A. Pāli Canon — Nikāyas, Poetry & Lay Anthologies
 
@@ -409,6 +409,32 @@
 | `B-70` | **Shōbōgenzō & Opening the Hand of Thought** | **Eihei Dōgen** (**Kazuaki Tanahashi** / **Gudo Nishijima**); **Kōshō Uchiyama** | Sōtō Zen masterwork unveiling *shikantaza* (just sitting) & non-duality of practice-awakening | Ordinary posture & daily tasks as Buddha-activity |
 | `B-71` | **Zen Mind, Beginner's Mind / Three Pillars of Zen / Heart of the Buddha's Teaching** | **Shunryu Suzuki**; **Philip Kapleau**; **Thích Nhất Hạnh** | Beloved modern manuals integrating sitting, breath, posture, and *interbeing* into modern life | Sustaining beginner's mind in busy routines |
 | `B-72` | **Lojong (Mind Training) / Words of My Perfect Teacher / Lamp for the Path / Start Where You Are / Tannishō** | **Geshe Thupten Jinpa**; **Patrul Rinpoche**; **Atiśa** (**Richard Sherburne**); **Pema Chödrön**; **Shinran** | 59 *Lojong* slogans turning adversity into awakening + *Ngöndro*, *tonglen*, and Pure Land surrender | Turning daily frustrations into path fuel |
+| `B-73` | **Satipaṭṭhāna Meditation: A Practice Guide** | **Bhikkhu Anālayo** | Practical step-by-step meditation manual applying the four establishments of mindfulness | Step-by-step meditative practice companion to *satipaṭṭhāna* |
+| `B-74` | **Perspectives on Satipaṭṭhāna** | **Bhikkhu Anālayo** | Comparative study of Pāli, Chinese Āgama, and Tibetan parallels of the *Satipaṭṭhāna Sutta* | Cross-canonical clarity on core mindfulness instructions |
+| `B-75` | **Mindfulness in Early Buddhism: Characteristics and Functions** | **Bhikkhu Anālayo** | Investigates how mindfulness (*sati*) functions across early Buddhist meditation and memory | Sharpening *sati* as open, receptive remembrance |
+| `B-76` | **Deepening Insight: Teachings on Vedanā in the Early Buddhist Discourses** | **Bhikkhu Anālayo** | Detailed guide to contemplating feeling tones (*vedanā*) to uproot reactivity | Intercepting craving at the pleasant/unpleasant/neutral level |
+| `B-77` | **Abiding in Emptiness: A Guide for Meditative Practice** | **Bhikkhu Anālayo** | Practical meditation manual based on the Greater and Smaller Discourses on Emptiness (MN 121 & MN 122) | Progressive entry into emptiness in daily sitting |
+| `B-78` | **Mindfully Facing Disease and Death: Compassionate Advice from Early Buddhist Texts** | **Bhikkhu Anālayo** | Early Buddhist contemplative practices for meeting illness, aging, and mortality | Equanimity and compassion amidst bodily fragility |
+| `B-79` | **Memento Mori: Recollection of Death in Early Buddhist Meditation** | **Bhikkhu Anālayo** | Step-by-step practice of *maraṇasati* (recollection of death) across early discourses | Turning mortality awareness into urgency and non-clinging |
+| `B-80` | **Rebirth in Early Buddhism and Current Research** | **Bhikkhu Anālayo** | Examines early Buddhist teachings on rebirth alongside modern empirical research | Grounded perspective on continuity and ethical causality |
+| `B-81` | **A Meditator's Life of the Buddha: Based on the Early Discourses** | **Bhikkhu Anālayo** | Traces Siddhattha Gotama's meditation training and awakening through early canonical accounts | Practical lessons from the Buddha's own practice trials |
+| `B-82` | **Early Buddhist Meditation Studies** | **Bhikkhu Anālayo** | Detailed textual studies of *jhāna*, *brahmavihāra*, mindfulness, and insight practices | Precision in concentration and insight techniques |
+| `B-83` | **Daughters of the Buddha: Teachings by Ancient Indian Women** | **Bhikkhu Anālayo** | Explores the awakening paths and meditative practices of early Buddhist nuns | Lay and contemplative inspiration from *Therīgāthā* voices |
+| `B-84` | **The Signless and the Deathless: On the Realization of Nirvana** | **Bhikkhu Anālayo** | Examines meditative doors to liberation—emptiness, signlessness, and wishlessness | Directing insight toward the unconditioned |
+| `B-85` | **Introducing Mindfulness: Buddhist Background and Practical Exercises** | **Bhikkhu Anālayo** | Accessible introduction combining early Buddhist theory with concrete mindfulness exercises | Everyday mindfulness exercises rooted in early suttas |
+| `B-86` | **Facets of Mindfulness** | **Bhikkhu Anālayo** | Thematic studies clarifying subtle aspects of mindfulness practice and daily application | Resolving subtle pitfalls in daily mindfulness |
+| `B-87` | **Superiority Conceit in Buddhist Traditions: A Historical Perspective** | **Bhikkhu Anālayo** | Analyzes sectarian pride across Buddhist schools to foster humility and openness | Guarding against spiritual pride and sectarianism |
+| `B-88` | **Early Buddhist Oral Tradition: Textual Formation and Transmission** | **Bhikkhu Anālayo** | Explains how the early discourses were memorized, chanted, and preserved orally | Understanding how canonical instructions were transmitted |
+| `B-89` | **In Love with Wisdom: Ancient Greek and Early Buddhist Philosophies** | **Bhikkhu Anālayo** | Cross-cultural dialogue between ancient Greek philosophy and early Buddhist practice | Bridging Greco-Stoic inquiry with early Buddhist praxis |
+| `B-90` | **Noble Truths, Noble Path: The Heart Essence of the Buddha's Original Teachings** | **Bhikkhu Bodhi** | Thematic anthology and commentary on the Four Noble Truths and Noble Eightfold Path | Direct canonical roadmap for householder practice |
+| `B-91` | **The Buddha's Teachings on Social and Communal Harmony** | **Bhikkhu Bodhi** | Anthology of Pāli discourses on resolving conflict, right speech, and peaceful communities | Applying *sīla* and right speech in family and work |
+| `B-92` | **The Great Discourse on Causation: The Mahānidāna Sutta and Its Commentaries** | **Bhikkhu Bodhi** | Translation of DN 15 with full commentarial exposition of dependent origination (*paṭicca-samuppāda*) | Dissecting the links of conditioning and suffering |
+| `B-93` | **The Discourse on the All-Embracing Net of Views: The Brahmajāla Sutta and Its Commentaries** | **Bhikkhu Bodhi** | Translation of DN 1 with classical Theravāda commentaries on the 62 philosophical views | Letting go of speculative views through direct insight |
+| `B-94` | **The Root of Existence: The Mūlapariyāya Sutta and Its Commentaries** | **Bhikkhu Bodhi** | Translation of MN 1 and commentaries dissecting how perception turns into ego-clinging | Spotting *maññanā* (conceiving) at the root of perception |
+| `B-95` | **The Discourse on the Fruits of Recluseship: The Sāmaññaphala Sutta and Its Commentaries** | **Bhikkhu Bodhi** | Translation of DN 2 with commentaries detailing the gradual training, *jhānas*, and higher knowledges | Seeing the full arc of ethical and meditative maturation |
+| `B-96` | **The Living Message of the Dhammapada** | **Bhikkhu Bodhi** | Clear thematic reflections on the Dhammapada's practical path for daily ethical and mental training | Daily ethical and mental training in plain prose |
+| `B-97` | **Thematic Guide to the Aṅguttara Nikāya** | **Bhikkhu Bodhi** | Structured roadmap organizing the Numerical Discourses by topic, doctrine, and practice | Navigating the *Aṅguttara Nikāya* by practical theme |
+| `B-98` | **Collected Essays on Dependent Arising, Refuge, and Insight (BPS Wheel Series)** | **Bhikkhu Bodhi** | Synthesizes Bhikkhu Bodhi's classic BPS treatises: *Transcendental Dependent Arising*, *Going for Refuge*, *Dāna*, and *Facing the Future* | Sustaining refuge, generosity, and liberating insight |
 
 ---
 

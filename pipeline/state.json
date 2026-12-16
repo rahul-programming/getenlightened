@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T06:27:50.877247+00:00",
+  "updated_at": "2026-12-16T12:27:02.188500+00:00",
   "books": {
     "Y-22": {
       "id": "Y-22",
@@ -54,7 +54,7 @@
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/y-22-the-yoga-sutras-of-patanjali.html",
-      "updated_at": "2026-12-16T06:27:50.622030+00:00",
+      "updated_at": "2026-12-16T12:27:01.183187+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 465550
@@ -145,7 +145,7 @@
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/b-01-in-the-buddhas-words.html",
-      "updated_at": "2026-12-16T06:27:50.643500+00:00",
+      "updated_at": "2026-12-16T12:27:01.289669+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 366997
@@ -223,7 +223,7 @@
       "priority_rank": 9,
       "stream": "buddhism",
       "tier": 1,
-      "status": "verified",
+      "status": "in_progress",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -300,12 +300,12 @@
         72
       ],
       "extras_done": true,
-      "actual_chars": 1274281,
+      "actual_chars": 1274641,
       "min_target_chars": 1009987,
       "target_chapters": 72,
-      "html_path": "books/b-07-the-dhammapada.html",
-      "updated_at": "2026-12-16T06:27:50.678730+00:00",
-      "notes": "",
+      "html_path": "",
+      "updated_at": "2026-12-16T12:27:01.444971+00:00",
+      "notes": "ch-72: content 8,154 < 30% floor 14,028 chars (orig=46,757)",
       "source_mode": "web_source",
       "content_chars": 1052520
     },
@@ -389,11 +389,11 @@
         2
       ],
       "extras_done": true,
-      "actual_chars": 64543,
+      "actual_chars": 64553,
       "min_target_chars": 14779,
       "target_chapters": 2,
       "html_path": "books/b-12-satipatthana-sutta-mn-10-dn-22.html",
-      "updated_at": "2026-12-16T06:27:50.690881+00:00",
+      "updated_at": "2026-12-16T12:27:01.460725+00:00",
       "notes": "",
       "source_mode": "web_source",
       "content_chars": 17341
@@ -461,7 +461,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-51-vimalakirti-nirdesa-sutra.html",
-      "updated_at": "2026-12-16T06:27:50.697786+00:00",
+      "updated_at": "2026-12-16T12:27:01.491017+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 100979
@@ -512,7 +512,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-64-bodhicaryavatara-way-of-the-bodhisattva.html",
-      "updated_at": "2026-12-16T06:27:50.706459+00:00",
+      "updated_at": "2026-12-16T12:27:01.523906+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 103489
@@ -570,7 +570,7 @@
       "priority_rank": 23,
       "stream": "buddhism",
       "tier": 2,
-      "status": "verified",
+      "status": "in_progress",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -613,12 +613,12 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 718042,
+      "actual_chars": 718232,
       "min_target_chars": 561197,
       "target_chapters": 38,
-      "html_path": "books/b-03-the-middle-length-discourses-of-the-buddha-majjhima-nik.html",
-      "updated_at": "2026-12-16T06:27:50.728263+00:00",
-      "notes": "",
+      "html_path": "",
+      "updated_at": "2026-12-16T12:27:01.613475+00:00",
+      "notes": "ch-01: content 14,252 < 30% floor 14,768 chars (orig=49,226); ch-02: content 11,877 < 30% floor 14,768 chars (orig=49,226); ch-04: content 11,240 < 30% floor 14,768 chars (orig=49,226); ch-05: content 11,639 < 30% floor 14,768 chars (orig=49,226); ch-08: content 11,481 < 30% floor 14,768 chars (orig=49,226); ch-11: content 11,925 < 30% floor 14,768 chars (orig=49,226)",
       "source_mode": "web_source",
       "content_chars": 576322
     },
@@ -738,7 +738,7 @@
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/b-46-seeing-that-frees.html",
-      "updated_at": "2026-12-16T06:27:50.748684+00:00",
+      "updated_at": "2026-12-16T12:27:01.665614+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 369763
@@ -831,7 +831,7 @@
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-52-the-heart-sutra-prajnaparamitahrdaya.html",
-      "updated_at": "2026-12-16T06:27:50.757453+00:00",
+      "updated_at": "2026-12-16T12:27:01.700199+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 49000
@@ -924,7 +924,7 @@
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-53-the-diamond-sutra-vajracchedika.html",
-      "updated_at": "2026-12-16T06:27:50.763291+00:00",
+      "updated_at": "2026-12-16T12:27:01.721824+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 49192
@@ -1022,7 +1022,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-59-mulamadhyamakakarika-fundamental-wisdom-of-the-middle-w.html",
-      "updated_at": "2026-12-16T06:27:50.773914+00:00",
+      "updated_at": "2026-12-16T12:27:01.755327+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 103862
@@ -1099,7 +1099,7 @@
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-66-the-platform-sutra-of-the-sixth-patriarch.html",
-      "updated_at": "2026-12-16T06:27:50.782173+00:00",
+      "updated_at": "2026-12-16T12:27:01.780519+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 48752
@@ -1149,7 +1149,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-70-shobogenzo-opening-the-hand-of-thought.html",
-      "updated_at": "2026-12-16T06:27:50.789401+00:00",
+      "updated_at": "2026-12-16T12:27:01.806745+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 101110
@@ -1183,7 +1183,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-72-lojong-mind-training-words-of-my-perfect-teacher-lamp-f.html",
-      "updated_at": "2026-12-16T06:27:50.796874+00:00",
+      "updated_at": "2026-12-16T12:27:01.844703+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 102448
@@ -1241,7 +1241,7 @@
       "priority_rank": 54,
       "stream": "buddhism",
       "tier": 3,
-      "status": "verified",
+      "status": "in_progress",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -1280,12 +1280,12 @@
         34
       ],
       "extras_done": true,
-      "actual_chars": 491088,
+      "actual_chars": 491258,
       "min_target_chars": 338745,
       "target_chapters": 34,
-      "html_path": "books/b-02-the-long-discourses-of-the-buddha-digha-nikaya.html",
-      "updated_at": "2026-12-16T06:27:50.813654+00:00",
-      "notes": "",
+      "html_path": "",
+      "updated_at": "2026-12-16T12:27:01.935314+00:00",
+      "notes": "ch-04: content 6,761 < 30% floor 9,963 chars (orig=33,209); ch-05: content 8,881 < 30% floor 9,963 chars (orig=33,209); ch-06: content 4,396 < 30% floor 9,963 chars (orig=33,209); ch-07: content 2,715 < 30% floor 9,963 chars (orig=33,209); ch-08: content 6,667 < 30% floor 9,963 chars (orig=33,209); ch-09: content 9,521 < 30% floor 9,963 chars (orig=33,209)",
       "source_mode": "web_source",
       "content_chars": 372717
     },
@@ -1403,11 +1403,11 @@
         40
       ],
       "extras_done": true,
-      "actual_chars": 248675,
+      "actual_chars": 248875,
       "min_target_chars": 51748,
       "target_chapters": 40,
       "html_path": "books/b-04-the-connected-discourses-of-the-buddha-samyutta-nikaya.html",
-      "updated_at": "2026-12-16T06:27:50.829118+00:00",
+      "updated_at": "2026-12-16T12:27:01.988961+00:00",
       "notes": "",
       "source_mode": "web_source",
       "content_chars": 128662
@@ -1481,7 +1481,7 @@
       "priority_rank": 64,
       "stream": "buddhism",
       "tier": 3,
-      "status": "verified",
+      "status": "in_progress",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -1526,12 +1526,12 @@
         40
       ],
       "extras_done": true,
-      "actual_chars": 311200,
+      "actual_chars": 311400,
       "min_target_chars": 131273,
       "target_chapters": 40,
-      "html_path": "books/b-05-the-numerical-discourses-of-the-buddha-anguttara-nikaya.html",
-      "updated_at": "2026-12-16T06:27:50.843945+00:00",
-      "notes": "",
+      "html_path": "",
+      "updated_at": "2026-12-16T12:27:02.043414+00:00",
+      "notes": "ch-14: content 2,464 < 30% floor 3,282 chars (orig=10,938); ch-15: content 1,838 < 30% floor 3,282 chars (orig=10,938); ch-24: content 1,912 < 30% floor 3,282 chars (orig=10,938); ch-25: content 2,927 < 30% floor 3,282 chars (orig=10,938); ch-39: content 2,661 < 30% floor 3,282 chars (orig=10,938); ch-40: content 2,382 < 30% floor 3,282 chars (orig=10,938)",
       "source_mode": "web_source",
       "content_chars": 191700
     },
@@ -1604,7 +1604,7 @@
       "priority_rank": 69,
       "stream": "buddhism",
       "tier": 3,
-      "status": "verified",
+      "status": "in_progress",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -1624,12 +1624,12 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 170016,
+      "actual_chars": 170091,
       "min_target_chars": 68655,
       "target_chapters": 15,
-      "html_path": "books/b-06-the-suttanipata-with-commentaries.html",
-      "updated_at": "2026-12-16T06:27:50.853466+00:00",
-      "notes": "",
+      "html_path": "",
+      "updated_at": "2026-12-16T12:27:02.065686+00:00",
+      "notes": "ch-13: content 4,318 < 30% floor 4,577 chars (orig=15,255); ch-14: content 3,426 < 30% floor 4,577 chars (orig=15,255); ch-15: content 3,803 < 30% floor 4,577 chars (orig=15,255)",
       "source_mode": "web_source",
       "content_chars": 98768
     },
@@ -3577,7 +3577,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-32-satipatthana-the-direct-path-to-realization.html",
-      "updated_at": "2026-12-16T06:27:50.860959+00:00",
+      "updated_at": "2026-12-16T12:27:02.102607+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 104547
@@ -3675,7 +3675,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-33-mindfulness-of-breathing-compassion-and-emptiness.html",
-      "updated_at": "2026-12-16T06:27:50.868918+00:00",
+      "updated_at": "2026-12-16T12:27:02.148562+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 103700
@@ -3773,7 +3773,7 @@
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-34-the-noble-eightfold-path.html",
-      "updated_at": "2026-12-16T06:27:50.875402+00:00",
+      "updated_at": "2026-12-16T12:27:02.182207+00:00",
       "notes": "",
       "source_mode": "memory_only",
       "content_chars": 101637

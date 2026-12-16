@@ -1,6 +1,6 @@
-# Quota-Resumable 324-Book Synthesis Pipeline Guide (v2 · ≥30% Fidelity)
+# Quota-Resumable 350-Book Synthesis Pipeline Guide (v2 · ≥30% Fidelity)
 
-This pipeline splits the synthesis of all **324 books** (each at **≥30% substantive character depth**) into atomic, checkpointed per-chapter JSON chunks (`content/books-data/<ID>/`), validates every completed book against strict **original-source fidelity gates** (zero fluff, zero unsolicited suggestions, explicit cross-stream parallels, neutral first-person awareness phrasing), and builds a responsive **static HTML site** in `site/`.
+This pipeline splits the synthesis of all **350 books** (each at **≥30% substantive character depth**) into atomic, checkpointed per-chapter JSON chunks (`content/books-data/<ID>/`), validates every completed book against strict **original-source fidelity gates** (zero fluff, zero unsolicited suggestions, explicit cross-stream parallels, neutral first-person awareness phrasing), and builds a responsive **static HTML site** in `site/`.
 
 ---
 
@@ -16,17 +16,17 @@ This pipeline splits the synthesis of all **324 books** (each at **≥30% substa
 
 ### 1. Check Live Progress & Next Priority Queue
 ```bash
-python3 /Users/rahulsharma/Documents/coding/myapps/getenlightened/pipeline/status.py
+python3 pipeline/status.py
 ```
 
 ### 2. Re-Validate All Existing Disk Data
 ```bash
-python3 /Users/rahulsharma/Documents/coding/myapps/getenlightened/pipeline/validate_book.py --all
-python3 /Users/rahulsharma/Documents/coding/myapps/getenlightened/pipeline/build_html.py
+python3 pipeline/validate_book.py --all
+python3 pipeline/build_html.py
 ```
 
 ### 3. Run Next Batch Inside Antigravity (`run_workflow`)
-- `ScriptPath`: `/Users/rahulsharma/Documents/coding/myapps/getenlightened/pipeline/workflow_batch.py`
+- `ScriptPath`: `<repo>/pipeline/workflow_batch.py`
 - `Args`: `{"batch_size": 1, "chapters_per_chunk": 3}`
 
-*(Use `/goal` or `/schedule` to loop `workflow_batch.py` automatically across hourly quota resets until `324/324` are verified.)*
+*(Use `/goal` or `/schedule` to loop `workflow_batch.py` automatically across hourly quota resets until all books in `manifest.json` are verified.)*

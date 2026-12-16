@@ -1,6 +1,6 @@
 # Unified Strategy: Combining Yoga, Tantra, Kashmir Shaivism, Buddhism, and Stoicism for Lay Liberation
 
-> **Scope:** Theoretical reconciliation, comparative mechanics, shadow guardrails, and daily practical execution uniting all **324 works** cataloged in [TEXTS_AND_COMMENTARIES.md](./TEXTS_AND_COMMENTARIES.md) into a single coherent **Lay Householder Liberation System**.
+> **Scope:** Theoretical reconciliation, comparative mechanics, shadow guardrails, and daily practical execution uniting all **350 works** cataloged in [TEXTS_AND_COMMENTARIES.md](./TEXTS_AND_COMMENTARIES.md) into a single coherent **Lay Householder Liberation System**.
 >
 > **Diagram Architecture:** Rather than crowding 160+ nodes into one unreadable canvas, this strategy splits visual logic into **12 modular SVG diagrams** organized hierarchically from **Level 0 (Master Architecture)** to **Level 1–4 Sub-Nodes** (stored in [`docs/diagrams/`](./docs/diagrams/)).
 
@@ -115,7 +115,7 @@ A serious student rightly asks: *How do I practice **Ātman/Puruṣa** (Yoga), *
 
 ---
 
-## 5. Canon-to-Practice Matrix (Mapping the 324 Books to Daily Capabilities)
+## 5. Canon-to-Practice Matrix (Mapping the 350 Books to Daily Capabilities)
 
 | Practice Capability | Yoga Sources | Tantra Sources | Kashmir Shaivism Sources | Buddhism Sources | Stoicism Sources |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -174,5 +174,5 @@ Every node and rule in this document maps directly to one of the **4 interactive
 
 1. **Daily Sādhanā Builder & Guided Timer:** Encodes the **24-Hour Daily Loop** (Dawn, Breath, Sit, Micro-Pause, Evening Audit) with live breath pacing, *Vijñāna Bhairava* / Stoic / *Satipaṭṭhāna* cues, and Web Audio chimes.
 2. **Mind-State / Situation Antidote Matrix:** Operationalizes the **60-Second Trigger Interception Flowchart** across Anger, Anxiety, Craving, Pride, Grief, and Burnout with side-by-side interventions from all 5 streams.
-3. **Interactive Canon & Commentary Explorer:** Exposes all **324 works** from [TEXTS_AND_COMMENTARIES.md](./TEXTS_AND_COMMENTARIES.md) with stream, Tier 1–3, and theme filters, reading status tracking, and personal margin notes.
+3. **Interactive Canon & Commentary Explorer:** Exposes all **350 works** from [TEXTS_AND_COMMENTARIES.md](./TEXTS_AND_COMMENTARIES.md) with stream, Tier 1–3, and theme filters, reading status tracking, and personal margin notes.
 4. **Private Audit & Progress Journal:** Runs the **Evening Audit & Balance Check**, visualizing practice distribution across all 5 streams (so you spot blind spots/near-enemies early!) with full offline `localStorage` privacy and JSON/Markdown export.

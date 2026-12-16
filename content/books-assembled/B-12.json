@@ -233,12 +233,12 @@
           }
         ]
       },
-      "origChars": 19163,
-      "minTargetChars": 5749,
+      "origChars": 24630,
+      "minTargetChars": 7389,
       "generatedContentChars": 7884,
       "generatedTotalChars": 11462,
-      "pctOfOriginal": 41.1,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 32.0,
+      "origBasis": "calibrated_page_estimate"
     },
     {
       "id": "ch-02",
@@ -352,12 +352,12 @@
           }
         ]
       },
-      "origChars": 30098,
-      "minTargetChars": 9030,
+      "origChars": 24630,
+      "minTargetChars": 7389,
       "generatedContentChars": 9457,
       "generatedTotalChars": 13619,
-      "pctOfOriginal": 31.4,
-      "origBasis": "measured_web_source"
+      "pctOfOriginal": 38.4,
+      "origBasis": "calibrated_page_estimate"
     }
   ],
   "mindMap": {
@@ -640,7 +640,7 @@
       "explanation": "Classical Satipaṭṭhāna commentaries and Nikāya parallels (AN 7.67, SN 35.245) compare mindfulness at the sense doors and clear comprehension in daily movement to a sharp, loyal gatekeeper guarding a frontier fortress. By standing watch at the single gate, the gatekeeper knows who enters and leaves, welcoming helpful visitors and turning away intruders before they can disrupt the city inside."
     }
   ],
-  "actualChars": 64543,
+  "actualChars": 64553,
   "contentChars": 17341,
   "pctOfOriginal": 35.2,
   "totalPctOfOriginal": 131.0
