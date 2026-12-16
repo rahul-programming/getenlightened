@@ -4,7 +4,7 @@
   "books": {
     "Y-22": {
       "id": "Y-22",
-      "priority_rank": 1,
+      "priority_rank": 99,
       "stream": "yoga",
       "tier": 1,
       "status": "verified",
@@ -61,7 +61,7 @@
     },
     "T-26": {
       "id": "T-26",
-      "priority_rank": 2,
+      "priority_rank": 100,
       "stream": "tantra",
       "tier": 1,
       "status": "pending",
@@ -78,7 +78,7 @@
     },
     "KS-01": {
       "id": "KS-01",
-      "priority_rank": 3,
+      "priority_rank": 101,
       "stream": "kashmir-shaivism",
       "tier": 1,
       "status": "pending",
@@ -95,7 +95,7 @@
     },
     "B-01": {
       "id": "B-01",
-      "priority_rank": 4,
+      "priority_rank": 20,
       "stream": "buddhism",
       "tier": 1,
       "status": "verified",
@@ -152,7 +152,7 @@
     },
     "S-01": {
       "id": "S-01",
-      "priority_rank": 5,
+      "priority_rank": 102,
       "stream": "stoicism",
       "tier": 1,
       "status": "pending",
@@ -169,7 +169,7 @@
     },
     "Y-32": {
       "id": "Y-32",
-      "priority_rank": 6,
+      "priority_rank": 103,
       "stream": "yoga",
       "tier": 1,
       "status": "pending",
@@ -186,7 +186,7 @@
     },
     "T-34": {
       "id": "T-34",
-      "priority_rank": 7,
+      "priority_rank": 104,
       "stream": "tantra",
       "tier": 1,
       "status": "pending",
@@ -203,7 +203,7 @@
     },
     "KS-28": {
       "id": "KS-28",
-      "priority_rank": 8,
+      "priority_rank": 105,
       "stream": "kashmir-shaivism",
       "tier": 1,
       "status": "pending",
@@ -220,7 +220,7 @@
     },
     "B-07": {
       "id": "B-07",
-      "priority_rank": 9,
+      "priority_rank": 36,
       "stream": "buddhism",
       "tier": 1,
       "status": "in_progress",
@@ -311,7 +311,7 @@
     },
     "S-04": {
       "id": "S-04",
-      "priority_rank": 10,
+      "priority_rank": 106,
       "stream": "stoicism",
       "tier": 1,
       "status": "pending",
@@ -328,7 +328,7 @@
     },
     "Y-45": {
       "id": "Y-45",
-      "priority_rank": 11,
+      "priority_rank": 107,
       "stream": "yoga",
       "tier": 1,
       "status": "pending",
@@ -345,7 +345,7 @@
     },
     "T-63": {
       "id": "T-63",
-      "priority_rank": 12,
+      "priority_rank": 108,
       "stream": "tantra",
       "tier": 1,
       "status": "pending",
@@ -362,7 +362,7 @@
     },
     "KS-29": {
       "id": "KS-29",
-      "priority_rank": 13,
+      "priority_rank": 109,
       "stream": "kashmir-shaivism",
       "tier": 1,
       "status": "pending",
@@ -379,7 +379,7 @@
     },
     "B-12": {
       "id": "B-12",
-      "priority_rank": 14,
+      "priority_rank": 37,
       "stream": "buddhism",
       "tier": 1,
       "status": "verified",
@@ -400,7 +400,7 @@
     },
     "S-09": {
       "id": "S-09",
-      "priority_rank": 15,
+      "priority_rank": 110,
       "stream": "stoicism",
       "tier": 1,
       "status": "pending",
@@ -417,7 +417,7 @@
     },
     "Y-49": {
       "id": "Y-49",
-      "priority_rank": 16,
+      "priority_rank": 111,
       "stream": "yoga",
       "tier": 1,
       "status": "pending",
@@ -434,7 +434,7 @@
     },
     "B-51": {
       "id": "B-51",
-      "priority_rank": 17,
+      "priority_rank": 38,
       "stream": "buddhism",
       "tier": 1,
       "status": "verified",
@@ -468,7 +468,7 @@
     },
     "S-55": {
       "id": "S-55",
-      "priority_rank": 18,
+      "priority_rank": 112,
       "stream": "stoicism",
       "tier": 1,
       "status": "pending",
@@ -485,7 +485,7 @@
     },
     "B-64": {
       "id": "B-64",
-      "priority_rank": 19,
+      "priority_rank": 39,
       "stream": "buddhism",
       "tier": 1,
       "status": "verified",
@@ -519,7 +519,7 @@
     },
     "Y-02": {
       "id": "Y-02",
-      "priority_rank": 20,
+      "priority_rank": 113,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -535,7 +535,7 @@
     },
     "T-12": {
       "id": "T-12",
-      "priority_rank": 21,
+      "priority_rank": 114,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -551,7 +551,7 @@
     },
     "KS-13": {
       "id": "KS-13",
-      "priority_rank": 22,
+      "priority_rank": 115,
       "stream": "kashmir-shaivism",
       "tier": 2,
       "status": "pending",
@@ -567,7 +567,7 @@
     },
     "B-03": {
       "id": "B-03",
-      "priority_rank": 23,
+      "priority_rank": 21,
       "stream": "buddhism",
       "tier": 2,
       "status": "in_progress",
@@ -624,7 +624,7 @@
     },
     "S-08": {
       "id": "S-08",
-      "priority_rank": 24,
+      "priority_rank": 116,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -640,7 +640,7 @@
     },
     "Y-03": {
       "id": "Y-03",
-      "priority_rank": 25,
+      "priority_rank": 117,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -656,7 +656,7 @@
     },
     "T-13": {
       "id": "T-13",
-      "priority_rank": 26,
+      "priority_rank": 118,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -672,7 +672,7 @@
     },
     "KS-21": {
       "id": "KS-21",
-      "priority_rank": 27,
+      "priority_rank": 119,
       "stream": "kashmir-shaivism",
       "tier": 2,
       "status": "pending",
@@ -688,7 +688,7 @@
     },
     "B-46": {
       "id": "B-46",
-      "priority_rank": 28,
+      "priority_rank": 40,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -745,7 +745,7 @@
     },
     "S-15": {
       "id": "S-15",
-      "priority_rank": 29,
+      "priority_rank": 120,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -761,7 +761,7 @@
     },
     "Y-09": {
       "id": "Y-09",
-      "priority_rank": 30,
+      "priority_rank": 121,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -777,7 +777,7 @@
     },
     "T-15": {
       "id": "T-15",
-      "priority_rank": 31,
+      "priority_rank": 122,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -793,7 +793,7 @@
     },
     "KS-32": {
       "id": "KS-32",
-      "priority_rank": 32,
+      "priority_rank": 123,
       "stream": "kashmir-shaivism",
       "tier": 2,
       "status": "pending",
@@ -809,7 +809,7 @@
     },
     "B-52": {
       "id": "B-52",
-      "priority_rank": 33,
+      "priority_rank": 41,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -838,7 +838,7 @@
     },
     "S-23": {
       "id": "S-23",
-      "priority_rank": 34,
+      "priority_rank": 124,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -854,7 +854,7 @@
     },
     "Y-48": {
       "id": "Y-48",
-      "priority_rank": 35,
+      "priority_rank": 125,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -870,7 +870,7 @@
     },
     "T-51": {
       "id": "T-51",
-      "priority_rank": 36,
+      "priority_rank": 126,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -886,7 +886,7 @@
     },
     "KS-35": {
       "id": "KS-35",
-      "priority_rank": 37,
+      "priority_rank": 127,
       "stream": "kashmir-shaivism",
       "tier": 2,
       "status": "pending",
@@ -902,7 +902,7 @@
     },
     "B-53": {
       "id": "B-53",
-      "priority_rank": 38,
+      "priority_rank": 42,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -931,7 +931,7 @@
     },
     "S-29": {
       "id": "S-29",
-      "priority_rank": 39,
+      "priority_rank": 128,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -947,7 +947,7 @@
     },
     "Y-50": {
       "id": "Y-50",
-      "priority_rank": 40,
+      "priority_rank": 129,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -963,7 +963,7 @@
     },
     "T-55": {
       "id": "T-55",
-      "priority_rank": 41,
+      "priority_rank": 130,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -979,7 +979,7 @@
     },
     "KS-36": {
       "id": "KS-36",
-      "priority_rank": 42,
+      "priority_rank": 131,
       "stream": "kashmir-shaivism",
       "tier": 2,
       "status": "pending",
@@ -1029,7 +1029,7 @@
     },
     "S-30": {
       "id": "S-30",
-      "priority_rank": 44,
+      "priority_rank": 132,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -1045,7 +1045,7 @@
     },
     "Y-62": {
       "id": "Y-62",
-      "priority_rank": 45,
+      "priority_rank": 133,
       "stream": "yoga",
       "tier": 2,
       "status": "pending",
@@ -1061,7 +1061,7 @@
     },
     "T-60": {
       "id": "T-60",
-      "priority_rank": 46,
+      "priority_rank": 134,
       "stream": "tantra",
       "tier": 2,
       "status": "pending",
@@ -1077,7 +1077,7 @@
     },
     "B-66": {
       "id": "B-66",
-      "priority_rank": 47,
+      "priority_rank": 44,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -1106,7 +1106,7 @@
     },
     "S-51": {
       "id": "S-51",
-      "priority_rank": 48,
+      "priority_rank": 135,
       "stream": "stoicism",
       "tier": 2,
       "status": "pending",
@@ -1122,7 +1122,7 @@
     },
     "B-70": {
       "id": "B-70",
-      "priority_rank": 49,
+      "priority_rank": 45,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -1156,7 +1156,7 @@
     },
     "B-72": {
       "id": "B-72",
-      "priority_rank": 50,
+      "priority_rank": 46,
       "stream": "buddhism",
       "tier": 2,
       "status": "verified",
@@ -1190,7 +1190,7 @@
     },
     "Y-01": {
       "id": "Y-01",
-      "priority_rank": 51,
+      "priority_rank": 136,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1206,7 +1206,7 @@
     },
     "T-01": {
       "id": "T-01",
-      "priority_rank": 52,
+      "priority_rank": 137,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1222,7 +1222,7 @@
     },
     "KS-02": {
       "id": "KS-02",
-      "priority_rank": 53,
+      "priority_rank": 138,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1238,7 +1238,7 @@
     },
     "B-02": {
       "id": "B-02",
-      "priority_rank": 54,
+      "priority_rank": 47,
       "stream": "buddhism",
       "tier": 3,
       "status": "in_progress",
@@ -1291,7 +1291,7 @@
     },
     "S-02": {
       "id": "S-02",
-      "priority_rank": 55,
+      "priority_rank": 139,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1307,7 +1307,7 @@
     },
     "Y-04": {
       "id": "Y-04",
-      "priority_rank": 56,
+      "priority_rank": 140,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1323,7 +1323,7 @@
     },
     "T-02": {
       "id": "T-02",
-      "priority_rank": 57,
+      "priority_rank": 141,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1339,7 +1339,7 @@
     },
     "KS-03": {
       "id": "KS-03",
-      "priority_rank": 58,
+      "priority_rank": 142,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1355,7 +1355,7 @@
     },
     "B-04": {
       "id": "B-04",
-      "priority_rank": 59,
+      "priority_rank": 22,
       "stream": "buddhism",
       "tier": 3,
       "status": "verified",
@@ -1414,7 +1414,7 @@
     },
     "S-03": {
       "id": "S-03",
-      "priority_rank": 60,
+      "priority_rank": 143,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1430,7 +1430,7 @@
     },
     "Y-05": {
       "id": "Y-05",
-      "priority_rank": 61,
+      "priority_rank": 144,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1446,7 +1446,7 @@
     },
     "T-03": {
       "id": "T-03",
-      "priority_rank": 62,
+      "priority_rank": 145,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1462,7 +1462,7 @@
     },
     "KS-04": {
       "id": "KS-04",
-      "priority_rank": 63,
+      "priority_rank": 146,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1478,7 +1478,7 @@
     },
     "B-05": {
       "id": "B-05",
-      "priority_rank": 64,
+      "priority_rank": 23,
       "stream": "buddhism",
       "tier": 3,
       "status": "in_progress",
@@ -1537,7 +1537,7 @@
     },
     "S-05": {
       "id": "S-05",
-      "priority_rank": 65,
+      "priority_rank": 147,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1553,7 +1553,7 @@
     },
     "Y-06": {
       "id": "Y-06",
-      "priority_rank": 66,
+      "priority_rank": 148,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1569,7 +1569,7 @@
     },
     "T-04": {
       "id": "T-04",
-      "priority_rank": 67,
+      "priority_rank": 149,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1585,7 +1585,7 @@
     },
     "KS-05": {
       "id": "KS-05",
-      "priority_rank": 68,
+      "priority_rank": 150,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1601,7 +1601,7 @@
     },
     "B-06": {
       "id": "B-06",
-      "priority_rank": 69,
+      "priority_rank": 24,
       "stream": "buddhism",
       "tier": 3,
       "status": "in_progress",
@@ -1635,7 +1635,7 @@
     },
     "S-06": {
       "id": "S-06",
-      "priority_rank": 70,
+      "priority_rank": 151,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1651,7 +1651,7 @@
     },
     "Y-07": {
       "id": "Y-07",
-      "priority_rank": 71,
+      "priority_rank": 152,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1667,7 +1667,7 @@
     },
     "T-05": {
       "id": "T-05",
-      "priority_rank": 72,
+      "priority_rank": 153,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1683,7 +1683,7 @@
     },
     "KS-06": {
       "id": "KS-06",
-      "priority_rank": 73,
+      "priority_rank": 154,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1699,7 +1699,7 @@
     },
     "B-08": {
       "id": "B-08",
-      "priority_rank": 74,
+      "priority_rank": 48,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -1716,7 +1716,7 @@
     },
     "S-07": {
       "id": "S-07",
-      "priority_rank": 75,
+      "priority_rank": 155,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1732,7 +1732,7 @@
     },
     "Y-08": {
       "id": "Y-08",
-      "priority_rank": 76,
+      "priority_rank": 156,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1748,7 +1748,7 @@
     },
     "T-06": {
       "id": "T-06",
-      "priority_rank": 77,
+      "priority_rank": 157,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1764,7 +1764,7 @@
     },
     "KS-07": {
       "id": "KS-07",
-      "priority_rank": 78,
+      "priority_rank": 158,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1780,7 +1780,7 @@
     },
     "B-09": {
       "id": "B-09",
-      "priority_rank": 79,
+      "priority_rank": 49,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -1797,7 +1797,7 @@
     },
     "S-10": {
       "id": "S-10",
-      "priority_rank": 80,
+      "priority_rank": 159,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1813,7 +1813,7 @@
     },
     "Y-10": {
       "id": "Y-10",
-      "priority_rank": 81,
+      "priority_rank": 160,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1829,7 +1829,7 @@
     },
     "T-07": {
       "id": "T-07",
-      "priority_rank": 82,
+      "priority_rank": 161,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1845,7 +1845,7 @@
     },
     "KS-08": {
       "id": "KS-08",
-      "priority_rank": 83,
+      "priority_rank": 162,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1861,7 +1861,7 @@
     },
     "B-10": {
       "id": "B-10",
-      "priority_rank": 84,
+      "priority_rank": 50,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -1878,7 +1878,7 @@
     },
     "S-11": {
       "id": "S-11",
-      "priority_rank": 85,
+      "priority_rank": 163,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1894,7 +1894,7 @@
     },
     "Y-11": {
       "id": "Y-11",
-      "priority_rank": 86,
+      "priority_rank": 164,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1910,7 +1910,7 @@
     },
     "T-08": {
       "id": "T-08",
-      "priority_rank": 87,
+      "priority_rank": 165,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -1926,7 +1926,7 @@
     },
     "KS-09": {
       "id": "KS-09",
-      "priority_rank": 88,
+      "priority_rank": 166,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -1942,7 +1942,7 @@
     },
     "B-11": {
       "id": "B-11",
-      "priority_rank": 89,
+      "priority_rank": 51,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -1958,7 +1958,7 @@
     },
     "S-12": {
       "id": "S-12",
-      "priority_rank": 90,
+      "priority_rank": 167,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -1974,7 +1974,7 @@
     },
     "Y-12": {
       "id": "Y-12",
-      "priority_rank": 91,
+      "priority_rank": 168,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -1990,7 +1990,7 @@
     },
     "T-09": {
       "id": "T-09",
-      "priority_rank": 92,
+      "priority_rank": 169,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2006,7 +2006,7 @@
     },
     "KS-10": {
       "id": "KS-10",
-      "priority_rank": 93,
+      "priority_rank": 170,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2022,7 +2022,7 @@
     },
     "B-13": {
       "id": "B-13",
-      "priority_rank": 94,
+      "priority_rank": 52,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2039,7 +2039,7 @@
     },
     "S-13": {
       "id": "S-13",
-      "priority_rank": 95,
+      "priority_rank": 171,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2055,7 +2055,7 @@
     },
     "Y-13": {
       "id": "Y-13",
-      "priority_rank": 96,
+      "priority_rank": 172,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2071,7 +2071,7 @@
     },
     "T-10": {
       "id": "T-10",
-      "priority_rank": 97,
+      "priority_rank": 173,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2087,7 +2087,7 @@
     },
     "KS-11": {
       "id": "KS-11",
-      "priority_rank": 98,
+      "priority_rank": 174,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2103,7 +2103,7 @@
     },
     "B-14": {
       "id": "B-14",
-      "priority_rank": 99,
+      "priority_rank": 53,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2120,7 +2120,7 @@
     },
     "S-14": {
       "id": "S-14",
-      "priority_rank": 100,
+      "priority_rank": 175,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2136,7 +2136,7 @@
     },
     "Y-14": {
       "id": "Y-14",
-      "priority_rank": 101,
+      "priority_rank": 176,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2152,7 +2152,7 @@
     },
     "T-11": {
       "id": "T-11",
-      "priority_rank": 102,
+      "priority_rank": 177,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2168,7 +2168,7 @@
     },
     "KS-12": {
       "id": "KS-12",
-      "priority_rank": 103,
+      "priority_rank": 178,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2184,7 +2184,7 @@
     },
     "B-15": {
       "id": "B-15",
-      "priority_rank": 104,
+      "priority_rank": 54,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2201,7 +2201,7 @@
     },
     "S-16": {
       "id": "S-16",
-      "priority_rank": 105,
+      "priority_rank": 179,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2217,7 +2217,7 @@
     },
     "Y-15": {
       "id": "Y-15",
-      "priority_rank": 106,
+      "priority_rank": 180,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2233,7 +2233,7 @@
     },
     "T-14": {
       "id": "T-14",
-      "priority_rank": 107,
+      "priority_rank": 181,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2249,7 +2249,7 @@
     },
     "KS-14": {
       "id": "KS-14",
-      "priority_rank": 108,
+      "priority_rank": 182,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2265,7 +2265,7 @@
     },
     "B-16": {
       "id": "B-16",
-      "priority_rank": 109,
+      "priority_rank": 55,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2282,7 +2282,7 @@
     },
     "S-17": {
       "id": "S-17",
-      "priority_rank": 110,
+      "priority_rank": 183,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2298,7 +2298,7 @@
     },
     "Y-16": {
       "id": "Y-16",
-      "priority_rank": 111,
+      "priority_rank": 184,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2315,7 +2315,7 @@
     },
     "T-16": {
       "id": "T-16",
-      "priority_rank": 112,
+      "priority_rank": 185,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2331,7 +2331,7 @@
     },
     "KS-15": {
       "id": "KS-15",
-      "priority_rank": 113,
+      "priority_rank": 186,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2347,7 +2347,7 @@
     },
     "B-17": {
       "id": "B-17",
-      "priority_rank": 114,
+      "priority_rank": 56,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2363,7 +2363,7 @@
     },
     "S-18": {
       "id": "S-18",
-      "priority_rank": 115,
+      "priority_rank": 187,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2379,7 +2379,7 @@
     },
     "Y-17": {
       "id": "Y-17",
-      "priority_rank": 116,
+      "priority_rank": 188,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2395,7 +2395,7 @@
     },
     "T-17": {
       "id": "T-17",
-      "priority_rank": 117,
+      "priority_rank": 189,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2411,7 +2411,7 @@
     },
     "KS-16": {
       "id": "KS-16",
-      "priority_rank": 118,
+      "priority_rank": 190,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2427,7 +2427,7 @@
     },
     "B-18": {
       "id": "B-18",
-      "priority_rank": 119,
+      "priority_rank": 57,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2443,7 +2443,7 @@
     },
     "S-19": {
       "id": "S-19",
-      "priority_rank": 120,
+      "priority_rank": 191,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2459,7 +2459,7 @@
     },
     "Y-18": {
       "id": "Y-18",
-      "priority_rank": 121,
+      "priority_rank": 192,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2475,7 +2475,7 @@
     },
     "T-18": {
       "id": "T-18",
-      "priority_rank": 122,
+      "priority_rank": 193,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2491,7 +2491,7 @@
     },
     "KS-17": {
       "id": "KS-17",
-      "priority_rank": 123,
+      "priority_rank": 194,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2507,7 +2507,7 @@
     },
     "B-19": {
       "id": "B-19",
-      "priority_rank": 124,
+      "priority_rank": 58,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2523,7 +2523,7 @@
     },
     "S-20": {
       "id": "S-20",
-      "priority_rank": 125,
+      "priority_rank": 195,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2539,7 +2539,7 @@
     },
     "Y-19": {
       "id": "Y-19",
-      "priority_rank": 126,
+      "priority_rank": 196,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2556,7 +2556,7 @@
     },
     "T-19": {
       "id": "T-19",
-      "priority_rank": 127,
+      "priority_rank": 197,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2572,7 +2572,7 @@
     },
     "KS-18": {
       "id": "KS-18",
-      "priority_rank": 128,
+      "priority_rank": 198,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2588,7 +2588,7 @@
     },
     "B-20": {
       "id": "B-20",
-      "priority_rank": 129,
+      "priority_rank": 59,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2604,7 +2604,7 @@
     },
     "S-21": {
       "id": "S-21",
-      "priority_rank": 130,
+      "priority_rank": 199,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2620,7 +2620,7 @@
     },
     "Y-20": {
       "id": "Y-20",
-      "priority_rank": 131,
+      "priority_rank": 200,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2636,7 +2636,7 @@
     },
     "T-20": {
       "id": "T-20",
-      "priority_rank": 132,
+      "priority_rank": 201,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2652,7 +2652,7 @@
     },
     "KS-19": {
       "id": "KS-19",
-      "priority_rank": 133,
+      "priority_rank": 202,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2668,7 +2668,7 @@
     },
     "B-21": {
       "id": "B-21",
-      "priority_rank": 134,
+      "priority_rank": 60,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2684,7 +2684,7 @@
     },
     "S-22": {
       "id": "S-22",
-      "priority_rank": 135,
+      "priority_rank": 203,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2700,7 +2700,7 @@
     },
     "Y-21": {
       "id": "Y-21",
-      "priority_rank": 136,
+      "priority_rank": 204,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2717,7 +2717,7 @@
     },
     "T-21": {
       "id": "T-21",
-      "priority_rank": 137,
+      "priority_rank": 205,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2733,7 +2733,7 @@
     },
     "KS-20": {
       "id": "KS-20",
-      "priority_rank": 138,
+      "priority_rank": 206,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2749,7 +2749,7 @@
     },
     "B-22": {
       "id": "B-22",
-      "priority_rank": 139,
+      "priority_rank": 61,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2765,7 +2765,7 @@
     },
     "S-24": {
       "id": "S-24",
-      "priority_rank": 140,
+      "priority_rank": 207,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2781,7 +2781,7 @@
     },
     "Y-23": {
       "id": "Y-23",
-      "priority_rank": 141,
+      "priority_rank": 208,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2797,7 +2797,7 @@
     },
     "T-22": {
       "id": "T-22",
-      "priority_rank": 142,
+      "priority_rank": 209,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2813,7 +2813,7 @@
     },
     "KS-22": {
       "id": "KS-22",
-      "priority_rank": 143,
+      "priority_rank": 210,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2829,7 +2829,7 @@
     },
     "B-23": {
       "id": "B-23",
-      "priority_rank": 144,
+      "priority_rank": 62,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2845,7 +2845,7 @@
     },
     "S-25": {
       "id": "S-25",
-      "priority_rank": 145,
+      "priority_rank": 211,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2861,7 +2861,7 @@
     },
     "Y-24": {
       "id": "Y-24",
-      "priority_rank": 146,
+      "priority_rank": 212,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2877,7 +2877,7 @@
     },
     "T-23": {
       "id": "T-23",
-      "priority_rank": 147,
+      "priority_rank": 213,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2893,7 +2893,7 @@
     },
     "KS-23": {
       "id": "KS-23",
-      "priority_rank": 148,
+      "priority_rank": 214,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2909,7 +2909,7 @@
     },
     "B-24": {
       "id": "B-24",
-      "priority_rank": 149,
+      "priority_rank": 63,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -2925,7 +2925,7 @@
     },
     "S-26": {
       "id": "S-26",
-      "priority_rank": 150,
+      "priority_rank": 215,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -2941,7 +2941,7 @@
     },
     "Y-25": {
       "id": "Y-25",
-      "priority_rank": 151,
+      "priority_rank": 216,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -2957,7 +2957,7 @@
     },
     "T-24": {
       "id": "T-24",
-      "priority_rank": 152,
+      "priority_rank": 217,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -2973,7 +2973,7 @@
     },
     "KS-24": {
       "id": "KS-24",
-      "priority_rank": 153,
+      "priority_rank": 218,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -2989,7 +2989,7 @@
     },
     "B-25": {
       "id": "B-25",
-      "priority_rank": 154,
+      "priority_rank": 64,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3005,7 +3005,7 @@
     },
     "S-27": {
       "id": "S-27",
-      "priority_rank": 155,
+      "priority_rank": 219,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3021,7 +3021,7 @@
     },
     "Y-26": {
       "id": "Y-26",
-      "priority_rank": 156,
+      "priority_rank": 220,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3037,7 +3037,7 @@
     },
     "T-25": {
       "id": "T-25",
-      "priority_rank": 157,
+      "priority_rank": 221,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3053,7 +3053,7 @@
     },
     "KS-25": {
       "id": "KS-25",
-      "priority_rank": 158,
+      "priority_rank": 222,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3069,7 +3069,7 @@
     },
     "B-26": {
       "id": "B-26",
-      "priority_rank": 159,
+      "priority_rank": 65,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3085,7 +3085,7 @@
     },
     "S-28": {
       "id": "S-28",
-      "priority_rank": 160,
+      "priority_rank": 223,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3101,7 +3101,7 @@
     },
     "Y-27": {
       "id": "Y-27",
-      "priority_rank": 161,
+      "priority_rank": 224,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3117,7 +3117,7 @@
     },
     "T-27": {
       "id": "T-27",
-      "priority_rank": 162,
+      "priority_rank": 225,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3133,7 +3133,7 @@
     },
     "KS-26": {
       "id": "KS-26",
-      "priority_rank": 163,
+      "priority_rank": 226,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3149,7 +3149,7 @@
     },
     "B-27": {
       "id": "B-27",
-      "priority_rank": 164,
+      "priority_rank": 66,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3165,7 +3165,7 @@
     },
     "S-31": {
       "id": "S-31",
-      "priority_rank": 165,
+      "priority_rank": 227,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3181,7 +3181,7 @@
     },
     "Y-28": {
       "id": "Y-28",
-      "priority_rank": 166,
+      "priority_rank": 228,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3197,7 +3197,7 @@
     },
     "T-28": {
       "id": "T-28",
-      "priority_rank": 167,
+      "priority_rank": 229,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3213,7 +3213,7 @@
     },
     "KS-27": {
       "id": "KS-27",
-      "priority_rank": 168,
+      "priority_rank": 230,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3229,7 +3229,7 @@
     },
     "B-28": {
       "id": "B-28",
-      "priority_rank": 169,
+      "priority_rank": 67,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3245,7 +3245,7 @@
     },
     "S-32": {
       "id": "S-32",
-      "priority_rank": 170,
+      "priority_rank": 231,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3261,7 +3261,7 @@
     },
     "Y-29": {
       "id": "Y-29",
-      "priority_rank": 171,
+      "priority_rank": 232,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3277,7 +3277,7 @@
     },
     "T-29": {
       "id": "T-29",
-      "priority_rank": 172,
+      "priority_rank": 233,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3293,7 +3293,7 @@
     },
     "KS-30": {
       "id": "KS-30",
-      "priority_rank": 173,
+      "priority_rank": 234,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3309,7 +3309,7 @@
     },
     "B-29": {
       "id": "B-29",
-      "priority_rank": 174,
+      "priority_rank": 25,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3325,7 +3325,7 @@
     },
     "S-33": {
       "id": "S-33",
-      "priority_rank": 175,
+      "priority_rank": 235,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3341,7 +3341,7 @@
     },
     "Y-30": {
       "id": "Y-30",
-      "priority_rank": 176,
+      "priority_rank": 236,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3357,7 +3357,7 @@
     },
     "T-30": {
       "id": "T-30",
-      "priority_rank": 177,
+      "priority_rank": 237,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3373,7 +3373,7 @@
     },
     "KS-31": {
       "id": "KS-31",
-      "priority_rank": 178,
+      "priority_rank": 238,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3389,7 +3389,7 @@
     },
     "B-30": {
       "id": "B-30",
-      "priority_rank": 179,
+      "priority_rank": 68,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3405,7 +3405,7 @@
     },
     "S-34": {
       "id": "S-34",
-      "priority_rank": 180,
+      "priority_rank": 239,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3421,7 +3421,7 @@
     },
     "Y-31": {
       "id": "Y-31",
-      "priority_rank": 181,
+      "priority_rank": 240,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3437,7 +3437,7 @@
     },
     "T-31": {
       "id": "T-31",
-      "priority_rank": 182,
+      "priority_rank": 241,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3453,7 +3453,7 @@
     },
     "KS-33": {
       "id": "KS-33",
-      "priority_rank": 183,
+      "priority_rank": 242,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3469,7 +3469,7 @@
     },
     "B-31": {
       "id": "B-31",
-      "priority_rank": 184,
+      "priority_rank": 69,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3485,7 +3485,7 @@
     },
     "S-35": {
       "id": "S-35",
-      "priority_rank": 185,
+      "priority_rank": 243,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3501,7 +3501,7 @@
     },
     "Y-33": {
       "id": "Y-33",
-      "priority_rank": 186,
+      "priority_rank": 244,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3518,7 +3518,7 @@
     },
     "T-32": {
       "id": "T-32",
-      "priority_rank": 187,
+      "priority_rank": 245,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3534,7 +3534,7 @@
     },
     "KS-34": {
       "id": "KS-34",
-      "priority_rank": 188,
+      "priority_rank": 246,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3550,7 +3550,7 @@
     },
     "B-32": {
       "id": "B-32",
-      "priority_rank": 189,
+      "priority_rank": 1,
       "stream": "buddhism",
       "tier": 3,
       "status": "verified",
@@ -3584,7 +3584,7 @@
     },
     "S-36": {
       "id": "S-36",
-      "priority_rank": 190,
+      "priority_rank": 247,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3600,7 +3600,7 @@
     },
     "Y-34": {
       "id": "Y-34",
-      "priority_rank": 191,
+      "priority_rank": 248,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3616,7 +3616,7 @@
     },
     "T-33": {
       "id": "T-33",
-      "priority_rank": 192,
+      "priority_rank": 249,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3632,7 +3632,7 @@
     },
     "KS-37": {
       "id": "KS-37",
-      "priority_rank": 193,
+      "priority_rank": 250,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3648,7 +3648,7 @@
     },
     "B-33": {
       "id": "B-33",
-      "priority_rank": 194,
+      "priority_rank": 2,
       "stream": "buddhism",
       "tier": 3,
       "status": "verified",
@@ -3682,7 +3682,7 @@
     },
     "S-37": {
       "id": "S-37",
-      "priority_rank": 195,
+      "priority_rank": 251,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3698,7 +3698,7 @@
     },
     "Y-35": {
       "id": "Y-35",
-      "priority_rank": 196,
+      "priority_rank": 252,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3714,7 +3714,7 @@
     },
     "T-35": {
       "id": "T-35",
-      "priority_rank": 197,
+      "priority_rank": 253,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3730,7 +3730,7 @@
     },
     "KS-38": {
       "id": "KS-38",
-      "priority_rank": 198,
+      "priority_rank": 254,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3746,7 +3746,7 @@
     },
     "B-34": {
       "id": "B-34",
-      "priority_rank": 199,
+      "priority_rank": 26,
       "stream": "buddhism",
       "tier": 3,
       "status": "verified",
@@ -3780,7 +3780,7 @@
     },
     "S-38": {
       "id": "S-38",
-      "priority_rank": 200,
+      "priority_rank": 255,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3796,7 +3796,7 @@
     },
     "Y-36": {
       "id": "Y-36",
-      "priority_rank": 201,
+      "priority_rank": 256,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3812,7 +3812,7 @@
     },
     "T-36": {
       "id": "T-36",
-      "priority_rank": 202,
+      "priority_rank": 257,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3828,7 +3828,7 @@
     },
     "KS-39": {
       "id": "KS-39",
-      "priority_rank": 203,
+      "priority_rank": 258,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3844,7 +3844,7 @@
     },
     "B-35": {
       "id": "B-35",
-      "priority_rank": 204,
+      "priority_rank": 70,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3860,7 +3860,7 @@
     },
     "S-39": {
       "id": "S-39",
-      "priority_rank": 205,
+      "priority_rank": 259,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3876,7 +3876,7 @@
     },
     "Y-37": {
       "id": "Y-37",
-      "priority_rank": 206,
+      "priority_rank": 260,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3892,7 +3892,7 @@
     },
     "T-37": {
       "id": "T-37",
-      "priority_rank": 207,
+      "priority_rank": 261,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3908,7 +3908,7 @@
     },
     "KS-40": {
       "id": "KS-40",
-      "priority_rank": 208,
+      "priority_rank": 262,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -3924,7 +3924,7 @@
     },
     "B-36": {
       "id": "B-36",
-      "priority_rank": 209,
+      "priority_rank": 71,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -3940,7 +3940,7 @@
     },
     "S-40": {
       "id": "S-40",
-      "priority_rank": 210,
+      "priority_rank": 263,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -3956,7 +3956,7 @@
     },
     "Y-38": {
       "id": "Y-38",
-      "priority_rank": 211,
+      "priority_rank": 264,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -3972,7 +3972,7 @@
     },
     "T-38": {
       "id": "T-38",
-      "priority_rank": 212,
+      "priority_rank": 265,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -3988,7 +3988,7 @@
     },
     "KS-41": {
       "id": "KS-41",
-      "priority_rank": 213,
+      "priority_rank": 266,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4004,7 +4004,7 @@
     },
     "B-37": {
       "id": "B-37",
-      "priority_rank": 214,
+      "priority_rank": 72,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4020,7 +4020,7 @@
     },
     "S-41": {
       "id": "S-41",
-      "priority_rank": 215,
+      "priority_rank": 267,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4036,7 +4036,7 @@
     },
     "Y-39": {
       "id": "Y-39",
-      "priority_rank": 216,
+      "priority_rank": 268,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4052,7 +4052,7 @@
     },
     "T-39": {
       "id": "T-39",
-      "priority_rank": 217,
+      "priority_rank": 269,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4068,7 +4068,7 @@
     },
     "KS-42": {
       "id": "KS-42",
-      "priority_rank": 218,
+      "priority_rank": 270,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4084,7 +4084,7 @@
     },
     "B-38": {
       "id": "B-38",
-      "priority_rank": 219,
+      "priority_rank": 73,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4100,7 +4100,7 @@
     },
     "S-42": {
       "id": "S-42",
-      "priority_rank": 220,
+      "priority_rank": 271,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4116,7 +4116,7 @@
     },
     "Y-40": {
       "id": "Y-40",
-      "priority_rank": 221,
+      "priority_rank": 272,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4132,7 +4132,7 @@
     },
     "T-40": {
       "id": "T-40",
-      "priority_rank": 222,
+      "priority_rank": 273,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4148,7 +4148,7 @@
     },
     "KS-43": {
       "id": "KS-43",
-      "priority_rank": 223,
+      "priority_rank": 274,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4164,7 +4164,7 @@
     },
     "B-39": {
       "id": "B-39",
-      "priority_rank": 224,
+      "priority_rank": 74,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4180,7 +4180,7 @@
     },
     "S-43": {
       "id": "S-43",
-      "priority_rank": 225,
+      "priority_rank": 275,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4196,7 +4196,7 @@
     },
     "Y-41": {
       "id": "Y-41",
-      "priority_rank": 226,
+      "priority_rank": 276,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4212,7 +4212,7 @@
     },
     "T-41": {
       "id": "T-41",
-      "priority_rank": 227,
+      "priority_rank": 277,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4228,7 +4228,7 @@
     },
     "KS-44": {
       "id": "KS-44",
-      "priority_rank": 228,
+      "priority_rank": 278,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4244,7 +4244,7 @@
     },
     "B-40": {
       "id": "B-40",
-      "priority_rank": 229,
+      "priority_rank": 75,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4260,7 +4260,7 @@
     },
     "S-44": {
       "id": "S-44",
-      "priority_rank": 230,
+      "priority_rank": 279,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4276,7 +4276,7 @@
     },
     "Y-42": {
       "id": "Y-42",
-      "priority_rank": 231,
+      "priority_rank": 280,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4292,7 +4292,7 @@
     },
     "T-42": {
       "id": "T-42",
-      "priority_rank": 232,
+      "priority_rank": 281,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4308,7 +4308,7 @@
     },
     "KS-45": {
       "id": "KS-45",
-      "priority_rank": 233,
+      "priority_rank": 282,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4324,7 +4324,7 @@
     },
     "B-41": {
       "id": "B-41",
-      "priority_rank": 234,
+      "priority_rank": 76,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4340,7 +4340,7 @@
     },
     "S-45": {
       "id": "S-45",
-      "priority_rank": 235,
+      "priority_rank": 283,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4356,7 +4356,7 @@
     },
     "Y-43": {
       "id": "Y-43",
-      "priority_rank": 236,
+      "priority_rank": 284,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4372,7 +4372,7 @@
     },
     "T-43": {
       "id": "T-43",
-      "priority_rank": 237,
+      "priority_rank": 285,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4388,7 +4388,7 @@
     },
     "KS-46": {
       "id": "KS-46",
-      "priority_rank": 238,
+      "priority_rank": 286,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4404,7 +4404,7 @@
     },
     "B-42": {
       "id": "B-42",
-      "priority_rank": 239,
+      "priority_rank": 77,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4420,7 +4420,7 @@
     },
     "S-46": {
       "id": "S-46",
-      "priority_rank": 240,
+      "priority_rank": 287,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4436,7 +4436,7 @@
     },
     "Y-44": {
       "id": "Y-44",
-      "priority_rank": 241,
+      "priority_rank": 288,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4452,7 +4452,7 @@
     },
     "T-44": {
       "id": "T-44",
-      "priority_rank": 242,
+      "priority_rank": 289,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4468,7 +4468,7 @@
     },
     "KS-47": {
       "id": "KS-47",
-      "priority_rank": 243,
+      "priority_rank": 290,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4484,7 +4484,7 @@
     },
     "B-43": {
       "id": "B-43",
-      "priority_rank": 244,
+      "priority_rank": 78,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4500,7 +4500,7 @@
     },
     "S-47": {
       "id": "S-47",
-      "priority_rank": 245,
+      "priority_rank": 291,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4516,7 +4516,7 @@
     },
     "Y-46": {
       "id": "Y-46",
-      "priority_rank": 246,
+      "priority_rank": 292,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4532,7 +4532,7 @@
     },
     "T-45": {
       "id": "T-45",
-      "priority_rank": 247,
+      "priority_rank": 293,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4548,7 +4548,7 @@
     },
     "KS-48": {
       "id": "KS-48",
-      "priority_rank": 248,
+      "priority_rank": 294,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4564,7 +4564,7 @@
     },
     "B-44": {
       "id": "B-44",
-      "priority_rank": 249,
+      "priority_rank": 79,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4580,7 +4580,7 @@
     },
     "S-48": {
       "id": "S-48",
-      "priority_rank": 250,
+      "priority_rank": 295,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4596,7 +4596,7 @@
     },
     "Y-47": {
       "id": "Y-47",
-      "priority_rank": 251,
+      "priority_rank": 296,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4612,7 +4612,7 @@
     },
     "T-46": {
       "id": "T-46",
-      "priority_rank": 252,
+      "priority_rank": 297,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4628,7 +4628,7 @@
     },
     "KS-49": {
       "id": "KS-49",
-      "priority_rank": 253,
+      "priority_rank": 298,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4644,7 +4644,7 @@
     },
     "B-45": {
       "id": "B-45",
-      "priority_rank": 254,
+      "priority_rank": 80,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4660,7 +4660,7 @@
     },
     "S-49": {
       "id": "S-49",
-      "priority_rank": 255,
+      "priority_rank": 299,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4676,7 +4676,7 @@
     },
     "Y-51": {
       "id": "Y-51",
-      "priority_rank": 256,
+      "priority_rank": 300,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4692,7 +4692,7 @@
     },
     "T-47": {
       "id": "T-47",
-      "priority_rank": 257,
+      "priority_rank": 301,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4708,7 +4708,7 @@
     },
     "KS-50": {
       "id": "KS-50",
-      "priority_rank": 258,
+      "priority_rank": 302,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4724,7 +4724,7 @@
     },
     "B-47": {
       "id": "B-47",
-      "priority_rank": 259,
+      "priority_rank": 81,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4740,7 +4740,7 @@
     },
     "S-50": {
       "id": "S-50",
-      "priority_rank": 260,
+      "priority_rank": 303,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4756,7 +4756,7 @@
     },
     "Y-52": {
       "id": "Y-52",
-      "priority_rank": 261,
+      "priority_rank": 304,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4772,7 +4772,7 @@
     },
     "T-48": {
       "id": "T-48",
-      "priority_rank": 262,
+      "priority_rank": 305,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4788,7 +4788,7 @@
     },
     "KS-51": {
       "id": "KS-51",
-      "priority_rank": 263,
+      "priority_rank": 306,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4804,7 +4804,7 @@
     },
     "B-48": {
       "id": "B-48",
-      "priority_rank": 264,
+      "priority_rank": 82,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4820,7 +4820,7 @@
     },
     "S-52": {
       "id": "S-52",
-      "priority_rank": 265,
+      "priority_rank": 307,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4836,7 +4836,7 @@
     },
     "Y-53": {
       "id": "Y-53",
-      "priority_rank": 266,
+      "priority_rank": 308,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4852,7 +4852,7 @@
     },
     "T-49": {
       "id": "T-49",
-      "priority_rank": 267,
+      "priority_rank": 309,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4868,7 +4868,7 @@
     },
     "KS-52": {
       "id": "KS-52",
-      "priority_rank": 268,
+      "priority_rank": 310,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4884,7 +4884,7 @@
     },
     "B-49": {
       "id": "B-49",
-      "priority_rank": 269,
+      "priority_rank": 83,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4900,7 +4900,7 @@
     },
     "S-53": {
       "id": "S-53",
-      "priority_rank": 270,
+      "priority_rank": 311,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4916,7 +4916,7 @@
     },
     "Y-54": {
       "id": "Y-54",
-      "priority_rank": 271,
+      "priority_rank": 312,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -4932,7 +4932,7 @@
     },
     "T-50": {
       "id": "T-50",
-      "priority_rank": 272,
+      "priority_rank": 313,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -4948,7 +4948,7 @@
     },
     "KS-53": {
       "id": "KS-53",
-      "priority_rank": 273,
+      "priority_rank": 314,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -4964,7 +4964,7 @@
     },
     "B-50": {
       "id": "B-50",
-      "priority_rank": 274,
+      "priority_rank": 84,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -4980,7 +4980,7 @@
     },
     "S-54": {
       "id": "S-54",
-      "priority_rank": 275,
+      "priority_rank": 315,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -4996,7 +4996,7 @@
     },
     "Y-55": {
       "id": "Y-55",
-      "priority_rank": 276,
+      "priority_rank": 316,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5012,7 +5012,7 @@
     },
     "T-52": {
       "id": "T-52",
-      "priority_rank": 277,
+      "priority_rank": 317,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5028,7 +5028,7 @@
     },
     "KS-54": {
       "id": "KS-54",
-      "priority_rank": 278,
+      "priority_rank": 318,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5044,7 +5044,7 @@
     },
     "B-54": {
       "id": "B-54",
-      "priority_rank": 279,
+      "priority_rank": 85,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5060,7 +5060,7 @@
     },
     "S-56": {
       "id": "S-56",
-      "priority_rank": 280,
+      "priority_rank": 319,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -5076,7 +5076,7 @@
     },
     "Y-56": {
       "id": "Y-56",
-      "priority_rank": 281,
+      "priority_rank": 320,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5092,7 +5092,7 @@
     },
     "T-53": {
       "id": "T-53",
-      "priority_rank": 282,
+      "priority_rank": 321,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5108,7 +5108,7 @@
     },
     "KS-55": {
       "id": "KS-55",
-      "priority_rank": 283,
+      "priority_rank": 322,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5124,7 +5124,7 @@
     },
     "B-55": {
       "id": "B-55",
-      "priority_rank": 284,
+      "priority_rank": 86,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5140,7 +5140,7 @@
     },
     "S-57": {
       "id": "S-57",
-      "priority_rank": 285,
+      "priority_rank": 323,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -5156,7 +5156,7 @@
     },
     "Y-57": {
       "id": "Y-57",
-      "priority_rank": 286,
+      "priority_rank": 324,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5172,7 +5172,7 @@
     },
     "T-54": {
       "id": "T-54",
-      "priority_rank": 287,
+      "priority_rank": 325,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5188,7 +5188,7 @@
     },
     "KS-56": {
       "id": "KS-56",
-      "priority_rank": 288,
+      "priority_rank": 326,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5204,7 +5204,7 @@
     },
     "B-56": {
       "id": "B-56",
-      "priority_rank": 289,
+      "priority_rank": 87,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5220,7 +5220,7 @@
     },
     "S-58": {
       "id": "S-58",
-      "priority_rank": 290,
+      "priority_rank": 327,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -5236,7 +5236,7 @@
     },
     "Y-58": {
       "id": "Y-58",
-      "priority_rank": 291,
+      "priority_rank": 328,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5252,7 +5252,7 @@
     },
     "T-56": {
       "id": "T-56",
-      "priority_rank": 292,
+      "priority_rank": 329,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5268,7 +5268,7 @@
     },
     "KS-57": {
       "id": "KS-57",
-      "priority_rank": 293,
+      "priority_rank": 330,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5284,7 +5284,7 @@
     },
     "B-57": {
       "id": "B-57",
-      "priority_rank": 294,
+      "priority_rank": 88,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5300,7 +5300,7 @@
     },
     "S-59": {
       "id": "S-59",
-      "priority_rank": 295,
+      "priority_rank": 331,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -5316,7 +5316,7 @@
     },
     "Y-59": {
       "id": "Y-59",
-      "priority_rank": 296,
+      "priority_rank": 332,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5332,7 +5332,7 @@
     },
     "T-57": {
       "id": "T-57",
-      "priority_rank": 297,
+      "priority_rank": 333,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5348,7 +5348,7 @@
     },
     "KS-58": {
       "id": "KS-58",
-      "priority_rank": 298,
+      "priority_rank": 334,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5364,7 +5364,7 @@
     },
     "B-58": {
       "id": "B-58",
-      "priority_rank": 299,
+      "priority_rank": 89,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5380,7 +5380,7 @@
     },
     "S-60": {
       "id": "S-60",
-      "priority_rank": 300,
+      "priority_rank": 335,
       "stream": "stoicism",
       "tier": 3,
       "status": "pending",
@@ -5396,7 +5396,7 @@
     },
     "Y-60": {
       "id": "Y-60",
-      "priority_rank": 301,
+      "priority_rank": 336,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5412,7 +5412,7 @@
     },
     "T-58": {
       "id": "T-58",
-      "priority_rank": 302,
+      "priority_rank": 337,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5428,7 +5428,7 @@
     },
     "KS-59": {
       "id": "KS-59",
-      "priority_rank": 303,
+      "priority_rank": 338,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5444,7 +5444,7 @@
     },
     "B-60": {
       "id": "B-60",
-      "priority_rank": 304,
+      "priority_rank": 90,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5460,7 +5460,7 @@
     },
     "Y-61": {
       "id": "Y-61",
-      "priority_rank": 305,
+      "priority_rank": 339,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5476,7 +5476,7 @@
     },
     "T-59": {
       "id": "T-59",
-      "priority_rank": 306,
+      "priority_rank": 340,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5492,7 +5492,7 @@
     },
     "KS-60": {
       "id": "KS-60",
-      "priority_rank": 307,
+      "priority_rank": 341,
       "stream": "kashmir-shaivism",
       "tier": 3,
       "status": "pending",
@@ -5508,7 +5508,7 @@
     },
     "B-61": {
       "id": "B-61",
-      "priority_rank": 308,
+      "priority_rank": 91,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5524,7 +5524,7 @@
     },
     "Y-63": {
       "id": "Y-63",
-      "priority_rank": 309,
+      "priority_rank": 342,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5540,7 +5540,7 @@
     },
     "T-61": {
       "id": "T-61",
-      "priority_rank": 310,
+      "priority_rank": 343,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5556,7 +5556,7 @@
     },
     "B-62": {
       "id": "B-62",
-      "priority_rank": 311,
+      "priority_rank": 92,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5572,7 +5572,7 @@
     },
     "Y-64": {
       "id": "Y-64",
-      "priority_rank": 312,
+      "priority_rank": 344,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5588,7 +5588,7 @@
     },
     "T-62": {
       "id": "T-62",
-      "priority_rank": 313,
+      "priority_rank": 345,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5604,7 +5604,7 @@
     },
     "B-63": {
       "id": "B-63",
-      "priority_rank": 314,
+      "priority_rank": 93,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5620,7 +5620,7 @@
     },
     "Y-65": {
       "id": "Y-65",
-      "priority_rank": 315,
+      "priority_rank": 346,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5636,7 +5636,7 @@
     },
     "T-64": {
       "id": "T-64",
-      "priority_rank": 316,
+      "priority_rank": 347,
       "stream": "tantra",
       "tier": 3,
       "status": "pending",
@@ -5652,7 +5652,7 @@
     },
     "B-65": {
       "id": "B-65",
-      "priority_rank": 317,
+      "priority_rank": 94,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5668,7 +5668,7 @@
     },
     "Y-66": {
       "id": "Y-66",
-      "priority_rank": 318,
+      "priority_rank": 348,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5684,7 +5684,7 @@
     },
     "B-67": {
       "id": "B-67",
-      "priority_rank": 319,
+      "priority_rank": 95,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5700,7 +5700,7 @@
     },
     "Y-67": {
       "id": "Y-67",
-      "priority_rank": 320,
+      "priority_rank": 349,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5716,7 +5716,7 @@
     },
     "B-68": {
       "id": "B-68",
-      "priority_rank": 321,
+      "priority_rank": 96,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5732,7 +5732,7 @@
     },
     "Y-68": {
       "id": "Y-68",
-      "priority_rank": 322,
+      "priority_rank": 350,
       "stream": "yoga",
       "tier": 3,
       "status": "pending",
@@ -5748,7 +5748,7 @@
     },
     "B-69": {
       "id": "B-69",
-      "priority_rank": 323,
+      "priority_rank": 97,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5764,7 +5764,7 @@
     },
     "B-71": {
       "id": "B-71",
-      "priority_rank": 324,
+      "priority_rank": 98,
       "stream": "buddhism",
       "tier": 3,
       "status": "pending",
@@ -5783,182 +5783,208 @@
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 3
     },
     "B-74": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 4
     },
     "B-75": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 5
     },
     "B-76": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 6
     },
     "B-77": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 7
     },
     "B-78": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 8
     },
     "B-79": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 10,
       "chars_done": 0,
-      "min_target_chars": 45000
+      "min_target_chars": 45000,
+      "priority_rank": 9
     },
     "B-80": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 10
     },
     "B-81": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 11
     },
     "B-82": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 12
     },
     "B-83": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 13
     },
     "B-84": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 14
     },
     "B-85": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 10,
       "chars_done": 0,
-      "min_target_chars": 45000
+      "min_target_chars": 45000,
+      "priority_rank": 15
     },
     "B-86": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 16
     },
     "B-87": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 17
     },
     "B-88": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 18
     },
     "B-89": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 19
     },
     "B-90": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 27
     },
     "B-91": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 28
     },
     "B-92": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 29
     },
     "B-93": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 30
     },
     "B-94": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 31
     },
     "B-95": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 32
     },
     "B-96": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 10,
       "chars_done": 0,
-      "min_target_chars": 45000
+      "min_target_chars": 45000,
+      "priority_rank": 33
     },
     "B-97": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 10,
       "chars_done": 0,
-      "min_target_chars": 45000
+      "min_target_chars": 45000,
+      "priority_rank": 34
     },
     "B-98": {
       "status": "pending",
       "chapters_done": [],
       "chapters_target": 15,
       "chars_done": 0,
-      "min_target_chars": 97500
+      "min_target_chars": 97500,
+      "priority_rank": 35
     }
   }
 }
