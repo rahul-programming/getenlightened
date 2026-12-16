@@ -1,0 +1,74 @@
+{
+  "id": "ch-12",
+  "order": 12,
+  "headline": "Planting Groves and the Merit of Jeta's Grove",
+  "sectionScope": "SN 1.45 – SN 1.48 (Devatā Saṃyutta: Peerless, Nymphs, Planters, Jeta's Grove)",
+  "content": "In SN 1.45, a deity praises the Buddha as the \"peerless\" one who sees subtle truth directly. He is called the giver of wisdom who is completely unattached to sensual desire. As the all-knower and great seer, he walks the noble road that leads beyond suffering.\n\nIn SN 1.46, another deity voices fear about a dangerous place called the \"Deluding\" grove. It echoes with enticing nymphs yet is haunted by threatening goblins, and the deity asks how to keep going safely. The grove stands for the world of sense pleasures, which looks charming on the surface but hides traps of craving and harm.\n\nThe Buddha answers with the image of a well-built chariot travelling a \"direct way\" toward the \"fearless\" place, meaning nibbāna (the complete extinguishing of suffering). This chariot is called \"unswerving,\" and its wheels are made of the Dhamma (the Buddha's teaching). Moral conscience (hirī, healthy shame at doing harm) forms its backrest, and mindfulness (sati, clear present-moment awareness) forms its soft upholstery.\n\nThe Dhamma itself acts as the driver, while right view (sammādiṭṭhi, seeing reality clearly) runs out ahead to guide the way. The Buddha states that any woman or man who possesses this vehicle draws near to extinguishment. Liberation does not depend on gender or social rank, only on cultivating these inner qualities in open first-person awareness.\n\nSN 1.47 turns to generous actions that benefit the wider community. A deity asks whose merit grows steadily day and night, and who is heading toward heaven through good conduct. The Buddha names four kinds of givers: planters of parks or groves, builders of bridges, providers of drinking places and wells, and donors of monastic quarters. Because travelers, animals, and practitioners keep using these gifts long after they are made, the giver's merit (puñña, wholesome karmic fruit) grows around the clock.\n\nIn SN 1.48, a deity expresses deep joy at seeing Jeta's Grove, where the Buddha—called the King of Dhamma—stayed with the Saṅgha (the community of noble disciples). The verse then states a core principle: mortals are purified by deeds, knowledge, principle, ethical conduct (sīla), and an excellent livelihood (ājīva). Birth into a high clan or possessing great wealth cannot purify anyone.\n\nBecause purity comes from action and understanding, a wise person looks out for their own true good. They examine the teaching carefully with clear reason rather than blind belief. By testing and living the teaching, they purify their own mind step by step.\n\nThe discourse closes by praising Sāriputta, the Buddha's chief disciple, as a living model of this path. He is described as full of wisdom, ethics, and deep inner peace. Even a mendicant who has crossed over to awakening can at best equal him, showing that the path taught in Jeta's Grove reaches the highest possible goal.",
+  "keyTerms": [
+    {
+      "term": "Nibbāna",
+      "meaning": "Extinguishment; the fearless state where craving and suffering end completely, reached by the chariot of the path."
+    },
+    {
+      "term": "Hirī",
+      "meaning": "Moral conscience or healthy shame at doing wrong; serves as the supportive backrest of the spiritual chariot."
+    },
+    {
+      "term": "Sati",
+      "meaning": "Mindfulness or clear present-moment awareness; compared to the soft upholstery that steadies the traveler."
+    },
+    {
+      "term": "Sammādiṭṭhi",
+      "meaning": "Right view or seeing reality clearly; runs out in front of the chariot to guide the way."
+    },
+    {
+      "term": "Sīla",
+      "meaning": "Ethical conduct; along with deeds, knowledge, principle, and right livelihood, it purifies a person rather than wealth or birth."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Chariot of the senses and mind (Kaṭha Upaniṣad)",
+      "relation": "Both use a chariot metaphor for self-mastery, though the Upaniṣad focuses on reining in sense-horses while SN 1.46 builds the chariot out of Dhamma, conscience, mindfulness, and right view."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Virtue over wealth and status",
+      "relation": "SN 1.48's claim that deeds and ethical conduct—not clan or wealth—purify a person agrees directly with the Stoic view that only moral character has true worth."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Universal eligibility for awakening",
+      "relation": "SN 1.46 explicitly states that any woman or man with this inner vehicle reaches extinguishment, matching Tantric traditions that reject caste and gender barriers."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Discernment through direct testing",
+      "relation": "Like SN 1.48's call to examine the teaching rationally for one's own good, Kashmir Shaivism values reasoned inquiry alongside direct inner recognition."
+    }
+  ],
+  "keyTakeaway": "Purity and awakening belong to any woman or man who builds the chariot of Dhamma, mindfulness, and right view—and serves others with lasting generosity.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Chariot to the Fearless Place (SN 1.46)",
+    "nodes": [
+      {
+        "label": "Right View",
+        "sublabel": "Runs out in front to guide"
+      },
+      {
+        "label": "Dhamma Driver",
+        "sublabel": "Steers with teaching-wheels"
+      },
+      {
+        "label": "Conscience & Mindfulness",
+        "sublabel": "Backrest and upholstery"
+      },
+      {
+        "label": "Nibbāna",
+        "sublabel": "The fearless destination"
+      }
+    ]
+  }
+}

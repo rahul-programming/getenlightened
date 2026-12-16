@@ -1,0 +1,74 @@
+{
+  "id": "ch-38",
+  "order": 38,
+  "headline": "Enduring Pain, Mental Snares, and Toppled Bowls",
+  "sectionScope": "SN 4.13 – SN 4.16 (Māra Saṃyutta: A Splinter, Appropriate, A Mental Snare, The Alms Bowls)",
+  "content": "In SN 4.13, the Buddha is staying at the Maddakucchi deer park near Rājagaha when a wooden splinter cuts his foot. The injury brings sharp, severe, and harrowing physical pain. Yet he endures it unbothered, anchored in mindfulness (steady, open first-person awareness) and situational awareness (clear comprehension of what is happening).\n\nThe text gives his exact resting posture. He folds his outer robe in four, spreads it out, and lies down in the lion's posture—resting on his right side with one foot placed on top of the other—mindful and aware. Māra mocks him in verse, asking if he is feeble, drunk on poetry, or just a sleepyhead lying alone.\n\nThe Buddha replies that he has reached the goal and is free from sorrow. He rests out of sympathy for all living beings. People pierced by the inner dart of craving still manage to sleep, so why should he stay awake tense when his dart has been pulled out? Days and nights do not disturb him because he sees no decline for himself.\n\nIn SN 4.14, the Buddha is teaching a large crowd of laypeople near the village of Ekasālā. Māra tries to sow doubt by claiming it is improper to instruct others, warning him not to get caught up in favoring and opposing (taking sides through liking and disliking). The Buddha answers that he teaches out of compassion for their welfare and is completely free from favoring and opposing.\n\nIn SN 4.15, at Jeta's Grove in Sāvatthī, Māra threatens to bind the Buddha with a mental snare wandering in midair. This snare stands for craving and attachment to pleasant experiences. The Buddha replies that desire for delightful sights, sounds, tastes, smells, and touches is gone from him, leaving Māra defeated.\n\nIn SN 4.16, also at Sāvatthī, the Buddha inspires the mendicants with a talk on the five grasping aggregates (the five changing processes people cling to as a self). The monks are listening wholeheartedly. Seeing several alms bowls sitting outside, Māra takes the shape of an ox and walks toward them to break the monks' focus.\n\nOne monk warns another that the ox will smash the bowls, but the Buddha exposes the trick right away. He then names the five aggregates in verse: form, feeling, perception, choices, and consciousness. When a practitioner sees clearly, \"I am not this\" and \"this is not mine,\" desire fades away. Detached and free from all fetters (mental chains), even if Māra and his army search everywhere, they can never find you.",
+  "keyTerms": [
+    {
+      "term": "Mindfulness and situational awareness",
+      "meaning": "Steady open first-person awareness paired with clear comprehension of what is happening in body and mind."
+    },
+    {
+      "term": "Lion's posture (Sīhaseyyā)",
+      "meaning": "Lying on the right side with one foot placed on top of the other to rest with alertness rather than dullness."
+    },
+    {
+      "term": "Favoring and opposing",
+      "meaning": "Getting pulled into liking and disliking, or praise and blame, when interacting with others."
+    },
+    {
+      "term": "Five grasping aggregates",
+      "meaning": "Form, feeling, perception, choices, and consciousness—the five changing processes people cling to as \"me\" and \"mine.\""
+    },
+    {
+      "term": "Fetters (Saṃyojana)",
+      "meaning": "Mental chains such as craving, conceit, and ignorance that keep beings bound to suffering."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Separating pain from judgment",
+      "relation": "Like the Buddha enduring a sharp splinter unbothered, Stoics separate raw bodily pain from the mind's added story of distress."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Pratyāhāra (sense withdrawal)",
+      "relation": "Letting go of desire for sights, sounds, tastes, smells, and touches parallels Yoga's turning awareness inward away from sensory hooks."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Non-identification with changing forms",
+      "relation": "Seeing the five aggregates as \"not me, not mine\" aligns with recognizing that shifting sensations and thoughts are not the true subject."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Seeing through sudden distractions",
+      "relation": "Recognizing Māra disguised as an ox mirrors tantric awareness that spots sudden disruptions without losing steady focus."
+    }
+  ],
+  "keyTakeaway": "When you drop desire for sense objects and stop claiming the five aggregates as \"me\" or \"mine,\" neither sharp pain nor Māra's distractions can bind you.",
+  "diagram": {
+    "type": "flow",
+    "title": "Breaking Free from Māra's Snares",
+    "nodes": [
+      {
+        "label": "Pain or Distraction Arises",
+        "sublabel": "A sharp splinter, bias, or an ox near bowls"
+      },
+      {
+        "label": "Spot the Trap Clearly",
+        "sublabel": "Stay mindful and see through Māra's pull"
+      },
+      {
+        "label": "Drop 'Me' and 'Mine'",
+        "sublabel": "View the five aggregates without clinging"
+      },
+      {
+        "label": "Rest Unbound and Secure",
+        "sublabel": "Desire, bias, and mental fetters fall away"
+      }
+    ]
+  }
+}

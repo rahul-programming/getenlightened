@@ -1,0 +1,74 @@
+{
+  "id": "ch-23",
+  "order": 23,
+  "headline": "Cutting the Stream and Rescuing Sun and Moon",
+  "sectionScope": "SN 2.8 – SN 2.11 (Devaputta Saṃyutta: With Tāyana, The Moon, The Sun, With Candimasa)",
+  "content": "Late at night in Jeta’s Grove at Sāvatthī, a radiant devaputta (godling, a celestial being) named Tāyana visited the Buddha. In a past life, Tāyana had been the founder of a religious movement. He lit up the whole grove, bowed respectfully, and recited five sharp verses about spiritual effort.\n\nTāyana began with a direct call: cut the stream of craving and cast aside sensual pleasures. A sage who holds onto sensual desires cannot reach a unified state of mind. If you choose the spiritual path, you must strive firmly. A homeless life led in a lazy way only stirs up more mental dust and confusion.\n\nHe then warned about the weight of our actions. A bad deed is better left undone, because guilt will torment you later. A good deed is better done, because it leaves no regret behind. To make this clear, Tāyana used the image of kusa grass (a sharp-edged sacred grass). If you grab kusa grass carelessly, it slices your hand. In the same way, taking up the ascetic life half-heartedly drags a person toward ruin. Any lax act, corrupt observance, or doubtful practice bears little fruit.\n\nAfter bowing and circling the Buddha respectfully, Tāyana vanished. The next morning, the Buddha repeated every verse to the mendicants (monks). He urged them to learn, memorize, and remember Tāyana’s words, calling them part of the very foundation of the spiritual life.\n\nThe next two discourses show how calling the Buddha to mind protects beings in moments of fear. In SN 2.9, Rāhu, lord of the asuras (titans), seized the Moon God—the traditional image of a lunar eclipse. Trapped in darkness, the Moon God practiced Buddhānussati (recollection of the Buddha). He spoke a verse taking refuge in the Buddha as the hero who is free in every way.\n\nThe Buddha immediately spoke to Rāhu in verse. He declared that the Moon God had gone for refuge to the Tathāgata (Realized One). Because Buddhas have deep compassion for the world, Rāhu had to let the Moon go. Rāhu released him at once and fled in terror to Vepacitti, another titan lord. When Vepacitti asked why he looked so shaken, Rāhu admitted that his head would have split into seven pieces if he had ignored the Buddha’s command.\n\nIn SN 2.10, the Sun God faced the same crisis when Rāhu seized him. Again, the Sun God recollected the Buddha and asked for refuge. The Buddha repeated his command and added that the Sun is a bright beacon in the darkness and his own spiritual offspring. Terrified of breaking the Buddha’s word, Rāhu freed the Sun and fled back to Vepacitti.\n\nFinally, in SN 2.11, the godling Candimasa visited Jeta’s Grove at night and praised deep meditation. He compared meditators to deer resting in a mosquito-free marsh. Having entered the jhānas (deep meditative absorptions), they become unified, alert, and mindful, reaching a place of safety.\n\nThe Buddha completed Candimasa’s image with one of his own. He compared meditators to fish escaping when the net is cut. By practicing jhāna step by step—withdrawing from sensory distractions, steadying open first-person awareness on a single calm object, and noticing thoughts come and go without identifying with them—they drop all inner strife. Through steady diligence, they cross safely to the far shore of complete freedom.",
+  "keyTerms": [
+    {
+      "term": "Devaputta",
+      "meaning": "A 'godling' or celestial being living in a heavenly realm who visits the Buddha at night to ask questions or offer verses."
+    },
+    {
+      "term": "Kusa grass",
+      "meaning": "A sharp-edged grass used in ancient India; grabbing it carelessly cuts the hand, just as careless spiritual practice harms the practitioner."
+    },
+    {
+      "term": "Buddhānussati",
+      "meaning": "Recollection of the Buddha—bringing the Buddha's awakened qualities to mind as a source of courage, refuge, and clarity."
+    },
+    {
+      "term": "Jhāna",
+      "meaning": "Deep meditative absorption in which the mind settles into calm, unified, alert stillness free from sensory distraction."
+    },
+    {
+      "term": "Asura",
+      "meaning": "A titan or powerful anti-god being, represented here by Rāhu, who temporarily blocks the light of the Moon and Sun."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Abhyāsa and Vairāgya (Practice and Non-attachment)",
+      "relation": "Tāyana's call to 'cut the stream' and strive staunchly mirrors Patañjali's rule that steadying the mind requires both firm, consistent effort and letting go of sensual craving."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prosoche (Watchful Attention)",
+      "relation": "Like the warning that careless practice cuts like kusa grass, Stoics teach that momentary slackness lets destructive impulses take over; constant self-watchfulness keeps conduct clean."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Mantra and Refuge in Crisis",
+      "relation": "Just as the Moon and Sun call on the Buddha's name to break Rāhu's grip, Tantric practice uses invocation and deity-recollection to cut through fear and inner constriction."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Prakāśa (Self-Luminous Awareness)",
+      "relation": "The rescue of the Sun and Moon points to clearing away what blocks natural light, much like Kashmir Shaivism's view that awareness shines freely once contraction dissolves."
+    }
+  ],
+  "keyTakeaway": "Spiritual freedom demands firm, honest effort without laziness, steady recollection of the path in times of fear, and unified meditation that cuts the net of craving.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Striving to the Far Shore (SN 2.8 – SN 2.11)",
+    "nodes": [
+      {
+        "label": "Cut the Stream",
+        "sublabel": "Drop sensual craving and avoid lazy practice (SN 2.8)"
+      },
+      {
+        "label": "Take Refuge in Fear",
+        "sublabel": "Recollect the Buddha when seized by darkness (SN 2.9–2.10)"
+      },
+      {
+        "label": "Enter Jhāna",
+        "sublabel": "Settle into unified, alert, mindful stillness (SN 2.11)"
+      },
+      {
+        "label": "Reach the Far Shore",
+        "sublabel": "Escape the net with strife discarded (SN 2.11)"
+      }
+    ]
+  }
+}

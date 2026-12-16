@@ -1,0 +1,70 @@
+{
+  "id": "ch-18",
+  "order": 18,
+  "headline": "Slaying Anger and Steering the Chariot",
+  "sectionScope": "SN 1.69 – SN 1.72 (Devatā Saṃyutta: Desire, The World, Slain, A Chariot)",
+  "content": "These four discourses shift from the traps of craving to the inner doors where trouble begins, the one thing worth killing, and the signs by which things are known.\n\nIn Linked Discourses 1.69 (Desire), a deity asks what binds the world, what frees it when removed, and what cuts all bonds when given up. The Buddha gives one clear answer to all three questions: desire (icchā). Desire ties the mind to the world, removing it sets the mind free, and letting it go severs every bond.\n\nIn Linked Discourses 1.70 (The World), the deity asks where the world arises, what it grows intimate with, and what troubles it when grasped. The Buddha replies that the world arises in six, grows intimate with six, and is troubled in six. This points to the six sense doors—eye, ear, nose, tongue, body, and mind—along with their objects. Everything we call our world is built through these six channels, and clinging to them brings distress.\n\nIn Linked Discourses 1.71 (Slain), a deity at Sāvatthī asks what one thing, once killed, lets a person sleep in peace without sorrow. The Buddha answers that when anger (kodha) is slain, you sleep at ease and feel no grief. He explains that anger has a poisonous root and a sweet tip. Lashing out can feel briefly satisfying at first, like honey on the tip of a blade, yet its root poisons the heart. For this reason, the noble ones praise slaying anger alone.\n\nIn Linked Discourses 1.72 (A Chariot), the deity closes with a four-part riddle about visible signs. He asks what reveals a chariot, fire, a nation, and a woman. The Buddha answers with plain, everyday markers: a chariot is known by its banner, fire by its smoke, a nation by its ruler, and a woman by her husband. Just as outer signs reveal the nature of things in daily life, inner calm and the absence of anger reveal a freed mind. Through open first-person awareness, one can watch sense impressions and flashes of anger arise at the six doors without feeding them.",
+  "keyTerms": [
+    {
+      "term": "Icchā (Desire)",
+      "meaning": "Wanting and longing that binds the world; removing it frees the mind and cuts all bonds."
+    },
+    {
+      "term": "The Six (Saḷāyatana)",
+      "meaning": "The six sense bases—eye, ear, nose, tongue, body, and mind—where the lived world arises and clinging brings trouble."
+    },
+    {
+      "term": "Kodha (Anger)",
+      "meaning": "Hostility and ill will, described by the Buddha as having a sweet tip but a poisonous root."
+    },
+    {
+      "term": "Ariyā (Noble Ones)",
+      "meaning": "Awakened practitioners who praise the complete elimination of anger because it ends sorrow."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Anger as Temporary Madness",
+      "relation": "Seneca and Epictetus warn that anger feels justified in the moment yet ruins peace of mind, echoing the Buddha's image of anger's sweet tip and poisonous root."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Pratyāhāra (Sense Withdrawal)",
+      "relation": "Yoga teaches turning attention back from the senses so they do not agitate the mind, paralleling SN 1.70's insight that the world's trouble begins in grasping the six sense doors."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Indriyas as Doorways of Awareness",
+      "relation": "While SN 1.70 warns that grasping the six senses troubles the world, Kashmir Shaivism treats the senses as neutral doorways of consciousness that only bind when paired with narrow egoic clinging."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Transmuting Wrath",
+      "relation": "The Buddha advises slaying anger at its root so no sorrow remains, whereas tantric meditation often uses wrathful imagery to channel fierce energy into clear, non-harming insight."
+    }
+  ],
+  "keyTakeaway": "Freedom comes from releasing desire across the six sense doors and slaying anger—whose sweet tip hides a poisonous root—so the mind can rest without sorrow.",
+  "diagram": {
+    "type": "matrix",
+    "title": "Four Keys from SN 1.69 – 1.72",
+    "quadrants": [
+      {
+        "title": "SN 1.69: Desire",
+        "description": "Icchā binds the world; removing desire frees it and cuts all bonds."
+      },
+      {
+        "title": "SN 1.70: The Six Doors",
+        "description": "The world arises, grows intimate, and suffers through the six sense bases."
+      },
+      {
+        "title": "SN 1.71: Slaying Anger",
+        "description": "Anger has a sweet tip and a poisonous root; killing it brings restful sleep."
+      },
+      {
+        "title": "SN 1.72: Outer Signs",
+        "description": "Chariot by banner, fire by smoke, nation by ruler, woman by husband."
+      }
+    ]
+  }
+}

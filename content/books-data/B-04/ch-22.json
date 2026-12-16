@@ -1,0 +1,71 @@
+{
+  "id": "ch-22",
+  "order": 22,
+  "headline": "Steady Effort Through Narrow Places",
+  "sectionScope": "SN 2.4 – SN 2.7 (Devaputta Saṃyutta: With Maghada, Dāmali, Kāmada, Pañcālacaṇḍa)",
+  "content": "These four discourses show how spiritual light, steady effort, and mental stillness carry a practitioner through narrow, difficult places. In SN 2.4, the young deva Maghada visits the Buddha at Sāvatthī and asks how many lamps light up the world. The Buddha answers that there are four lamps, and no fifth. The sun blazes by day, the moon shines at night, and fire lights both day and night. Yet a Buddha is the best of blazes, offering the supreme radiance that clears away inner darkness.\n\nIn SN 2.5, the deva Dāmali arrives late at night and praises endless effort. He says a brahmin (brāhmaṇa, here meaning a spiritually mature person) must keep striving without pause until sensual desires are given up and no wish for rebirth remains. The Buddha gently corrects this view. A true brahmin who has finished the inner task has nothing left to do.\n\nTo make this clear, the Buddha gives the simile of crossing a river. As long as a person has not found a footing in the water, they must swim hard with every limb. Once they reach the far shore and stand on dry land, they stop swimming. In the same way, an alert meditator who has ended the defilements (āsava, deep-rooted mental taints) and reached the end of rebirth needs no further struggle.\n\nSN 2.6 records a lively exchange with the deva Kāmada, who keeps insisting that the path is simply too hard. First, Kāmada cries out that the training is impossible. The Buddha replies that stable trainees succeed even when it is hard, because they rely on ethics (sīla, clean and harmless conduct) and immersion (samādhi, collected mental stillness). For someone who enters the homeless life, simple contentment brings real happiness.\n\nKāmada pushes back, saying that contentment itself is hard to find. The Buddha answers that those who love to settle the mind find contentment, because their minds delight in meditating day and night. Next, Kāmada objects that immersing the mind in samādhi is too difficult. The Buddha replies that practitioners who love calming the sense faculties (indriya, the eyes, ears, and other senses) enter samādhi, cut through the net of Death, and walk free.\n\nStill unconvinced, Kāmada complains that the path itself is rough and hard to travel. The Buddha agrees that the road is rough, yet points out a key difference. Ignoble people—those ruled by craving and impatience—fall headfirst on a rough path. The noble ones, however, remain smooth amid the rough, so their path feels smooth under their feet.\n\nFinally, in SN 2.7, the deva Pañcālacaṇḍa praises the Buddha for finding an opening even amid confinement. Confinement here means the cramped trap of sense desire and hindrances that hem in the mind. Pañcālacaṇḍa calls the Buddha a sage of vast intelligence who awakened to absorption (jhāna, deep, gathered meditative stillness), comparing him to a solitary boss bull.\n\nThe Buddha responds by showing that this opening is available to anyone who trains. Even inside narrow, crowded circumstances, practitioners who build mindfulness (sati, steady, clear present-moment awareness) understand the principle that leads to extinguishment (nibbāna, the complete cooling of greed, anger, and delusion). With thoughts noticed without clinging in open first-person awareness, they rest perfectly serene in samādhi.",
+  "keyTerms": [
+    {
+      "term": "Brāhmaṇa (true brahmin)",
+      "meaning": "In the Buddha's usage, not someone noble by birth, but an awakened person who has ended mental taints."
+    },
+    {
+      "term": "Sīla (ethics)",
+      "meaning": "Clean, non-harming conduct in speech and action that creates a steady base for meditation."
+    },
+    {
+      "term": "Samādhi (immersion)",
+      "meaning": "A gathered, calm, and unified state of mind free from distraction and restlessness."
+    },
+    {
+      "term": "Jhāna (absorption)",
+      "meaning": "Deep meditative stillness that opens a wide space of clarity even amid inner confinement."
+    },
+    {
+      "term": "Sati (mindfulness)",
+      "meaning": "Clear, steady awareness of what is happening right now without forgetting or reacting blindly."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Staying smooth amid a rough road",
+      "relation": "The Buddha's line that noble ones are smooth amid the rough closely matches the Stoic ideal of keeping inner steadiness when external events are harsh."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Effort until mastery, then stillness",
+      "relation": "Dāmali's river simile mirrors Patañjali's Yoga, where disciplined effort is needed to cross distraction until effortless stillness is reached."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Finding spaciousness inside confinement",
+      "relation": "Pañcālacaṇḍa's image of an opening amid confinement parallels Tantra's method of discovering freedom right inside ordinary, constricted experience."
+    }
+  ],
+  "keyTakeaway": "Steady ethics, sense restraint, and mindfulness turn a rough, cramped path into smooth ground and carry the meditator to the far shore where striving ends.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Striving vs. Reaching the Far Shore (SN 2.5 – SN 2.6)",
+    "comparison": {
+      "sideA": {
+        "title": "Before the Far Shore",
+        "items": [
+          "No footing in the river yet",
+          "Must swim hard with every limb",
+          "Needs ethics, sense calming, and effort",
+          "Ignoble minds stumble on the rough path"
+        ]
+      },
+      "sideB": {
+        "title": "Standing on Dry Land",
+        "items": [
+          "Footing gained on the far shore",
+          "Defilements ended, no need to swim",
+          "Contentment and serene samādhi",
+          "Smooth amid the rough, free in confinement"
+        ]
+      }
+    }
+  }
+}

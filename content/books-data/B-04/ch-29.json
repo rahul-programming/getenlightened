@@ -1,0 +1,71 @@
+{
+  "id": "ch-29",
+  "order": 29,
+  "headline": "Who Truly Protects the Self?",
+  "sectionScope": "SN 3.2 – SN 3.5 (Kosala Saṃyutta: A Person, Old Age and Death, Loved, Self-Protected)",
+  "content": "In these four discourses at Sāvatthī, King Pasenadi of Kosala brings practical questions about life, death, and safety to the Buddha. The king rules a powerful realm, yet he sees that royal power cannot solve every human problem. Together, their talks show that our real danger and our real safety both come from inside our own minds.\n\nIn A Person (SN 3.2), Pasenadi asks how many things arise inside a person to cause harm, suffering, and discomfort. The Buddha names three internal roots: greed (lobha, wanting more than we need), hate (dosa, anger and ill will), and delusion (moha, failing to see things clearly). Suffering is not sent by an angry god or fixed by fate; it grows from these three inner habits.\n\nThe Buddha illustrates this with a striking image from nature. When greed, hate, and delusion arise inside a person, they destroy that person from within, just as a bamboo plant is destroyed by its own fruit. A bamboo stalk grows tall, yet once it flowers and bears fruit, it withers and dies. In the same way, harmful mental habits ruin the very heart that produces them.\n\nIn Old Age and Death (SN 3.3), the king asks if anyone who has been reborn can escape aging (jarā) and death (maraṇa). The Buddha replies that no one is exempt. Rich aristocrats, brahmins, and householders with piles of gold, silver, land, and grain all grow old and die. Wealth cannot buy a single extra day against the nature of a born body.\n\nEven perfected mendicants (arahants, those who have ended all mental defilements and completed the spiritual path) face the same physical law. They have laid down the heavy burden of craving and are fully freed through wisdom. Yet their bodies still break up and are laid to rest.\n\nThe Buddha closes this talk with a clear contrast in verse. Fancy royal chariots wear out over time, and this human body wears out too. Only the truth of the good (Dhamma, the liberating teaching and awakened reality) never grows old. Good people pass this ageless truth on to one another.\n\nIn Loved (SN 3.4), Pasenadi shares an insight from his private retreat. People who do bad deeds through body (kāya), speech (vācā), and mind (mano) do not truly love themselves, no matter what they claim. By harming others and corrupting their own character, they treat themselves like an enemy. Those who do good deeds treat themselves like a dear friend, even if they never boast of self-love.\n\nThe Buddha confirms the king’s insight and explains what happens at death. When death seizes a person, no gold, palace, or title can be carried into the next life. Only our good and bad actions (kamma, intentional deeds) belong to us and follow us like a shadow that never leaves. Doing good now is therefore the wisest way to care for oneself.\n\nIn Self-Protected (SN 3.5), the king applies the same logic to personal safety. A ruler who does bad things in body, speech, and mind is never truly safe, even when surrounded by a fourfold army of elephants, cavalry, chariots, and infantry. Armed guards only offer exterior protection, which cannot stop the harm we create inside ourselves.\n\nBy contrast, a person who does good deeds is truly protected even with no army at all. Their safety is interior, built on ethical conduct and clear awareness. The Buddha agrees and summarizes this inner shield as restraint (saṃvara, mindful self-control) in body, speech, and mind. A sincere person who guards these three doors everywhere is truly protected.",
+  "keyTerms": [
+    {
+      "term": "Lobha, Dosa, Moha (Greed, Hate, Delusion)",
+      "meaning": "The three unwholesome roots that arise inside the mind and cause a person's own harm and suffering."
+    },
+    {
+      "term": "Jarā and Maraṇa (Old Age and Death)",
+      "meaning": "The unavoidable physical decay and end of life that affect every born being, rich or poor, ordinary or awakened."
+    },
+    {
+      "term": "Arahant (Perfected One)",
+      "meaning": "A practitioner who has ended all mental defilements and craving, though their physical body still ages and dies."
+    },
+    {
+      "term": "Kamma (Intentional Action)",
+      "meaning": "Good and bad deeds done by body, speech, and mind that stay with a person like a shadow after death."
+    },
+    {
+      "term": "Saṃvara (Restraint)",
+      "meaning": "Mindful self-control over body, speech, and mind, which provides true interior protection."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Inner Citadel and Moral Character",
+      "relation": "Both traditions teach that external wealth and bodyguards cannot protect a corrupted mind, while inner virtue is an unbreakable shield."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Yama and Niyama (Ethical Restraints)",
+      "relation": "Buddhist restraint of body, speech, and mind mirrors Patañjali's ethical foundations, where inner purity precedes deeper liberation."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Mala (Inner Impurities)",
+      "relation": "Both recognize that bondage arises from inner contraction and delusion, though Buddhism focuses on uprooting greed, hate, and delusion rather than recognizing cosmic consciousness."
+    }
+  ],
+  "keyTakeaway": "External wealth and armies cannot shield us from aging or our own harmful habits; true self-love and protection come only from inner restraint of body, speech, and mind.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Exterior vs. Interior Self-Protection",
+    "comparison": {
+      "sideA": {
+        "title": "Unprotected (Bad Deeds)",
+        "items": [
+          "Driven by greed, hate, and delusion",
+          "Relies on wealth and fourfold armies",
+          "Treats the self like an enemy",
+          "Harmful kamma follows like a shadow"
+        ]
+      },
+      "sideB": {
+        "title": "Protected (Good Deeds)",
+        "items": [
+          "Guided by restraint of body, speech, and mind",
+          "Safe even without external guards",
+          "Treats the self like a loved one",
+          "Good kamma supports the future"
+        ]
+      }
+    }
+  }
+}

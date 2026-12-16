@@ -1,0 +1,76 @@
+{
+  "id": "ch-19",
+  "order": 19,
+  "headline": "Faith as True Wealth and Living Without Fear",
+  "sectionScope": "SN 1.73 – SN 1.76 (Devatā Saṃyutta: Wealth, Rain, Afraid, Getting Old)",
+  "content": "In these four short dialogues, deities approach the Buddha with riddles about wealth, growth, fear, and aging. Each exchange contrasts ordinary worldly values with the deeper clarity of the spiritual path.\n\nIn the Discourse on Wealth (SN 1.73), a deity asks four direct questions. What is a person's best wealth, what brings happiness when practiced well, what is the sweetest taste, and how does the best person live? The Buddha answers that faith (saddhā, grounded trust in the path) is a person's best wealth. Practicing the teaching (Dhamma, the truth and way of life taught by the Buddha) brings true happiness.\n\nHe adds that truth (sacca) is the sweetest taste of all. A person who lives the best life does so by wisdom (paññā, clear seeing into how things work). Material riches fade, while faith, truth, and wisdom stay steady.\n\nIn the Discourse on Rain (SN 1.74), a deity asks what rises best, what falls finest, what goes forth best, and who speaks finest. First comes a worldly answer: a seed rises best, rain falls finest, cattle go forth best, and a child speaks finest. Then the Buddha gives the spiritual meaning behind each riddle.\n\nKnowledge (vijjā, clear understanding) is the best of things that rise. Ignorance (avijjā, not seeing reality clearly) is the finest thing to fall away. The Saṅgha (the community of noble practitioners) is the best of those who go forth, and the Buddha is the finest speaker.\n\nIn the Discourse on Being Afraid (SN 1.75), a deity asks why so many people live in fear even though the path is taught clearly. What can a person stand on so they do not fear the next world? The Buddha gives a practical answer meant for ordinary householders.\n\nHe says to direct speech and mind rightly, and to avoid harmful deeds with the body while living at home with enough food and drink. A person should cultivate four qualities: being faithful, gentle, charitable, and bountiful. Anyone who stands on these four principles and on the teaching has no reason to fear the future.\n\nIn the Discourse on Getting Old (SN 1.76), a deity asks what ages, what does not age, what blocks skillful qualities, and how wealth leaks away. The Buddha replies that a mortal's physical body grows old, while their name and clan do not age in the same way. Lust (rāga) is a deviation from the path, greed (lobha) blocks skillful qualities, and youth ends day and night.\n\nHe explains that sensual clinging is the stain on celibacy (brahmacariya, the chaste spiritual life). Earnest effort and celibacy act as a waterless bath that truly purifies the mind. Finally, he names six holes where wealth leaks out: laziness, negligence, lack of initiative, lack of restraint, sleepiness, and sloth. Closing these six holes protects both inner and outer well-being.",
+  "keyTerms": [
+    {
+      "term": "Saddhā (Faith)",
+      "meaning": "Grounded trust and confidence in the Buddha's path, described as a person's highest wealth."
+    },
+    {
+      "term": "Paññā (Wisdom)",
+      "meaning": "Clear seeing into how things really are, which guides the finest way of living."
+    },
+    {
+      "term": "Avijjā (Ignorance)",
+      "meaning": "Not seeing reality clearly; the finest thing to fall away so that knowledge can rise."
+    },
+    {
+      "term": "Brahmacariya (Celibacy / Spiritual Life)",
+      "meaning": "A chaste, disciplined life of earnest effort that purifies the mind like a waterless bath."
+    },
+    {
+      "term": "Six Holes of Leakage",
+      "meaning": "Laziness, negligence, lack of initiative, lack of restraint, sleepiness, and sloth, which drain away a person's wealth."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Virtue as the Only True Good",
+      "relation": "Both traditions teach that outer wealth is fragile, while inner character—faith, truth, wisdom, and generosity—removes fear of the future."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Tapas and Brahmacharya",
+      "relation": "Patañjali's Yoga Sūtras also pair earnest effort (tapas) and restraint (brahmacarya) as core practices that purify body and mind."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Mala (Veils of Ignorance)",
+      "relation": "Just as ignorance must fall away for knowledge to rise in SN 1.74, Kashmir Shaivism teaches that removing limiting veils reveals innate clarity."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Inner Purification Beyond Ritual",
+      "relation": "SN 1.76 calls earnest effort and celibacy a 'waterless bath,' echoing Tantric teachings that inner discipline purifies deeper than external washing."
+    }
+  ],
+  "keyTakeaway": "True wealth and fearlessness come not from outer possessions, but from faith, wisdom, generosity, and closing the six habits that drain our energy.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Worldly View vs. Spiritual Clarity (SN 1.73–1.76)",
+    "comparison": {
+      "sideA": {
+        "title": "What Drains and Binds",
+        "items": [
+          "Lust as a deviation from the path",
+          "Greed blocking skillful qualities",
+          "Laziness, negligence, and lack of initiative",
+          "Lack of restraint, sleepiness, and sloth"
+        ]
+      },
+      "sideB": {
+        "title": "What Protects and Purifies",
+        "items": [
+          "Faith as true wealth and truth as sweetest taste",
+          "Knowledge rising as ignorance falls away",
+          "Right speech, mind, and non-harming at home",
+          "Gentleness, charity, and earnest effort"
+        ]
+      }
+    }
+  }
+}

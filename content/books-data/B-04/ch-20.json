@@ -1,0 +1,74 @@
+{
+  "id": "ch-20",
+  "order": 20,
+  "headline": "Inner Authority, Provisions, and the Lamp of Wisdom",
+  "sectionScope": "SN 1.77 – SN 1.80 (Devatā Saṃyutta: Authority, Desire, Provisions, Lamp)",
+  "content": "In these final four suttas of the Slain chapter, deities question the Buddha about power, self-respect, desire, and what sustains life. The Buddha replies with plain images from daily life that point toward inner freedom.\n\nIn the Discourse on Authority (SN 1.77), a deity asks seven rapid questions about power and value in the world. The Buddha answers that sway or control (vasa) is authority in the world, and a partner is the best of valuables in household life. Anger (kodha) is a rusty sword that harms the one who carries it.\n\nHe then contrasts a bandit with a spiritual wanderer. A bandit (cora) is a pest who gets arrested when taking things away. By contrast, an ascetic (samaṇa, a renunciant who lives on alms) is loved when taking offerings away, and wise people welcome them when they return again and again.\n\nIn the Discourse on Desire (SN 1.78), a deity asks what a person seeking the best should never give away or forsake. The deity also asks what should be released when good, but held back when bad. The Buddha answers that a person should never give away or forsake themselves.\n\nThis means never abandoning one's own integrity, moral care, and spiritual welfare. As for what to release, speech (vācā) should be spoken freely when it is good, truthful, and helpful. When speech is bad or harmful, it should be held back.\n\nIn the Discourse on Provisions (SN 1.79), a deity asks what binds the supplies for a journey and what traps ordinary beings. The Buddha replies that faith (saddhā, steady trust in the path) binds our provisions for the spiritual journey. Dignity and merit (sirī) serve as the true vault of wealth.\n\nHe warns that desire (icchā, restless craving) is what drags a person around from place to place. Desire is hard to give up in the world. Because of desire, ordinary beings remain trapped and bound, just like birds caught in a hunter's snare.\n\nIn the Discourse on the Lamp (SN 1.80), a deity asks what lights the world, what stays awake, and what sustains all creatures. The Buddha answers that wisdom (paññā, clear seeing) is the lamp for the world. Mindfulness (sati, steady present-moment awareness) is what stays wakeful.\n\nUsing an image from farming, he notes that cattle are work colleagues and the furrow is a farmer's walk of life. Just as rain nurtures both the idle and the tireless like a mother caring for her child, rain sustains all creatures on earth. In the same way, wisdom and wakeful awareness nourish a life of clarity.",
+  "keyTerms": [
+    {
+      "term": "Kodha (Anger)",
+      "meaning": "Compared to a rusty sword in the world, because it corrodes and harms the person who holds it."
+    },
+    {
+      "term": "Samaṇa (Ascetic)",
+      "meaning": "A spiritual wanderer who lives on alms; unlike a thief, they are loved when taking offerings and welcomed by the wise."
+    },
+    {
+      "term": "Icchā (Desire / Craving)",
+      "meaning": "Restless wanting that drags a person around and binds ordinary beings like birds in a snare."
+    },
+    {
+      "term": "Sati (Mindfulness)",
+      "meaning": "Steady, wakeful awareness in the present moment that keeps watch in the world."
+    },
+    {
+      "term": "Paññā (Wisdom)",
+      "meaning": "Clear seeing that acts as the lamp for the world, showing the way through darkness."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Guarding One's Moral Integrity",
+      "relation": "Like SN 1.78's warning never to forsake oneself, Stoics teach that a person must never trade away their own character or self-respect."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Vairāgya (Non-Attachment)",
+      "relation": "Yoga's practice of letting go of craving mirrors SN 1.79's image of desire as a snare that binds beings."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Prakāśa (Light of Awareness)",
+      "relation": "Both traditions use light as a core metaphor: wisdom is the lamp for the world in SN 1.80, while awareness is the inner light in Kashmir Shaivism."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Right Speech and Restraint",
+      "relation": "Releasing good speech while holding back harmful speech aligns with Tantric discipline over energy and expression."
+    }
+  ],
+  "keyTakeaway": "Wisdom lights the world and mindfulness keeps watch, while protecting our integrity and releasing desire frees us from the snare that binds ordinary beings.",
+  "diagram": {
+    "type": "flow",
+    "title": "From the Snare of Desire to the Lamp of Wisdom (SN 1.77–1.80)",
+    "nodes": [
+      {
+        "label": "See the Trap",
+        "sublabel": "Anger is a rusty sword; desire is a snare"
+      },
+      {
+        "label": "Guard Yourself",
+        "sublabel": "Never forsake integrity; release only good speech"
+      },
+      {
+        "label": "Pack Provisions",
+        "sublabel": "Faith binds your supplies for the journey"
+      },
+      {
+        "label": "Walk in Light",
+        "sublabel": "Wisdom is the lamp; mindfulness stays wakeful"
+      }
+    ]
+  }
+}

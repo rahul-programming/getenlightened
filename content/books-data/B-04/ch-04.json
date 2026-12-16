@@ -1,0 +1,69 @@
+{
+  "id": "ch-04",
+  "order": 4,
+  "headline": "Family Bonds, Nobility, and Overcoming Sloth",
+  "sectionScope": "SN 1.13 – SN 1.16 (Devatā Saṃyutta: Nothing Like a Child, Aristocrats, Resounding, Sleepiness and Sloth)",
+  "content": "In SN 1.13, a deity visits the Buddha at Sāvatthī and lists four things the world holds highest. There is no fondness like that for a child, and no wealth equal to cattle. There is no light like the sun, and among all streams, the ocean is supreme.\n\nThe Buddha answers with four deeper truths that shift focus from outer status to inner life. There is no fondness like caring for oneself, and no wealth equal to grain that sustains life. There is no light like paññā (wisdom, or clear seeing), which outshines the sun. Among streams, the rain is supreme because it feeds every river and crop.\n\nIn SN 1.14, a deity ranks beings by social standing and birth order. An aristocrat, or khattiya (a member of the ruling warrior class), is called the best of two-footed beings. An ox is the best of four-footed animals, a young maiden is the best of wives, and a first-born is the best of sons.\n\nThe Buddha replaces birthright with character and training. A Buddha, an awakened one, is the best of two-footed beings. A well-trained thoroughbred is the best of four-footed animals. A good listener who attends wisely is the best of wives, and a loyal child is the best of sons.\n\nIn SN 1.15, a deity describes the deep silence of the woods at midday. In the still heat of high noon, when all the birds have settled down and grown quiet, the mighty forest itself seems to resound. To the deity, that vast silence feels eerie and frightening.\n\nThe Buddha repeats the exact same scene of high noon, quiet birds, and a resounding forest. Yet where the deity feels fear, the Buddha feels deep delight. Open first-person awareness without clinging meets the same outer silence with calm joy instead of dread.\n\nIn SN 1.16, a deity points out five everyday habits that cloud the mind. These are tandi (sleepiness or dullness), sloth, yawning, arati (discontent or restlessness), and grogginess after eating. Because of this heaviness, the noble path does not shine clearly for beings.\n\nThe Buddha confirms the obstacle and gives the direct remedy. A practitioner must not give in to dullness or wait for it to pass on its own. When sleepiness, sloth, and discontent are energetically fended off with viriya (roused, steady effort), the noble path becomes clear and purified.",
+  "keyTerms": [
+    {
+      "term": "Paññā",
+      "meaning": "Wisdom or clear seeing into how things truly are. It is a brighter light than the sun because it removes inner darkness."
+    },
+    {
+      "term": "Khattiya",
+      "meaning": "An aristocrat or warrior-noble by birth. The Buddha contrasts high social birth with the true nobility of awakening and good character."
+    },
+    {
+      "term": "Tandi",
+      "meaning": "Sleepiness or mental dullness that weighs down awareness. Together with sloth and overeating, it blocks clarity on the path."
+    },
+    {
+      "term": "Arati",
+      "meaning": "Discontent or boredom with practice. It pulls the mind away from stillness and makes effort feel heavy."
+    },
+    {
+      "term": "Viriya",
+      "meaning": "Roused, steady energy and diligence. It actively fends off sloth and dullness so the noble path shines clearly."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Virtue over social rank",
+      "relation": "Just as SN 1.14 places an awakened being and a loyal child above aristocrats and first-borns, Stoicism holds that character matters more than birth or status."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Tamas (inertia) vs. Abhyāsa (steady effort)",
+      "relation": "Yoga identifies tamas—heaviness and sloth—as a major obstacle to clarity, matching the sleepiness and post-meal grogginess overcome by effort in SN 1.16."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Fearlessness in deep stillness",
+      "relation": "In SN 1.15, the quiet noon forest scares the deity but delights the Buddha; Kashmir Shaivism also notes that resting in vast stillness frightens the ego yet delights an open heart."
+    }
+  ],
+  "keyTakeaway": "True worth rests on wisdom, character, and inner steadiness rather than status, while rousing active effort turns dullness and fear of silence into clarity and delight.",
+  "diagram": {
+    "type": "matrix",
+    "title": "Worldly View vs. Awakened View (SN 1.13 – SN 1.16)",
+    "quadrants": [
+      {
+        "title": "SN 1.13: True Value",
+        "description": "Wisdom outshines the sun; grain, rain, and caring for oneself outweigh worldly pride."
+      },
+      {
+        "title": "SN 1.14: True Nobility",
+        "description": "Awakening, training, wise listening, and loyalty matter more than birth order or rank."
+      },
+      {
+        "title": "SN 1.15: Forest Stillness",
+        "description": "High-noon silence frightens a restless mind but delights a settled, unafraid mind."
+      },
+      {
+        "title": "SN 1.16: Clearing Sloth",
+        "description": "Sleepiness, yawning, and discontent dim the path until roused energy clears them away."
+      }
+    ]
+  }
+}

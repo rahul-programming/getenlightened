@@ -1,0 +1,74 @@
+{
+  "id": "ch-16",
+  "order": 16,
+  "headline": "How Mind and Craving Bind the World",
+  "sectionScope": "SN 1.61 – SN 1.64 (Devatā Saṃyutta: Name, Mind, Craving, Fetter)",
+  "content": "These four suttas open the seventh chapter of the Devatā Saṃyutta, titled Overcome. Together, they examine what holds power over the whole world and keeps it moving in circles. Each sutta uses a tight riddle format where a deity asks three or four short questions and the Buddha gives one clear answer.\n\nIn SN 1.61, titled Name, a deity asks what overcomes everything. It asks what nothing excels, and what the one thing is that has everything under its sway. The Buddha answers that name (nāma, naming and conceptual labeling) overcomes everything.\n\nHe repeats that nothing excels name, and that name is the one thing holding everything under its sway. Whenever we experience something, we give it a name and place it in a mental category. In that way, language and naming shape how the entire world appears to us.\n\nIn SN 1.62, titled Mind, the deity asks a similar set of questions. It asks what leads the world on, what drags it around, and what holds everything under its sway. The Buddha replies that the mind (citta) leads the world on and drags it around.\n\nMind is the one thing that has everything under its sway. From open first-person awareness, we can notice how quickly a single mood or impulse steers our attention. The world we live in is constantly pulled along by the state of the mind.\n\nIn SN 1.63, titled Craving, the deity asks the exact same three questions again. The Buddha now answers that craving (taṇhā, thirsty wanting) leads the world on. Craving drags the world around, and craving is the one thing that has everything under its sway.\n\nPutting SN 1.62 and SN 1.63 side by side shows how closely mind and craving work together. The mind leads and drags the world because craving drives the mind forward. Without wanting, the mind would not chase after things.\n\nIn SN 1.64, titled Fetter, the deity asks what fetters the world and how the world travels about. It then asks what must be given up for extinguishment (nibbāna, complete release from suffering) to be spoken of. The Buddha answers that delight (nandi, clinging enjoyment) fetters the world, and it travels about by means of thought (vitakka).\n\nFinally, he states that extinguishment is spoken of with the giving up of craving. Thought keeps the world moving from object to object, while delight locks it in place. Letting go of craving breaks that fetter and brings the wandering to an end.",
+  "keyTerms": [
+    {
+      "term": "Nāma (Name)",
+      "meaning": "The act of naming and labeling experience. SN 1.61 says name overcomes everything and holds all things under its sway."
+    },
+    {
+      "term": "Citta (Mind)",
+      "meaning": "The active heart-mind that thinks, feels, and directs attention. In SN 1.62, it leads and drags the world around."
+    },
+    {
+      "term": "Taṇhā (Craving)",
+      "meaning": "Thirsty wanting for pleasure, existence, or escape. SN 1.63 says it holds everything under its sway, and SN 1.64 says giving it up is extinguishment."
+    },
+    {
+      "term": "Nandi (Delight)",
+      "meaning": "Clinging enjoyment or relishing of sensory experience. SN 1.64 identifies it as what fetters the world."
+    },
+    {
+      "term": "Vitakka (Thought)",
+      "meaning": "Mental application or discursive thinking. In SN 1.64, it is the vehicle by which the world travels about."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Citta-vṛtti (Mental Fluctuations)",
+      "relation": "Both traditions see the restless mind and its thoughts (vitakka) as what pulls a person around, and both aim to quiet that movement."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prohairesis and Impressions",
+      "relation": "Stoicism teaches that our own judgments and labels—not outside events—control how we react, much like SN 1.61–1.62 show name and mind holding sway."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Vikalpa (Conceptual Construction)",
+      "relation": "Kashmir Shaivism describes vikalpa as the mind's habit of dividing reality with names and thoughts, echoing how nāma and vitakka shape and move the world here."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Binding Desire vs. Freedom",
+      "relation": "Where SN 1.64 advises giving up craving and delight to reach extinguishment, Tantric paths instead try to use and transform desire rather than simply dropping it."
+    }
+  ],
+  "keyTakeaway": "Name, mind, thought, delight, and craving keep the world bound and moving in circles, and giving up craving brings extinguishment.",
+  "diagram": {
+    "type": "cycle",
+    "title": "What Binds and Moves the World (SN 1.61 – SN 1.64)",
+    "nodes": [
+      {
+        "label": "Name (Nāma)",
+        "sublabel": "Labels and shapes all experience (SN 1.61)"
+      },
+      {
+        "label": "Mind & Thought",
+        "sublabel": "Leads and travels about (SN 1.62, 1.64)"
+      },
+      {
+        "label": "Delight (Nandi)",
+        "sublabel": "Fetters the world in place (SN 1.64)"
+      },
+      {
+        "label": "Craving (Taṇhā)",
+        "sublabel": "Drags the world; giving it up is release (SN 1.63–1.64)"
+      }
+    ]
+  }
+}

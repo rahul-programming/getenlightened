@@ -1,0 +1,78 @@
+{
+  "id": "ch-17",
+  "order": 17,
+  "headline": "Snares, Bonds, and the Doors of Desire",
+  "sectionScope": "SN 1.65 – SN 1.68 (Devatā Saṃyutta: Bonds, Beaten Down, Ensnared, Fastened Shut)",
+  "content": "In these four short dialogues, a deity visits the Buddha and tests him with riddles about what traps living beings. Each exchange uses simple, direct verse to point at the inner habits that keep suffering alive.\n\nIn Linked Discourses 1.65 (Bonds), the deity asks what binds the world, how it wanders around, and what cuts every tie. The Buddha answers that delight (nandī, the mind's sticky pleasure in experiences) binds the world. The world travels about through thought, chasing one mental image after another. Only when craving (taṇhā, the restless thirst for more) is given up are all bonds severed.\n\nIn Linked Discourses 1.66 (Beaten Down), the deity asks what strikes the world down, what hems it in, what arrow pierces it, and what keeps it burning. The Buddha replies that death (maccu) beats the world down and old age (jarā) surrounds it on all sides. Meanwhile, the dart of craving has laid it low, and it is always fuming with desire (icchā). Outer decay and inner thirst work together to keep beings restless.\n\nIn Linked Discourses 1.67 (Ensnared) and 1.68 (Fastened Shut), the deity repeats four linked questions in two different orders. First, he asks what ensnares the world, what surrounds it, what locks it shut, and what it rests upon. Then he reverses the sequence, starting with what locks it shut and ending with what surrounds it.\n\nThe Buddha's answers stay steady across both verses. Craving ensnares the world like a net, and old age surrounds it. Mortality fastens the world shut like a closed door, and the whole world is grounded on suffering (dukkha, the deep unsatisfactoriness of clinging to changing things). Through open first-person awareness, one can notice thoughts and delight arise without chasing them, loosening the snare from the inside.",
+  "keyTerms": [
+    {
+      "term": "Nandī (Delight)",
+      "meaning": "The mind's sticky enjoyment of sights, sounds, or thoughts that binds a person to repeated craving."
+    },
+    {
+      "term": "Taṇhā (Craving)",
+      "meaning": "The restless thirst for pleasure, existence, or escape that acts like a dart and ensnares the world."
+    },
+    {
+      "term": "Dukkha (Suffering)",
+      "meaning": "The deep stress and unsatisfactoriness upon which conditioned life is grounded when shaped by clinging."
+    },
+    {
+      "term": "Jarā (Old Age)",
+      "meaning": "Inevitable aging and decay, described in these verses as a wall that surrounds the world."
+    },
+    {
+      "term": "Maccu (Mortality / Death)",
+      "meaning": "Inevitable death, which beats the world down and fastens it shut like a locked gate."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Passions and Assent",
+      "relation": "Both traditions teach that external events like aging and death do not trap the mind alone; inner craving and mental assent to restless thoughts forge the real chains."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Rāga (Attachment)",
+      "relation": "In Patañjali's Yoga, rāga is the lingering pull toward remembered pleasure, directly matching how nandī (delight) and taṇhā (craving) bind the world here."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Āṇava Mala (Limiting Contraction)",
+      "relation": "Buddhism locates bondage in craving and thought, whereas Kashmir Shaivism sees contraction as a forgetting of one's full awareness; both agree that recognizing thoughts without clinging brings freedom."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Working with Desire",
+      "relation": "These early discourses urge giving up craving completely to sever bonds, while tantric paths often aim to transform raw desire's energy through clear awareness rather than rejecting it outright."
+    }
+  ],
+  "keyTakeaway": "Old age and death hem the world in from the outside, yet craving and delight are the real snares that bind the mind—and letting go of craving cuts every bond.",
+  "diagram": {
+    "type": "flow",
+    "title": "How the World Is Bound and Freed (SN 1.65 – 1.68)",
+    "nodes": [
+      {
+        "label": "Wandering Thought",
+        "sublabel": "The mind travels about through restless thinking"
+      },
+      {
+        "label": "Delight & Desire",
+        "sublabel": "Nandī and icchā keep the mind fuming and attached"
+      },
+      {
+        "label": "The Snare of Craving",
+        "sublabel": "Taṇhā pierces like a dart and traps beings in dukkha"
+      },
+      {
+        "label": "Old Age & Mortality",
+        "sublabel": "Jarā surrounds and maccu fastens the world shut"
+      },
+      {
+        "label": "Giving Up Craving",
+        "sublabel": "Releasing taṇhā severs all bonds"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ch-30",
+  "order": 30,
+  "headline": "Queen Mallikā, Royal Justice, and True Sacrifice",
+  "sectionScope": "SN 3.6 – SN 3.9 (Kosala Saṃyutta: Few, Judgment, With Queen Mallikā, Sacrifice)",
+  "content": "In these four discourses, the Buddha and King Pasenadi look closely at how wealth, power, and religious ritual affect human behavior. Luxury and high status often blind people to their own limits, leading to dishonesty and cruelty. Yet honest self-reflection reveals a simple truth that turns self-love into universal kindness.\n\nIn Few (SN 3.6), Pasenadi shares a quiet observation from his retreat. Very few people remain steady and ethical once they gain luxury possessions. Most people grow indulgent and negligent (pamāda, careless forgetfulness), surrender to greed for sensual pleasures (kāma), and mistreat others.\n\nThe Buddha agrees and compares such people to deer walking into a hunter’s snare (pāsa). Infatuated by pleasure and possessions, they never notice they have gone too far. What tastes sweet in the moment brings bitter suffering later on.\n\nIn Judgment (SN 3.7), the king reports what he sees while sitting in the royal court (aṭṭhakaraṇa). Wealthy aristocrats, brahmins, and householders—already rich in gold, silver, land, and grain—still tell deliberate lies (sampajānamusāvāda) just to gain more sensual pleasures. Troubled by their dishonesty, Pasenadi steps back from passing judgment for the day and leaves the court to his ministers.\n\nThe Buddha confirms that these deliberate lies lead to lasting harm and misery. In verse, he compares greedy liars to fish swiftly caught in a net. Desire makes them blind to the trap closing around them.\n\nIn With Queen Mallikā (SN 3.8), the setting shifts to a candid moment upstairs in the royal longhouse. Pasenadi asks Queen Mallikā if there is anyone dearer to her than herself. She answers honestly that there is no one, and asks him the same question. The king admits that for him too, no one is dearer than himself.\n\nPasenadi goes downstairs to tell the Buddha about this conversation. The Buddha responds with a timeless ethical principle. When you search every direction with your mind, you find no one dearer than yourself (attā). Because every other person feels the exact same way about their own life, someone who truly values themselves will never harm another.\n\nIn Sacrifice (SN 3.9), a grand royal ritual (yañña) is prepared for Pasenadi. Five hundred bulls, bullocks, heifers, goats, and rams each are tied to the sacrificial pillar. Meanwhile, his servants and workers carry out the orders weeping in fear of punishment.\n\nMendicants returning from their morning almsround in Sāvatthī report this scene to the Buddha. The Buddha rejects five famous violent rituals: the horse sacrifice, human sacrifice, casting of the yoke-pin, royal soma drinking, and the unimpeded sacrifice. He explains that wise sages never attend ceremonies where animals are slaughtered.\n\nInstead, the wise honor non-violent (anārambha), peaceful offerings where no creatures are killed. Such a gentle sacrifice brings real fruit, makes life better rather than worse, and pleases even the deities. True religion never rests on fear, tears, or bloodshed.",
+  "keyTerms": [
+    {
+      "term": "Pamāda (Negligence)",
+      "meaning": "Careless heedlessness that arises when people become indulgent with wealth and sensual pleasures."
+    },
+    {
+      "term": "Kāma (Sensual Pleasures)",
+      "meaning": "Desires for pleasant sights, sounds, and possessions that can trap the mind like a snare."
+    },
+    {
+      "term": "Attā (Oneself)",
+      "meaning": "One's own life and person, which every being naturally holds dear above all else."
+    },
+    {
+      "term": "Yañña (Sacrifice)",
+      "meaning": "A ritual offering; the Buddha rejects bloody animal sacrifices in favor of peaceful, non-violent giving."
+    },
+    {
+      "term": "Anārambha (Non-Violent)",
+      "meaning": "Free from slaughter or harm, describing the only kind of sacrifice that wise sages praise."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Ahiṃsā (Non-Harming)",
+      "relation": "Both the Buddha's rejection of animal sacrifice and Yoga's first yama place non-violence at the foundation of spiritual life."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Oikeiōsis (Shared Humanity)",
+      "relation": "Both traditions expand natural self-care outward into universal respect for others, recognizing that all people share the same basic drive."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Internalized Offering",
+      "relation": "Like the Buddha's critique of external bloodshed, later Tantra often shifts sacrifice from outer animal killing to inner transformation of desire."
+    }
+  ],
+  "keyTakeaway": "Because every being holds their own life dear, true wisdom rejects greed, dishonesty, and violent rituals in favor of non-harming.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Self-Care to Non-Harming",
+    "nodes": [
+      {
+        "label": "See the Trap of Greed",
+        "sublabel": "Luxury and lies ensnare like a net"
+      },
+      {
+        "label": "Notice Self-Love",
+        "sublabel": "No one is dearer than oneself"
+      },
+      {
+        "label": "Recognize Others",
+        "sublabel": "Every being feels the exact same way"
+      },
+      {
+        "label": "Practice Non-Harming",
+        "sublabel": "Reject violent sacrifice and protect life"
+      }
+    ]
+  }
+}

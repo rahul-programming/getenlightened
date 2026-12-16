@@ -1,0 +1,74 @@
+{
+  "id": "ch-09",
+  "order": 9,
+  "headline": "Generosity, Fault-Finding Deities, and Faith",
+  "sectionScope": "SN 1.33 – SN 1.36 (Devatā Saṃyutta: Good, There Are None, Fault-Finding Deities, Faith)",
+  "content": "In these four linked discourses at Jeta's Grove in Sāvatthī, celestial beings visit the Buddha late at night. Each visit tests a common religious idea—generosity, sensual pleasure, moral blame, and faith—and pushes past surface habits toward clear seeing and mental freedom.\n\nIn SN 1.33 (Good), several deities of the Host of a Hundred Felicities light up the grove and praise giving (dāna, generous offering) one after another. The first deity says stinginess (macchariya) and negligence (pamāda, spiritual carelessness) stop people from giving, whereas a wise person seeking merit gives freely. The second deity adds that giving even when one has little is deeply good. Many with abundance refuse to share, while a small gift offered gladly from scarce means multiplies a thousand times.\n\nA third deity compares giving out of faith (saddhā, grounded trust) to warfare, where a small band of good fighters can overcome a vast army. Even a modest gift offered with trust brings happiness in the next life. A fourth deity stresses that the gift must come from legitimate wealth (dhammaladdha), earned through honest effort and initiative. Such a giver crosses Yama's Vetaraṇī River—the mythic barrier of death—and reaches heavenly worlds.\n\nThe fifth and sixth deities refine the standard further. One praises intelligent giving (viceyyadāna), choosing worthy recipients so the gift acts like seed sown in fertile soil. The last deity adds non-harming: a truly good person restrains from hurting living beings out of virtue, not out of cowardice or fear of blame. When asked who spoke best, the Buddha approves all six views in their own way. Yet he concludes that a single passage of the teaching (dhammapada) surpasses every material gift, because wisdom (paññā) led the ancients to extinction (nibbāna, the complete quenching of suffering).\n\nIn SN 1.34 (There Are None), the deities point out that no sensual pleasures (kāma) among humans last. People who stay bound to and drunk on pleasant objects never escape Death's dominion. The dialogue traces suffering to its root: gloom and pain are born of desire (chanda). Remove desire, and gloom vanishes; when gloom vanishes, suffering ends.\n\nThe Buddha then corrects a common mistake about desire. The world's pretty things are not sensual pleasures by themselves. Rather, greedy intention (saṅkapparāga, lustful wishing) is a person's sensual pleasure. Lovely sights and sounds remain just as they are in the world, while attentive people remove craving for them in open first-person awareness. By letting go of anger, conceit (māna, comparing oneself to others), and clinging to name and form (nāmarūpa, mind and body), a freed person cuts every tie. Neither gods nor humans can trace them anywhere. When Venerable Mogharāja asks about students who revere such a freed sage, the Buddha confirms they also deserve praise, for understanding the teaching and dropping doubt lets them slip their chains.\n\nIn SN 1.35 (Fault-Finding Deities), a group of critical deities (Ujjhānasaññikā devatā) hover in the air and accuse hypocrisy. One deity compares someone who pretends to be better than they are to a cheating gambler enjoying stolen winnings. The Buddha replies that neither mere talking nor passive listening moves anyone along this difficult path. Only attentive practitioners who cultivate absorption (jhāna, deep meditative stillness) escape Māra's bonds and cross over clinging to the world.\n\nMoved by this, the deities land, bow at the Buddha's feet, and confess their foolishness. When the Buddha simply smiles, their fault-finding habit flares up again. Flying back into the air, one deity charges that refusing to pardon a confessed mistake shows hidden anger and heavy hatred. The Buddha turns the question back on them: if no mistake existed and enmities stayed unsettled, how could that be skillful? When asked who never goes astray, he names the Realized One (Tathāgata), who stays ever mindful and sympathetic toward all beings. Agreeing that holding grudges is wrong, he openly pardons them.\n\nIn SN 1.36 (Faith), the deities praise faith as a person's loyal partner that brings renown and rebirth in heaven. Another deity repeats the core call to abandon anger, conceit, and clinging to name and form. The Buddha closes by contrasting fools who sink into negligence with wise people who guard diligence (appamāda, steady carefulness) as their finest treasure. Avoiding carelessness and erotic indulgence, the diligent person practices meditative absorption and reaches ultimate happiness.",
+  "keyTerms": [
+    {
+      "term": "Dāna (Generosity)",
+      "meaning": "Voluntary giving of material support, which grows more fruitful when paired with faith, honest wealth, and wise discernment."
+    },
+    {
+      "term": "Kāma (Sensual Pleasure)",
+      "meaning": "Not the attractive objects in the world, but the greedy intention and craving that cling to them."
+    },
+    {
+      "term": "Nāmarūpa (Name and Form)",
+      "meaning": "The combined mental and physical processes that make up a living being, which freed sages stop clinging to."
+    },
+    {
+      "term": "Jhāna (Absorption)",
+      "meaning": "Deep, steady meditative stillness that frees attentive practitioners from Māra's bonds."
+    },
+    {
+      "term": "Appamāda (Diligence)",
+      "meaning": "Steady, watchful care over one's mind and actions, guarded by the wise as their highest treasure."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Value judgments over external objects",
+      "relation": "Both traditions teach that pleasant or tempting objects are neutral in themselves; suffering comes from the greedy or anxious judgment we attach to them."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Dhyāna and Non-harming (Ahiṃsā)",
+      "relation": "Just as SN 1.33 and 1.35 pair restraint from harming beings with deep absorption (jhāna), Patañjali's Yoga pairs ethical non-harming with meditative absorption (dhyāna) to quiet the mind."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Freedom from mental contraction (Saṅkoca)",
+      "relation": "While Kashmir Shaivism views world-appearance as a play of consciousness rather than something to flee, both agree that clinging and small-minded conceit bind awareness."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Transforming desire rather than fighting objects",
+      "relation": "SN 1.34 notes that pretty things stay as they are while craving is removed; Tantra similarly works with sensory appearances without letting greedy attachment take over."
+    }
+  ],
+  "keyTakeaway": "Generosity, honest speech, and faith prepare the ground, yet lasting freedom comes only when diligent wisdom cuts greedy intention and clinging to mind and body.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Generosity to Complete Freedom (SN 1.33–1.36)",
+    "nodes": [
+      {
+        "label": "Generosity & Restraint",
+        "sublabel": "Give honestly, wisely, and without harming"
+      },
+      {
+        "label": "See Desire Clearly",
+        "sublabel": "Greed is in intention, not in outer things"
+      },
+      {
+        "label": "Drop Anger & Conceit",
+        "sublabel": "Pardon faults and release clinging to mind-body"
+      },
+      {
+        "label": "Diligent Absorption",
+        "sublabel": "Practice steady jhāna to reach extinction"
+      }
+    ]
+  }
+}

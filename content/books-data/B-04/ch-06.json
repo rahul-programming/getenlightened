@@ -1,0 +1,65 @@
+{
+  "id": "ch-06",
+  "order": 6,
+  "headline": "Untying the Tangle and Guarding the Mind",
+  "sectionScope": "SN 1.21 – SN 1.24 (Devatā Saṃyutta: A Sword, Impact, A Tangle, Shielding the Mind)",
+  "content": "These four short discourses shift from outer temptations to the inner root of suffering and how to cut it cleanly. In SN 1.21 (A Sword), a deity urges a mendicant to practice with extreme urgency—as if struck by a sword or as if their head were on fire—in order to give up sensual desire. The Buddha repeats the exact same urgent image, but changes the target. One should practice with that urgency to give up substantialist view (sakkāyadiṭṭhi, the deep-seated belief in a solid, permanent self). Desires matter, yet the illusion of a fixed self is the deeper wound.\n\nSN 1.22 (Impact) examines how harm moves between people. The deity observes that harm does not touch someone who does not strike out at others; it strikes back at the one who wrongs an innocent person. The Buddha sharpens this law of action with a vivid image. Whoever harms a pure, blameless person finds that the evil backfires on themselves, just like fine dust thrown upwind blows straight back into the thrower's face.\n\nIn SN 1.23 (A Tangle), a deity asks one of the most famous questions in the canon: people are tangled within by inner craving and tangled without by outer conflicts—who can untangle this tangle? The Buddha lays out a clear, three-part training. A wise person grounded in ethics (sīla, moral conduct that avoids harm), developing the mind through steadiness and concentration (citta), and cultivating wisdom (paññā, clear seeing) is the one who untangles it.\n\nHe then describes both the result and the exact point where the knot is cut. Those in whom greed (rāga), hate (dosa), and ignorance (moha) have faded away—the perfected ones (arahants) whose mental taints (āsava) are ended—have untangled the tangle completely. When mind and body (nāmarūpa), sensory impact (paṭigha), and the perception of form cease without residue, the tangle is severed at its source.\n\nFinally, SN 1.24 (Shielding the Mind) corrects a common misunderstanding about mental protection. A deity proposes that if you shield the mind from everything, nothing can cause you suffering. The Buddha disagrees. Shutting out all experience is neither necessary nor true self-control. In open first-person awareness, we do not need to block out sights, sounds, or life itself; we only need to shield the mind from where unwholesome reactions arise.",
+  "keyTerms": [
+    {
+      "term": "Sakkāyadiṭṭhi (Substantialist View)",
+      "meaning": "The mistaken belief that a solid, permanent self exists inside or owns the changing body and mind."
+    },
+    {
+      "term": "Sīla, Citta, Paññā (Ethics, Mind, Wisdom)",
+      "meaning": "The three-part Buddhist training: harmless conduct, a steady collected mind, and clear insight into reality."
+    },
+    {
+      "term": "Āsava (Defilements / Taints)",
+      "meaning": "Deep-rooted mental outflows of sensual desire, craving for existence, and ignorance that cloud the mind."
+    },
+    {
+      "term": "Paṭigha (Sensory Impact)",
+      "meaning": "The friction or impingement between sense organs and sense objects that triggers reactive perception."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Asmitā (Ego-Sense) as a Root Affliction",
+      "relation": "In SN 1.21, the Buddha points past surface desires to the view of a solid self. Yoga likewise identifies asmitā (mistaking awareness for a separate ego) as a root klesha that feeds other suffering."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Guarding the Ruling Center (Hegemonikon)",
+      "relation": "In SN 1.24, the Buddha says we do not block out the whole world, only unwholesome reactions. Stoics similarly teach that external events are neutral; only our inner judgment needs guarding."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Embracing Experience Without Contraction",
+      "relation": "The Buddha rejects shutting the mind off from everything in SN 1.24. Kashmir Shaivism also teaches that liberation comes from clear awareness within experience, not from suppressing the senses."
+    }
+  ],
+  "keyTakeaway": "Suffering ends not by shutting out the world, but by uprooting the illusion of a fixed self through ethics, a steady mind, and clear wisdom.",
+  "diagram": {
+    "type": "flow",
+    "title": "How to Untangle the Inner and Outer Knot (SN 1.21–1.24)",
+    "nodes": [
+      {
+        "label": "Spot the Root Urgently",
+        "sublabel": "Target the view of a solid self, not just surface desires (SN 1.21)"
+      },
+      {
+        "label": "Do No Harm",
+        "sublabel": "Harming the innocent backfires like dust thrown upwind (SN 1.22)"
+      },
+      {
+        "label": "Train Ethics, Mind, Wisdom",
+        "sublabel": "Fade greed, hate, and ignorance until the tangle cuts (SN 1.23)"
+      },
+      {
+        "label": "Guard Selectively",
+        "sublabel": "Shield the mind only from unwholesome sources, not from all life (SN 1.24)"
+      }
+    ]
+  }
+}

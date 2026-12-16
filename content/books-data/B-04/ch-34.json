@@ -1,0 +1,70 @@
+{
+  "id": "ch-34",
+  "order": 34,
+  "headline": "Grief, Archery, and the Advancing Mountains of Death",
+  "sectionScope": "SN 3.22 – SN 3.25 (Kosala Saṃyutta: Grandmother, The World, Archery, The Simile of the Mountain)",
+  "content": "The final four discourses of the Kosala Saṃyutta bring King Pasenadi face to face with grief, inner delusion, true generosity, and mortality. In Grandmother (SN 3.22), the king visits the Buddha at midday after the death of his 120-year-old grandmother. Even though she lived a full life, she was dear to him. In his sorrow, Pasenadi says he would gladly trade his prized royal elephant, his prized horse, a rich village, or even his entire kingdom just to bring her back.\n\nThe Buddha responds with a direct, grounding truth: all living beings are subject to death, death is their end, and no one is exempt. When Pasenadi marvels at how clearly this is stated, the Buddha offers a simple image. A potter makes clay vessels of many kinds, some baked and some unbaked, yet every single pot is liable to break apart. In the same way, every living creature ends in death. The closing verses add that after death, beings pass on according to their deeds—good actions lead to heaven and bad actions lead to hell—so doing good is the only true investment for the future.\n\nIn The World (SN 3.23), King Pasenadi asks how many things arise in the world to cause harm, suffering, and discomfort. The Buddha names three roots: greed (*lobha*, craving and grasping), hate (*dosa*, anger and ill will), and delusion (*moha*, confusion about how things really are). In a single sharp verse, the Buddha explains that when greed, hate, and delusion arise inside a person, they destroy that person from within, just as a bamboo stalk dies once it bears its own fruit.\n\nIn Archery (SN 3.24), Pasenadi asks where a gift should be given. The Buddha answers that one should give wherever the heart feels inspired. The king then asks a different question: where is a gift most fruitful? The Buddha distinguishes inspiration from results, explaining that a gift bears the greatest fruit when given to an ethical person rather than an unethical one.\n\nTo make this clear, the Buddha asks what kind of soldier the king would hire for war. Pasenadi admits he would reject an untrained, fearful youth from any social class—noble, brahmin, peasant, or servant—who runs away in battle. Instead, he would hire a trained, skilled archer from any class who is fearless and stands firm. In the same way, a gift is deeply fruitful when given to anyone, regardless of birth, who has abandoned five mental hindrances (*nīvaraṇa*): sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt. Such a person possesses five qualities of a spiritual adept: ethics (*sīla*), mental immersion (*samādhi*), wisdom (*paññā*), freedom (*vimutti*), and the knowledge and vision of freedom. The closing verses encourage building hermitages for the wise, providing water in barren places and paths through rough terrain, and giving food, clothes, and shelter with a clear heart, so that merit showers down like a thundercloud soaking the earth.\n\nIn The Simile of the Mountain (SN 3.25), Pasenadi arrives at midday busy with the affairs of kings who are intoxicated with power and greedy for pleasures over conquered lands. The Buddha asks him to imagine four trustworthy messengers arriving from the east, west, north, and south. Each reports the same terrifying sight: a massive solid-rock mountain reaching the clouds, rolling inward from every direction and crushing all living creatures. Faced with such an inescapable threat, what would the king do? Pasenadi replies that he could do nothing except practice the teaching (*dhamma*), live morally, and do good deeds.\n\nThe Buddha then drops the metaphor: old age and death are advancing upon you right now. Seeing the parallel, Pasenadi admits that kings fight battles with elephants, cavalry, chariots, and infantry, yet armies have no battlefield against old age and death. Clever ministers can divide enemies through diplomacy, and royal gold can bribe attackers, yet neither diplomacy nor wealth can stop aging and death. The Buddha confirms that practicing the teaching in body, speech, and mind—placing trust in the Buddha, the Dhamma, and the spiritual community (*Saṅgha*)—is the only wise response, bringing praise in this life and joy in the next.",
+  "keyTerms": [
+    {
+      "term": "Lobha, Dosa, Moha (Greed, Hate, Delusion)",
+      "meaning": "The three unwholesome roots that arise inside the mind and destroy a person from within, like bamboo destroyed by its own fruit."
+    },
+    {
+      "term": "Nīvaraṇa (Five Hindrances)",
+      "meaning": "Five mental obstacles—sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt—that block clarity and stillness."
+    },
+    {
+      "term": "Sīla, Samādhi, Paññā (Ethics, Immersion, Wisdom)",
+      "meaning": "Core qualities of a trained spiritual adept, paired with freedom and the knowledge of freedom, which make a recipient worthy of fruitful gifts."
+    },
+    {
+      "term": "Dhamma (The Teaching)",
+      "meaning": "The Buddha's practical path of moral conduct, mental training, and wisdom—the only reliable refuge against advancing old age and death."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Memento mori and externals",
+      "relation": "Like the Buddha's clay-pot and mountain similes, Stoics remind themselves daily of mortality and recognize that armies, status, and wealth cannot stop death."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Kleśas (mental afflictions)",
+      "relation": "Yoga's root afflictions—ignorance, attachment, and aversion—closely mirror the Buddha's three roots of delusion, greed, and hate."
+    },
+    {
+      "stream": "Buddhism",
+      "concept": "Refuge in the Triple Gem",
+      "relation": "The closing verse of SN 3.25 points to trust in the Buddha, Dhamma, and Saṅgha as the steady anchor when worldly power fails."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Character over birth caste",
+      "relation": "Just as SN 3.24 values an ethical, trained person regardless of social birth, Tantric traditions reject caste rank in favor of inner realization."
+    }
+  ],
+  "keyTakeaway": "Because armies, diplomacy, and wealth cannot halt old age and death, the only wise use of a rare human life is to uproot greed, hate, and delusion and live by ethical, generous action.",
+  "diagram": {
+    "type": "flow",
+    "title": "Facing Mortality and Acting Wisely (SN 3.22–3.25)",
+    "nodes": [
+      {
+        "label": "Inevitable Mortality",
+        "sublabel": "All beings break like clay pots"
+      },
+      {
+        "label": "Three Roots of Harm",
+        "sublabel": "Greed, hate, and delusion destroy from within"
+      },
+      {
+        "label": "Worldly Power Fails",
+        "sublabel": "Armies, diplomacy, and gold cannot stop death"
+      },
+      {
+        "label": "Skillful Refuge & Giving",
+        "sublabel": "Live by Dhamma and support ethical adepts"
+      }
+    ]
+  }
+}

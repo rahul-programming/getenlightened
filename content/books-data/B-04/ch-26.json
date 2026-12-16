@@ -1,0 +1,71 @@
+{
+  "id": "ch-26",
+  "order": 26,
+  "headline": "Anāthapiṇḍika's Rebirth and Good Company",
+  "sectionScope": "SN 2.20 – SN 2.23 (Devaputta Saṃyutta: With Anāthapiṇḍika, Shiva, Khema, Serī)",
+  "content": "These four discourses shift from inner urgency to how we live in the world—what truly purifies a person, who we keep company with, how our actions shape our future, and how generosity supports us.\n\nIn SN 2.20, the *devaputta* (young god) Anāthapiṇḍika returns to Jeta's Grove at night. In his human life, he was the Buddha's most famous lay supporter and donated that very monastery. Now reborn in heaven, he feels deep joy seeing the *Saṅgha* (the community of practicing disciples) and remembering the \"King of Dhamma\" (the Buddha, teacher of truth). In clear verses, he declares what actually purifies human beings. It is not family clan, birth, or wealth. Instead, people are purified by their deeds, knowledge, principle, ethical conduct (*sīla*), and an honest, noble livelihood. A wise person examines the teaching rationally for their own good and becomes pure through practicing it.\n\nAnāthapiṇḍika also praises Venerable Sāriputta for his wisdom, ethics, and peace, saying even an awakened monk could at best equal him. After bowing and circling the Buddha respectfully, the young god vanishes. The next morning, the Buddha repeats the verses to the monks. Venerable Ānanda immediately deduces that the visitor must have been Anāthapiṇḍika, because the lay donor was always deeply devoted to Sāriputta. The Buddha praises Ānanda's clear reasoning and confirms he is right.\n\nIn SN 2.21, the young god Shiva visits Jeta's Grove late at night and delivers six verses built around one urgent refrain: \"Associate only with the virtuous! Try to get close to the virtuous!\" He explains what happens when we understand the true teaching of good people. Our lives steadily improve instead of declining. We gain a rare wisdom that cannot be learned from ordinary companions. We do not fall into grief even when surrounded by grieving people. We shine among our relatives, live happily now, and go to a good destination after death. The Buddha adds a seventh verse with the same refrain, taking it to the final goal: by understanding the true teaching of the good, you are released from all suffering.\n\nIn SN 2.22, the young god Khema warns that foolish people act like their own worst enemies. They do harmful deeds that ripen into bitter results. A bad action is one that plagues you later, making you weep and regret as its effect follows you. A good action brings no torment afterward; it gladdens and cheers you as its result stays with you. Khema illustrates this with a vivid analogy of a careless cart driver. Imagine a driver who leaves a smooth, well-packed highway and steers onto a rough, broken road. When the cart's axle snaps, the driver sits and frets. In the same way, a dull person abandons what is good for what is harmful, and when they fall into the jaws of death, they fret too late—just like the driver with a broken axle.\n\nIn SN 2.23, the young god Serī asks a riddle: both gods and humans enjoy their food, so who is the spirit that dislikes food? The Buddha answers by pointing to generosity (*dāna*). Those who give with faith and a clear, confident heart receive nourishment and support both in this world and the next. So we should wash away the stain of stinginess and give freely, because our good deeds support us beyond this life.\n\nMoved by this verse, Serī tells his own past-life story. Long ago, he was King Serī, a generous ruler who gave charity at all four city gates to ascetics, brahmins, the poor, and travelers. First the ladies of his court asked for one gate so they could make merit too, and he gave them the first gate. Next his noble vassals asked for a gate, then his soldiers, and finally his brahmins and householders—until all four gates were given away and the king's own giving stopped. When his attendants pointed this out, King Serī ordered half the revenue from the outer districts to be brought to the palace and the other half distributed directly as charity in those districts. By practicing generosity without counting limits, he built vast merit that carried him to a long, joyful heavenly life, proving the Buddha's words true through direct experience.",
+  "keyTerms": [
+    {
+      "term": "Dhamma",
+      "meaning": "The Buddha's teaching and the natural truth of how suffering arises and ends."
+    },
+    {
+      "term": "Saṅgha",
+      "meaning": "The community of awakened and practicing disciples who preserve and live the teaching."
+    },
+    {
+      "term": "Ethical Conduct (Sīla)",
+      "meaning": "Training in harmless speech, action, and livelihood that purifies the mind far more than wealth or social status."
+    },
+    {
+      "term": "Virtuous Company",
+      "meaning": "Associating closely with wise, ethical people whose example and teaching lead toward freedom from suffering."
+    },
+    {
+      "term": "Generosity (Dāna)",
+      "meaning": "Giving freely with a clear, confident heart to overcome stinginess and create lasting inner and outer support."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Virtue over wealth and birth",
+      "relation": "Agrees with SN 2.20 that moral character and wisdom, not social rank or money, determine a person's true worth."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Satsaṅga (company of the wise) and Yama",
+      "relation": "Mirrors SN 2.21's emphasis on staying close to virtuous teachers and SN 2.22's warning that ethical restraint protects us from self-inflicted ruin."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Transforming stinginess through open-hearted offering",
+      "relation": "Shares SN 2.23's view that clinging and stinginess contract the mind, while generous offering opens a state of abundance."
+    }
+  ],
+  "keyTakeaway": "Character, good company, ethical action, and wholehearted generosity—never birth or wealth—purify the mind and protect us from regret.",
+  "diagram": {
+    "type": "comparison",
+    "title": "The Highway vs. The Rough Road (SN 2.22)",
+    "comparison": {
+      "sideA": {
+        "title": "The Smooth Highway (Wise Action)",
+        "items": [
+          "Associates with virtuous people",
+          "Acts with ethics and generosity",
+          "Brings gladness and no later regret",
+          "Supports and protects at the time of death"
+        ]
+      },
+      "sideB": {
+        "title": "The Rough Road (Foolish Action)",
+        "items": [
+          "Follows harmful impulses and stinginess",
+          "Acts like one's own worst enemy",
+          "Ripens as bitter fruit and torment",
+          "Leaves one fretting like a broken-axle driver"
+        ]
+      }
+    }
+  }
+}

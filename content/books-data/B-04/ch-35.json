@@ -1,0 +1,74 @@
+{
+  "id": "ch-35",
+  "order": 35,
+  "headline": "Māra's Disguises and the Snares of Desire",
+  "sectionScope": "SN 4.1 – SN 4.4 (Māra Saṃyutta: Mortification, Elephant King, Beautiful, Māra's Snares 1)",
+  "content": "The Māra Saṃyutta (Connected Discourses with Māra) shows the Buddha meeting Māra, the figure who embodies craving, fear, and spiritual distraction. In SN 4.1 (Mortification), the newly awakened Buddha sits in Uruvelā under the goatherd's banyan tree by the Nerañjarā River. He reflects with relief that he is finally free from years of grueling, pointless self-torture.\n\nMāra reads this thought and tries to plant doubt. He accuses the Buddha of abandoning the harsh practices that purify people, claiming the Buddha only imagines he is pure. The Buddha sees through him and compares endless self-mortification to using oars and a rudder on dry land. Painful strain without wisdom cannot carry anyone across suffering.\n\nInstead, the Buddha points to the real path of awakening: ethics (sīla, clean conduct in action and speech), immersion (samādhi, steady mental stillness), and wisdom (paññā, clear seeing). Developing these three brings true purity. Once the Buddha names Māra openly, Māra feels exposed and vanishes on the spot.\n\nIn SN 4.2 (In the Form of an Elephant King), the Buddha meditates outdoors in Uruvelā on a dark night while gentle rain falls. Māra tries to spark fear, terror, and goosebumps by taking the shape of a colossal elephant king. Its head looks like a huge block of soapstone, its tusks shine like pure silver, and its trunk stretches like a long plough pole.\n\nThe Buddha does not flinch or run. He recognizes Māra behind the giant form and reminds him that he has been crafting frightening and enticing shapes across the long cycle of rebirth (saṃsāra). Seeing the illusion clearly ends its power, and Māra disappears in defeat.\n\nSN 4.3 (Beautiful) takes place on another dark, rainy night in Uruvelā. This time Māra tries a subtler trick to disturb the Buddha's open first-person awareness. He projects a dazzling display of bright rainbow colors, shifting between beautiful and ugly appearances.\n\nWhether Māra uses beauty to tempt or ugliness to scare, the trap is the same: pulling the mind into reaction. The Buddha states that those who keep steady restraint in body, speech, and mind never become Māra's servants. Noticing thoughts and appearances come and go without identifying with them leaves Māra with no handle to grab.\n\nIn SN 4.4 (Māra's Snares, First), the scene shifts to the deer park at Isipatana near Varanasi. The Buddha tells the mendicants that he reached supreme freedom through wise, rational attention (yoniso manasikāra) and right effort. He urges them to train in the exact same way.\n\nMāra interrupts to boast that the Buddha is still caught in Māra's snares, both human and heavenly, and can never escape. Human snares include ordinary sensory pleasures, while heavenly snares include subtle blissful states that still bind the mind. The Buddha replies firmly that he is free from all such bonds, and Māra vanishes once again.",
+  "keyTerms": [
+    {
+      "term": "Māra",
+      "meaning": "The tempter in Buddhist texts who personifies craving, fear, illusion, and anything that pulls the mind away from awakening."
+    },
+    {
+      "term": "Sīla, samādhi, paññā",
+      "meaning": "The threefold Buddhist training of ethics (clean conduct), mental immersion (steady stillness), and wisdom (clear seeing)."
+    },
+    {
+      "term": "Yoniso manasikāra",
+      "meaning": "Wise or rational attention that looks carefully at causes and conditions rather than reacting blindly."
+    },
+    {
+      "term": "Māra's snares (Mārapāsa)",
+      "meaning": "Human and heavenly sensory pleasures or subtle attachments that trap the mind in craving."
+    },
+    {
+      "term": "Saṃsāra",
+      "meaning": "The long, repeating cycle of birth, aging, and death driven by ignorance and craving."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Tapas vs. balanced practice",
+      "relation": "Both traditions reject senseless self-torture; just as the Buddha compares extreme mortification to rowing on dry land, Patañjali's Yoga Sūtra pairs disciplined effort (tapas) with clarity and steadiness rather than bodily harm."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Testing impressions (phantasiai)",
+      "relation": "Both the Buddha facing Māra's elephant or rainbow forms and the Stoic examining frightening or attractive impressions refuse to give inner assent to mere appearances."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Māyā (the power of illusion)",
+      "relation": "Māra's shifting beautiful and ugly shapes parallel how māyā presents limited, fragmented forms that bind awareness only when mistaken for ultimate reality."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Transforming fear through recognition",
+      "relation": "Recognizing Māra by name makes him vanish instantly, much like Tantric practice dissolves terrifying visions by seeing them as empty displays of mind."
+    }
+  ],
+  "keyTakeaway": "Māra's disguises—whether harsh guilt, terrifying forms, dazzling beauty, or subtle heavenly pleasures—lose all power the moment they are clearly recognized without reaction.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Māra Is Defeated in SN 4.1–4.4",
+    "nodes": [
+      {
+        "label": "Māra's Attack",
+        "sublabel": "Guilt, fear, beauty, or snares"
+      },
+      {
+        "label": "Clear Recognition",
+        "sublabel": "Wise attention sees the disguise"
+      },
+      {
+        "label": "Steady Restraint",
+        "sublabel": "Body, speech, and mind unshaken"
+      },
+      {
+        "label": "Māra Vanishes",
+        "sublabel": "Freedom from human and heavenly bonds"
+      }
+    ]
+  }
+}

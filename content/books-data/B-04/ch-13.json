@@ -1,0 +1,71 @@
+{
+  "id": "ch-13",
+  "order": 13,
+  "headline": "The Potter Ghaṭīkāra and What Outlasts Old Age",
+  "sectionScope": "SN 1.49 – SN 1.52 (Devatā Saṃyutta: Stingy, With Ghaṭīkāra, Old Age, Getting Old)",
+  "content": "In SN 1.49, deities ask the Buddha what happens to people who are stingy, miserly, and abusive. These people not only refuse to share, they also block others from giving. The deities want to know what results such people reap now and in future lives.\n\nThe Buddha gives a direct answer. Those who block generosity are reborn in hell, the animal realm, or Yama's world, the realm of the dead. If they return as human beings, they are born into poor families where clothes, food, pleasure, and play are hard to find. Even in this life, they fail to get what they hope for from others. Stinginess brings hardship now and a painful destination later.\n\nThe deities then ask about the opposite kind of person. What happens to humans who are generous and free of stinginess? These people have settled confidence in the Buddha and the Dhamma (the teaching), along with keen respect for the Saṅgha (the spiritual community).\n\nThe Buddha replies that generous people light up the heavens wherever they are reborn. If they return to the human world, they are born into rich families where clothes, food, pleasure, and play are easy to find. They rejoice like those who master the wealth of others. Generosity bears bright fruit both in the present life and in the next.\n\nSN 1.50 turns from generosity to final liberation. A deity visits the Buddha and announces that seven mendicants reborn in Aviha (a high heavenly realm for non-returners) have been completely freed. Having ended greed and hate, they have crossed over clinging to the world.\n\nThe Buddha asks who these seven are who crossed the bog of Death's dominion. The deity names Upaka, Palagaṇḍa, Pukkusāti, Bhaddiya, Bhaddadeva, Bāhudanti, and Piṅgiya. Leaving the human body behind, they rose above all heavenly bonds. The Buddha praises them for escaping the snares of Māra (the tempter who keeps beings tied to rebirth) and asks whose teaching they understood.\n\nThe deity replies that they understood the Buddha's own instruction. They saw where nāmarūpa (name and form, meaning mind and body) ceases with no remainder left behind. By understanding this truth in open first-person awareness, they cut the bonds of rebirth.\n\nAmazed by how deep the deity's words are, the Buddha asks whose teaching he himself understood. The deity reveals his past life. He was Ghaṭīkāra, a potter in Vebhaliṅga who cared for his parents as a chaste lay follower of the past Buddha Kassapa. He had been the Buddha's close friend in that very village. The Buddha confirms every detail, calling him Bhaggava, and the two old friends meet again in their final lives.\n\nSN 1.51 and SN 1.52 close the chapter with four short riddles about what endures. The deities ask what remains good in old age, what is good when grounded, what is people's true treasure, and what thieves cannot steal. The Buddha answers that sīla (ethics or moral conduct) stays good in old age and never grows old. Saddhā (faith or settled trust) is good when grounded and committed. Paññā (wisdom) is humanity's real treasure, and puñña (merit from wholesome deeds) is something thieves can never take away.",
+  "keyTerms": [
+    {
+      "term": "Nāmarūpa",
+      "meaning": "Name and form, referring to the combined workings of mind and body that cease when clinging ends."
+    },
+    {
+      "term": "Aviha",
+      "meaning": "One of the Pure Abodes, a high heavenly realm where non-returners take their final birth before full awakening."
+    },
+    {
+      "term": "Sīla",
+      "meaning": "Ethics or moral conduct, which the Buddha says never grows old and remains good throughout life."
+    },
+    {
+      "term": "Paññā",
+      "meaning": "Wisdom or clear seeing, described as a person's true inner treasure."
+    },
+    {
+      "term": "Puñña",
+      "meaning": "Merit or the lasting goodness of wholesome actions, which no thief can ever steal."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Virtue as the sole true good",
+      "relation": "Both traditions teach that external wealth can be stolen or lost, while inner moral character (sīla / virtue) stays intact through old age and hardship."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Aparigraha (non-greed / generosity)",
+      "relation": "SN 1.49 links stinginess to suffering and generosity to freedom, matching Yoga's vow of non-hoarding as a foundation for inner peace."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Dissolution of limited mind-body identity",
+      "relation": "Ghaṭīkāra's insight into where nāmarūpa ceases parallels the Shaiva recognition that freedom comes when identification with the narrow body-mind drops away."
+    }
+  ],
+  "keyTakeaway": "External possessions fade and can be stolen, whereas generosity, ethics, wisdom, and seeing where mind-body clinging ceases carry us beyond old age and rebirth.",
+  "diagram": {
+    "type": "comparison",
+    "title": "What Fades vs. What Endures",
+    "comparison": {
+      "sideA": {
+        "title": "Stinginess and Clinging",
+        "items": [
+          "Blocks others from giving",
+          "Leads to scarcity and fear",
+          "Tied to Māra's snares",
+          "Fades with aging and loss"
+        ]
+      },
+      "sideB": {
+        "title": "Generosity and Inner Wealth",
+        "items": [
+          "Sīla (ethics) never grows old",
+          "Saddhā (faith) grounds the heart",
+          "Paññā (wisdom) is true treasure",
+          "Puñña (merit) thieves cannot take"
+        ]
+      }
+    }
+  }
+}

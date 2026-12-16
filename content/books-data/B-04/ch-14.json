@@ -1,0 +1,69 @@
+{
+  "id": "ch-14",
+  "order": 14,
+  "headline": "True Friends, Foundations, and What Gives Birth",
+  "sectionScope": "SN 1.53 – SN 1.56 (Devatā Saṃyutta: A Friend, Grounds, Gives Birth 1–2)",
+  "content": "In SN 1.53, a deity asks the Buddha who serves as a true friend in four different parts of life. Who is your friend on a journey, at home, in a time of need, and in lives to come? The question moves from everyday travel to what happens after death.\n\nThe Buddha gives a clear and practical answer. On a long journey, a caravan of fellow travelers is your friend. At home, your mother is your friend. In a sudden time of need, a loyal ally who stands by you is a friend time and again. Yet none of these companions can cross death with you. In lives to come, only puñña (the good deeds you have done yourself) remains as your true friend.\n\nSN 1.54 shifts to the basic supports of worldly life. A deity asks what serves as the ground for human beings, who is the best comrade here, and what keeps earthly creatures alive. The Buddha answers in simple, grounded terms. Children are the foundation for human beings, a wife is the best comrade, and rain sustains all creatures who live off the earth. The teaching honors ordinary family care and nature's support without pretending they solve ultimate suffering.\n\nSN 1.55 and SN 1.56 look beneath daily life to the root of rebirth and fear. In SN 1.55, a deity asks four sharp questions. What gives birth to a person, what part of them runs about, what enters saṃsāra (transmigration, the cycle of repeated birth and death), and what is their greatest fear?\n\nThe Buddha points directly to the inner engine of existence. Taṇhā (craving) is what gives birth to a person. Their citta (mind) is what runs about restlessly from object to object. A satta (sentient being) enters transmigration. And dukkha (suffering) is their greatest fear.\n\nSN 1.56 repeats the first three questions and answers, showing how craving keeps generating new existence while the restless mind chases after experience. Only the fourth question changes: from what are beings not free? The Buddha answers that from suffering they are not free. Watching thoughts and urges arise and pass in open first-person awareness reveals how craving and a wandering mind keep that cycle turning until they are seen clearly and let go.",
+  "keyTerms": [
+    {
+      "term": "Puñña",
+      "meaning": "Wholesome deeds or merit that you create yourself and that stay with you into future lives."
+    },
+    {
+      "term": "Taṇhā",
+      "meaning": "Craving or thirst for experience, which the Buddha identifies as the force that gives birth to a person."
+    },
+    {
+      "term": "Citta",
+      "meaning": "The mind or heart, described here as the restless part of a person that constantly runs about."
+    },
+    {
+      "term": "Saṃsāra",
+      "meaning": "Transmigration, the ongoing cycle of repeated birth, aging, and death."
+    },
+    {
+      "term": "Dukkha",
+      "meaning": "Suffering or unsatisfactoriness, named as a being's greatest fear and the condition from which they are not yet free."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Citta-vṛtti (restless movements of the mind)",
+      "relation": "Both traditions see the wandering mind (citta) as the source of restlessness that keeps a person bound until it is observed and calmed."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Fear of hardship vs. inner freedom",
+      "relation": "While Stoics train the mind to stop fearing external loss, the Buddha traces fear itself to dukkha fueled by craving."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Karma and subtle continuity",
+      "relation": "Like SN 1.53's teaching that good deeds follow a person into future lives, Tantra teaches that intentional actions shape future experience."
+    }
+  ],
+  "keyTakeaway": "Worldly friends and family support us in this life, but only our own good deeds follow us beyond death, while craving and a restless mind keep us bound to suffering.",
+  "diagram": {
+    "type": "flow",
+    "title": "How Craving Fuels the Cycle of Suffering",
+    "nodes": [
+      {
+        "label": "Taṇhā (Craving)",
+        "sublabel": "Gives birth to a person"
+      },
+      {
+        "label": "Citta (Restless Mind)",
+        "sublabel": "Runs about chasing objects"
+      },
+      {
+        "label": "Saṃsāra (Transmigration)",
+        "sublabel": "Sentient being enters rebirth"
+      },
+      {
+        "label": "Dukkha (Suffering)",
+        "sublabel": "Greatest fear and ongoing bond"
+      }
+    ]
+  }
+}

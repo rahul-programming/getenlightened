@@ -1,0 +1,82 @@
+{
+  "id": "ch-15",
+  "order": 15,
+  "headline": "The Path Without Deviation and the Poet's Craft",
+  "sectionScope": "SN 1.57 – SN 1.60 (Devatā Saṃyutta: Gives Birth 3, Deviation, A Partner, A Poet)",
+  "content": "These four short dialogues come from the chapter on old age in the Devatā Saṃyutta. In each one, a deity asks the Buddha four quick questions in verse. The Buddha answers in plain, direct words that point to what drives life, what pulls us off course, what guides us, and what gives rise to speech.\n\nIn SN 1.57, titled Gives Birth (3rd), the deity asks what gives birth to a person. It also asks what runs about, what enters transmigration, and what a person's destiny is. The Buddha replies that craving (taṇhā, thirsty wanting) gives birth to a person.\n\nHe then explains that the mind (citta) is what runs about restlessly from one object to another. A sentient being is what enters saṃsāra (the cycle of rebirth and wandering). Finally, intentional deeds (kamma) are a person's final haven and destiny.\n\nIn SN 1.58, titled Deviation, the deity asks what counts as a deviation from the path. It also asks what is ending day and night, what stains the celibate life, and what the waterless bath is. The Buddha answers that lust (rāga, sensual desire) is declared to be a deviation.\n\nHe adds that youth is what is ending day and night, slipping away with every passing hour. Women are named as the stain of chastity (brahmacariya, the celibate spiritual life), because this generation clings to them. Yet the true cleansing is not an outer ritual in a river, for inner fervor and chastity are the waterless bath.\n\nIn SN 1.59, titled A Partner, the deity asks who a person's true partner is and what instructs them. It also asks what a mortal enjoys to be freed from all suffering. The Buddha replies that faith (saddhā, grounded trust in the path) is a person's partner.\n\nWisdom (paññā, clear seeing of how things actually are) is what instructs a person along the way. By delighting in nibbāna (extinguishment, the complete ending of craving and suffering), a mortal is released from all suffering.\n\nIn SN 1.60, titled A Poet, the deity turns to the craft of verse. It asks what the source of verses is, what forms their phrasing, what they depend on, and what underlies them. The Buddha answers that metre (chanda, the rhythmic pattern) is the source of verses, and syllables (akkhara) make up their phrasing.\n\nHe concludes that verses depend on names (nāma, words and concepts), and a poet (kavi) underlies them. Just as a poem is built from metre, syllables, and names by a poet, human life is shaped by craving, a restless mind, and intentional deeds—until faith and wisdom lead to release.",
+  "keyTerms": [
+    {
+      "term": "Taṇhā (Craving)",
+      "meaning": "Thirsty wanting or longing. In SN 1.57, it is what gives birth to a person and keeps the cycle of becoming going."
+    },
+    {
+      "term": "Kamma (Deeds)",
+      "meaning": "Intentional actions of body, speech, and mind. SN 1.57 calls deeds a person's final haven and destiny."
+    },
+    {
+      "term": "Brahmacariya (Chastity / Spiritual Life)",
+      "meaning": "The disciplined, celibate life aimed at liberation. Together with inner fervor, it forms the 'waterless bath' of inner purification."
+    },
+    {
+      "term": "Saddhā (Faith)",
+      "meaning": "Grounded trust and confidence in the path. SN 1.59 describes it as a person's true partner."
+    },
+    {
+      "term": "Paññā (Wisdom)",
+      "meaning": "Clear, direct insight into reality. SN 1.59 identifies it as the inner teacher that instructs a person."
+    },
+    {
+      "term": "Nibbāna (Extinguishment)",
+      "meaning": "The cooling and complete ending of greed, hatred, and delusion. Delighting in it releases a mortal from all suffering."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Tapas and Brahmacarya",
+      "relation": "Both traditions treat inner heat or fervor (tapas) and restraint of sensual desire (brahmacarya) as true inner purification, rather than outer water rituals."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Logos and Inner Reason",
+      "relation": "Stoicism relies on reason as an inner guide through fleeting youth and desire, much like SN 1.59 points to wisdom (paññā) as what instructs a person."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Parā Vāk and Creative Consciousness",
+      "relation": "SN 1.60 traces verses back from syllables and names to the poet, echoing how Kashmir Shaivism traces spoken words back to the aware creator behind them."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Mantra and Chandas (Metre)",
+      "relation": "Both recognize that rhythmic metre (chanda) and syllables (akkhara) shape speech and mind, though SN 1.60 simply maps the ordinary structure of poetry."
+    }
+  ],
+  "keyTakeaway": "Craving, a restless mind, and deeds keep a being wandering in rebirth, while trust, wisdom, and inner restraint bring release from all suffering.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Wandering to Release (SN 1.57 – SN 1.59)",
+    "nodes": [
+      {
+        "label": "Craving & Restless Mind",
+        "sublabel": "Gives birth and runs about (SN 1.57)"
+      },
+      {
+        "label": "Lust & Fading Youth",
+        "sublabel": "Pulls off course day and night (SN 1.58)"
+      },
+      {
+        "label": "Fervor & Chastity",
+        "sublabel": "The true waterless bath (SN 1.58)"
+      },
+      {
+        "label": "Faith & Wisdom",
+        "sublabel": "Partner and inner instructor (SN 1.59)"
+      },
+      {
+        "label": "Extinguishment (Nibbāna)",
+        "sublabel": "Release from all suffering (SN 1.59)"
+      }
+    ]
+  }
+}

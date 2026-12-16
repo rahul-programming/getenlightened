@@ -1,0 +1,304 @@
+{
+  "verifiedUrls": [
+    "https://www.accesstoinsight.org/tipitaka/sn/index.html",
+    "https://www.pariyatti.org",
+    "https://suttacentral.net/sn"
+  ],
+  "webVerificationSummary": "Verified the five-part structure of the Saṃyutta Nikāya (56 saṃyuttas across Sagāthāvagga, Nidānavagga, Khandhavagga, Saḷāyatanavagga, and Mahāvagga), Bhikkhu Bodhi's 2000 Wisdom Publications translation, and Buddhaghosa's 5th-century Pāli commentary Sāratthappakāsinī via web search. Verified all 40 chapter boundaries (SN 1.1 through SN 4.24) directly against the local public-domain source files orig-ch-01.txt through orig-ch-40.txt.",
+  "onePageSummary": {
+    "elevatorPitch": "The Saṃyutta Nikāya gathers thousands of short discourses of the Buddha by shared theme, moving from lively verse dialogues with gods, kings, and tempters to deep teachings on causation, the five aggregates, and the Noble Truths. Translated by Bhikkhu Bodhi with notes from the classical commentator Buddhaghosa, it serves as both a poetic portrait of early Buddhism and a clear map of how suffering arises and ends.",
+    "executiveSummary": "The Saṃyutta Nikāya, or Connected Discourses of the Buddha, is the third major collection of the Sutta Piṭaka (the basket of discourses in the Pāli Canon). Unlike longer collections that arrange talks by length, this work groups 56 chapters—called saṃyuttas (connected topic groups)—by subject matter. Bhikkhu Bodhi's complete English translation, published in 2000, brings together the entire canon of these linked talks alongside extensive notes from Buddhaghosa, the 5th-century scholar who wrote the classical commentary Sāratthappakāsinī (the Revealer of the Essential Meaning).\n\nThe whole collection is organized into five major divisions, called vaggas (books or sections). The first division, Sagāthāvagga (The Book with Verses, SN 1–11), preserves vivid poetic exchanges between the Buddha and deities, kings, brahmins, nuns, and Māra (the personification of temptation and death). The second division, Nidānavagga (The Book of Causation, SN 12–21), explores paṭiccasamuppāda (dependent origination, or how every experience arises from prior conditions). The third division, Khandhavagga (The Book of the Aggregates, SN 22–34), examines the five khandhas (aggregates of form, feeling, perception, mental habits, and consciousness) to show why none of them is a permanent self.\n\nThe fourth division, Saḷāyatanavagga (The Book of the Six Sense Bases, SN 35–44), studies how contact between the six senses and their objects fuels craving or release. The fifth and largest division, Mahāvagga (The Great Book, SN 45–56), lays out the practical path of awakening: the Noble Eightfold Path, the seven factors of awakening, mindfulness, meditative stillness, and the Four Noble Truths. Together, these five divisions form a complete training manual that pairs poetic inspiration with careful psychological analysis.\n\nThe 40-section source edition here focuses on the opening heart of the Sagāthāvagga, covering SN 1.1 through SN 4.24 in full detail. Sections 1 through 21 present the Devatā Saṃyutta (Connected Discourses with Deities, SN 1.1–1.81), where bright celestial beings visit the Buddha at night in Jeta's Grove to ask riddles about crossing the flood of suffering, taming the mind, and finding lasting peace. Sections 21 through 28 cover the Devaputta Saṃyutta (Connected Discourses with Young Devas, SN 2.1–2.30), where younger deities and former followers—such as the potter Ghaṭīkāra and the patron Anāthapiṇḍika—test their understanding in verse.\n\nSections 28 through 34 turn to the Kosala Saṃyutta (Connected Discourses with the Kosalan King, SN 3.1–3.25). Here, King Pasenadi of Kosala brings real-world dilemmas to the Buddha: aging, wealth, family grief, war, and how a ruler can govern justly without losing his inner balance. Finally, Sections 35 through 40 present the Māra Saṃyutta (Connected Discourses with Māra, SN 4.1–4.24), where Māra tries every trick—fear, sensual allure, loud noises, and doubt—to shake the Buddha and his disciples, only to vanish whenever they see through his illusions.",
+    "coreThesis": "Suffering is not a fixed fate or a divine punishment; it is a conditioned process kept alive by craving, ignorance, and clinging, and it ends completely when we see things clearly without standing still in complacency or swimming after desire.",
+    "keyPillars": [
+      {
+        "title": "Middle Way Between Standing and Swimming",
+        "description": "In the opening discourse (SN 1.1), a deity asks how the Buddha crossed the flood of birth and death. The Buddha replies that he crossed neither by standing still nor by swimming forward. Standing still meant sinking into apathy and complacency, while swimming meant being swept away by restless effort and craving. Buddhaghosa's commentary Sāratthappakāsinī explains that this paradox points to balanced practice without clinging or pushing. Freedom comes from steady, unforced awareness rather than struggle."
+      },
+      {
+        "title": "Mindfulness Over External Rituals and Conceit",
+        "description": "Throughout the Devatā and Devaputta Saṃyuttas (SN 1 and SN 2), deities praise generosity, virtue, and good deeds, which bring pleasant rebirths. Yet the Buddha gently raises the bar, pointing beyond temporary heavenly rewards to the end of craving itself. In SN 1.3 and SN 1.4, he reminds visiting spirits that time flies and a seeker of peace drops the world's bait rather than chasing worldly rewards. In SN 1.61 and SN 1.62, he teaches that the world is led and bound by the mind and by craving, not by outside gods."
+      },
+      {
+        "title": "Wise Governance and Human Vulnerability",
+        "description": "The Kosala Saṃyutta (SN 3) brings the Buddha's teaching into the palace of King Pasenadi. The king struggles with aging, political rivalry, overeating, and the death of his grandmother (SN 3.22). The Buddha does not tell the king to abandon his throne, but teaches him diligence (appamāda, careful heedfulness) as the one quality that protects both worldly affairs and spiritual growth (SN 3.17). Even in power and wealth, the Buddha reminds the king that old age and death crush everyone like advancing mountains (SN 3.25)."
+      },
+      {
+        "title": "Seeing Through Māra's Illusions",
+        "description": "In the Māra Saṃyutta (SN 4), Māra appears as an elephant, a cobra, an old brahmin, or a terrifying noise to frighten meditators or lure them back to sensual pleasure. Again and again, the Buddha and his students defeat Māra simply by recognizing him. Once they say, 'I know you, Evil One,' Māra loses his power and vanishes sad and disappointed. This shows that inner obstacles—fear, doubt, and temptation—survive only when we mistake them for solid truths."
+      },
+      {
+        "title": "Conditioned Reality and the Unconditioned Release",
+        "description": "Underlying the verses of SN 1–4 is the wider architecture of the Saṃyutta Nikāya: dependent origination (paṭiccasamuppāda), the five aggregates (khandhas), the six sense bases (saḷāyatana), and the Four Noble Truths. When feeling, perception, and craving are seen as passing events rather than 'me' or 'mine,' the chain of suffering breaks. In SN 4.23, the monk Godhika achieves final release by uprooting craving completely, leaving Māra unable to find where his consciousness has gone. Bhikkhu Bodhi's notes clarify how these early poetic scenes match the analytical teachings of the later books."
+      }
+    ],
+    "frameworkName": "The Fourfold Path of Verse, Insight, Heedfulness, and Unshaking Release",
+    "frameworkSummary": "Across the four opening saṃyuttas (SN 1–4) and the wider five-part Saṃyutta Nikāya, the Buddha guides listeners through a clear progression: waking up to impermanence, seeing how the mind creates bondage, practicing heedfulness in daily life, and recognizing every inner obstacle until craving ceases.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Waking Up to Impermanence",
+        "summary": "Recognize that time passes quickly and that youth, wealth, and life itself offer no permanent shelter (SN 1.3–1.4, SN 3.25)."
+      },
+      {
+        "step": 2,
+        "name": "Dropping the World's Bait",
+        "summary": "Notice how craving and sensual longing pull the mind into bondage, and step back from both apathy and restless chasing (SN 1.1, SN 1.63, SN 4.21)."
+      },
+      {
+        "step": 3,
+        "name": "Practicing Heedfulness in Daily Conduct",
+        "summary": "Cultivate ethical restraint, generosity, good friendship, and steady mindfulness whether living in a forest or ruling a kingdom (SN 1.32, SN 3.17–3.18)."
+      },
+      {
+        "step": 4,
+        "name": "Seeing Through Inner Obstacles",
+        "summary": "Meet fear, boredom, doubt, and sensual temptation with clear recognition—'I know you, Māra'—so illusions dissolve on the spot (SN 4.1–4.24)."
+      },
+      {
+        "step": 5,
+        "name": "Unclinging Liberation",
+        "summary": "By seeing the five aggregates and six sense contacts as passing conditions, uproot craving completely and rest in unshakeable peace (SN 1.2, SN 4.17, SN 4.23)."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Newcomers Seeking Short, Memorable Teachings",
+        "recommendedChapters": "Sections 1–5 (SN 1.1–1.20) & Sections 16–20 (SN 1.61–1.80)",
+        "rationale": "These sections feature brisk riddle-poems and direct questions about the mind, craving, and crossing the flood of suffering."
+      },
+      {
+        "goalOrAudience": "Householders, Leaders, and Lay Practitioners",
+        "recommendedChapters": "Sections 28–34 (Kosala Saṃyutta, SN 3.1–3.25)",
+        "rationale": "King Pasenadi's conversations with the Buddha address aging, grief, ethics in leadership, true friendship, and balancing worldly duties with wisdom."
+      },
+      {
+        "goalOrAudience": "Meditators Facing Fear, Doubt, or Restlessness",
+        "recommendedChapters": "Sections 35–40 (Māra Saṃyutta, SN 4.1–4.24)",
+        "rationale": "These stories model how to spot subtle mental distractions and stay steady when inner resistance rises."
+      }
+    ],
+    "strengths": [
+      "Combines short, vivid poetry and storytelling with sharp psychological insight into how craving works.",
+      "Bhikkhu Bodhi's translation and notes draw directly on Buddhaghosa's Sāratthappakāsinī, making terse verses easy to follow.",
+      "Shows the Buddha speaking naturally to every kind of listener—celestial beings, troubled kings, proud scholars, and struggling monks.",
+      "The thematic grouping by saṃyutta lets readers study one core problem—such as aging, stinginess, or mental fear—from many angles at once."
+    ],
+    "internalTensionsAndDebates": [
+      "How to read 'neither standing nor swimming' (SN 1.1): early verses leave the paradox open, while Buddhaghosa's commentary maps it onto avoiding both laziness and over-striving.",
+      "Worldly merit versus final release: deities in SN 1 and SN 2 often praise charity for bringing heavenly rebirth, while the Buddha redirects them toward ending rebirth altogether.",
+      "Royal duty versus non-harming: in the Kosala Saṃyutta (SN 3), King Pasenadi wages wars and rules a state, creating an ongoing tension between political power and Buddhist ethics.",
+      "The case of Venerable Godhika (SN 4.23): his taking his own life after repeatedly losing meditative peace raises delicate commentarial questions about intent, final awakening, and monastic rules.",
+      "Historical layers in the text: scholars note that the verse-rich Sagāthāvagga preserves some of the oldest oral poetry in the canon alongside later prose framing."
+    ]
+  },
+  "neutralAwarenessFraming": "In plain experiential terms, these discourses point to open first-person awareness—the knowing space in which thoughts, feelings, sensory impressions, and impulses appear and fade. Rather than standing frozen in dullness or swimming frantically after passing experiences, awareness rests steady and unentangled. When fear, craving, or distraction arises—personified here as Māra—quietly noticing it without clinging or fighting dissolves its hold, leaving clear, unshakeable stillness.",
+  "crossStreamSynthesis": {
+    "yoga": "Like Pātañjala Yoga, the Saṃyutta Nikāya treats mental restlessness and craving as the root of suffering and values steady meditative stillness. However, while classical Yoga seeks to isolate an eternal inner witness (puruṣa) from nature (prakṛti), the Buddha teaches that there is no permanent self behind the five aggregates, and freedom comes from seeing all experience as conditioned and passing.",
+    "tantra": "Both traditions recognize that strong emotions, desires, and frightening images can become turning points on the path when met with clear awareness. Yet Tantra often transforms and channels desire or fierce deities as forms of sacred energy, whereas the Māra Saṃyutta treats temptation and terror as illusions to be seen through and dropped rather than harnessed.",
+    "kashmirShaivism": "Kashmir Shaivism views the whole world and every thought as the joyful play of one supreme consciousness (Śiva). In contrast, the Saṃyutta Nikāya does not teach a single cosmic self or creator consciousness; instead, it looks closely at how moments of sense contact, feeling, and craving link together, and finds peace in letting that clinging cease.",
+    "buddhism": "As a core collection of the Pāli Canon, the Saṃyutta Nikāya lays the direct foundation for later Buddhist schools. Its emphasis on dependent origination (paṭiccasamuppāda) and seeing through illusions directly feeds Madhyamaka's teaching on emptiness, while its close attention to mind, perception, and sense contact anticipates Yogācāra and Zen's direct pointing to present awareness.",
+    "stoicism": "King Pasenadi's dialogues and the Buddha's warnings about old age and death echo Marcus Aurelius and Epictetus, who urge us to accept mortality, govern our own judgments, and stay calm amid external chaos. Where Stoicism grounds peace in living according to rational cosmic Nature (Logos), the Buddha goes further by questioning the very sense of 'I' and uprooting all craving for existence."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "Crossing the Flood Without Standing or Swimming",
+      "sectionScope": "SN 1.1 – SN 1.4 (Devatā Saṃyutta: Crossing the Flood, Liberation, Led On, Time Flies)"
+    },
+    {
+      "order": 2,
+      "headline": "What to Cut and How to Stay Awake",
+      "sectionScope": "SN 1.5 – SN 1.8 (Devatā Saṃyutta: Cut How Many?, Awake, Undeciphered, Very Confused)"
+    },
+    {
+      "order": 3,
+      "headline": "Conceit, Forest Peace, and True Delight",
+      "sectionScope": "SN 1.9 – SN 1.12 (Devatā Saṃyutta: Fond of Conceit, Wilderness, The Garden of Delight, Delight)"
+    },
+    {
+      "order": 4,
+      "headline": "Family Bonds, Nobility, and Overcoming Sloth",
+      "sectionScope": "SN 1.13 – SN 1.16 (Devatā Saṃyutta: Nothing Like a Child, Aristocrats, Resounding, Sleepiness and Sloth)"
+    },
+    {
+      "order": 5,
+      "headline": "Conscience, Shelter, and Samiddhi's Reply",
+      "sectionScope": "SN 1.17 – SN 1.20 (Devatā Saṃyutta: Hard to Do, Conscience, Little Hut, With Samiddhi)"
+    },
+    {
+      "order": 6,
+      "headline": "Untying the Tangle and Guarding the Mind",
+      "sectionScope": "SN 1.21 – SN 1.24 (Devatā Saṃyutta: A Sword, Impact, A Tangle, Shielding the Mind)"
+    },
+    {
+      "order": 7,
+      "headline": "The Perfected One, Lamps, and Returning Streams",
+      "sectionScope": "SN 1.25 – SN 1.28 (Devatā Saṃyutta: A Perfected One, Lamps, Streams, Affluent)"
+    },
+    {
+      "order": 8,
+      "headline": "Virtuous Deeds and Overcoming Stinginess",
+      "sectionScope": "SN 1.29 – SN 1.32 (Devatā Saṃyutta: Four Wheels, Antelope Calves, Virtuous, Stinginess)"
+    },
+    {
+      "order": 9,
+      "headline": "Generosity, Fault-Finding Deities, and Faith",
+      "sectionScope": "SN 1.33 – SN 1.36 (Devatā Saṃyutta: Good, There Are None, Fault-Finding Deities, Faith)"
+    },
+    {
+      "order": 10,
+      "headline": "Enduring Pain and Rain-God Dialogues",
+      "sectionScope": "SN 1.37 – SN 1.40 (Devatā Saṃyutta: The Congregation, A Splinter, With Pajjunna's Daughter 1–2)"
+    },
+    {
+      "order": 11,
+      "headline": "Rescuing From a Burning House Through Giving",
+      "sectionScope": "SN 1.41 – SN 1.44 (Devatā Saṃyutta: On Fire, Giving What?, Food, One Root)"
+    },
+    {
+      "order": 12,
+      "headline": "Planting Groves and the Merit of Jeta's Grove",
+      "sectionScope": "SN 1.45 – SN 1.48 (Devatā Saṃyutta: Peerless, Nymphs, Planters, Jeta's Grove)"
+    },
+    {
+      "order": 13,
+      "headline": "The Potter Ghaṭīkāra and What Outlasts Old Age",
+      "sectionScope": "SN 1.49 – SN 1.52 (Devatā Saṃyutta: Stingy, With Ghaṭīkāra, Old Age, Getting Old)"
+    },
+    {
+      "order": 14,
+      "headline": "True Friends, Foundations, and What Gives Birth",
+      "sectionScope": "SN 1.53 – SN 1.56 (Devatā Saṃyutta: A Friend, Grounds, Gives Birth 1–2)"
+    },
+    {
+      "order": 15,
+      "headline": "The Path Without Deviation and the Poet's Craft",
+      "sectionScope": "SN 1.57 – SN 1.60 (Devatā Saṃyutta: Gives Birth 3, Deviation, A Partner, A Poet)"
+    },
+    {
+      "order": 16,
+      "headline": "How Mind and Craving Bind the World",
+      "sectionScope": "SN 1.61 – SN 1.64 (Devatā Saṃyutta: Name, Mind, Craving, Fetter)"
+    },
+    {
+      "order": 17,
+      "headline": "Snares, Bonds, and the Doors of Desire",
+      "sectionScope": "SN 1.65 – SN 1.68 (Devatā Saṃyutta: Bonds, Beaten Down, Ensnared, Fastened Shut)"
+    },
+    {
+      "order": 18,
+      "headline": "Slaying Anger and Steering the Chariot",
+      "sectionScope": "SN 1.69 – SN 1.72 (Devatā Saṃyutta: Desire, The World, Slain, A Chariot)"
+    },
+    {
+      "order": 19,
+      "headline": "Faith as True Wealth and Living Without Fear",
+      "sectionScope": "SN 1.73 – SN 1.76 (Devatā Saṃyutta: Wealth, Rain, Afraid, Getting Old)"
+    },
+    {
+      "order": 20,
+      "headline": "Inner Authority, Provisions, and the Lamp of Wisdom",
+      "sectionScope": "SN 1.77 – SN 1.80 (Devatā Saṃyutta: Authority, Desire, Provisions, Lamp)"
+    },
+    {
+      "order": 21,
+      "headline": "Free of Strife and the First Young Devas",
+      "sectionScope": "SN 1.81 – SN 2.3 (Devatā Saṃyutta end: Free of Strife; Devaputta Saṃyutta start: With Kassapa 1–2, With Māgha)"
+    },
+    {
+      "order": 22,
+      "headline": "Steady Effort Through Narrow Places",
+      "sectionScope": "SN 2.4 – SN 2.7 (Devaputta Saṃyutta: With Maghada, Dāmali, Kāmada, Pañcālacaṇḍa)"
+    },
+    {
+      "order": 23,
+      "headline": "Cutting the Stream and Rescuing Sun and Moon",
+      "sectionScope": "SN 2.8 – SN 2.11 (Devaputta Saṃyutta: With Tāyana, The Moon, The Sun, With Candimasa)"
+    },
+    {
+      "order": 24,
+      "headline": "Devas Praise Meditation and Overcoming Fear",
+      "sectionScope": "SN 2.12 – SN 2.15 (Devaputta Saṃyutta: With Vishnu, Dīghalaṭṭhi, Nandana, Candana)"
+    },
+    {
+      "order": 25,
+      "headline": "Subrahmā's Terror and the Only Safe Refuge",
+      "sectionScope": "SN 2.16 – SN 2.19 (Devaputta Saṃyutta: With Vāsudatta, Subrahmā, Kakudha, Uttara)"
+    },
+    {
+      "order": 26,
+      "headline": "Anāthapiṇḍika's Rebirth and Good Company",
+      "sectionScope": "SN 2.20 – SN 2.23 (Devaputta Saṃyutta: With Anāthapiṇḍika, Shiva, Khema, Serī)"
+    },
+    {
+      "order": 27,
+      "headline": "Finding the End of the World Within This Body",
+      "sectionScope": "SN 2.24 – SN 2.27 (Devaputta Saṃyutta: With Ghaṭīkāra, Jantu, Rohitassa, Nanda)"
+    },
+    {
+      "order": 28,
+      "headline": "From Heavenly Teachers to King Pasenadi's Court",
+      "sectionScope": "SN 2.28 – SN 3.1 (Devaputta Saṃyutta end: Nandivisāla, Susīma, Other Teachers; Kosala Saṃyutta start: Young)"
+    },
+    {
+      "order": 29,
+      "headline": "Who Truly Protects the Self?",
+      "sectionScope": "SN 3.2 – SN 3.5 (Kosala Saṃyutta: A Person, Old Age and Death, Loved, Self-Protected)"
+    },
+    {
+      "order": 30,
+      "headline": "Queen Mallikā, Royal Justice, and True Sacrifice",
+      "sectionScope": "SN 3.6 – SN 3.9 (Kosala Saṃyutta: Few, Judgment, With Queen Mallikā, Sacrifice)"
+    },
+    {
+      "order": 31,
+      "headline": "Shackles, Ascetics, Five Kings, and Moderation",
+      "sectionScope": "SN 3.10 – SN 3.13 (Kosala Saṃyutta: Shackles, Seven Matted-Hair Ascetics, Five Kings, A Bucketful of Rice)"
+    },
+    {
+      "order": 32,
+      "headline": "Battles Won and Lost, and the Power of Diligence",
+      "sectionScope": "SN 3.14 – SN 3.17 (Kosala Saṃyutta: Battle 1–2, A Daughter, Diligence)"
+    },
+    {
+      "order": 33,
+      "headline": "Good Friends and Where Light Leads to Darkness",
+      "sectionScope": "SN 3.18 – SN 3.21 (Kosala Saṃyutta: Good Friends, Childless 1–2, Individuals)"
+    },
+    {
+      "order": 34,
+      "headline": "Grief, Archery, and the Advancing Mountains of Death",
+      "sectionScope": "SN 3.22 – SN 3.25 (Kosala Saṃyutta: Grandmother, The World, Archery, The Simile of the Mountain)"
+    },
+    {
+      "order": 35,
+      "headline": "Māra's Disguises and the Snares of Desire",
+      "sectionScope": "SN 4.1 – SN 4.4 (Māra Saṃyutta: Mortification, Elephant King, Beautiful, Māra's Snares 1)"
+    },
+    {
+      "order": 36,
+      "headline": "Seeing Through Fear, Sleep, and False Delight",
+      "sectionScope": "SN 4.5 – SN 4.8 (Māra Saṃyutta: Māra's Snares 2, A Cobra, Sleeping, Delighting)"
+    },
+    {
+      "order": 37,
+      "headline": "Short Lifespans, Falling Boulders, and the Lion's Roar",
+      "sectionScope": "SN 4.9 – SN 4.12 (Māra Saṃyutta: Lifespan 1–2, Boulders, Lion)"
+    },
+    {
+      "order": 38,
+      "headline": "Enduring Pain, Mental Snares, and Toppled Bowls",
+      "sectionScope": "SN 4.13 – SN 4.16 (Māra Saṃyutta: A Splinter, Appropriate, A Mental Snare, The Alms Bowls)"
+    },
+    {
+      "order": 39,
+      "headline": "The Six Sense Contacts and Māra's Claim to Rule",
+      "sectionScope": "SN 4.17 – SN 4.20 (Māra Saṃyutta: Six Fields of Contact, Alms Food, A Farmer, Ruling)"
+    },
+    {
+      "order": 40,
+      "headline": "Godhika's Release and Māra's Seven-Year Pursuit Ends",
+      "sectionScope": "SN 4.21 – SN 4.24 (Māra Saṃyutta: Several, With Samiddhi, With Godhika, Seven Years of Pursuit)"
+    }
+  ]
+}

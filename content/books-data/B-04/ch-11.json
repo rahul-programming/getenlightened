@@ -1,0 +1,76 @@
+{
+  "id": "ch-11",
+  "order": 11,
+  "headline": "Rescuing From a Burning House Through Giving",
+  "sectionScope": "SN 1.41 – SN 1.44 (Devatā Saṃyutta: On Fire, Giving What?, Food, One Root)",
+  "content": "Late at night in Jeta's Grove, a bright deity (devatā, a heavenly being) visits the Buddha and recites verses about a burning house. When a house catches fire, you rescue the useful pot, not the one already ruined by flames. In the same way, the world is burning with old age and death. What you give away is what you truly rescue.\n\nHoarded wealth never stays safe for long. Bandits or rulers can seize it, fire can burn it, or it can simply be lost. At death, you leave your body and every possession behind. A wise person enjoys what they have within their means and gives the rest away, living blamelessly and reaching a heavenly state.\n\nIn the next discourse (SN 1.42), a deity asks what specific gifts produce strength, beauty, happiness, vision, and everything at once. The Buddha answers with a clear list of matching causes and effects. Giving food gives strength. Giving clothes gives beauty. Giving a vehicle gives happiness, and giving a lamp gives vision.\n\nSomeone who donates monastic quarters (vihāra, a dwelling for monks and nuns) is called the giver of all, because shelter supports every part of a practitioner's life. Yet the Buddha adds one gift that surpasses all material generosity. The person who teaches the Dhamma (the Buddha's liberating teaching) gives the gift of freedom from death.\n\nIn SN 1.43, a deity notes that both gods and humans enjoy food, and asks who does not. The Buddha explains that the difference lies in the heart behind the offering. Those who give with saddhā (trustful confidence) and a clear, joyful heart partake of good nourishment in both this world and the next. You should therefore remove the stain of stinginess (macchariya, selfishly clinging to what you have), because good deeds (puñña, merit) support beings in future lives.\n\nSN 1.44 shifts from generosity to the full path of awakening through a short riddle. A deity describes the abyss crossed by the seer using a series of numbers: one root, two loops, three stains, five spreads, and an ocean with twelve whirlpools. Each number points to a specific part of how suffering keeps spinning.\n\nThe Pāli commentary (Sāratthappakāsinī) unpacks this riddle step by step. The one root is ignorance (avijjā, not seeing how things truly are). The two loops are the extreme views of eternalism (thinking a self lasts forever) and annihilationism (thinking death ends everything completely).\n\nThe three stains are greed (lobha), hatred (dosa), and delusion (moha). The five spreads are the five kinds of sense pleasure: sights, sounds, smells, tastes, and touches. The unfillable ocean is craving (taṇhā), and its twelve whirlpools are the six inner sense organs and their six outer objects. By seeing all of this with open first-person awareness, the seer crosses the entire abyss and leaves suffering behind.",
+  "keyTerms": [
+    {
+      "term": "Dhamma",
+      "meaning": "The Buddha's teaching and the true nature of reality; sharing it is called the gift of freedom from death."
+    },
+    {
+      "term": "Macchariya",
+      "meaning": "Stinginess or selfish clinging to possessions; a mental stain that blocks generosity and future well-being."
+    },
+    {
+      "term": "Avijjā",
+      "meaning": "Ignorance, or not seeing things as they really are; identified in the commentary as the 'one root' of the abyss."
+    },
+    {
+      "term": "Taṇhā",
+      "meaning": "Craving or thirst; compared to an unfillable ocean with twelve whirlpools of sense organs and sense objects."
+    },
+    {
+      "term": "Puñña",
+      "meaning": "Merit or wholesome karmic fruit produced by generous and ethical actions that support a being in future lives."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Indifference to external possessions",
+      "relation": "Both traditions teach that wealth can be taken by rulers, fire, or loss, so true security lies in inner virtue rather than hoarding."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Aparigraha (non-grasping) and kleśas (afflictions)",
+      "relation": "Giving away wealth counters grasping just as aparigraha does, and the 'one root' of ignorance (avijjā) mirrors Patañjali's teaching that avidyā is the root of all afflictions."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Malas (stains or impurities)",
+      "relation": "While SN 1.44 speaks of three stains (greed, hatred, delusion) binding beings in the abyss, Kashmir Shaivism describes three malas that veil pure awareness."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Dāna (generosity) as fuel for the path",
+      "relation": "Both view open-handed giving not as mere charity, but as a practical way to loosen ego-clinging and build strength for deeper insight."
+    }
+  ],
+  "keyTakeaway": "Because the world is burning with aging and death, only what you freely give away—especially the teaching that ends ignorance—is truly rescued.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Hoarding vs. Rescuing Through Giving (SN 1.41–1.44)",
+    "comparison": {
+      "sideA": {
+        "title": "Hoarding in a Burning House",
+        "items": [
+          "Lost to bandits, rulers, fire, or time",
+          "Left behind when the body dies",
+          "Driven by stinginess and ignorance",
+          "Keeps you spinning in the twelve whirlpools"
+        ]
+      },
+      "sideB": {
+        "title": "Rescuing Through Giving",
+        "items": [
+          "Food, clothes, vehicles, lamps, and shelter",
+          "Supported by trustful, joyful confidence",
+          "Produces happiness and merit across lives",
+          "Culminates in teaching Dhamma for freedom from death"
+        ]
+      }
+    }
+  }
+}

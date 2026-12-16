@@ -1,0 +1,71 @@
+{
+  "id": "ch-07",
+  "order": 7,
+  "headline": "The Perfected One, Lamps, and Returning Streams",
+  "sectionScope": "SN 1.25 – SN 1.28 (Devatā Saṃyutta: A Perfected One, Lamps, Streams, Affluent)",
+  "content": "In these four short dialogues from the Devatā Saṃyutta, deities visit the Buddha to ask about awakening, inner light, and freedom from craving. Each exchange cuts through a common misunderstanding about how an awakened person speaks, sees, and lives in the world.\n\nIn SN 1.25 (A Perfected One), a deity asks about a mendicant (*bhikkhu*, a monastic practitioner) who has reached perfection. This person has ended all defilements (*āsava*, deep mental stains like sensual greed and ignorance) and bears their final body. The deity wonders if such an awakened one would still say \"I speak\" or \"they speak to me.\"\n\nThe Buddha answers that a perfected one (*arahant*) does indeed use those everyday words. They are skillful and understand the world's labels (*lokasamaññā*, ordinary social speech). So they say \"I\" and \"me\" as convenient expressions, without believing in a fixed, separate self behind the words.\n\nThe deity presses further: does saying \"I speak\" bring that mendicant close to conceit (*māna*, ego-based pride)? The Buddha clarifies that someone who has given up conceit has no inner ties left. They have passed beyond conceiving (*maññita*, building ego-stories around thoughts and experiences). In open first-person awareness, they notice language come and go without clinging to it.\n\nIn SN 1.26 (Lamps), a deity asks how many lamps (*pajjota*) light up the world. The Buddha replies that there are four lamps, and no fifth exists. The sun blazes by day, the moon shines at night, and fire gives light both day and night. Yet a Buddha (*Sambuddha*, an awakened one) is the best of blazes and the supreme radiance, because wisdom clears away the inner darkness of ignorance.\n\nIn SN 1.27 (Streams), a deity asks three deep questions: Where do the streams of craving turn back? Where does the cycle (*vaṭṭa*, the round of rebirth and suffering) stop spinning? Where do name and form (*nāmarūpa*, mind and body) cease with no residue left behind?\n\nThe Buddha points to the unconditioned peace of *Nibbāna*: it is where the four physical elements—water, earth, fire, and air—have no footing. In that state beyond conditioned existence, the streams of desire recoil, the cycle turns no more, and mind and body come to complete rest.\n\nIn SN 1.28 (Affluent), a deity looks at wealthy people and rulers of the land. Even with vast riches, they are jealous of each other and never satisfied with sensual pleasures (*kāma*). Swept along in the stream of lives, who in the world has truly given up craving (*taṇhā*)?\n\nThe Buddha points to those who have left behind home, family, cattle, and all they love to live simply. By letting go of desire (*rāga*) and hate (*dosa*), and by dispelling ignorance (*avijjā*), the perfected ones with defilements ended are the only ones in the world who are no longer greedy.",
+  "keyTerms": [
+    {
+      "term": "Arahant",
+      "meaning": "A perfected one who has ended all mental defilements and will not be reborn into suffering."
+    },
+    {
+      "term": "Māna (Conceit)",
+      "meaning": "The subtle ego-sense that compares oneself to others or clings to the idea of 'I am'."
+    },
+    {
+      "term": "Lokasamaññā (World's labels)",
+      "meaning": "Everyday words like 'I' and 'me' used for practical communication without assuming a permanent self."
+    },
+    {
+      "term": "Nāmarūpa (Name and form)",
+      "meaning": "The combined process of mind and physical body that keeps conditioned existence moving."
+    },
+    {
+      "term": "Taṇhā (Craving)",
+      "meaning": "Restless thirst for sensual pleasure, existence, or escape that keeps the cycle of suffering spinning."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Asmitā (I-am-ness)",
+      "relation": "Both traditions distinguish everyday speech from deep ego-clinging, noting that freedom means dropping identification with the 'I'-thought."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Indifference to wealth and status",
+      "relation": "Like the Buddha in SN 1.28, Stoics teach that external riches never satisfy greed, and true freedom comes from mastering desire."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Prakāśa (Inner light of awareness)",
+      "relation": "Similar to SN 1.26's supreme radiance, Kashmir Shaivism treats pure awakened awareness as a light far greater than sun, moon, or fire."
+    }
+  ],
+  "keyTakeaway": "True awakening does not reject ordinary human speech, yet it cuts through ego-conceit, outshines outer lights, and stops the restless stream of craving.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Bound by Craving vs. Perfected Freedom",
+    "comparison": {
+      "sideA": {
+        "title": "Driven by Craving (SN 1.28)",
+        "items": [
+          "Clings to 'I' and 'mine' with conceit",
+          "Insatiable in sensual pleasures",
+          "Jealous even when wealthy or powerful",
+          "Swept along in the cycle of lives"
+        ]
+      },
+      "sideB": {
+        "title": "Perfected One (SN 1.25–1.28)",
+        "items": [
+          "Uses 'I' only as a practical label",
+          "Free from desire, hate, and ignorance",
+          "Shines with the supreme light of wisdom",
+          "Stops the cycle where elements have no footing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ch-32",
+  "order": 32,
+  "headline": "Battles Won and Lost, and the Power of Diligence",
+  "sectionScope": "SN 3.14 – SN 3.17 (Kosala Saṃyutta: Battle 1–2, A Daughter, Diligence)",
+  "content": "These four discourses follow King Pasenadi through war, family disappointment, and a final question about what secures lasting good. In Battle 1 (SN 3.14), King Ajātasattu of Magadha marches a four-division army—elephants, cavalry, chariots, and infantry—into Kāsi to attack Pasenadi. Pasenadi marches out to defend his land, loses the battle, and retreats to his capital at Sāvatthī. When monks report this news, the Buddha points out a quiet irony: Ajātasattu keeps bad friends while Pasenadi keeps good ones, yet tonight Pasenadi will sleep poorly in defeat.\n\nThe Buddha captures the cost of warfare in a crisp verse. Victory breeds fresh enmity, and the defeated lie awake in misery. Only the peaceful person sleeps at ease, having stepped away from both victory and defeat.\n\nIn Battle 2 (SN 3.15), Ajātasattu attacks Kāsi a second time with his four-division army. This time Pasenadi wins and captures Ajātasattu alive. Rather than executing him, Pasenadi reflects that even though his nephew betrayed him unprovoked, he is still family. Having defeated Ajātasattu’s entire force, Pasenadi spares his life and lets him go.\n\nWhen monks tell the Buddha what happened, he explains how harmful actions recoil in verse. A person goes on plundering as long as it works, until others turn around and plunder them. A fool thinks they stand on solid ground while their bad deed has not yet ripened, but once it ripens, they fall into suffering. A killer creates a killer, a conqueror creates a conqueror, an abuser creates abuse, and a bully creates a bully—so as deeds unfold, the plunderer is plundered.\n\nIn A Daughter (SN 3.16), King Pasenadi is sitting with the Buddha when a messenger whispers that Queen Mallikā has given birth to a daughter. The king looks disappointed, hoping for a male heir. Seeing his reaction, the Buddha challenges that bias directly: some women are better than men, O ruler of the people. A wise, virtuous woman who respects her mother-in-law and cares for her household may one day bear a son who becomes a hero and rules the realm.\n\nIn Diligence (SN 3.17), Pasenadi asks if there is one single quality that secures benefits for both this life and lives to come. The Buddha answers yes: diligence (appamāda), or steady, careful effort. Just as the footprints of all walking creatures fit inside an elephant’s footprint—the largest footprint of all—diligence holds and supports every wholesome quality. In verse, the Buddha adds that anyone who wishes for long life, beauty, health, heaven, and a good birth should practice diligence in making merit (puñña), because an attentive, diligent person secures welfare both now and in the future.",
+  "keyTerms": [
+    {
+      "term": "Appamāda (Diligence)",
+      "meaning": "Steady, careful, and heedful effort in wholesome actions; the Buddha calls it the one quality that secures both present and future welfare."
+    },
+    {
+      "term": "Kamma (Action and Result)",
+      "meaning": "Intentional deeds that ripen over time; harmful deeds like killing or bullying eventually rebound on the person who commits them."
+    },
+    {
+      "term": "Puñña (Merit)",
+      "meaning": "Wholesome, generous, and ethical actions that bring inner peace now and favorable results in future lives."
+    },
+    {
+      "term": "Upasama (Peacefulness)",
+      "meaning": "Inner calm that comes from letting go of the cycle of victory and defeat, allowing a person to sleep at ease."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prosochē (continuous attention)",
+      "relation": "Both Stoic prosochē and Buddhist appamāda treat constant, watchful diligence as the foundation of every good habit and ethical choice."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Ahiṃsā (non-harming)",
+      "relation": "Yoga’s first restraint agrees with the Buddha’s verse on war: violence and conquest always breed counter-violence, while non-harming brings peace."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Indifference to winning and losing",
+      "relation": "Just as Epictetus teaches that peace lies outside external wins or losses, the Buddha says the peaceful sleep well by leaving victory and defeat behind."
+    }
+  ],
+  "keyTakeaway": "Violence and conquest only breed future harm, while steady diligence—like an elephant’s footprint—supports every benefit in this life and the next.",
+  "diagram": {
+    "type": "cycle",
+    "title": "How Harm Recoils vs. Letting Go (SN 3.14–3.15)",
+    "nodes": [
+      {
+        "label": "Aggression & Plunder",
+        "sublabel": "Fool feels safe before deeds ripen"
+      },
+      {
+        "label": "Victory or Defeat",
+        "sublabel": "Winner breeds enmity; loser sleeps poorly"
+      },
+      {
+        "label": "Deeds Ripen",
+        "sublabel": "Killer meets killer; plunderer is plundered"
+      },
+      {
+        "label": "Peaceful Exit",
+        "sublabel": "Leave victory and defeat behind; sleep at ease"
+      }
+    ]
+  }
+}

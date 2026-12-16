@@ -1,0 +1,74 @@
+{
+  "id": "ch-02",
+  "order": 2,
+  "headline": "What to Cut and How to Stay Awake",
+  "sectionScope": "SN 1.5 – SN 1.8 (Devatā Saṃyutta: Cut How Many?, Awake, Undeciphered, Very Confused)",
+  "content": "In the fifth discourse (Katichinda Sutta, Cut How Many?), a deity visits the Buddha at Sāvatthī and asks a riddle built around numbers. How many things must a monk cut off, how many must they drop, how many more must they develop, and how many chains (saṅga, inner bonds) must they slip to cross the flood? The Buddha answers in the same compact style: cut five, drop five, develop five more, and slip five chains.\n\nThe text itself leaves the numbers unexplained, so the Pāli commentary (Sāratthappakāsinī) unpacks them using the core map of Buddhist training. The five to cut are the five lower fetters (orambhāgiya-saṃyojana, deep habits that tie us to the sensory world): belief in a fixed self, skeptical doubt, clinging to rituals as ends in themselves, sensual desire, and ill will. Cutting these breaks the strongest pull toward ordinary suffering.\n\nThe five to drop are the five higher fetters (uddhambhāgiya-saṃyojana, subtler attachments that remain even in deep meditation): craving for fine-material states, craving for formless states, conceit, restlessness, and ignorance (avijjā, not seeing reality clearly). Next, the five to develop are the five spiritual faculties (indriya, inner strengths): confidence (saddhā), energy (viriya), mindfulness (sati), concentration (samādhi), and wisdom (paññā). Finally, the five chains to slip are greed, hatred, delusion, conceit, and wrong views.\n\nIn the sixth discourse (Jāgara Sutta, Awake), a deity asks another numerical riddle about sleep and cleanliness. How many things sleep while others wake, how many wake while others sleep, by how many do you gather dust, and by how many are you cleansed? The Buddha replies with the same pattern: five sleep among the waking, five wake among the sleeping, by five you gather dust, and by five you are cleansed.\n\nAccording to the Pāli commentary, the five that sleep and gather dust are the five hindrances (nīvaraṇa, mental clouds that block clear seeing): sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt. Even when your body is wide awake, these five habits put wisdom to sleep and coat the mind in dust. The five that stay awake and cleanse the mind are the five spiritual faculties: confidence, energy, mindfulness, concentration, and wisdom.\n\nIn practical terms, staying awake means watching the mind closely in open first-person awareness. When a hindrance like restlessness or ill will appears, you notice it clearly without identifying with it or feeding it. Then you gently lean back into steady mindfulness and clear investigation until the dust settles.\n\nIn the seventh discourse (Appaṭividita Sutta, Undeciphered), a deity warns that people who have not deciphered the teachings (dhamma, the truth of how suffering arises and ends) can easily be led astray by other doctrines. Such people remain spiritually asleep, and the deity says it is time for them to wake up. The Buddha answers that those who have well deciphered the teachings cannot be misled by others; they have woken up, they rightly know, and they walk smoothly even on rough ground.\n\nThe eighth discourse (Susammuttha Sutta, Very Confused) repeats this exact exchange with one key shift. The deity warns about those who are very confused about the teachings, while the Buddha describes those who are unconfused. Taken together, SN 1.5 through SN 1.8 show that spiritual wakefulness is not a vague mood: it comes from cutting inner fetters, replacing sleepy hindrances with active mental strengths, and understanding the truth clearly enough to walk steadily through life's rough places.",
+  "keyTerms": [
+    {
+      "term": "Nīvaraṇa (Five Hindrances)",
+      "meaning": "Sensual desire, ill will, sloth and torpor, restlessness and worry, and doubt—five clouds that put clear awareness to sleep."
+    },
+    {
+      "term": "Indriya (Five Spiritual Faculties)",
+      "meaning": "Confidence, energy, mindfulness, concentration, and wisdom—five inner powers that wake up and purify the mind."
+    },
+    {
+      "term": "Saṃyojana (Fetters)",
+      "meaning": "Ten inner chains (five lower and five higher) that bind the mind to craving, conceit, and repeated suffering."
+    },
+    {
+      "term": "Avijjā (Ignorance)",
+      "meaning": "Not seeing reality as it actually is, especially missing impermanence and how clinging creates suffering."
+    },
+    {
+      "term": "Dhamma (Teachings / Truth)",
+      "meaning": "Both the Buddha's practical instructions and the underlying law of how suffering arises and ends."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Citta-Vṛtti and the Kleshas (Mental Afflictions)",
+      "relation": "Both traditions list specific mental obstacles—like doubt, lethargy, and craving—that cloud awareness and must be cleared through steady mindfulness and concentration."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Prosochē (Watchful Attention)",
+      "relation": "Like the five spiritual faculties keeping watch while others sleep, Stoic attention guards the mind against confused impressions so one is not swept away by bad doctrines or impulses."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Malas (Impurities) vs. Clarity",
+      "relation": "Gathering dust through the five hindrances echoes the concept of mental impurities obscuring natural clarity, though Buddhism removes them by cultivating faculties and cutting fetters."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Inner Discipline Before Subtle Work",
+      "relation": "Both streams agree that confusion and unexamined habits make a practitioner easy to mislead, requiring clear, grounded discernment before walking rough terrain."
+    }
+  ],
+  "keyTakeaway": "Waking up spiritually means cutting inner fetters, clearing the five sleepy hindrances with the five spiritual faculties, and knowing the truth clearly enough to walk smoothly over rough ground.",
+  "diagram": {
+    "type": "flow",
+    "title": "From Spiritual Sleep to Walking Smoothly",
+    "nodes": [
+      {
+        "label": "Spot the Five Hindrances",
+        "sublabel": "Notice desire, ill will, dullness, restlessness, and doubt"
+      },
+      {
+        "label": "Develop the Five Faculties",
+        "sublabel": "Cultivate confidence, energy, mindfulness, concentration, wisdom"
+      },
+      {
+        "label": "Cut Fetters & Confusion",
+        "sublabel": "Let go of lower and higher bonds; decipher the teachings"
+      },
+      {
+        "label": "Walk Smoothly in the Rough",
+        "sublabel": "Stay awake, unconfused, and steady amid life's challenges"
+      }
+    ]
+  }
+}

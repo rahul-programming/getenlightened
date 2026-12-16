@@ -1,0 +1,69 @@
+{
+  "id": "ch-08",
+  "order": 8,
+  "headline": "Virtuous Deeds and Overcoming Stinginess",
+  "sectionScope": "SN 1.29 – SN 1.32 (Devatā Saṃyutta: Four Wheels, Antelope Calves, Virtuous, Stinginess)",
+  "content": "These four discourses shift from inner awakening to practical ethics and sense restraint. They show how craving traps the body and mind, and how good company and non-violent generosity lead to lasting peace.\n\nIn SN 1.29 (Four Wheels), a deity describes the human body as a troubled cart. It has four wheels—traditionally the four postures of walking, standing, sitting, and lying down—and nine doors, the nine openings of the body. Stuffed full of impurities, bound with greed, and born from a bog of desire, how can anyone keep going safely? The Buddha replies that you must cut the strap and harness of wicked desire and greed, and pluck out craving (*taṇhā*) root and all.\n\nIn SN 1.30 (Antelope Calves), a deity praises the Buddha's simple, disciplined life. Lean with slender calves like an antelope, eating little, and wandering alone like a lion, the Buddha has no concern for sensual pleasures. The deity asks how one is released from all suffering (*dukkha*). The Buddha answers directly: the world has five kinds of sensual stimulation—sights, sounds, smells, tastes, and touches—and the mind (*mano*) is the sixth. When you discard desire (*chanda*) for all six, you are released from all suffering.\n\nIn SN 1.31 (Virtuous), a group of radiant deities visits the Buddha late at night at Jeta's Grove near Sāvatthī. Six deities each speak a verse praising good company: \"Associate only with the virtuous! Try to get close to the virtuous! Understanding the true teaching (*saddhamma*) of the good...\" Each deity names a different benefit. Things get better rather than worse, wisdom (*paññā*) is gained from no other source, and you do not grieve among the grieving. You also shine among your relatives, go to a good destination after death, and live happily.\n\nWhen another deity asks who spoke best, the Buddha says they all spoke well in their own way. Then he gives the highest result: by associating with the virtuous and understanding their true teaching, you are released from all suffering. Delighted, the deities bow, walk respectfully around him, and vanish.\n\nIn SN 1.32 (Stinginess), the same radiant deities return to Jeta's Grove to discuss generosity (*dāna*). The first deity notes that people fail to give because of stinginess (*macchariya*) and negligence (*pamāda*, carelessness). A smart person who wants merit (*puñña*, wholesome karmic fruit) chooses to give.\n\nThe second deity warns that a miser who hoards out of fear brings about the very lack they dread. Hunger and thirst end up hurting that fool in this world and the next. Dispelling stinginess removes a stain, and good deeds support beings in the next world.\n\nThe third deity points out an ancient truth: those who share do not truly die among the dead. Like fellow travelers on a road, some people with very little are glad to share, while some with great wealth refuse to give. An offering given from little is multiplied a thousand times. The fourth deity adds that giving what is hard to give is difficult for the wicked, so the virtuous and the wicked head to different destinations after death—heaven or hell.\n\nFinally, the Buddha offers a sharper standard than mere ritual size. A hundred thousand people making a thousand grand sacrifices are not worth a fraction of one moral person who lives rightly, wanders for gleanings, or supports their partner with what little they have. When a deity asks why, the Buddha explains that some grand offerings are built on immorality—slaying, killing, and tormenting others. A tearful, violent offering can never equal the quiet gift of a moral heart, where noticing thoughts come and go without identifying with greed allows true kindness to flow.",
+  "keyTerms": [
+    {
+      "term": "Mano (Mind)",
+      "meaning": "The sixth sense base in Buddhist teaching, alongside eye, ear, nose, tongue, and body."
+    },
+    {
+      "term": "Saddhamma (True teaching)",
+      "meaning": "The authentic path of ethics, mental clarity, and wisdom practiced by virtuous people."
+    },
+    {
+      "term": "Dāna (Generosity)",
+      "meaning": "The willing act of giving and sharing without expecting personal gain or causing harm."
+    },
+    {
+      "term": "Macchariya (Stinginess)",
+      "meaning": "Fear-driven hoarding and unwillingness to share what one has with others."
+    },
+    {
+      "term": "Puñña (Merit)",
+      "meaning": "The wholesome inner quality and positive future result created by ethical, generous actions."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Pratyāhāra (Sense withdrawal) & Aparigraha (Non-hoarding)",
+      "relation": "Just as SN 1.30 teaches letting go of desire for the six senses and SN 1.32 rejects stinginess, Yoga trains sense restraint and non-grasping."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Virtuous companionship",
+      "relation": "Like the deities in SN 1.31, Stoics emphasize keeping company with wise and moral people because character is shaped by those around us."
+    },
+    {
+      "stream": "Buddhism",
+      "concept": "Ahiṃsā (Non-harming) in ethics",
+      "relation": "SN 1.32 places moral purity above ritual scale, showing that any offering rooted in violence loses its spiritual worth."
+    }
+  ],
+  "keyTakeaway": "Freedom from suffering comes from plucking out craving at the six sense doors, keeping virtuous company, and giving peacefully without harm.",
+  "diagram": {
+    "type": "flow",
+    "title": "Path from Stinginess and Craving to Release",
+    "nodes": [
+      {
+        "label": "Cut Craving at the Six Senses",
+        "sublabel": "Discard desire for sights, sounds, smells, tastes, touches, and mind (SN 1.29–1.30)"
+      },
+      {
+        "label": "Keep Virtuous Company",
+        "sublabel": "Learn the true teaching from moral, wise people (SN 1.31)"
+      },
+      {
+        "label": "Give Without Violence",
+        "sublabel": "Overcome stinginess with peaceful, ethical generosity (SN 1.32)"
+      },
+      {
+        "label": "Release from Suffering",
+        "sublabel": "Live happily here and move beyond all dukkha"
+      }
+    ]
+  }
+}

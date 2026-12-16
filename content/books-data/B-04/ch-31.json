@@ -1,0 +1,74 @@
+{
+  "id": "ch-31",
+  "order": 31,
+  "headline": "Shackles, Ascetics, Five Kings, and Moderation",
+  "sectionScope": "SN 3.10 – SN 3.13 (Kosala Saṃyutta: Shackles, Seven Matted-Hair Ascetics, Five Kings, A Bucketful of Rice)",
+  "content": "In the Kosala Saṃyutta, the Buddha uses everyday scenes from King Pasenadi’s court to show where bondage and freedom truly live. The first discourse, Shackles (SN 3.10), begins with monks returning from almsround in Sāvatthī. They report that King Pasenadi has bound a large crowd of prisoners in ropes, wooden manacles, and iron chains. The Buddha responds in verse that the wise do not call iron, wood, or rope the strongest shackle.\n\nThe truly strong shackle is inner clinging. It is obsession with jeweled earrings and anxious attachment to partners and children. This inner bond drags an indulgent person down and is hard to break. Those who see clearly cut this inner shackle too and go forth without worry, letting go of sensual craving.\n\nThe second discourse, Seven Matted-Hair Ascetics (SN 3.11), warns against judging spiritual depth by outer appearance. One late afternoon at the Eastern Monastery near Sāvatthī, the Buddha sits outside the gate with King Pasenadi. Groups of seven matted-hair ascetics, Jains, naked ascetics, one-cloth ascetics, and wanderers walk past with hairy bodies, long nails, and shoulder-pole packs. Pasenadi rises, kneels on one knee, raises joined palms, and announces his royal name three times before telling the Buddha these must be perfected ones.\n\nThe Buddha gently corrects the king. Someone living at home in luxury—wearing Kāsi sandalwood, garlands, and perfume, and handling gold—cannot easily spot who is perfected. Instead, the Buddha lays out four clear tests of character. Ethics (sīla) are known by living with a person, purity (soceyya) by dealing with them, resilience (thāma) in times of trouble, and wisdom (paññā) through discussion.\n\nEach of these four tests takes a long time. You cannot pass judgment casually, while distracted, or without discernment. Pasenadi is amazed and reveals a secret: those ‘ascetics’ are actually his undercover spies returning from the countryside. Soon they will wash off the dust, trim their hair and beards, dress in white, and enjoy sensual pleasures. The Buddha closes with a sharp verse: undisciplined people often wear a disciplined disguise, like a clay earring or a copper coin plated in gold—bright outside, hollow within.\n\nThe third discourse, Five Kings (SN 3.12), turns to the nature of sensory pleasure. Pasenadi and four allied kings are enjoying the five strands of sensual stimulation (kāmaguṇa): sights, sounds, smells, tastes, and touches. They argue over which sense brings the greatest pleasure, each defending a different one. Unable to settle the debate, they bring the question to the Buddha.\n\nThe Buddha explains that no single sense object is supreme for everyone. What counts as ‘best’ depends on what is most agreeable to a given person at a given moment. The very same sight, sound, smell, taste, or touch that delights one person can annoy another. When you are content with a particular sight or touch and want nothing finer, that object feels supreme to you.\n\nInspired by this clear answer, the lay follower Candanaṅgalika rises from the assembly and asks permission to speak. He praises the Buddha in verse as Aṅgīrasa, shining like a fragrant pink lotus at daybreak and bright as the sun. Moved by his verse, the five kings drape Candanaṅgalika in five upper robes, and he immediately offers those robes to the Buddha.\n\nThe fourth discourse, A Bucketful of Rice (SN 3.13), shows mindfulness applied to daily health. King Pasenadi used to eat boiled rice by the bucketful and then visit the Buddha huffing and puffing. Noticing the king’s heavy breathing, the Buddha speaks a simple verse: when a person stays mindful (sati) and knows moderation in eating, discomfort fades, and they age slowly, protecting their life.\n\nPasenadi hires the young student Sudassana, standing behind him, to memorize the verse and recite it at every meal. Slowly, the king cuts his portions down until he eats at most one cup of rice. His body slims down, and as he strokes his limbs in relief, he celebrates the Buddha’s compassion. The teaching has helped him in two ways at once: bringing physical ease in this life and steady mindfulness for lives to come.",
+  "keyTerms": [
+    {
+      "term": "Bandhana (Shackle)",
+      "meaning": "A bond that traps a person; the Buddha contrasts outer chains of iron or rope with the stronger inner bond of craving for wealth and family."
+    },
+    {
+      "term": "Sīla (Ethics)",
+      "meaning": "Moral conduct and restraint in body and speech, which the Buddha says can only be known by living closely with someone over a long time."
+    },
+    {
+      "term": "Kāmaguṇa (Five Strands of Sensual Pleasure)",
+      "meaning": "The five kinds of pleasant sense experience—sights, sounds, smells, tastes, and touches—whose appeal varies from person to person."
+    },
+    {
+      "term": "Sati (Mindfulness)",
+      "meaning": "Steady, clear awareness in the present moment, such as noticing when you have eaten enough rather than eating to excess."
+    },
+    {
+      "term": "Paññā (Wisdom)",
+      "meaning": "Clear discernment that sees beneath surface appearances and understands how craving and moderation shape well-being."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Inner freedom vs. external chains",
+      "relation": "Both Epictetus and the Buddha teach that physical chains cannot enslave a free mind, whereas attachment to possessions and status creates real bondage."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Mitāhāra (moderation in eating)",
+      "relation": "Like the Buddha’s advice to Pasenadi, Yoga texts teach balanced, mindful eating so the body stays light and alert rather than sluggish."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Testing character over time",
+      "relation": "Seneca and Marcus Aurelius agree with the Buddha’s four tests: outward robes or titles prove nothing compared to conduct under hardship."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Subjective experience of sense objects",
+      "relation": "Both traditions note that beauty or pleasure is not fixed inside an object alone; it arises in how a particular perceiver relates to it."
+    }
+  ],
+  "keyTakeaway": "True freedom and well-being come not from outer appearances or chasing sense objects, but from cutting inner clinging, testing character patiently, and practicing mindful moderation.",
+  "diagram": {
+    "type": "matrix",
+    "title": "The Buddha's Four Tests of Character (SN 3.11)",
+    "quadrants": [
+      {
+        "title": "Ethics (Sīla)",
+        "description": "Known by living together over a long time, with steady attention and wisdom."
+      },
+      {
+        "title": "Purity (Soceyya)",
+        "description": "Known through honest, day-to-day dealings rather than brief impressions."
+      },
+      {
+        "title": "Resilience (Thāma)",
+        "description": "Known in times of trouble, when pressure reveals inner steadiness."
+      },
+      {
+        "title": "Wisdom (Paññā)",
+        "description": "Known through careful discussion that tests clarity and understanding."
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ch-37",
+  "order": 37,
+  "headline": "Short Lifespans, Falling Boulders, and the Lion's Roar",
+  "sectionScope": "SN 4.9 – SN 4.12 (Māra Saṃyutta: Lifespan 1–2, Boulders, Lion)",
+  "content": "In SN 4.9, the Buddha speaks to the mendicants (monks living on alms) in the Bamboo Grove near Rājagaha. He states a plain fact: human life is short. Everyone who is born will die, and a long life is only around a hundred years. Because we are headed for future lives, he urges them to do what is skillful (actions that lead away from harm) and practice the spiritual life now.\n\nMāra, the tempter who represents death and delusion, tries to dull this sense of urgency. He tells the Buddha in verse that human life is long and should not be scorned. He urges living carelessly, like a nursing baby, as if death is far away. The Buddha answers that a wise person does not cling to this brief lifespan. Instead, one should practice as urgently as if one's head were on fire, because death comes for everyone.\n\nIn SN 4.10, at the same grove, the Buddha repeats his warning about our short lifespan. Māra returns with a smoother illusion. He says days and nights do not rush past, and life is not cut short. He compares mortal life to a chariot's rim rolling steadily around its hub, as though time simply circles back.\n\nThe Buddha breaks that illusion with a sharper image. Days and nights do rush by, and life is cut short. Mortal life wastes away like water drying up in tiny streams. Seeing that the Buddha knows his trick, Māra vanishes, miserable and sad.\n\nIn SN 4.11, the scene shifts from illusion to raw fear. The Buddha is meditating in the open at night on Vulture's Peak Mountain while a gentle rain falls. Wanting to trigger fear, terror, and goosebumps, Māra smashes huge boulders right beside him. The Buddha remains unmoved and says that even if Māra shakes the entire mountain, those who are rightly released and awakened stay unshaken.\n\nIn SN 4.12, at Jeta's Grove in Sāvatthī, the Buddha teaches the Dhamma (his path of truth) to a large crowd. Māra tries to confuse the listeners and rattle the teacher. He mocks the Buddha for roaring like a lion so confidently, warning that someone will wrestle him down. The Buddha replies that great heroes roar with confidence in assemblies because the Realized One (Tathāgata, one who has realized truth) has gained inner power and crossed over clinging to the world.",
+  "keyTerms": [
+    {
+      "term": "Māra",
+      "meaning": "The tempter and personification of death, craving, and delusion who tries to distract practitioners from awakening."
+    },
+    {
+      "term": "Mendicant (Bhikkhu)",
+      "meaning": "A Buddhist monk who lives on alms and devotes his life to training the mind and ending suffering."
+    },
+    {
+      "term": "Skillful (Kusala)",
+      "meaning": "Thoughts, words, and actions rooted in clarity and non-harming that lead away from suffering."
+    },
+    {
+      "term": "Dhamma",
+      "meaning": "The Buddha's teaching and the true nature of reality."
+    },
+    {
+      "term": "Realized One (Tathāgata)",
+      "meaning": "A title the Buddha uses for himself, meaning one who has realized the truth and crossed beyond clinging."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Memento mori (remembering death)",
+      "relation": "Like the Buddha urging monks to live as if their head were on fire, Stoics reflect on mortality to strip away trivial delay and act with urgency."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Abhiniveśa (fear of death and clinging to life)",
+      "relation": "Patañjali identifies clinging to bodily existence as a deep root affliction, matching Māra's attempt to lull people into feeling safe or terrify them with falling boulders."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Unshaken awareness",
+      "relation": "Just as the awakened mind stays steady even if Vulture's Peak trembles, Kashmir Shaivism points to pure awareness remaining undisturbed beneath shifting outer events."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Fearlessness in solitude",
+      "relation": "Meditating alone in the dark rain parallels tantric practices in wild places, where fear is met directly rather than avoided."
+    }
+  ],
+  "keyTakeaway": "Because human life drains away like a tiny stream, an awakened mind acts with urgency and remains unshaken by fear, complacency, or doubt.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Māra's Illusions vs. The Awakened Response",
+    "comparison": {
+      "sideA": {
+        "title": "Māra's Tactics",
+        "items": [
+          "Claims life is long and urges carefree living",
+          "Compares life to a chariot wheel rolling endlessly",
+          "Crushes boulders in the dark to spark terror",
+          "Challenges the Buddha's confidence before the crowd"
+        ]
+      },
+      "sideB": {
+        "title": "The Buddha's Response",
+        "items": [
+          "Lives as urgently as if the head were on fire",
+          "Sees life drying up like water in tiny streams",
+          "Rests unshaken even if the mountain shakes",
+          "Teaches fearlessly having crossed over clinging"
+        ]
+      }
+    }
+  }
+}

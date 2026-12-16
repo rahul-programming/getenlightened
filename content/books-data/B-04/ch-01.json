@@ -1,0 +1,74 @@
+{
+  "id": "ch-01",
+  "order": 1,
+  "headline": "Crossing the Flood Without Standing or Swimming",
+  "sectionScope": "SN 1.1 – SN 1.4 (Devatā Saṃyutta: Crossing the Flood, Liberation, Led On, Time Flies)",
+  "content": "Late one night at Jeta's Grove in Sāvatthī, a radiant deity (devatā, a celestial being) visits the Buddha and lights up the whole monastery. The deity asks a direct question: how did you cross the flood (ogha, the overwhelming current of craving, ignorance, and suffering)? The Buddha answers with a riddle. He says he crossed the flood neither by standing still nor by swimming.\n\nPuzzled, the deity asks how anyone could cross a flood that way. The Buddha explains that whenever he stood still, he sank under, and whenever he swam, he was swept away. In the Pāli commentary (Sāratthappakāsinī), standing still means settling into fixed views, dullness, or complacency. Swimming means straining with restless craving and ego-driven effort to force an outcome.\n\nHearing this, the deity honors the Buddha as a fully quenched sage (brāhmaṇa, here meaning one who has let go of all mental defilements). In open first-person awareness, this middle way means noticing thoughts, urges, and fears come and go without clinging to them or fighting them. You neither sink into passive habits nor get swept away by anxious striving.\n\nIn the second discourse (Nimokkha Sutta, Liberation), another deity visits late at night and asks if the Buddha knows the liberation, emancipation, and seclusion of sentient beings. The Buddha says that he does. He explains that freedom comes through three linked cessations: ending relish (nandi, eager delight) for rebirth, finishing perception (saññā, how the mind labels experience) and consciousness (viññāṇa, moment-to-moment knowing), and completely stilling feelings (vedanā, pleasant, unpleasant, and neutral sensations).\n\nIn lived practice, this stilling begins by watching how the mind reacts to everyday sensations. When a pleasant or unpleasant feeling arises, a practitioner observes it clearly in open awareness without adding eager delight or resistance. When that fuel of relish and clinging drops away, the cycle of suffering stops and the mind rests in peace.\n\nIn the third discourse (Upanīya Sutta, Led On), a deity reflects on how short human life is and how quickly it is led toward old age. Seeing no shelter from aging and death, the deity gives conventional religious advice: do good deeds that bring you joy. In the ancient worldview, good deeds earn merit (puñña, wholesome karmic credit) that leads to pleasant future lives.\n\nThe Buddha repeats the deity's first three lines about short life, old age, and the danger of death, then changes the final line. Instead of chasing joyful rewards, a seeker of peace drops the world's bait (āmisa, sensory pleasures, wealth, and praise that hook the mind). Good deeds are helpful, yet lasting freedom requires letting go of the bait that keeps us tied to rebirth.\n\nIn the fourth discourse (Accenti Sutta, Time Flies), a deity remarks that time flies, nights pass by, and the stages of life leave us one by one. Again, the deity advises doing good deeds for joy, and again the Buddha points to dropping the world's bait. Together, these four discourses show that liberation is not found by standing in complacency, swimming in desire, or chasing pleasant rewards, but by seeing impermanence clearly and letting go.",
+  "keyTerms": [
+    {
+      "term": "Ogha (Flood)",
+      "meaning": "The powerful current of craving, ignorance, and clinging that sweeps beings through repeated suffering."
+    },
+    {
+      "term": "Nandi (Relish)",
+      "meaning": "Eager delight or mental hooking onto pleasant experiences, which fuels future craving and rebirth."
+    },
+    {
+      "term": "Vedanā (Feelings)",
+      "meaning": "The immediate pleasant, unpleasant, or neutral tone felt in body and mind whenever contact occurs."
+    },
+    {
+      "term": "Āmisa (World's Bait)",
+      "meaning": "Sensory pleasures, possessions, and worldly praise that lure the mind back into attachment."
+    },
+    {
+      "term": "Devatā (Deity)",
+      "meaning": "A celestial being who visits the Buddha at night in these discourses to ask spiritual questions."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Memento Mori and Non-Attachment to Externals",
+      "relation": "Both SN 1.3–1.4 and Stoicism use the shortness of life and certainty of death to urge letting go of external lures, though Buddhism aims at ending rebirth altogether."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Vairāgya (Dispassion) and Abhyāsa (Steady Practice)",
+      "relation": "Crossing without standing or swimming parallels Yoga's balance between steady effort and dispassion, avoiding both laziness and frantic attachment to results."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Unclinging Witnessing",
+      "relation": "Both traditions point to resting in open awareness without grabbing onto passing sensations, though Kashmir Shaivism frames this as recognizing universal consciousness rather than cessation."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Seeing Through Sensory Bait",
+      "relation": "Early Buddhism advises dropping the world's bait completely, whereas Tantra later works to transform desire itself into an object of clear awareness."
+    }
+  ],
+  "keyTakeaway": "Freedom from suffering comes neither from sinking into complacency nor from straining after desire, but from dropping the world's bait and letting feelings and clinging still.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Crossing the Flood: Two Traps vs. The Middle Way",
+    "comparison": {
+      "sideA": {
+        "title": "The Two Traps",
+        "items": [
+          "Standing still: clinging to views, comfort, and dullness (you sink under)",
+          "Swimming hard: anxious striving and craving for rewards (you get swept away)",
+          "Taking the world's bait: chasing pleasant sensations and praise"
+        ]
+      },
+      "sideB": {
+        "title": "The Buddha's Middle Way",
+        "items": [
+          "Neither halting nor straining in open awareness",
+          "Dropping relish (nandi) as feelings arise and pass",
+          "Dropping the world's bait to find lasting peace"
+        ]
+      }
+    }
+  }
+}

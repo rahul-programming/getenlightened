@@ -1,0 +1,76 @@
+{
+  "id": "ch-03",
+  "order": 3,
+  "headline": "Conceit, Forest Peace, and True Delight",
+  "sectionScope": "SN 1.9 – SN 1.12 (Devatā Saṃyutta: Fond of Conceit, Wilderness, The Garden of Delight, Delight)",
+  "content": "In SN 1.9, a devatā (a celestial being or deity) approaches the Buddha at Sāvatthī and speaks in verse. The deity warns that anyone fond of māna (conceit or prideful self-importance) cannot be tamed. No true sage lacks samādhi (steady, collected mental stillness). Living carelessly alone in the wilderness, a proud person cannot cross beyond Death's dominion.\n\nThe Buddha agrees on the danger of pride and points to the way out. Someone who gives up conceit becomes serene within. With a good heart and a mind free everywhere, they live diligently in the wilderness. By staying alert rather than careless, they cross beyond Death's dominion.\n\nIn SN 1.10, another deity visits Sāvatthī with a practical question about forest practitioners. These peaceful meditators live in the wilderness and eat only one meal a day. Yet their complexion looks bright and clear. The deity asks why they look so healthy.\n\nThe Buddha explains that their outward glow reflects their inner freedom. They do not grieve over the past, and they do not pray or long for the future. They simply feed on whatever comes that day. Because they rest in open first-person awareness of the present, their bodies and faces stay clear.\n\nThe Buddha then contrasts them with foolish people. Fools constantly pray for the future and grieve over the past. Caught between regret and craving, they dry up from within. They wither away like a green reed that has been mowed down.\n\nIn SN 1.11, the Buddha tells the mendicants at Jeta's Grove a story about the Garden of Delight (Nandana). A deity of the Thirty-three realm was enjoying herself there, surrounded by nymphs and five kinds of heavenly sense pleasures. Thrilled by the luxury, she boasted that anyone who has not seen this garden does not know pleasure.\n\nAnother deity immediately corrected her with a famous saying of the perfected ones. All saṅkhārā (conditioned things that are put together) are marked by anicca (impermanence). Their very nature is to rise and fall. Having arisen, they cease, and their settling down into quiet peace is true bliss.\n\nIn SN 1.12, a deity at Sāvatthī praises worldly ties in verse. Children bring delight, and cattle also bring delight. In the deity's eyes, upadhi (attachments or things we cling to) are a person's source of joy. Without attachments, the deity claims, there is no delight at all.\n\nThe Buddha turns the verse upside down to show the hidden cost of clinging. Children bring sorrow, and cattle also bring sorrow. Because everything attached to us can change or be lost, attachments are a person's sorrow. Without attachments, there are no sorrows.",
+  "keyTerms": [
+    {
+      "term": "Māna",
+      "meaning": "Conceit or prideful self-comparison. It makes the mind untamable and blocks steady inner peace."
+    },
+    {
+      "term": "Samādhi",
+      "meaning": "Steady, collected mental stillness. A true sage cultivates this stillness rather than living carelessly."
+    },
+    {
+      "term": "Saṅkhārā",
+      "meaning": "Conditioned things that are put together from causes. Because they are constructed, they inevitably change and pass away."
+    },
+    {
+      "term": "Anicca",
+      "meaning": "Impermanence, the natural law that all conditioned things arise and cease. Seeing this clearly reveals that quiet settling is deeper bliss than sense pleasure."
+    },
+    {
+      "term": "Upadhi",
+      "meaning": "Attachments, possessions, or ties that we cling to as our own. What seems to bring delight through clinging ultimately brings sorrow."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Asmitā (ego-sense) and Vairāgya (non-attachment)",
+      "relation": "Both traditions teach that prideful self-clinging binds the mind, while steady dispassion brings inner peace and freedom from sorrow."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Present-moment acceptance",
+      "relation": "Like the forest practitioners in SN 1.10 who neither grieve the past nor crave the future, Stoicism trains the mind to meet today without regret or anxious longing."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Āṇava Mala (contraction of the small ego)",
+      "relation": "Similar to conceit (māna) in SN 1.9, Kashmir Shaivism sees ego-contraction as a veil that hides open, natural freedom."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Sensory enjoyment vs. impermanence",
+      "relation": "While Tantra works with sensory energy as a path, SN 1.11 warns that clinging to heavenly pleasures still leaves a person trapped in rising and falling conditions."
+    }
+  ],
+  "keyTakeaway": "True peace comes not from pride, heavenly pleasures, or worldly attachments, but from letting go of conceit, resting in the present moment, and seeing impermanence clearly.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Clinging vs. True Peace (SN 1.9 – SN 1.12)",
+    "comparison": {
+      "sideA": {
+        "title": "Clinging and Conceit",
+        "items": [
+          "Fond of conceit and careless in solitude",
+          "Grieving the past and praying for the future",
+          "Boasting over heavenly sense pleasures",
+          "Seeking delight in attachments like children and cattle"
+        ]
+      },
+      "sideB": {
+        "title": "Stillness and Freedom",
+        "items": [
+          "Giving up conceit and staying diligent",
+          "Receiving whatever comes today with a clear face",
+          "Seeing all conditioned things arise and cease",
+          "Releasing attachments to end sorrow"
+        ]
+      }
+    }
+  }
+}
