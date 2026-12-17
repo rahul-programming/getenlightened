@@ -1,0 +1,65 @@
+{
+  "id": "ch-01",
+  "order": 1,
+  "headline": "Setting the Stage and Mindful Eating",
+  "sectionScope": "Foreword (Jack Kornfield), Introduction, and Chapter I: Mindful Eating (King Pasenadi overeating, mindful tasting, sati as memory, Right View, practice suggestions)",
+  "content": "In the Foreword, meditation teacher Jack Kornfield praises Bhikkhu Anālayo's rare blend of deep meditation practice and careful scholarship. Anālayo reads the earliest Buddhist texts across ancient languages while testing every idea in silent retreat. Kornfield highlights the Buddha's skillful means, noting that he adapted his advice to each listener's need. Sometimes the Buddha urged fierce effort, while other times he taught ease, joy, or sober reflection on change. Mindfulness sits at the center of these teachings as a flexible medicine that now bridges early Buddhism and modern clinical care.\n\nIn the Introduction, Anālayo explains that this book brings early Buddhist teachings together with practical exercises for daily life. He challenges the common habit of treating mindfulness as a single isolated sitting technique. In early Buddhism, mindfulness is a lively, embodied way of remembering and clearly knowing present experience. It does not stand apart from ethics, compassion, and wisdom. Instead, it works alongside them to support both everyday well-being and deep freedom from suffering.\n\nChapter I opens with a vivid story from the Doṇapāka Sutta (Saṃyutta Nikāya 3.13) about King Pasenadi of Kosala. One day, the king eats an entire potful of rice and curries. He then visits the Buddha, panting heavily, bloated, and visibly uncomfortable. Rather than scolding the king for his lack of restraint, the Buddha responds with warmth and practical advice. He recites a short verse pointing out that people who stay constantly mindful know their measure with food. When they eat with awareness, their physical discomfort fades, they age slowly, and they guard their health.\n\nKing Pasenadi takes this lesson to heart right away. He hires a young assistant named Sudassana to learn the Buddha's verse by heart and recite it whenever the king is eating. Each time Pasenadi hears the reminder during a meal, he pauses and adjusts how much he takes. Over time, the king slims down, regains his physical ease, and returns to thank the Buddha. He rejoices that this simple practice brought him benefits both in this life and in the future.\n\nAnālayo draws an important lesson from King Pasenadi's story for modern readers. Using mindfulness for physical health, weight balance, and everyday habits is not a recent secular invention. Early Buddhist texts already valued mindful eating as a practical tool for bodily comfort and longevity. At the same time, this everyday use does not conflict with deeper spiritual aims. Rather, learning to notice hunger and fullness trains the same steady attention needed for inner liberation.\n\nTo explain how this works, Anālayo examines the Pāli word sati (mindfulness, which literally means memory or calling to mind). Many modern programs describe mindfulness only as passive, non-judgmental attention to the present moment. Anālayo shows that in early Buddhism, sati also means keeping helpful instructions in mind, just as Pasenadi remembered the verse at mealtime. Being mindful in the present also sharpens our memory, helping us recall experiences accurately later. Instead of fighting with memory, mindfulness makes memory clearer and more reliable.\n\nAnālayo also stresses that early Buddhism rarely treats awareness as morally neutral. On the Noble Eightfold Path, the goal is sammā-sati (Right Mindfulness, awareness guided toward freedom from harm and suffering). Right Mindfulness works hand in hand with sammā-diṭṭhi (Right View, a clear understanding of cause and effect and how suffering arises). Without Right View, a person could pay close attention while chasing greed or anger. Guided by Right View, open first-person awareness sees what brings ease and what brings distress, steering choices toward wisdom.\n\nChapter I translates these ideas into a concrete mindful eating exercise. Before taking a bite, pause and sit comfortably with an upright, relaxed posture. Look at the food on your plate and notice the body's actual level of hunger, rather than eating on autopilot. Take a small portion and bring it to your mouth without rushing toward the next bite. Once the food enters your mouth, keep your lips closed and refrain from swallowing right away.\n\nNext, chew slowly and bring full attention to the changing sensations on your tongue. Notice the temperature, texture, and flavors as they appear and gradually fade. Pay attention to the physical movement of the jaw and the urge to swallow too early. When the mind drifts into planning, judging, or craving more food, simply notice thoughts come and go without identifying with them. Gently return your attention to chewing, tasting, and sensing when the stomach feels comfortably satisfied, ending the meal before heaviness sets in.",
+  "keyTerms": [
+    {
+      "term": "Sati",
+      "meaning": "The Pāli word for mindfulness, literally meaning memory or calling to mind. It helps us remember wholesome teachings in the present and strengthens clear recall later."
+    },
+    {
+      "term": "Sammā-sati",
+      "meaning": "Right Mindfulness, the seventh factor of the Noble Eightfold Path. It is awareness guided toward letting go of greed, anger, and confusion."
+    },
+    {
+      "term": "Sammā-diṭṭhi",
+      "meaning": "Right View, a clear understanding of how actions have results and how suffering arises and ends. It gives direction and purpose to mindfulness practice."
+    },
+    {
+      "term": "Doṇapāka Sutta",
+      "meaning": "An early Buddhist discourse (Saṃyutta Nikāya 3.13) where the Buddha teaches King Pasenadi to practice mindfulness at meals to overcome overeating."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Stoicism",
+      "concept": "Prosochē (continuous moral attention)",
+      "relation": "Both sati guided by Right View and Stoic prosochē require remembering core principles in the middle of daily habits, rather than merely watching sensations passively."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Mitāhāra (moderation in diet)",
+      "relation": "Like the Buddha's advice to King Pasenadi, classical Yoga treats moderate, attentive eating as a basic support for bodily ease and clear meditation."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Camatkāra (savoring sensory wonder)",
+      "relation": "Both traditions value full, unhurried tasting of sensory experience, though early Buddhism uses mindful tasting to see impermanence and soften craving."
+    }
+  ],
+  "keyTakeaway": "Early Buddhist mindfulness combines present-moment clarity with active memory and Right View, turning even simple acts like eating into a path of health and insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "Mindful Eating Sequence",
+    "nodes": [
+      {
+        "label": "Pause and Sense Hunger",
+        "sublabel": "Notice body needs before lifting food"
+      },
+      {
+        "label": "Chew and Taste Slowly",
+        "sublabel": "Track changing flavors and textures"
+      },
+      {
+        "label": "Recall Moderation",
+        "sublabel": "Let sati remind you to stop in time"
+      },
+      {
+        "label": "Notice Wandering Mind",
+        "sublabel": "Release craving urges and return to body"
+      }
+    ]
+  }
+}

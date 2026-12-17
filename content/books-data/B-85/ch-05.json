@@ -1,0 +1,69 @@
+{
+  "id": "ch-05",
+  "order": 5,
+  "headline": "Focused Attention and Breath Meditation",
+  "sectionScope": "Chapter V: Mindfulness and Focused Attention (countering distraction, preliminaries to breath meditation, the sixteen steps of ānāpānasati, practice suggestions)",
+  "content": "Many people assume that mindfulness and laser-sharp concentration are the exact same thing. In Chapter V, Bhikkhu Anālayo explains how they differ and how they support one another. In the early discourses, sati (mindfulness) is a broad, receptive presence that remembers what is happening across the whole field of experience. By contrast, samādhi (focused concentration) gathers and narrows attention onto a single object so the mind grows steady and unified.\n\nEarly texts sometimes advise shifting from open mindfulness into dedicated concentration exercises when the mind feels scattered. Before you can settle onto the breath, however, you need practical ways to handle wandering thoughts. Anālayo draws on the Vitakkasaṇṭhāna Sutta (MN 20, the Discourse on the Removal of Distracting Thoughts), which offers five clear remedies for unwholesome or obsessive thinking. You can apply them step by step, moving from gentle methods to firmer ones only when needed.\n\nFirst, replace the distracting thought with a wholesome one, just as a skilled carpenter knocks out a coarse wooden peg using a finer peg. Second, reflect on the danger and stress that the distracting thought brings, which naturally weakens its appeal. Third, stop feeding the thought by turning attention away and ignoring it. Fourth, trace the cause and buildup of the thought to see how it started, much like slowing a fast run into a walk, then standing, then sitting down. Fifth, if gentle steps fail, clench the teeth, press the tongue to the palate, and firmly restrain the mind with sheer willpower until the storm passes.\n\nOnce distraction settles, you are ready for the preliminaries of ānāpānasati (mindfulness of breathing), taught in the Ānāpānasati Sutta (MN 118). Rather than forcing the breath or pinning attention to a tiny spot in a rigid way, the texts describe going to a quiet place, sitting cross-legged, keeping the upper body straight, and establishing mindfulness right in front of you. You begin by relaxing physical tension and taking a gentle, natural interest in the touch of breathing in and out.\n\nFrom this calm starting point, the Ānāpānasati Sutta unfolds sixteen steps grouped into four tetrads (sets of four). The first tetrad focuses on the body. In steps one and two, you simply know whether each in-breath and out-breath is long or short, without trying to change it. In step three, you widen awareness to experience the whole body while breathing, letting the breath feel spacious rather than tight. In step four, you gently calm bodily activity, allowing both the breath and physical tension to grow quiet and smooth.\n\nThe second tetrad turns toward vedanā (feeling tones, the pleasant, unpleasant, or neutral quality of experience). In step five, you notice pīti (joy or uplifted energy) as the mind settles into ease. In step six, you experience sukha (deep happiness or quiet contentment) that is calmer than excitement. In step seven, you become aware of mental formations—how feelings shape thoughts and reactions. In step eight, you calm those mental reactions so emotional ripples soften.\n\nThe third tetrad observes citta (the state of mind itself). In step nine, you clearly know the present state of mind—whether it is contracted, distracted, calm, or free. In step ten, you gladden a sluggish or dull mind by recalling inspiring qualities or brightening interest. In step eleven, you steady and concentrate the mind so it rests comfortably without wandering. In step twelve, you liberate the mind by noticing and letting go of clinging or subtle hindrances.\n\nThe fourth tetrad opens into dhammas (deep patterns of reality and insight). In step thirteen, you watch anicca (impermanence) directly as every breath, feeling, and thought rises and fades away. In step fourteen, you observe virāga (fading away or dispassion), as craving loses its grip on passing things. In step fifteen, you notice nirodha (cessation), the quiet ending of reactivity. In step sixteen, you practice paṭinissagga (relinquishment or letting go), resting in open, unforced freedom.\n\nAnālayo stresses that these sixteen steps are not a stressful checklist to rush through in one sitting. In practice, begin by sitting upright in a quiet spot, relaxing your shoulders, and feeling the natural rhythm of the breath at the nostrils, chest, or belly. Notice long breaths as long and short breaths as short, then let open first-person awareness expand to feel the entire body breathing. Whenever the mind wanders, gently use one of the five distraction remedies—such as shifting to a calmer focus or tracing how the thought arose—and return to the soothing rhythm of the breath.",
+  "keyTerms": [
+    {
+      "term": "Ānāpānasati",
+      "meaning": "Mindfulness of breathing, a sixteen-step practice that moves from bodily breath awareness to calm insight."
+    },
+    {
+      "term": "Samādhi",
+      "meaning": "Focused concentration, the mental stability that gathers and unifies attention on a chosen object."
+    },
+    {
+      "term": "Vitakkasaṇṭhāna",
+      "meaning": "Settling or removing distracting thoughts using five progressive methods, from replacing thoughts to firm restraint."
+    },
+    {
+      "term": "Pīti and Sukha",
+      "meaning": "Joy (uplifted interest) and happiness (quiet ease) that naturally arise as the breath and body calm down."
+    },
+    {
+      "term": "Paṭinissagga",
+      "meaning": "Relinquishment or deep letting go, the final step of breath meditation where clinging drops away."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Yoga",
+      "concept": "Prāṇāyāma and Dhāraṇā",
+      "relation": "Both traditions use breath and steady focus to quiet the mind. However, Yoga's prāṇāyāma often regulates and holds the breath deliberately, whereas Anālayo's ānāpānasati observes natural breathing without forcing it."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Redirecting unhelpful thoughts",
+      "relation": "The five methods of the Vitakkasaṇṭhāna Sutta resemble Stoic exercises for examining and replacing troubling impressions with sound reasoning before they grow into passions."
+    },
+    {
+      "stream": "Kashmir Shaivism",
+      "concept": "Vigyan Bhairava breath awareness",
+      "relation": "Both early Buddhism and Kashmir Shaivism use the subtle pauses and flow of the breath to quiet conceptual chatter, though Shaivism sees the breath as the pulse of divine consciousness while early Buddhism uses it to see impermanence."
+    }
+  ],
+  "keyTakeaway": "Breath meditation uses gentle preliminaries, practical remedies for distraction, and sixteen progressive steps to bridge calm focus with liberating insight.",
+  "diagram": {
+    "type": "flow",
+    "title": "The Four Tetrads of Ānāpānasati",
+    "nodes": [
+      {
+        "label": "1. Body (Steps 1–4)",
+        "sublabel": "Know long/short breath, feel whole body, calm bodily activity"
+      },
+      {
+        "label": "2. Feelings (Steps 5–8)",
+        "sublabel": "Sense joy and ease, notice mental reactions, calm the heart"
+      },
+      {
+        "label": "3. Mind (Steps 9–12)",
+        "sublabel": "Know mind states, gladden, steady, and free the mind"
+      },
+      {
+        "label": "4. Insights (Steps 13–16)",
+        "sublabel": "See impermanence, fading away, cessation, and letting go"
+      }
+    ]
+  }
+}
