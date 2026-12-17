@@ -1,0 +1,69 @@
+{
+  "id": "ch-03",
+  "order": 3,
+  "headline": "Variations and Adaptations Across Monastic Rule Codes",
+  "sectionScope": "Chapter I: The Recital of the Monastic Rules (Cross-Lineage Vinaya Parallels)",
+  "content": "If the Pātimokkha was chanted aloud every two weeks in front of the whole community, one might expect every Buddhist school to preserve the exact same number of rules. Yet when Bhikkhu Anālayo compares the surviving monastic codes across different lineages, he finds a striking surprise. The total number of rules for monks varies noticeably from one tradition to another. Looking closely at where those numbers match and where they drift apart reveals how a living oral tradition grew over time.\n\nToday, scholars can compare Pātimokkha codes preserved by six major early monastic schools across Asia. The Theravāda code, preserved in Pāli in Sri Lanka and Southeast Asia, counts 227 rules for monks. The Mahāsāṅghika code, preserved in Chinese and related Sanskrit fragments, counts roughly 218 rules depending on the branch. Moving to other traditions preserved in Chinese, the Dharmaguptaka code has 250 rules. The Mahīśāsaka code has 251 rules.\n\nFurther north, the Mūlasarvāstivāda code—preserved in Sanskrit, Tibetan, and Chinese—counts between 253 and 258 rules depending on the recension. The Sarvāstivāda code, preserved in Sanskrit and Chinese, reaches 263 rules. A similar spread appears in the nuns' codes, which range from 311 rules in Theravāda to 348 in Dharmaguptaka. At first glance, a jump from 218 rules to 263 rules for monks might look like the codes were freely rewritten. Anālayo shows that the truth is much more specific once we check each category of rules.\n\nAcross all surviving lineages, the major ethical rules match with remarkable precision. Every single tradition preserves the exact same 4 Pārājika rules (expulsion offenses) and the same 13 Saṅghādisesa rules (formal probation offenses). They also agree on the 2 Aniyata rules (undetermined cases), the 30 Nissaggiya Pācittiya rules (forfeiture offenses), and the 7 Adhikaraṇasamatha rules (dispute-settling steps). Even the large block of Pācittiya rules (minor confession offenses) stays very close across schools, ranging from 90 to 92 rules, while the Pāṭidesanīya rules stay at 4.\n\nWhere, then, do the extra thirty or forty rules come from? Almost all of the difference sits in the final training category called the Sekhiya rules (everyday etiquette and deportment, called Śaikṣa-dharmas in Sanskrit). The Mahāsāṅghika code has 67 Sekhiya rules, and the Theravāda code has 75. By contrast, the Dharmaguptaka code lists 100. The Mūlasarvāstivāda lists around 99 to 108 depending on the edition, and the Sarvāstivāda reaches 113.\n\nWhy did the Sekhiya rules expand so much while the major rules stayed fixed? These training rules cover ordinary daily manners. They explain how to wrap robes neatly, how to walk quietly in a village, how to accept alms food without spilling, and how to chew without making noise. As Buddhism spread across different regions of India with new climates, local customs, and larger monasteries, communities naturally added practical etiquette guidelines. Adding a polite table manner did not change the core moral path, so schools felt comfortable expanding that section.\n\nThe same pattern appears in how Vinaya texts handle regional climate and practical needs. In the broader Vinaya rules on clothing, footwear, and bathing, the Buddha allowed local adjustments when monks lived in colder, rockier, or wetter lands. What began as flexible guidance for real-world living could later be summarized into extra minor training items in one lineage while staying informal in another. Oral law responded to lived geography.\n\nAn early debate over minor rules also shaped how the codes were kept. In the Mahāparinibbāna-sutta (Dīgha Nikāya 16), the Buddha told Ānanda that after his passing the community could abolish the lesser and minor rules (khuddānukhuddakāni sikkhāpadāni) if it wished. At the First Council, however, the elders realized Ānanda had not asked which rules counted as minor. Rather than risk dropping an important guideline, they chose to keep every rule intact. That cautious decision protected the entire code, even as later generations still added new etiquette items.\n\nAnālayo also examines how oral storytellers explained the origin of each rule. In the Vinaya commentary called the Vibhaṅga (the detailed explanation paired with each rule), almost every rule is introduced by a story telling what went wrong and why the Buddha stepped in. A recurring cast of characters called the Group of Six monks (Chabbaggiya in Pāli) appears again and again in these origin stories. Whenever a rule was needed for bad table manners, sloppy robes, or rowdy behavior, the Group of Six often took the blame.\n\nIn oral transmission, recurring characters like the Group of Six worked like a convenient memory hook. Instead of memorizing hundreds of unrelated names from different towns, reciters used a familiar cast of troublemakers to anchor whole blocks of rules in memory. Comparing parallel Vinayas shows that different schools sometimes attached the Group of Six to different rules. Other times they gave slightly different backstories for the same core prohibition. The story frame was flexible, even when the legal rule itself stayed firm.\n\nAlongside the origin stories, reciters memorized the padabhājanīya (word-by-word legal definitions) attached to each rule. These definitions spell out exact boundary cases, exceptions for sickness, and differences between intentional acts and accidents. Because legal clarity mattered in real monastic courts, later generations kept adding clarifying clauses and edge cases. Over centuries, some of these helpful clarifications split one older rule into two. Others added a new minor training rule to the Sekhiya list.\n\nComparing Vinaya parallels also shows how memory and ethics worked together in daily monastic life. A monk did not memorize 227 or 250 rules merely to pass an exam. He used them to notice subtle impulses of greed, carelessness, or pride in open first-person awareness before they turned into harmful speech or action. When parallel lineages agree on every major boundary despite centuries of separation, we see how deeply the early community valued ethical restraint.\n\nTaken together, the cross-lineage Vinaya evidence sets up the rest of Anālayo's book. Even in the most tightly guarded oral text of early Buddhism—the fortnightly Pātimokkha—living communities still adapted minor etiquette rules and expanded story frames. Yet beneath those surface variations, the shared ethical backbone across Theravāda, Dharmaguptaka, Sarvāstivāda, Mahāsāṅghika, Mahīśāsaka, and Mūlasarvāstivāda codes proves that communal oral transmission preserved the core rules with extraordinary faithfulness.",
+  "keyTerms": [
+    {
+      "term": "Sekhiya",
+      "meaning": "The section of minor training rules (called Śaikṣa in Sanskrit) governing everyday monastic etiquette such as dressing, walking, and eating alms food."
+    },
+    {
+      "term": "Vibhaṅga",
+      "meaning": "The detailed Vinaya commentary that preserves the origin story and word-by-word legal explanation for each Pātimokkha rule."
+    },
+    {
+      "term": "Chabbaggiya",
+      "meaning": "The 'Group of Six' monks who appear repeatedly in Vinaya origin stories as stock troublemakers whose misbehavior prompts new rules."
+    },
+    {
+      "term": "Padabhājanīya",
+      "meaning": "The word-by-word legal analysis inside the Vinaya that defines key terms, exceptions, and borderline cases for a rule."
+    },
+    {
+      "term": "Dharmaguptaka",
+      "meaning": "An early Buddhist monastic lineage whose 250-rule Pātimokkha, preserved in Chinese, became the standard ordination code in East Asia."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Buddhism",
+      "concept": "Shared Vinaya core across East and South Asia",
+      "relation": "Although Theravāda monks in Southeast Asia follow 227 rules and Dharmaguptaka monastics in East Asia follow 250, both lineages share the exact same major ethical core."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Core principles vs. local customs",
+      "relation": "Stoics distinguished universal moral duties from flexible social conventions; similarly, early Vinayas kept core moral rules fixed while adapting everyday etiquette rules to local settings."
+    },
+    {
+      "stream": "Tantra",
+      "concept": "Root vows (samaya) vs. outer conduct",
+      "relation": "Tantric lineages guard core root vows strictly across sub-schools while varying outer ritual details, mirroring how Buddhist lineages kept Pārājikas identical while varying Sekhiya counts."
+    }
+  ],
+  "keyTakeaway": "Across all surviving Vinaya lineages, major ethical offenses remain identical while total rule counts differ mainly because communities expanded minor Sekhiya etiquette rules and origin stories.",
+  "diagram": {
+    "type": "matrix",
+    "title": "Stability vs. Variation Across Vinaya Parallels",
+    "quadrants": [
+      {
+        "title": "Identical Core Offenses",
+        "description": "4 Pārājikas, 13 Saṅghādisesas, 2 Aniyatas, 30 Nissaggiyas, and 7 dispute rules match across all schools."
+      },
+      {
+        "title": "Minor Etiquette Growth",
+        "description": "Sekhiya training rules vary from 67 (Mahāsāṅghika) and 75 (Theravāda) up to 100 (Dharmaguptaka) and 113 (Sarvāstivāda)."
+      },
+      {
+        "title": "Flexible Story Frames",
+        "description": "Origin stories and the Group of Six trope shift between lineages to anchor rules in memory."
+      },
+      {
+        "title": "Legal Definitions",
+        "description": "Padabhājanīya word-by-word glosses clarify edge cases and occasionally split rules over time."
+      }
+    ]
+  }
+}
