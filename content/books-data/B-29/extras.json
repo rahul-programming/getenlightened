@@ -1,0 +1,286 @@
+{
+  "mindMap": {
+    "label": "Abhidhammattha Saṅgaha (*Comprehensive Manual of Abhidhamma*)",
+    "description": "From the viewpoint of open first-person awareness, this manual reveals that what we call 'my mind' is not a fixed self, but a rapid, lawful stream of bare knowing moments (citta), passing mental factors (cetasikas), and changing material qualities (rūpa). By observing these phenomena arising and passing away through conditions without clinging, unwholesome reactions give way to clarity and the unconditioned peace of Nibbāna.",
+    "children": [
+      {
+        "label": "1. Ultimate Realities & Consciousness (Chapter I)",
+        "description": "Chapter I opens by separating everyday conventional labels from four ultimate realities (paramattha-dhammas) that exist in their own right: consciousness, mental factors, matter, and Nibbāna. Anuruddha then maps all 89 types of consciousness (or 121 when counting jhāna levels) across unwholesome, rootless, sense-sphere beautiful, fine-material, immaterial, and supramundane classes.",
+        "children": [
+          {
+            "label": "Four Paramatthas & Conventional Reality",
+            "description": "Chapter I, §2 defines consciousness (citta), mental factors (cetasikas), matter (rūpa), and Nibbāna as the four ultimate realities, contrasting them with everyday concepts like 'person' or 'table'. Bhikkhu Bodhi and the Vibhāvinī-ṭīkā note that this distinction keeps insight meditators from mistaking conceptual labels (paññatti) for direct experiential events, paralleling Stoic separation of raw impressions from mental judgments."
+          },
+          {
+            "label": "12 Akusala & 18 Ahetuka Cittas",
+            "description": "Sections 4–12 classify 12 unwholesome minds rooted in greed (8), hatred (2), and delusion (2), alongside 18 rootless (ahetuka) minds that act as passive sense-resultants or bare functional awareness. Sumaṅgalasāmi's Vibhāvinī-ṭīkā and Ledi Sayadaw's Paramatthadīpanī-ṭīkā both note that neither doubt-mind nor restlessness-mind is divided into prompted or unprompted, while Pātañjala Yoga similarly traces suffering to afflictions of ignorance, attachment, and aversion."
+          },
+          {
+            "label": "24 Kāmāvacara Sobhana Cittas",
+            "description": "Sections 13–17 map 24 sense-sphere beautiful minds—8 wholesome, 8 resultant, and 8 functional (for arahants)—sorted by feeling, knowledge, and prompting. Unlike Kashmir Shaivism's view of one eternal, self-aware Consciousness, Anuruddha treats even the noblest sense-sphere wholesome mind as a momentary, conditioned event arising with non-greed, non-hatred, and non-delusion."
+          },
+          {
+            "label": "15 Rūpāvacara & 12 Arūpāvacara Jhānas",
+            "description": "Sections 18–25 detail 15 fine-material jhāna minds across five meditative stages and 12 immaterial minds resting on boundless space, consciousness, nothingness, and neither-perception-nor-non-perception. Drawing on the Dhammasaṅgaṇī and Visuddhimagga, Anuruddha shows how refining jhāna factors stills sensory distraction, whereas Pātañjala Yoga uses similar samādhi absorptions to isolate an eternal Puruṣa."
+          },
+          {
+            "label": "8 or 40 Lokuttara Supramundane Cittas",
+            "description": "Sections 26–32 present the 4 paths (magga) and 4 fruits (phala)—stream-entry, once-return, non-return, and arahantship—which expand to 40 when combined with the five jhāna levels. Only these supramundane minds take Nibbāna directly as their object and permanently sever defilements, marking a sharp contrast with systems that seek cosmic union rather than liberation from conditioned existence."
+          }
+        ]
+      },
+      {
+        "label": "2. Mental Factors & Classifications (Chapters II–III)",
+        "description": "Chapters II and III shift from naming types of consciousness to examining the 52 mental factors (cetasikas) that color every mind-moment and the six miscellaneous categories that organize how mind operates. Together, they show that no feeling, intention, or act of knowing ever stands alone without lawful supporting conditions.",
+        "children": [
+          {
+            "label": "13 Ethically Variable Factors (Aññasamāna)",
+            "description": "Chapter II, §§2–3 lists 7 universal factors present in every single citta (such as contact, feeling, perception, and volition) and 6 occasional factors (such as applied thought, energy, and zest). These 13 neutral tools take on the ethical color of the mind they join, much as Stoic attention and impulse become virtuous or destructive depending on the ruling judgment."
+          },
+          {
+            "label": "14 Unwholesome Factors (Akusala)",
+            "description": "Sections 4–5 group 4 universal unwholesome factors led by delusion (moha) with 10 occasional ones including greed, wrong view, conceit, hatred, envy, stinginess, worry, sloth, torpor, and doubt. Ledi Sayadaw's Paramatthadīpanī-ṭīkā debates several Vibhāvinī-ṭīkā definitions here, reminding students that fixed wrong view (diṭṭhi) and ego-comparison (māna) never arise in the exact same mind-moment."
+          },
+          {
+            "label": "25 Beautiful Factors (Sobhana)",
+            "description": "Sections 6–8 map 19 universal beautiful factors—headed by faith, mindfulness, moral shame, moral dread, non-greed, and non-hatred—plus 3 abstinences, 2 illimitables (compassion and appreciative joy), and wisdom (paññā). Later Yogācāra Buddhism expands this Abhidhamma framework of mental factors, while Tantra and Yoga cultivate similar boundless qualities in distinct contemplative settings."
+          },
+          {
+            "label": "Association (Sampayoga) & Inclusion (Saṅgaha)",
+            "description": "Sections 10–30 establish four strict rules for how citta and cetasikas combine—arising together, ceasing together, sharing one object, and sharing one physical base—and then map both which factors join which minds and which minds each factor enters. Commentators discuss how the fourth rule applies in formless realms where no physical base exists, confirming that when a base is present, mind and factors always share it."
+          },
+          {
+            "label": "Six Pakiṇṇaka Classifications (Chapter III)",
+            "description": "Chapter III, §§1–22 sorts all 89 cittas by feeling (vedanā), root (hetu), 14 functions (kicca), 6 doors (dvāra), 6 objects (ārammaṇa), and 6 physical bases (vatthu). Notably, the heart-base (hadaya-vatthu) is taught in Chapter III and the Visuddhimagga as the physical seat of mind-consciousness, even though the canonical Dhammasaṅgaṇī leaves it unnamed—a point analyzed by both Sumaṅgalasāmi and Ledi Sayadaw."
+          }
+        ]
+      },
+      {
+        "label": "3. Cognitive Processes, Realms & Kamma (Chapters IV–V)",
+        "description": "Chapters IV and V bring the static catalog to life by tracing how consciousness flows in real time—both inside rapid cognitive processes (vīthi) and outside them across birth, death, and the 31 realms. They demonstrate how habits, moral actions, and final thoughts shape continuity without an unchanging soul.",
+        "children": [
+          {
+            "label": "Bhavaṅga & the 17-Moment Sense-Door Process",
+            "description": "Chapter IV, §§1–11 explains how the passive life-continuum (bhavaṅga) vibrates and pauses when a sense object hits a sense door, triggering a 17-moment sequence through adverting, sense-consciousness, receiving, investigating, determining, 7 active javanas, and 2 registrations. While Sumaṅgalasāmi treats this as a fixed blueprint, Ledi Sayadaw cautions against picturing rigid beads on a string, echoing Stoic distinction between raw impressions and voluntary assent."
+          },
+          {
+            "label": "Mind-Door Processes & Javana Law",
+            "description": "Sections 12–18 describe mind-door processes (mano-dvāra-vīthi) where ideas, memories, or internal objects appear without a physical sense organ, running through mind-door adverting, 7 javanas, and optional registration. Because fresh kamma is created exclusively during the 7 javana moments, this stage parallels Pātañjala Yoga's focus on interrupting reactive vṛttis before they solidify into latent impressions."
+          },
+          {
+            "label": "Absorption (Appanā) & Death-Process (Maraṇāsanna)",
+            "description": "Sections 19–34 trace how preparatory, access, conformity, and change-of-lineage moments lead into single-moment or sustained absorption in jhāna and supramundane path-fruition. At death, weakened heart-base matter supports only 5 javanas taking a kamma, kamma-sign, or destiny-sign object, which the next rebirth-linking consciousness (paṭisandhi-citta) immediately inherits."
+          },
+          {
+            "label": "31 Realms & Fourfold Rebirth",
+            "description": "Chapter V, §§1–17 maps the 31 planes of existence across the 4 woeful states, 7 sense-sphere happy realms, 16 fine-material Brahmā worlds, and 4 immaterial realms, paired with four types of rebirth-linking. Unlike Kashmir Shaivism, which views the cosmos as the joyful self-expression of one supreme Consciousness, Theravāda Abhidhamma sees all 31 conditioned realms as impermanent and bound to suffering."
+          },
+          {
+            "label": "16 Classes of Kamma & Relinking",
+            "description": "Sections 18–40 classify kamma by function (productive, supportive, obstructive, destructive), order of ripening (weighty, death-proximate, habitual, reserve), time of ripening, and plane of occurrence. Both Sumaṅgalasāmi and Ledi Sayadaw show how even a weak death-proximate thought can steer the next birth if no weighty kamma overrides it, handing the torch of continuity from decease to relinking without a migrating self."
+          }
+        ]
+      },
+      {
+        "label": "4. Matter, Nibbāna & Conditionality (Chapters VI–VIII)",
+        "description": "Chapters VI through VIII analyze the physical world, summarize the core doctrinal lists of Buddhism, and explain the causal laws that bind mind and matter together. They show that every physical and mental event arises in fleeting clusters and conditional networks, leaving Nibbāna as the sole unconditioned reality.",
+        "children": [
+          {
+            "label": "28 Material Phenomena & Four Origins",
+            "description": "Chapter VI, §§1–22 breaks physical reality into 4 Great Essentials (earth, water, fire, air) and 24 derived qualities—such as sense organs, sense objects, nutriments, and bodily or vocal intimation—generated by kamma, consciousness, temperature, and nutriment. This four-element analysis parallels Yoga and Tantric element contemplation, though Abhidhamma strips away any eternal matter (Prakṛti) or divine substance."
+          },
+          {
+            "label": "21 Kalāpas & Nibbāna as Fourth Paramattha",
+            "description": "Sections 23–32 group the 28 material qualities into 21 tiny material clusters (kalāpas) that arise and perish together across different realms, and conclude by defining Nibbāna as the unconditioned peace beyond arising and ceasing. Commentators stress that Nibbāna—known both with residue during life and without residue at parinibbāna—is a real ultimate state, not mere annihilation."
+          },
+          {
+            "label": "Doctrinal Compendiums & 37 Bodhipakkhiya-dhammas",
+            "description": "Chapter VII, §§1–38 gathers unwholesome groups (cankers, floods, hindrances, fetters, and latent dispositions) alongside the 37 factors of awakening, 5 aggregates, 12 sense bases, 18 elements, and 4 Noble Truths. Sumaṅgalasāmi explains that latent dispositions (anusaya) are not entities stored in a subconscious vault, while Ledi Sayadaw shows how splitting knowing into seven elements disproves a single permanent observer."
+          },
+          {
+            "label": "Dependent Arising (Paṭiccasamuppāda) Across Three Lives",
+            "description": "Chapter VIII, §§1–10 condenses the 12-link chain of Dependent Arising across past, present, and future lives, organizing it into three rounds—defilements, kamma, and results—driven by two roots: ignorance and craving. Drawing on the canonical Vibhaṅga, both Sumaṅgalasāmi and Ledi Sayadaw remind students that these links operate both across lifetimes and within a single moment of experience."
+          },
+          {
+            "label": "24 Paṭṭhāna Relations & Concepts (Paññatti)",
+            "description": "Sections 11–34 distill the Patthāna's 24 conditional relations—including root, object, predominance, proximity, conascence, kamma, result, presence, and non-disappearance—and classify conventional concepts (paññatti) built on ultimate realities. Later Madhyamaka Buddhism critiques any fixed own-nature (svabhāva) in dhammas, yet Anuruddha's 24 relations already prove that no phenomenon exists independently."
+          }
+        ]
+      },
+      {
+        "label": "5. Calm & Insight Meditation to Liberation (Chapter IX)",
+        "description": "Chapter IX turns the entire theoretical map into direct contemplative practice, uniting calm concentration (samatha) and liberating insight (vipassanā). Drawn closely from Buddhaghosa's Visuddhimagga, it traces the complete path from matching a meditation anchor to one's temperament up to the four supramundane stages of awakening.",
+        "children": [
+          {
+            "label": "40 Samatha Subjects & Six Temperaments",
+            "description": "Chapter IX, §§1–12 catalogs 40 calm meditation subjects—10 kasiṇas, 10 foulness objects, 10 recollections, 4 brahmavihāras, 4 formless bases, perception of loathsomeness in food, and analysis of the 4 elements—matched to greedy, hating, deluded, faithful, intelligent, and speculative temperaments. This systematic matching of anchors to personality resembles Pātañjala Yoga's tailored supports for steadying attention."
+          },
+          {
+            "label": "Three Nimitta Signs, Jhānas & Abhiññā",
+            "description": "Sections 13–21 trace concentration from the preliminary sign (parikamma-nimitta) to the vivid learning sign (uggaha-nimitta) and radiant counterpart sign (paṭibhāga-nimitta), opening access concentration, the five jhānas, and the 5 mundane higher knowledges (abhiññā). While Yoga and Tantra also describe supernormal powers arising from deep samādhi, Abhidhamma treats them as optional worldly fruits rather than the goal."
+          },
+          {
+            "label": "Seven Stages of Purification (Satta-visuddhi)",
+            "description": "Sections 22–28 adapt the seven relay-chariot purifications from the Visuddhimagga: purification of virtue, mind, view, overcoming doubt, knowledge of path and non-path, knowledge of the way, and knowledge and vision. Commentators debate whether full jhāna is strictly required for purification of mind or whether 'dry insight' (sukkha-vipassanā) can proceed with momentary concentration alone."
+          },
+          {
+            "label": "Ten Insight Knowledges (Vipassanā-ñāṇa)",
+            "description": "Sections 29–35 guide the meditator through ten progressive insight knowledges—comprehension, rise and fall, dissolution, fearfulness, danger, disenchantment, desire for deliverance, reflection, equanimity toward formations, and conformity. Watching rise and fall dissolve into rapid breaking up strips away the illusion of a solid self, contrasting with Kashmir Shaivism's effort to recognize every appearance as cosmic Siva."
+          },
+          {
+            "label": "Three Gateways & Four Noble Persons",
+            "description": "Sections 36–43 describe how equanimity enters the supramundane path through one of three gateways—signlessness (via impermanence), desirelessness (via suffering), or emptiness (via non-self)—producing the stream-winner, once-returner, non-returner, and arahant. Once the path-moment cuts the fetters at the root, fruition can be entered again in peaceful phala-samāpatti, fulfilling the entire manual's aim."
+          }
+        ]
+      }
+    ]
+  },
+  "ideaCards": [
+    {
+      "id": "ic-01",
+      "type": "mental-model",
+      "title": "Separating Raw Reality from Everyday Labels",
+      "content": "Ordinary speech uses names like 'person', 'house', or 'anger' as if they pointed to solid, permanent things. Anuruddha's opening move is to separate these helpful concepts (paññatti) from four ultimate realities (paramattha): consciousness, mental factors, matter, and Nibbāna. When you feel hurt, you do not have to fight a story about 'me being wronged'. Instead, you can notice a bare knowing moment, an unpleasant feeling, and a passing wave of resistance. Looking at experience through these four building blocks dissolves confusion without denying practical daily life."
+    },
+    {
+      "id": "ic-02",
+      "type": "mental-model",
+      "title": "Every Mind-Moment Is a Team, Not a Solo Actor",
+      "content": "We often imagine one fixed 'mind' sitting inside the head and choosing how to feel. Chapter II replaces that picture with a team model: every single mind-moment is one consciousness (citta) paired with a specific group of mental factors (cetasikas). They arise together, cease together, share the same object, and share the same physical base. Notice which teammates are present right now—greed and restlessness, or mindfulness and calm—and you immediately see the ethical quality of the moment. Changing a habit simply means changing which mental factors get invited into the next moment."
+    },
+    {
+      "id": "ic-03",
+      "type": "mental-model",
+      "title": "The Split-Second Window at Javana",
+      "content": "Between a sight hitting your eye and a full-blown emotional reaction, Chapter IV maps a 17-moment cognitive sequence. The first stages—adverting, seeing, receiving, investigating, and determining—are automatic and create no new kamma. Only the seven active impulses called javana carry moral weight and plant seeds for future habits. Seeing this sequence gives you a practical pause: you cannot stop the first raw contact of a sound or sight, yet you do not have to feed it during javana. Mindful attention can step in before an automatic reflex hardens into greed or anger."
+    },
+    {
+      "id": "ic-04",
+      "type": "mental-model",
+      "title": "Matching Practice to Temperament",
+      "content": "Instead of forcing every meditator onto a single rigid technique, Chapter IX sorts practitioners into six temperaments: greedy, hating, deluded, faithful, intelligent, and speculative. Someone prone to greed benefits from contemplating foulness or body parts, while a person prone to anger thrives on loving-kindness or bright color devices. A scattered, deluded mind steadies best with counting breaths. Knowing your own habitual leaning turns meditation from a blind struggle into a targeted adjustment. What works for one temperament may overstimulate or bore another."
+    },
+    {
+      "id": "ic-05",
+      "type": "mental-model",
+      "title": "Viewing Conditioning Across Two Time Scales",
+      "content": "Dependent Arising (paṭiccasamuppāda) is famous for explaining how ignorance and craving drive rebirth across three lifetimes. Yet Chapter VIII and its commentaries show that the exact same causal wheel also spins inside a single moment of experience. Ignorance and craving spark a fresh reaction right now, pulling consciousness, feeling, and clinging along with them. Looking across both scales—the long arc of lives and the short flash of a thought—keeps practice grounded. You do not need to wait for another lifetime to cut the root of suffering."
+    },
+    {
+      "id": "ic-06",
+      "type": "concept",
+      "title": "Bhavaṅga: The Quiet Life-Continuum",
+      "content": "When no sense object or active thought is being processed, consciousness does not vanish into a blank void. Chapter IV and V describe it resting in bhavaṅga, the passive life-continuum that keeps a lifetime connected from birth to death. Every bhavaṅga moment is a resultant state carrying the exact same object and root-structure as the very first rebirth-linking moment of that life. Whenever you fall into dreamless sleep or pause between thoughts, awareness drops back into this quiet stream. As soon as a sound or idea knocks at a door, bhavaṅga vibrates and steps aside for active cognition."
+    },
+    {
+      "id": "ic-07",
+      "type": "concept",
+      "title": "The 28 Material Phenomena and Kalāpas",
+      "content": "What feels like a solid, continuous physical body is broken down in Chapter VI into 28 distinct material qualities. Four of them are the Great Essentials—earth (hardness), water (cohesion), fire (heat), and air (motion)—and twenty-four are derived properties like sense organs, colors, sounds, and nutriments. None of these qualities ever appear alone; they always travel in tiny microscopic clusters called kalāpas. Driven by kamma, mind, temperature, and food, billions of these clusters arise and vanish every second. Seeing the body as a flickering stream of four elements loosens rigid identification with physical form."
+    },
+    {
+      "id": "ic-08",
+      "type": "concept",
+      "title": "Fourfold Kamma and the Final Thought",
+      "content": "Chapter V explains that kamma is not a cosmic scoreboard kept by a judge, but intentional action ripening by natural law across four categories. Actions are ranked by function, strength, timing, and realm, with weighty actions—like deep jhāna or grave harm—taking priority at death. When no weighty kamma is present, a habitual pattern or even a strong death-proximate thought steers the final five javanas of dying cognition. The new rebirth-linking consciousness immediately inherits that final object. This is why steady ethical habits and calm attention matter so deeply at every stage of life."
+    },
+    {
+      "id": "ic-09",
+      "type": "concept",
+      "title": "The 24 Conditional Relations (Paṭṭhāna)",
+      "content": "While Dependent Arising traces a single 12-link chain, Chapter VIII condenses the massive Paṭṭhāna into 24 distinct ways phenomena support one another. Some conditions act like roots feeding a tree, others like an object giving support to awareness, and others like past habits making future thoughts easier through repetition. Conascence means mind and mental factors born together, while proximity explains how one passing moment immediately makes room for the next. Together, these 24 relations leave zero room for a hidden controller or uncaused miracle. Everything in experience holds together purely through mutual conditioning."
+    },
+    {
+      "id": "ic-10",
+      "type": "concept",
+      "title": "Nibbāna as the Unconditioned Fourth Reality",
+      "content": "After cataloging 89 minds, 52 mental factors, and 28 material qualities, Anuruddha devotes the end of Chapter VI to the fourth ultimate reality: Nibbāna. Unlike all conditioned phenomena, Nibbāna is not born from kamma, mind, temperature, or food, and it never ages or passes away. While alive, an awakened person experiences Nibbāna with the physical aggregates still remaining (sa-upādisesa); at final passing, the aggregates cease completely (anupādisesa). The manual insists Nibbāna is not mere blank nothingness, but the real, unconditioned end of greed, hatred, and delusion."
+    },
+    {
+      "id": "ic-11",
+      "type": "commentary-debate",
+      "title": "Vibhāvinī-ṭīkā vs. Paramatthadīpanī-ṭīkā",
+      "content": "For centuries, Sumaṅgalasāmi's twelfth-century Abhidhammatthavibhāvinī-ṭīkā stood as the undisputed orthodox guide to Anuruddha's manual. In 1897, the Burmese scholar-monk Ledi Sayadaw shook the tradition by publishing the Paramatthadīpanī-ṭīkā, challenging over 300 points of grammar, logic, and doctrine in Sumaṅgala's work. Where Sumaṅgala treated pairings and numbers like rigid, static boxes, Ledi Sayadaw emphasized dynamic conditional relations and exact textual fidelity. Their debate sparked counter-commentaries and keeps Theravāda Abhidhamma alive as a critical inquiry rather than blind memorization."
+    },
+    {
+      "id": "ic-12",
+      "type": "commentary-debate",
+      "title": "The Heart-Base (Hadaya-vatthu) Question",
+      "content": "Chapter III teaches that five sense consciousnesses depend on their respective eye, ear, nose, tongue, and body organs, while mind-element and mind-consciousness depend on a sixth physical seat: the heart-base (hadaya-vatthu). Commentators note a famous textual puzzle here, because the canonical Dhammasaṅgaṇī never explicitly names the heart-base in its lists of matter. Buddhaghosa's Visuddhimagga and Anuruddha's manual treat it as established Abhidhamma teaching based on the Paṭṭhāna's mention of 'that matter in dependence on which mind arises'. Both Sumaṅgalasāmi and Ledi Sayadaw analyze how this subtle base supports cognition in realms with physical bodies."
+    },
+    {
+      "id": "ic-13",
+      "type": "commentary-debate",
+      "title": "Are 17 Moments and Kalāpas Directly Seen or Inferred?",
+      "content": "Teachers and commentators have long discussed how literally a meditator observes the 17-moment cognitive process and microscopic material kalāpas. Sumaṅgalasāmi's Vibhāvinī-ṭīkā presents the 17-moment sequence as an exact blueprint for every clear sense event. Ledi Sayadaw agrees with the sequence's truth yet warns students against picturing mind-moments like rigid beads on a string, stressing conditionality instead. Modern interpreters note that while deep insight directly sees rapid rise and fall, the precise numerical counts serve primarily as an analytical map."
+    },
+    {
+      "id": "ic-14",
+      "type": "commentary-debate",
+      "title": "Jhāna First vs. Dry Insight (Sukkha-vipassanā)",
+      "content": "Chapter IX lays out both 40 calm (samatha) subjects leading to jhāna and the ten insight (vipassanā) knowledges leading to awakening. Commentators debate whether a practitioner must attain full fine-material jhāna before cultivating Purification of Mind, or whether 'dry insight' (sukkha-vipassanā) can succeed using momentary concentration alone. Anuruddha's own structure honors jhāna as a powerful foundation while recognizing that supramundane path-moments can arise on the basis of access or momentary steadiness. This flexibility kept the manual practical for both forest contemplatives and busy lay meditators."
+    },
+    {
+      "id": "ic-15",
+      "type": "commentary-debate",
+      "title": "Where Do Latent Dispositions (Anusaya) Live?",
+      "content": "Chapter VII lists seven latent dispositions (anusaya)—such as sensual lust, aversion, conceit, and ignorance—that lie dormant until triggered. Some early Buddhist schools imagined these dispositions as subtle, stored seeds waiting inside a mental vault. Sumaṅgalasāmi's Vibhāvinī-ṭīkā firmly rejects that picture, explaining that anusayas are not separate entities hiding in the mind. Instead, they are simply unwholesome mental factors that have not yet been eradicated by the supramundane path and therefore remain ready to arise whenever matching conditions appear."
+    },
+    {
+      "id": "ic-16",
+      "type": "cross-stream",
+      "title": "Stoicism: Impressions vs. Voluntary Assent",
+      "content": "Stoic philosophers like Epictetus and Marcus Aurelius teach that we cannot stop raw impressions (phantasiai) from striking the mind, but we can withhold our assent (synkatathesis) before reacting. Anuruddha's cognitive map in Chapter I and IV draws a remarkably similar line. Passive sense-resultants and receiving moments simply register what arrives, creating no kamma at all. Only the seven javana impulses represent active assent where greed, hatred, or wise mindfulness enters. Unlike Stoicism, however, Abhidhamma aims beyond living in harmony with cosmic Reason toward complete freedom from all conditioned rebirth."
+    },
+    {
+      "id": "ic-17",
+      "type": "cross-stream",
+      "title": "Pātañjala Yoga: Afflictions, Jhāna, and Non-Self",
+      "content": "Pātañjala Yoga maps suffering to mental afflictions (kleśas) such as ignorance, egoism, attachment, and aversion, and trains deep concentration (samādhi) to still mental fluctuations. Anuruddha's manual shares this fine-grained psychology, listing the same root poisons and charting five jhānas and four formless absorptions in Chapter I and IX. Yet their ultimate conclusions diverge sharply. Yoga uses absorption to isolate an eternal, unchanging witness (Puruṣa) apart from nature, while Abhidhamma denies any eternal witness and sees consciousness itself as momentary and empty of self."
+    },
+    {
+      "id": "ic-18",
+      "type": "cross-stream",
+      "title": "Kashmir Shaivism: One Cosmic Light vs. Momentary Streams",
+      "content": "Kashmir Shaivism views every thought, sensation, and world as the vibrant self-expression of one supreme, free Consciousness (Parama Śiva). At first glance, Anuruddha's description of citta as bare knowing resembles this focus on luminous awareness. Yet the Abhidhammattha Saṅgaha firmly rejects any single, permanent cosmic Consciousness standing behind phenomena. In Theravāda Abhidhamma, each citta flashes for a single instant, depends on conditions and physical bases, and passes away completely. Liberation comes not from recognizing oneself as the universal creator, but from seeing through all conditioned arising to Nibbāna."
+    },
+    {
+      "id": "ic-19",
+      "type": "cross-stream",
+      "title": "Later Buddhism: Bhavaṅga, Ālaya-vijñāna, and Śūnyatā",
+      "content": "Within the wider Buddhist family, Anuruddha's manual condenses the Pali Suttas, Dhammasaṅgaṇī, and Visuddhimagga into the bedrock of Theravāda psychology. Later Yogācāra thinkers expanded the Abhidhamma list of mental factors and developed the concept of a storehouse consciousness (ālaya-vijñāna) that carries karmic seeds, echoing the continuity role of bhavaṅga. Meanwhile, Madhyamaka philosophers critiqued the idea that ultimate dhammas possess fixed own-nature (svabhāva). Yet Anuruddha's Chapter VIII presentation of 24 conditional relations already shows that no dhamma ever stands on its own."
+    },
+    {
+      "id": "ic-20",
+      "type": "cross-stream",
+      "title": "Tantra: Subtle Elements vs. Deconstructive Insight",
+      "content": "Both Abhidhamma and Tantric traditions examine the subtle interplay of inner elements—earth, water, fire, and air—and study how perception shapes lived reality. In Chapter VI and IX, Anuruddha analyzes physical form into 28 material qualities and uses element contemplation to loosen attachment to the body. Tantra often works with sacred imagery, mantra, and ritual to transform desire and energy into awakened expression. By contrast, the Abhidhammattha Saṅgaha strips experience down to impersonal, fleeting building blocks so craving has nothing left to cling to."
+    }
+  ],
+  "textualAnalogies": [
+    {
+      "title": "Bhavaṅga as an Underground River",
+      "explanation": "In the Abhidhamma commentarial tradition reflected in Chapters IV and V, the passive life-continuum (bhavaṅga) is compared to a river flowing steadily underground. Between active thoughts and in dreamless sleep, awareness continues as this quiet, unbroken current, surfacing into active cognition only when a sense or mental object strikes a door."
+    },
+    {
+      "title": "Seven Relay Chariots to a Distant City",
+      "explanation": "Drawn from the Rathavinīta Sutta and Buddhaghosa's Visuddhimagga and used in Chapter IX, the Seven Stages of Purification (satta-visuddhi) work like seven relay chariots carrying a traveler to the gates of a distant city. Each stage of purification hands the practitioner safely to the next—from moral virtue to insight—until the supramundane path reaches Nibbāna."
+    },
+    {
+      "title": "Rain Bubbles Popping on Water",
+      "explanation": "In Chapter IX's sequence of ten insight knowledges, Knowledge of Dissolution (bhaṅga-ñāṇa) is compared to rain bubbles popping on the surface of water. As insight deepens, the arising of phenomena fades from attention and the meditator sees only rapid breaking up and vanishing, exposing the utter fragility of all conditioned states."
+    },
+    {
+      "title": "A Lamp's Flame and Its Light",
+      "explanation": "In Chapter VIII's explanation of the 24 Paṭṭhāna conditional relations, conascence condition (sahajāta-paccaya) is illustrated by a lamp's flame and its light appearing at once. Just as the flame does not exist first and then produce light later, consciousness and its accompanying mental factors arise simultaneously and support one another in the exact same moment."
+    },
+    {
+      "title": "A Walking Stick Supporting a Frail Person",
+      "explanation": "Object condition (ārammaṇa-paccaya) in Chapter VIII is classically compared to a walking stick supporting a frail person who cannot stand alone. Every moment of consciousness needs an object—a sight, sound, thought, or Nibbāna—to lean upon in order to arise and perform its act of knowing."
+    },
+    {
+      "title": "A Bright Full Moon Emerging from Clouds",
+      "explanation": "In Chapter IX's guide to tranquillity meditation (samatha), the transition from the flawed learning sign to the pure counterpart sign (paṭibhāga-nimitta) is likened to a clean mirror or a bright full moon emerging from behind clouds. Free of sensory blemishes, this radiant mental image anchors the mind into access concentration and the jhānas."
+    }
+  ]
+}
