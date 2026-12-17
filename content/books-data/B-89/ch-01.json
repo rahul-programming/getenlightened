@@ -1,0 +1,75 @@
+{
+  "id": "ch-01",
+  "order": 1,
+  "headline": "Introduction: People, Places, Sources, and Reception",
+  "sectionScope": "Introduction: People and Places; Sources and Reception",
+  "content": "In Love with Wisdom brings ancient Greek philosophy and early Buddhism into a direct, careful dialogue. Classicist Alexandra Pappas writes the first half of the book on four early Greek thinkers. Scholar-monk Bhikkhu Anālayo writes the second half from the early Buddhist discourses. Neither author claims that Greek thinkers borrowed from India or that Indian teachers learned from Greece. Instead, both traditions grew independently and asked four shared human questions. They asked how to understand constant change, what truly exists, how material elements relate to moral purity, and how to live and die wisely.\n\nEarly Greek philosophy did not begin in Athens. It started in the sixth and fifth centuries BCE on the outer edges of the Greek-speaking world. Heraclitus lived around 500 BCE in Ephesus, a busy port city in Ionia on the coast of modern-day Turkey. Parmenides lived in Elea, a Greek colony in southern Italy. Empedocles came from Acragas, a wealthy Greek city in Sicily. Only later did Socrates walk the streets and public squares of Athens, questioning fellow citizens in the fifth century BCE.\n\nAround that same era, the historical Buddha, Siddhattha Gotama, lived and taught in northern India. His travels centered on the Ganges river valley, especially in kingdoms like Magadha and Kosala. Like the Greek cities, this Indian region was seeing growing trade, new towns, and lively public debate. Wandering seekers called samaṇas (spiritual renunciants who left household life) traveled from town to town testing ideas about life, suffering, and freedom. Both Greece and northern India offered open spaces where bold thinkers could question old myths.\n\nSome historians group this era, roughly 800 to 200 BCE, under the label \"Axial Age.\" The German philosopher Karl Jaspers coined this term to describe parallel bursts of deep reflection across Greece, India, China, and Persia. Pappas and Anālayo find the historical timing striking, yet they avoid forcing both worlds into one simple mold. They also note real physical links existed later through the Persian Empire, which stretched from Ionia to northwest India, and after Alexander the Great's campaigns. Even so, there is no solid proof that early Greek thinkers and the Buddha borrowed ideas from one another. Greece and India had different languages, social structures, and spiritual goals. Naming those differences clearly is just as important as spotting shared questions.\n\nTo compare these two worlds fairly, we must first look at how their texts survived. For the earliest Greek thinkers—often called Presocratics because they lived before or alongside Socrates—no complete books remain. Heraclitus, Parmenides, and Empedocles all wrote works that were lost over the centuries. What survives today are fragments: short quotes and summaries preserved by later ancient writers. These include Plato, Aristotle, Plutarch, Sextus Empiricus, Clement of Alexandria, Hippolytus of Rome, and the biographer Diogenes Laërtius.\n\nIn 1903, German scholars Hermann Diels and Walther Kranz gathered these scattered Greek quotes into a standard collection. Modern readers still cite Presocratic thinkers using Diels-Kranz (DK) numbers. This system separates \"A\" entries, which are later reports about a philosopher's life and ideas, from \"B\" entries, which are thought to be direct quotes. Knowing this reminds us that we read Heraclitus or Parmenides through brief lines pulled out of their original context.\n\nSocrates presents a different kind of source puzzle because he wrote nothing at all. Everything we know about him comes from the writings of others. The comic playwright Aristophanes mocked him on stage, while the historian Xenophon wrote down practical memories of him. Most famously, Socrates's student Plato made him the lead speaker in dozens of philosophical dialogues. Because Plato gradually wove his own later theories into Socrates's mouth, scholars still debate where the historical Socrates ends and Plato begins.\n\nEarly Buddhist sources survived in a completely different way. For several hundred years after the Buddha's death, his followers did not write down his teachings. Instead, monks and nuns memorized his spoken discourses, called suttas (Pāli for \"threads\" or teachings), and chanted them together in groups. To keep long talks accurate in memory, reciters used steady rhythms, numbered lists, and repeated stock phrases. What can feel repetitive to a modern reader was actually a careful tool for preserving words without paper.\n\nEventually, these memorized teachings were written down in different regions of Asia. Today, the main early collections survive in the Pāli Nikāyas (the five major groupings of discourses in the Theravāda tradition) and in parallel Chinese translations called Āgamas (\"traditions\"). By comparing a Pāli sutta with its Chinese Āgama counterpart, scholars can identify the oldest shared core of early Buddhist thought. Both Greek fragments and Buddhist oral texts require patient detective work, though for opposite reasons: Greek lines are often too brief, while Buddhist texts are long and structured for chanting.\n\nEvery ancient source also comes to us through later commentators who had their own aims. Early Christian writers like Hippolytus and Clement quoted Greek philosophers to show pagan errors or to claim that Greeks had glimpsed partial truths. Earlier, Plato portrayed Heraclitus as a thinker of pure chaos so that Plato's own unchanging Forms would look necessary. In the same way, later Buddhist schools sometimes read their own developed doctrines back into the earliest suttas.\n\nHow later centuries received both traditions also shaped modern misunderstanding. In the West, \"philosophy\"—from the Greek philosophia, meaning \"love of wisdom\"—was long treated as a uniquely Greek invention. Early Buddhism was often labeled a \"religion\" rather than philosophy, ignoring how sharply early Buddhist texts analyze perception, cause and effect, and reasoning. Meanwhile, Greek philosophy came to be seen mostly as an abstract classroom exercise, even though thinkers like Socrates saw it as a way of living and facing death.\n\nReading Pappas and Anālayo side by side corrects both blind spots. Part I presents Heraclitus on change, Parmenides on unchanging being, Empedocles on the four roots and purification, and Socrates on examining life and facing death. Part II answers each of those four themes in the same order using the early Buddhist discourses: impermanence and not-self, dependent arising, the four elements and higher knowledges, and mindfulness up to the Buddha's passing away. Throughout this journey, a clear pattern emerges: Greek reason often searched for a hidden, unchanging order behind appearances, while early Buddhism used direct mindful observation to see through permanence and end dukkha (suffering or unsatisfactoriness).",
+  "keyTerms": [
+    {
+      "term": "philosophia",
+      "meaning": "An ancient Greek word literally meaning \"love of wisdom,\" which for early thinkers meant both clear reasoning and a way of living."
+    },
+    {
+      "term": "Diels-Kranz (DK) fragments",
+      "meaning": "The standard modern numbering system for Presocratic Greek thinkers, separating later biographical reports (A) from direct quotes (B)."
+    },
+    {
+      "term": "samaṇa",
+      "meaning": "A wandering spiritual seeker in ancient India who left household life to investigate truth and liberation outside traditional priest-led rituals."
+    },
+    {
+      "term": "sutta",
+      "meaning": "A Pāli word meaning a spoken discourse or teaching of the Buddha, originally preserved through group chanting and memory."
+    },
+    {
+      "term": "Nikāyas and Āgamas",
+      "meaning": "The main collections of early Buddhist discourses surviving in Pāli (Nikāyas) and in parallel Chinese translations (Āgamas)."
+    },
+    {
+      "term": "dukkha",
+      "meaning": "A central Pāli term meaning suffering, unease, or unsatisfactoriness that arises from clinging to changing things."
+    }
+  ],
+  "crossStreamParallels": [
+    {
+      "stream": "Buddhism",
+      "concept": "Oral transmission of the Nikāyas and Āgamas",
+      "relation": "Unlike early Greek thinkers whose books broke into scattered written quotes, early Buddhism preserved full discourses through communal chanting and structured repetition."
+    },
+    {
+      "stream": "Stoicism",
+      "concept": "Philosophy as a way of life",
+      "relation": "Like Socrates and the early Buddhists, later Stoics treated wisdom not as mere book learning, but as daily training for virtue and calm in the face of death."
+    },
+    {
+      "stream": "Yoga",
+      "concept": "Independent sūtra and oral traditions",
+      "relation": "Like early Buddhism, classical Yoga grew out of India's broader contemplative culture, using concise memorized aphorisms (sūtras) paired with later commentaries."
+    }
+  ],
+  "keyTakeaway": "Early Greek philosophy and early Buddhism developed independently in different worlds of texts and places, yet both used careful inquiry to ask how humans can know truth and live wisely.",
+  "diagram": {
+    "type": "comparison",
+    "title": "Ancient Greek vs. Early Buddhist Sources and Settings",
+    "comparison": {
+      "sideA": {
+        "title": "Ancient Greece (Part I)",
+        "items": [
+          "Cities across Ionia, Italy, Sicily, and Athens (6th–5th c. BCE)",
+          "Written works lost; preserved as brief DK fragments and Plato's dialogues",
+          "Filtered through later writers like Aristotle, Plutarch, and Sextus Empiricus",
+          "Often searched for an unchanging rational order behind change"
+        ]
+      },
+      "sideB": {
+        "title": "Early Buddhism (Part II)",
+        "items": [
+          "Ganges valley kingdoms like Magadha and Kosala (c. 5th c. BCE)",
+          "Preserved orally by samaṇas and monastics through group chanting",
+          "Recorded in Pāli Nikāyas and parallel Chinese Āgamas",
+          "Used direct mindful observation to see change and end dukkha"
+        ]
+      }
+    }
+  }
+}
