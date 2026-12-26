@@ -1,0 +1,195 @@
+{
+  "verifiedUrls": [
+    "https://wisdomexperience.org",
+    "https://www.perlego.com",
+    "https://www.goodreads.com",
+    "https://www.buddhistinquiry.org",
+    "https://dharmaheartzen.com"
+  ],
+  "webVerificationSummary": "Verified the exact book structure, front matter (Foreword by H.H. the Dalai Lama, Prologue by Hozan Alan Senauke, General Introduction by Bhikkhu Bodhi), all ten thematic chapters (Right Understanding, Personal Training, Dealing with Anger, Proper Speech, Good Friendship, One's Own Good and the Good of Others, The Intentional Community, Disputes, Settling Disputes, Establishing an Equitable Society), back matter (Epilogue, Notes, Bibliography, Index), and key Pāli Canon suttas (such as Kosambiya Sutta, Sāmagāma Sutta, and Sigālovāda Sutta) via web search.",
+  "onePageSummary": {
+    "elevatorPitch": "Bhikkhu Bodhi gathers early discourses from the Pāli Canon to show that the Buddha taught a practical path for social peace as well as inner freedom. The anthology moves step by step from personal ethics and taming anger to resolving group conflicts and building a fair society.",
+    "executiveSummary": "Many people assume early Buddhism focuses only on solitary meditation and leaving the world behind. In this anthology, American Buddhist monk and scholar Bhikkhu Bodhi challenges that view using the oldest recorded teachings of the Buddha. Drawn from the Pāli Canon (the earliest complete collection of Buddhist scriptures), these discourses show that inner awakening and social harmony depend on each other. The book opens with a foreword by the Dalai Lama, a prologue by Zen priest Hozan Alan Senauke, and a general introduction by Bhikkhu Bodhi that frames the whole collection.\n\nBhikkhu Bodhi organizes the selected discourses into ten clear thematic chapters. Each chapter begins with his short, accessible essay explaining how the ancient texts work together. He then presents his own direct translations from the four major collections of discourses (the Nikāyas) and the monastic rulebook (the Vinaya Piṭaka). Study questions and summaries help readers reflect on how each teaching applies to real human communities.\n\nThe first half of the book builds harmony from the inside out. Chapters I through IV explain that peace starts with right understanding (seeing how our choices create future results), personal ethical training, letting go of anger, and speaking truthfully and kindly. Without taming greed, hatred, and harsh words in our own minds, no outer peace plan can last. The Buddha treats personal character as the soil in which healthy relationships grow.\n\nThe middle chapters turn outward to human relationships and shared life. Chapter V highlights good friendship (kalyāṇa-mittatā, meaning wise and supportive companionship), while Chapter VI explores how caring for our own spiritual growth connects with serving others. Chapter VII looks at the intentional community (the Saṅgha, or spiritual community), showing how shared values, mutual respect, and fair sharing of resources replace rigid social rank.\n\nThe final three chapters address conflict and the wider social order directly. Chapters VIII and IX diagnose why groups split apart—often through clinging to opinions or personal pride—and lay out the Buddha's concrete rules for settling disputes fairly. Chapter X expands the lens to society as a whole, showing how honest leadership, economic fairness, and care for the poor prevent crime and social breakdown. Together, the ten chapters form a complete handbook for living together in peace.",
+    "coreThesis": "Lasting social and communal harmony requires both inner ethical transformation and fair, transparent community structures. The Buddha teaches that peace cannot be forced from the outside alone; it grows when individuals train their minds, speak kindly, choose wise friends, resolve disputes with clear procedures, and build societies rooted in fairness and care.",
+    "keyPillars": [
+      {
+        "title": "Right Understanding and Personal Training",
+        "description": "Social peace begins with mundane right view (understanding kamma, the law that intentional actions bring matching results). Chapters I and II show that before we try to fix the world, we must train our own conduct. Generosity (dāna) and ethical restraint (sīla, or moral precepts) curb the selfish impulses that spark conflict. Bhikkhu Bodhi emphasizes that inner discipline is not passive withdrawal; it is the daily foundation of trust."
+      },
+      {
+        "title": "Taming Anger and Practicing Proper Speech",
+        "description": "Unchecked anger (dosa, or ill will) and careless words quickly fracture families and groups. Chapters III and IV present the Buddha's practical methods for cooling resentment through patience and loving-kindness (mettā, meaning genuine goodwill toward all). Proper speech (sammā vācā) asks us to avoid lying, divisive gossip, harsh insults, and empty chatter. Speaking what is true, timely, and gentle turns everyday conversation into a force for healing."
+      },
+      {
+        "title": "Good Friendship and Mutual Welfare",
+        "description": "No one grows in isolation, so Chapter V focuses on good friendship (kalyāṇa-mittatā, associating with wise and honest companions). Chapter VI pairs this with the four types of people, praising those who work for both their own good and the good of others. In discourses like the Sigālovāda Sutta, the Buddha maps out mutual duties between parents, children, teachers, spouses, friends, and workers. Healthy communities rest on people honoring their everyday responsibilities to one another."
+      },
+      {
+        "title": "The Intentional Community and Six Principles of Cordiality",
+        "description": "Chapter VII examines the monastic Saṅgha as a living model of an intentional community open to all backgrounds without caste barriers. In texts like the Kosambiya Sutta, the Buddha teaches six principles of cordiality (sārāṇīya dhamma, practices that create warmth and unity). Members practice kindness in body, speech, and mind, share material goods fairly, keep the same moral standards, and share a common guiding view. These habits keep a group united even when disagreements arise."
+      },
+      {
+        "title": "Diagnosing and Settling Disputes",
+        "description": "Chapters VIII and IX treat conflict as a normal risk in human groups that needs clear, calm handling. The Buddha traces disputes to clinging to rigid views, wounded pride, and craving for status or pleasure. Rather than ignoring friction or crushing dissent, discourses like the Sāmagāma Sutta lay out formal steps for reconciliation. Listening face to face, admitting faults, and using fair group decisions allow communities to heal without splitting apart."
+      },
+      {
+        "title": "Establishing an Equitable Society",
+        "description": "Chapter X expands the Buddha's teachings from small communities to kings, rulers, and economic life. The discourses argue that poverty, hoarding, and corrupt leadership breed theft, violence, and social decay. A just ruler protects the vulnerable, supports honest work, and governs without favoritism. Bhikkhu Bodhi shows that early Buddhism links personal ethics directly to public justice and shared well-being."
+      }
+    ],
+    "frameworkName": "The Expanding Circles of Harmony",
+    "frameworkSummary": "Bhikkhu Bodhi arranges the Buddha's discourses as a series of expanding circles that move from the individual mind to society at large. Each stage prepares the ground for the next, showing that outer peace depends on inner training and fair shared rules.",
+    "frameworkSteps": [
+      {
+        "step": 1,
+        "name": "Cultivate Right Understanding",
+        "summary": "Recognize how wholesome and unwholesome intentions shape both personal peace and social life."
+      },
+      {
+        "step": 2,
+        "name": "Train Personal Conduct",
+        "summary": "Practice generosity and moral restraint so greed and selfishness do not harm others."
+      },
+      {
+        "step": 3,
+        "name": "Subdue Anger and Guard Speech",
+        "summary": "Replace resentment with patience and goodwill, and speak only what is true, helpful, and kind."
+      },
+      {
+        "step": 4,
+        "name": "Build Wise Friendships and Mutual Care",
+        "summary": "Choose upright companions and balance personal spiritual growth with active service to others."
+      },
+      {
+        "step": 5,
+        "name": "Sustain Intentional Communities",
+        "summary": "Live by shared values, impartial generosity, and mutual respect rather than status or rank."
+      },
+      {
+        "step": 6,
+        "name": "Resolve Disputes Fairly",
+        "summary": "Identify the roots of conflict early and apply transparent, non-violent procedures to restore concord."
+      },
+      {
+        "step": 7,
+        "name": "Foster an Equitable Society",
+        "summary": "Support fair governance, honest livelihoods, and economic care so every member of society can thrive."
+      }
+    ],
+    "readingRoadmap": [
+      {
+        "goalOrAudience": "Readers seeking personal tools for anger and difficult conversations",
+        "recommendedChapters": "Chapters I–IV",
+        "rationale": "These chapters lay out the mental roots of hostility and offer clear, practical guidance on right view, self-restraint, cooling anger, and speaking without causing harm."
+      },
+      {
+        "goalOrAudience": "Community organizers, families, and group leaders",
+        "recommendedChapters": "Chapters V–IX",
+        "rationale": "These middle and late chapters cover good friendship, mutual duties, the six principles of cordiality, why factions form, and exact methods for settling group disputes."
+      },
+      {
+        "goalOrAudience": "Readers interested in Buddhist social ethics and public justice",
+        "recommendedChapters": "General Introduction, Chapter VI, Chapter X, and Epilogue",
+        "rationale": "Bhikkhu Bodhi's introduction, the discourses on working for both one's own good and others' good, and Chapter X on fair governance address how Buddhism engages wider society."
+      }
+    ],
+    "strengths": [
+      "Directly grounds every claim in Bhikkhu Bodhi's clear, accurate translations of early Pāli Canon discourses.",
+      "Bridges the false divide between personal meditation and active social responsibility without distorting ancient texts.",
+      "Organizes scattered suttas from four Nikāyas and the Vinaya into a logical, progressive training manual.",
+      "Includes concise chapter introductions and study aids that make ancient monastic and royal settings easy to understand.",
+      "Offers concrete conflict-resolution procedures rather than vague wishes for peace."
+    ],
+    "internalTensionsAndDebates": [
+      "Balancing the early Buddhist ideal of renouncing worldly life with the call to build a just and prosperous lay society.",
+      "Applying monastic dispute-settlement rules, originally designed for ordained monks and nuns, to modern lay or civic groups.",
+      "Reconciling the teaching that anger must be uprooted completely with the need to confront systemic injustice firmly.",
+      "Debating whether the Pāli Canon presents a systematic political philosophy or moral advice aimed mainly at individual rulers and householders."
+    ]
+  },
+  "neutralAwarenessFraming": "In these discourses, inner training is experienced in open first-person awareness rather than through rigid suppression. When anger or hurt pride arises, the practitioner quietly notices without clinging to the story of blame or retaliation. In the knowing space in which phenomena appear, harsh impulses can be seen clearly as passing reactions instead of commands that must be obeyed. From that calm, unclouded awareness, speech and action naturally become gentler, steadier, and more responsive to the needs of others.",
+  "crossStreamSynthesis": {
+    "yoga": "Both Pātañjala Yoga and these Pāli discourses place moral restraint at the start of the path, pairing non-harm (ahiṃsā) and truthfulness with mental steadiness. However, Yoga aims mainly at isolating pure awareness from nature, while Bhikkhu Bodhi's anthology stresses relational duties, community rules, and public fairness.",
+    "tantra": "Tantra often works by transforming fierce emotions like anger into awakened energy through ritual and visualization. By contrast, the Pāli discourses in this volume take a direct ethical approach, teaching practitioners to see anger's harm clearly and replace it with patience and loving-kindness.",
+    "kashmirShaivism": "Kashmir Shaivism sees all social life and conflict as the play of one universal consciousness recognizing itself. Early Buddhism in this anthology avoids any claim of a single cosmic self, focusing instead on how dependent intentions, speech, and shared rules shape everyday peace.",
+    "buddhism": "Within the wider Buddhist tradition, this book highlights the earliest Pāli Canon layer—especially the Nikāyas and Vinaya—showing that 'engaged Buddhism' has deep roots before later Mahāyāna bodhisattva vows. It complements Zen and Tibetan teachings by offering concrete legal and social procedures for group harmony.",
+    "stoicism": "Stoics like Epictetus and Marcus Aurelius share the Buddha's focus on taming anger, speaking plainly, and serving the common human good. Yet Stoicism grounds social duty in cosmic reason and providence, while the Pāli discourses ground harmony in kamma (moral causation), non-self, and mutual compassion."
+  },
+  "chapterOutline": [
+    {
+      "order": 1,
+      "headline": "Foreword, Prologue, and General Introduction",
+      "sectionScope": "Front Matter: Foreword (H.H. the Dalai Lama), Prologue (Hozan Alan Senauke), and General Introduction (Bhikkhu Bodhi)"
+    },
+    {
+      "order": 2,
+      "headline": "Right Understanding as the Root of Harmony",
+      "sectionScope": "Chapter I: Right Understanding — Discourses on mundane wise view, kamma, and wholesome vs. unwholesome conduct"
+    },
+    {
+      "order": 3,
+      "headline": "Personal Training, Generosity, and Moral Restraint",
+      "sectionScope": "Chapter II: Personal Training — Discourses on inner discipline, dāna (generosity), and sīla (ethical precepts)"
+    },
+    {
+      "order": 4,
+      "headline": "Recognizing the Harm and Roots of Anger",
+      "sectionScope": "Chapter III: Dealing with Anger (Part 1) — Discourses diagnosing ill will, resentment, and how anger harms self and others"
+    },
+    {
+      "order": 5,
+      "headline": "Cooling Hostility with Patience and Goodwill",
+      "sectionScope": "Chapter III: Dealing with Anger (Part 2) — Practical antidotes to anger, forbearance, and cultivating mettā (loving-kindness)"
+    },
+    {
+      "order": 6,
+      "headline": "Proper Speech That Unites Instead of Divides",
+      "sectionScope": "Chapter IV: Proper Speech — Discourses on sammā vācā (truthful, gentle, harmonious, and timely speech)"
+    },
+    {
+      "order": 7,
+      "headline": "The Power of Good and Wise Friendship",
+      "sectionScope": "Chapter V: Good Friendship — Discourses on kalyāṇa-mittatā (spiritual companionship) and choosing upright associates"
+    },
+    {
+      "order": 8,
+      "headline": "Balancing One's Own Good and Others' Good",
+      "sectionScope": "Chapter VI: One's Own Good and the Good of Others — Four types of persons, mutual lay duties (including Sigālovāda themes), and shared welfare"
+    },
+    {
+      "order": 9,
+      "headline": "Building an Intentional Community Beyond Rank",
+      "sectionScope": "Chapter VII: The Intentional Community (Part 1) — The Saṅgha as a cooperative society rooted in shared values rather than caste"
+    },
+    {
+      "order": 10,
+      "headline": "The Six Principles of Cordiality in Action",
+      "sectionScope": "Chapter VII: The Intentional Community (Part 2) — Sārāṇīya dhamma (kindness in deed, word, and thought, impartial sharing, shared virtue, and shared view, as in Kosambiya Sutta)"
+    },
+    {
+      "order": 11,
+      "headline": "Why Disputes and Factions Arise in Groups",
+      "sectionScope": "Chapter VIII: Disputes — Discourses on the root causes of communal friction, rigid clinging to views, and sensual attachment"
+    },
+    {
+      "order": 12,
+      "headline": "Preventing Schisms and Safeguarding Concord",
+      "sectionScope": "Chapter IX: Settling Disputes (Part 1) — Diagnosing community breakdown and safeguarding unity (including Sāmagāma Sutta principles)"
+    },
+    {
+      "order": 13,
+      "headline": "Formal Procedures for Reconciling Conflict",
+      "sectionScope": "Chapter IX: Settling Disputes (Part 2) — Vinaya-inspired guidelines, face-to-face inquiry, confession, and fair group settlement"
+    },
+    {
+      "order": 14,
+      "headline": "Righteous Governance and an Equitable Society",
+      "sectionScope": "Chapter X: Establishing an Equitable Society — Discourses on economic justice, care for the poor, non-violence, and duties of leaders"
+    },
+    {
+      "order": 15,
+      "headline": "Epilogue and Study Apparatus",
+      "sectionScope": "Back Matter: Epilogue (Hozan Alan Senauke), Chapter Summaries & Discussion Aids, Notes, Bibliography, and Index"
+    }
+  ]
+}

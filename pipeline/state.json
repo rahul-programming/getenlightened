@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T10:55:30.818246+00:00",
+  "updated_at": "2026-12-26T11:01:45.371826+00:00",
   "books": {
     "Y-22": {
       "id": "Y-22",
       "priority_rank": 99,
       "stream": "yoga",
       "tier": 1,
-      "status": "in_progress",
+      "status": "verified",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -50,14 +50,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 720791,
+      "actual_chars": 757000,
       "min_target_chars": 360016,
       "target_chapters": 38,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:30.818002+00:00",
-      "notes": "ch-13: content 14,002 < 30% floor 14,371 chars (orig=47,903); ch-19: content 11,635 < 30% floor 17,565 chars (orig=58,548); ch-22: content 11,207 < 30% floor 12,775 chars (orig=42,581); ch-26: content 11,538 < 30% floor 14,371 chars (orig=47,903); ch-38: content 11,494 < 30% floor 25,404 chars (orig=84,679)",
+      "html_path": "books/y-22-the-yoga-sutras-of-patanjali.html",
+      "updated_at": "2026-12-26T11:01:45.271941+00:00",
+      "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 465550
+      "content_chars": 501759
     },
     "T-26": {
       "id": "T-26",
@@ -98,7 +98,7 @@
       "priority_rank": 20,
       "stream": "buddhism",
       "tier": 1,
-      "status": "in_progress",
+      "status": "verified",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -141,14 +141,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 502394,
+      "actual_chars": 554786,
       "min_target_chars": 360015,
       "target_chapters": 38,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:24.889638+00:00",
-      "notes": "ch-01: content 9,505 < 30% floor 13,585 chars (orig=45,283); ch-06: content 9,654 < 30% floor 10,755 chars (orig=35,849); ch-07: content 9,625 < 30% floor 10,755 chars (orig=35,849); ch-08: content 9,567 < 30% floor 10,755 chars (orig=35,849); ch-09: content 9,622 < 30% floor 11,038 chars (orig=36,792); ch-10: content 9,569 < 30% floor 11,038 chars (orig=36,792)",
+      "html_path": "books/b-01-in-the-buddhas-words.html",
+      "updated_at": "2026-12-26T11:01:45.351842+00:00",
+      "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 366997
+      "content_chars": 419389
     },
     "S-01": {
       "id": "S-01",
@@ -488,7 +488,7 @@
       "priority_rank": 39,
       "stream": "buddhism",
       "tier": 1,
-      "status": "in_progress",
+      "status": "verified",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -508,14 +508,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 175716,
+      "actual_chars": 191417,
       "min_target_chars": 97509,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:30.405459+00:00",
-      "notes": "ch-02: content 6,734 < 30% floor 7,049 chars (orig=23,494); ch-07: content 6,728 < 30% floor 6,942 chars (orig=23,138); ch-08: content 6,565 < 30% floor 7,369 chars (orig=24,562); ch-09: content 6,651 < 30% floor 8,117 chars (orig=27,054); ch-10: content 6,540 < 30% floor 9,398 chars (orig=31,325); ch-11: content 6,769 < 30% floor 10,573 chars (orig=35,241)",
+      "html_path": "books/b-64-bodhicaryavatara-way-of-the-bodhisattva.html",
+      "updated_at": "2026-12-26T11:01:45.083516+00:00",
+      "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 103489
+      "content_chars": 119190
     },
     "Y-02": {
       "id": "Y-02",
@@ -3312,7 +3312,7 @@
       "priority_rank": 25,
       "stream": "buddhism",
       "tier": 3,
-      "status": "in_progress",
+      "status": "verified",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -3332,14 +3332,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 191246,
+      "actual_chars": 212105,
       "min_target_chars": 97507,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:25.209821+00:00",
-      "notes": "ch-02: content 7,488 < 30% floor 9,444 chars (orig=31,478); ch-03: content 8,011 < 30% floor 10,834 chars (orig=36,111); ch-04: content 7,769 < 30% floor 9,978 chars (orig=33,260); ch-07: content 6,762 < 30% floor 13,970 chars (orig=46,564)",
+      "html_path": "books/b-29-abhidhammattha-sangaha-comprehensive-manual-of-abhidham.html",
+      "updated_at": "2026-12-26T11:01:45.001432+00:00",
+      "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 108050
+      "content_chars": 128909
     },
     "S-33": {
       "id": "S-33",
@@ -3571,7 +3571,7 @@
       "priority_rank": 1,
       "stream": "buddhism",
       "tier": 3,
-      "status": "in_progress",
+      "status": "verified",
       "meta_done": true,
       "chapters_done": [
         1,
@@ -3591,14 +3591,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 178131,
+      "actual_chars": 199886,
       "min_target_chars": 97507,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:23.806548+00:00",
-      "notes": "ch-01: content 6,987 < 30% floor 10,754 chars (orig=35,846); ch-03: content 7,635 < 30% floor 8,245 chars (orig=27,482); ch-04: content 7,348 < 30% floor 8,962 chars (orig=29,871); ch-05: content 6,897 < 30% floor 8,962 chars (orig=29,871); ch-06: content 6,524 < 30% floor 13,980 chars (orig=46,599)",
+      "html_path": "books/b-32-satipatthana-the-direct-path-to-realization.html",
+      "updated_at": "2026-12-26T11:01:45.045267+00:00",
+      "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 104547
+      "content_chars": 126302
     },
     "S-36": {
       "id": "S-36",
@@ -5899,7 +5899,7 @@
       "notes": ""
     },
     "B-76": {
-      "status": "in_progress",
+      "status": "verified",
       "chapters_done": [
         1,
         2,
@@ -5925,15 +5925,15 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 173293,
-      "content_chars": 100078,
+      "actual_chars": 191539,
+      "content_chars": 118324,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:24.123467+00:00",
-      "notes": "ch-02: content 7,011 < 30% floor 7,313 chars (orig=24,375); ch-07: content 6,566 < 30% floor 7,313 chars (orig=24,375); ch-09: content 6,505 < 30% floor 9,750 chars (orig=32,500); ch-11: content 6,590 < 30% floor 7,313 chars (orig=24,375); ch-12: content 6,664 < 30% floor 7,313 chars (orig=24,375); ch-13: content 6,822 < 30% floor 7,313 chars (orig=24,375)"
+      "html_path": "books/b-76-deepening-insight-teachings-on-vedan-in-the-early-buddhist-discours.html",
+      "updated_at": "2026-12-26T11:01:45.116121+00:00",
+      "notes": ""
     },
     "B-77": {
-      "status": "in_progress",
+      "status": "verified",
       "chapters_done": [
         1,
         2,
@@ -5959,12 +5959,12 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 177368,
-      "content_chars": 101312,
+      "actual_chars": 198250,
+      "content_chars": 122194,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:24.457646+00:00",
-      "notes": "ch-02: content 6,689 < 30% floor 11,859 chars (orig=39,527); ch-08: content 6,741 < 30% floor 8,784 chars (orig=29,279); ch-09: content 6,811 < 30% floor 11,859 chars (orig=39,527); ch-11: content 6,730 < 30% floor 7,906 chars (orig=26,351); ch-13: content 6,707 < 30% floor 7,530 chars (orig=25,097)"
+      "html_path": "books/b-77-abiding-in-emptiness-a-guide-for-meditative-practice.html",
+      "updated_at": "2026-12-26T11:01:45.160672+00:00",
+      "notes": ""
     },
     "B-78": {
       "status": "verified",
@@ -6399,7 +6399,7 @@
       "notes": ""
     },
     "B-91": {
-      "status": "in_progress",
+      "status": "verified",
       "chapters_done": [
         1,
         2,
@@ -6425,12 +6425,12 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 166275,
-      "content_chars": 89467,
+      "actual_chars": 185555,
+      "content_chars": 108747,
       "target_chapters": 15,
-      "html_path": "",
-      "updated_at": "2026-12-26T10:55:25.513186+00:00",
-      "notes": "ch-04: content 5,841 < 30% floor 6,501 chars (orig=21,667); ch-05: content 5,815 < 30% floor 6,501 chars (orig=21,667); ch-06: content 5,623 < 30% floor 6,501 chars (orig=21,667); ch-08: content 5,785 < 30% floor 6,501 chars (orig=21,667); ch-09: content 5,669 < 30% floor 6,501 chars (orig=21,667); ch-11: content 6,487 < 30% floor 6,501 chars (orig=21,667)"
+      "html_path": "books/b-91-the-buddha-s-teachings-on-social-and-communal-harmony.html",
+      "updated_at": "2026-12-26T11:01:45.195991+00:00",
+      "notes": ""
     },
     "B-92": {
       "status": "pending",
