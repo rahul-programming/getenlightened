@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:25:49.794716+00:00",
+  "updated_at": "2026-12-26T07:26:57.065180+00:00",
   "books": {
     "Y-22": {
       "sourceMode": "memory_only",
@@ -2007,6 +2007,28 @@
       "sourceMode": "memory_only",
       "provider": "none_free_legal_verified",
       "note": "No unrestricted free legal full text found; synthesize faithfully from memory/search with verified page calibration."
+    },
+    "B-99": {
+      "sourceMode": "web_source",
+      "provider": "seeingthroughthenet",
+      "format": "pdf",
+      "download_urls": [
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_1-1.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_2.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_3.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_4.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_5.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_6.pdf",
+        "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_7.pdf"
+      ],
+      "note": "Official free Dhamma-gift PDFs (Volumes 1-7, 33 Sermons, trimmed before Subject/Sutta Indexes) from seeingthroughthenet.net; measured per sermon via pypdf."
+    },
+    "B-100": {
+      "sourceMode": "web_source",
+      "provider": "seeingthroughthenet",
+      "format": "pdf",
+      "download_url": "https://seeingthroughthenet.net/wp-content/uploads/2016/12/The-Law-of-Dependent-Arising_LE_Rev_1.0.pdf",
+      "note": "Official free Dhamma-gift Library Edition PDF (20 Sermons) from seeingthroughthenet.net; measured per sermon via pypdf."
     }
   }
 }

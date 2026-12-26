@@ -1,7 +1,7 @@
 {
   "version": 2,
   "generated_at": "2026-12-05T05:48:28.125297+00:00",
-  "total_books": 350,
+  "total_books": 352,
   "min_depth_rule": ">=30% faithful chapter-wise content from original book & commentaries + cross-stream parallels (no fluff, no unsolicited suggestions)",
   "awareness_style": "neutral_first_person_awareness",
   "books": [
@@ -18,9 +18,10 @@
       "editions_and_notes": "Scholarly & practical gold standard",
       "book_class": "standard_book",
       "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "min_target_chars": 97507,
       "target_chapters": 15,
-      "priority_rank": 1
+      "priority_rank": 1,
+      "source_mode": "memory_only"
     },
     {
       "id": "B-33",
@@ -106,7 +107,7 @@
       "editions_and_notes": "Windhorse Publications (2021)",
       "book_class": "standard_book",
       "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "min_target_chars": 97503,
       "target_chapters": 15,
       "priority_rank": 6,
       "source_mode": "memory_only"
@@ -124,7 +125,7 @@
       "editions_and_notes": "Wisdom Publications / Barre Center (2024)",
       "book_class": "standard_book",
       "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "min_target_chars": 97508,
       "target_chapters": 15,
       "priority_rank": 7,
       "source_mode": "memory_only"
@@ -358,7 +359,7 @@
       "editions_and_notes": "Best single structured entry",
       "book_class": "scholarly_monograph_500_800p",
       "estimated_orig_chars": 1200000,
-      "min_target_chars": 360000,
+      "min_target_chars": 360015,
       "target_chapters": 38,
       "priority_rank": 20,
       "source_mode": "memory_only"
@@ -448,9 +449,10 @@
       "editions_and_notes": "High-resolution mental cartography",
       "book_class": "standard_book",
       "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "min_target_chars": 97507,
       "target_chapters": 15,
-      "priority_rank": 25
+      "priority_rank": 25,
+      "source_mode": "memory_only"
     },
     {
       "id": "B-34",
@@ -632,6 +634,42 @@
       "source_mode": "memory_only"
     },
     {
+      "id": "B-99",
+      "slug": "b-99-nibbana-the-mind-stilled",
+      "stream": "buddhism",
+      "stream_name": "Buddhism",
+      "subtheme": "Classical Theravāda Manuals & Abhidhamma",
+      "tier": 2,
+      "title": "Nibbāna – The Mind Stilled (33 Sermons, Vols. 1–7)",
+      "author_or_translator": "Bhikkhu Kaṭukurunde Ñāṇananda",
+      "focus_for_lay_liberation": "Landmark 33-sermon Pāli Canon exposition unpacking Nibbāna as the stilling of saṅkhārā and papañca",
+      "editions_and_notes": "Kaṭukurunde Ñāṇananda Sadaham Senasun Bhāraya (seeingthroughthenet.net, free Dhamma gift)",
+      "book_class": "encyclopedic_canon",
+      "estimated_orig_chars": 1649414,
+      "min_target_chars": 494841,
+      "target_chapters": 33,
+      "priority_rank": 36,
+      "source_mode": "web_source"
+    },
+    {
+      "id": "B-100",
+      "slug": "b-100-the-law-of-dependent-arising",
+      "stream": "buddhism",
+      "stream_name": "Buddhism",
+      "subtheme": "Classical Theravāda Manuals & Abhidhamma",
+      "tier": 2,
+      "title": "The Law of Dependent Arising: The Secret of Bondage and Release (20 Sermons)",
+      "author_or_translator": "Bhikkhu Kaṭukurunde Ñāṇananda",
+      "focus_for_lay_liberation": "Deep 20-sermon analysis of Paṭicca Samuppāda as immediate phenomenology of bondage and release",
+      "editions_and_notes": "Kaṭukurunde Ñāṇananda Sadaham Senasun Bhāraya (seeingthroughthenet.net, free Dhamma gift)",
+      "book_class": "scholarly_monograph_500_800p",
+      "estimated_orig_chars": 958482,
+      "min_target_chars": 287553,
+      "target_chapters": 20,
+      "priority_rank": 37,
+      "source_mode": "web_source"
+    },
+    {
       "id": "B-07",
       "slug": "b-07-the-dhammapada",
       "stream": "buddhism",
@@ -698,7 +736,7 @@
       "editions_and_notes": "Daily emotional alchemy for relationships",
       "book_class": "standard_book",
       "estimated_orig_chars": 325000,
-      "min_target_chars": 97500,
+      "min_target_chars": 97509,
       "target_chapters": 15,
       "priority_rank": 39,
       "source_mode": "memory_only"
@@ -1727,7 +1765,7 @@
       "editions_and_notes": "**Edwin F. Bryant** (New Edition, Translation, & Commentary)",
       "book_class": "scholarly_monograph_500_800p",
       "estimated_orig_chars": 1200000,
-      "min_target_chars": 360000,
+      "min_target_chars": 360016,
       "target_chapters": 38,
       "priority_rank": 99,
       "source_mode": "memory_only"
