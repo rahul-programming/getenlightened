@@ -374,12 +374,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 63414,
+      "minTargetChars": 19025,
       "generatedContentChars": 19078,
       "generatedTotalChars": 21585,
-      "pctOfOriginal": 57.4,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-02",
@@ -454,12 +454,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 63687,
+      "minTargetChars": 19107,
       "generatedContentChars": 19156,
       "generatedTotalChars": 21543,
-      "pctOfOriginal": 57.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-03",
@@ -531,12 +531,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 33877,
+      "minTargetChars": 10164,
       "generatedContentChars": 10786,
       "generatedTotalChars": 12844,
-      "pctOfOriginal": 32.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 31.8,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-04",
@@ -602,12 +602,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 21312,
+      "minTargetChars": 6394,
       "generatedContentChars": 10039,
       "generatedTotalChars": 11794,
-      "pctOfOriginal": 30.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 47.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-05",
@@ -677,12 +677,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 29239,
+      "minTargetChars": 8772,
       "generatedContentChars": 10209,
       "generatedTotalChars": 12007,
-      "pctOfOriginal": 30.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 34.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-06",
@@ -750,12 +750,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 10131,
+      "minTargetChars": 3040,
       "generatedContentChars": 9986,
       "generatedTotalChars": 11863,
-      "pctOfOriginal": 30.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 98.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-07",
@@ -821,12 +821,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 2588,
+      "minTargetChars": 777,
       "generatedContentChars": 9990,
       "generatedTotalChars": 11592,
-      "pctOfOriginal": 30.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 386.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-08",
@@ -898,12 +898,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 18555,
+      "minTargetChars": 5567,
       "generatedContentChars": 10017,
       "generatedTotalChars": 11826,
-      "pctOfOriginal": 30.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 54.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-09",
@@ -973,12 +973,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 27383,
+      "minTargetChars": 8215,
       "generatedContentChars": 10314,
       "generatedTotalChars": 12499,
-      "pctOfOriginal": 31.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 37.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-10",
@@ -1044,12 +1044,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 27707,
+      "minTargetChars": 8313,
       "generatedContentChars": 10046,
       "generatedTotalChars": 12065,
-      "pctOfOriginal": 30.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 36.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-11",
@@ -1119,12 +1119,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 10904,
+      "minTargetChars": 3272,
       "generatedContentChars": 10077,
       "generatedTotalChars": 12121,
-      "pctOfOriginal": 30.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 92.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-12",
@@ -1194,12 +1194,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 11417,
+      "minTargetChars": 3426,
       "generatedContentChars": 9968,
       "generatedTotalChars": 11905,
-      "pctOfOriginal": 30.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 87.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-13",
@@ -1271,12 +1271,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 18589,
+      "minTargetChars": 5577,
       "generatedContentChars": 10014,
       "generatedTotalChars": 12241,
-      "pctOfOriginal": 30.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 53.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-14",
@@ -1354,12 +1354,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 54261,
+      "minTargetChars": 16279,
       "generatedContentChars": 16581,
       "generatedTotalChars": 18852,
-      "pctOfOriginal": 49.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-15",
@@ -1438,12 +1438,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 23371,
+      "minTargetChars": 7012,
       "generatedContentChars": 9977,
       "generatedTotalChars": 12390,
-      "pctOfOriginal": 30.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 42.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-16",
@@ -1522,12 +1522,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 124810,
+      "minTargetChars": 37443,
       "generatedContentChars": 37713,
       "generatedTotalChars": 40271,
-      "pctOfOriginal": 113.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-17",
@@ -1601,12 +1601,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 28895,
+      "minTargetChars": 8669,
       "generatedContentChars": 10112,
       "generatedTotalChars": 12064,
-      "pctOfOriginal": 30.4,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 35.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-18",
@@ -1680,12 +1680,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 21389,
+      "minTargetChars": 6417,
       "generatedContentChars": 9976,
       "generatedTotalChars": 12038,
-      "pctOfOriginal": 30.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 46.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-19",
@@ -1757,12 +1757,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 32393,
+      "minTargetChars": 9718,
       "generatedContentChars": 11449,
       "generatedTotalChars": 13593,
-      "pctOfOriginal": 34.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 35.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-20",
@@ -1832,12 +1832,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 11903,
+      "minTargetChars": 3571,
       "generatedContentChars": 9980,
       "generatedTotalChars": 11945,
-      "pctOfOriginal": 30.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 83.8,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-21",
@@ -1916,12 +1916,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 28560,
+      "minTargetChars": 8568,
       "generatedContentChars": 10039,
       "generatedTotalChars": 12329,
-      "pctOfOriginal": 30.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 35.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-22",
@@ -1996,12 +1996,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 30098,
+      "minTargetChars": 9030,
       "generatedContentChars": 10281,
       "generatedTotalChars": 12781,
-      "pctOfOriginal": 31.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 34.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-23",
@@ -2071,12 +2071,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 44345,
+      "minTargetChars": 13304,
       "generatedContentChars": 13851,
       "generatedTotalChars": 16003,
-      "pctOfOriginal": 41.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 31.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-24",
@@ -2146,12 +2146,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 37735,
+      "minTargetChars": 11321,
       "generatedContentChars": 12385,
       "generatedTotalChars": 14728,
-      "pctOfOriginal": 37.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 32.8,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-25",
@@ -2238,12 +2238,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 29166,
+      "minTargetChars": 8750,
       "generatedContentChars": 10627,
       "generatedTotalChars": 13168,
-      "pctOfOriginal": 32.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 36.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-26",
@@ -2330,12 +2330,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 27159,
+      "minTargetChars": 8148,
       "generatedContentChars": 10158,
       "generatedTotalChars": 12637,
-      "pctOfOriginal": 30.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 37.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-27",
@@ -2418,12 +2418,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 21820,
+      "minTargetChars": 6546,
       "generatedContentChars": 9963,
       "generatedTotalChars": 11876,
-      "pctOfOriginal": 30.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 45.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-28",
@@ -2504,12 +2504,12 @@
           }
         }
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 25616,
+      "minTargetChars": 7685,
       "generatedContentChars": 10024,
       "generatedTotalChars": 12088,
-      "pctOfOriginal": 30.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 39.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-29",
@@ -2588,12 +2588,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 33919,
+      "minTargetChars": 10176,
       "generatedContentChars": 11657,
       "generatedTotalChars": 14104,
-      "pctOfOriginal": 35.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 34.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-30",
@@ -2672,12 +2672,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 40676,
+      "minTargetChars": 12203,
       "generatedContentChars": 13636,
       "generatedTotalChars": 16017,
-      "pctOfOriginal": 41.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 33.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-31",
@@ -2755,12 +2755,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 16399,
+      "minTargetChars": 4920,
       "generatedContentChars": 10064,
       "generatedTotalChars": 12233,
-      "pctOfOriginal": 30.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 61.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-32",
@@ -2830,12 +2830,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 12089,
+      "minTargetChars": 3627,
       "generatedContentChars": 10552,
       "generatedTotalChars": 12775,
-      "pctOfOriginal": 31.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 87.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-33",
@@ -2918,12 +2918,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 87645,
+      "minTargetChars": 26294,
       "generatedContentChars": 26624,
       "generatedTotalChars": 29079,
-      "pctOfOriginal": 80.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-34",
@@ -3002,12 +3002,12 @@
           }
         ]
       },
-      "origChars": 33209,
-      "minTargetChars": 9963,
+      "origChars": 58047,
+      "minTargetChars": 17415,
       "generatedContentChars": 19680,
       "generatedTotalChars": 22265,
-      "pctOfOriginal": 59.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 33.9,
+      "origBasis": "measured_web_source"
     }
   ],
   "mindMap": {
@@ -3290,7 +3290,7 @@
       "explanation": "In the *Pāyāsi Sutta*, Venerable Kumāra Kassapa counters Pāyāsi's claim that weighing a corpse disproves consciousness by comparing a living body to a red-hot iron ball and a dead body to a cold one: heat makes the iron lighter and softer, yet has no weight of its own on a scale. He also compares searching for a physical soul inside a corpse to villagers smashing open a conch shell to find the person who made the music."
     }
   ],
-  "actualChars": 553550,
+  "actualChars": 553380,
   "contentChars": 435009,
   "pctOfOriginal": 38.5,
   "totalPctOfOriginal": 49.0

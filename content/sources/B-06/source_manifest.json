@@ -1,0 +1,116 @@
+{
+  "id": "B-06",
+  "sourceMode": "web_source",
+  "provider": "suttacentral",
+  "download_url": "",
+  "note": "Suttanipata complete CC0 Bhikkhu Sujato",
+  "total_orig_chars": 228824,
+  "min_30pct_chars": 68655,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sutta SNP1.1 – Sutta SNP1.5",
+      "orig_chars": 18597,
+      "min_30pct_chars": 5580,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sutta SNP1.6 – Sutta SNP1.10",
+      "orig_chars": 17124,
+      "min_30pct_chars": 5138,
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sutta SNP1.11 – Sutta SNP2.3",
+      "orig_chars": 11391,
+      "min_30pct_chars": 3418,
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sutta SNP2.4 – Sutta SNP2.8",
+      "orig_chars": 12032,
+      "min_30pct_chars": 3610,
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sutta SNP2.9 – Sutta SNP2.13",
+      "orig_chars": 9602,
+      "min_30pct_chars": 2881,
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sutta SNP2.14 – Sutta SNP3.4",
+      "orig_chars": 20950,
+      "min_30pct_chars": 6285,
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sutta SNP3.5 – Sutta SNP3.9",
+      "orig_chars": 41750,
+      "min_30pct_chars": 12525,
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sutta SNP3.10 – Sutta SNP4.2",
+      "orig_chars": 31651,
+      "min_30pct_chars": 9496,
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sutta SNP4.3 – Sutta SNP4.7",
+      "orig_chars": 7759,
+      "min_30pct_chars": 2328,
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sutta SNP4.8 – Sutta SNP4.12",
+      "orig_chars": 12957,
+      "min_30pct_chars": 3888,
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sutta SNP4.13 – Sutta SNP5.1",
+      "orig_chars": 21194,
+      "min_30pct_chars": 6359,
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sutta SNP5.2 – Sutta SNP5.6",
+      "orig_chars": 7449,
+      "min_30pct_chars": 2235,
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sutta SNP5.7 – Sutta SNP5.11",
+      "orig_chars": 6228,
+      "min_30pct_chars": 1869,
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sutta SNP5.12 – Sutta SNP5.16",
+      "orig_chars": 4617,
+      "min_30pct_chars": 1386,
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sutta SNP5.17 – Sutta SNP5.19",
+      "orig_chars": 5523,
+      "min_30pct_chars": 1657,
+      "orig_file": "orig-ch-15.txt"
+    }
+  ]
+}

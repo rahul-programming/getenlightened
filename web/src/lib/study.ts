@@ -34,6 +34,8 @@ export interface DictResult {
 
 const DICT_CACHE_KEY = "ge_dict_cache_v1";
 const READING_STORAGE_KEY = "ge_currently_reading_v1";
+const COMPLETED_STORAGE_KEY = "ge_completed_books_v1";
+const FAVOURITES_STORAGE_KEY = "ge_favourite_books_v1";
 const STUDY_DB_NAME = "getenlightened_study_v1";
 const STUDY_STORE_NAME = "book_study";
 
@@ -61,9 +63,9 @@ function openStudyDb(): Promise<IDBDatabase | null> {
   return studyDbPromise;
 }
 
-export function loadCurrentlyReading(): string[] {
+function loadBookIdList(storageKey: string): string[] {
   try {
-    const raw = localStorage.getItem(READING_STORAGE_KEY);
+    const raw = localStorage.getItem(storageKey);
     if (raw) {
       const parsed = JSON.parse(raw);
       return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === "string") : [];
@@ -74,25 +76,45 @@ export function loadCurrentlyReading(): string[] {
   return [];
 }
 
-export async function loadCurrentlyReadingAsync(): Promise<string[]> {
-  const localIds = loadCurrentlyReading();
+async function saveBookIdList(storageKey: string, idbKey: string, ids: string[]): Promise<void> {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(ids));
+  } catch {
+    // ignore quota
+  }
+  const db = await openStudyDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(STUDY_STORE_NAME, "readwrite");
+      tx.objectStore(STUDY_STORE_NAME).put({ bookId: idbKey, ids, updatedAt: Date.now() });
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    } catch {
+      resolve();
+    }
+  });
+}
+
+async function loadBookIdListAsync(storageKey: string, idbKey: string): Promise<string[]> {
+  const localIds = loadBookIdList(storageKey);
   const db = await openStudyDb();
   if (!db) return localIds;
   return new Promise((resolve) => {
     try {
       const tx = db.transaction(STUDY_STORE_NAME, "readonly");
-      const req = tx.objectStore(STUDY_STORE_NAME).get("__currently_reading__");
+      const req = tx.objectStore(STUDY_STORE_NAME).get(idbKey);
       req.onsuccess = () => {
         const rec = req.result as { bookId: string; ids?: string[] } | undefined;
         if (rec?.ids && Array.isArray(rec.ids)) {
           try {
-            localStorage.setItem(READING_STORAGE_KEY, JSON.stringify(rec.ids));
+            localStorage.setItem(storageKey, JSON.stringify(rec.ids));
           } catch {
             // ignore quota
           }
           resolve(rec.ids);
         } else {
-          if (localIds.length > 0) void saveCurrentlyReading(localIds);
+          if (localIds.length > 0) void saveBookIdList(storageKey, idbKey, localIds);
           resolve(localIds);
         }
       };
@@ -103,24 +125,40 @@ export async function loadCurrentlyReadingAsync(): Promise<string[]> {
   });
 }
 
-export async function saveCurrentlyReading(ids: string[]): Promise<void> {
-  try {
-    localStorage.setItem(READING_STORAGE_KEY, JSON.stringify(ids));
-  } catch {
-    // ignore quota
-  }
-  const db = await openStudyDb();
-  if (!db) return;
-  await new Promise<void>((resolve) => {
-    try {
-      const tx = db.transaction(STUDY_STORE_NAME, "readwrite");
-      tx.objectStore(STUDY_STORE_NAME).put({ bookId: "__currently_reading__", ids, updatedAt: Date.now() });
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => resolve();
-    } catch {
-      resolve();
-    }
-  });
+export function loadCurrentlyReading(): string[] {
+  return loadBookIdList(READING_STORAGE_KEY);
+}
+
+export function loadCurrentlyReadingAsync(): Promise<string[]> {
+  return loadBookIdListAsync(READING_STORAGE_KEY, "__currently_reading__");
+}
+
+export function saveCurrentlyReading(ids: string[]): Promise<void> {
+  return saveBookIdList(READING_STORAGE_KEY, "__currently_reading__", ids);
+}
+
+export function loadCompletedBooks(): string[] {
+  return loadBookIdList(COMPLETED_STORAGE_KEY);
+}
+
+export function loadCompletedBooksAsync(): Promise<string[]> {
+  return loadBookIdListAsync(COMPLETED_STORAGE_KEY, "__completed_books__");
+}
+
+export function saveCompletedBooks(ids: string[]): Promise<void> {
+  return saveBookIdList(COMPLETED_STORAGE_KEY, "__completed_books__", ids);
+}
+
+export function loadFavouriteBooks(): string[] {
+  return loadBookIdList(FAVOURITES_STORAGE_KEY);
+}
+
+export function loadFavouriteBooksAsync(): Promise<string[]> {
+  return loadBookIdListAsync(FAVOURITES_STORAGE_KEY, "__favourite_books__");
+}
+
+export function saveFavouriteBooks(ids: string[]): Promise<void> {
+  return saveBookIdList(FAVOURITES_STORAGE_KEY, "__favourite_books__", ids);
 }
 
 export function loadBookStudy(bookId: string): BookStudyData {

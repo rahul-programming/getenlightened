@@ -1,0 +1,249 @@
+{
+  "id": "B-02",
+  "sourceMode": "web_source",
+  "provider": "suttacentral",
+  "download_url": "",
+  "note": "Digha Nikaya complete CC0 Bhikkhu Sujato",
+  "total_orig_chars": 1129099,
+  "min_30pct_chars": 338745,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sutta DN1",
+      "orig_chars": 63414,
+      "min_30pct_chars": 19025,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sutta DN2",
+      "orig_chars": 63687,
+      "min_30pct_chars": 19107,
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sutta DN3",
+      "orig_chars": 33877,
+      "min_30pct_chars": 10164,
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sutta DN4",
+      "orig_chars": 21312,
+      "min_30pct_chars": 6394,
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sutta DN5",
+      "orig_chars": 29239,
+      "min_30pct_chars": 8772,
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sutta DN6",
+      "orig_chars": 10131,
+      "min_30pct_chars": 3040,
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sutta DN7",
+      "orig_chars": 2588,
+      "min_30pct_chars": 777,
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sutta DN8",
+      "orig_chars": 18555,
+      "min_30pct_chars": 5567,
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sutta DN9",
+      "orig_chars": 27383,
+      "min_30pct_chars": 8215,
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sutta DN10",
+      "orig_chars": 27707,
+      "min_30pct_chars": 8313,
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sutta DN11",
+      "orig_chars": 10904,
+      "min_30pct_chars": 3272,
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sutta DN12",
+      "orig_chars": 11417,
+      "min_30pct_chars": 3426,
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sutta DN13",
+      "orig_chars": 18589,
+      "min_30pct_chars": 5577,
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sutta DN14",
+      "orig_chars": 54261,
+      "min_30pct_chars": 16279,
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sutta DN15",
+      "orig_chars": 23371,
+      "min_30pct_chars": 7012,
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Sutta DN16",
+      "orig_chars": 124810,
+      "min_30pct_chars": 37443,
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Sutta DN17",
+      "orig_chars": 28895,
+      "min_30pct_chars": 8669,
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Sutta DN18",
+      "orig_chars": 21389,
+      "min_30pct_chars": 6417,
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Sutta DN19",
+      "orig_chars": 32393,
+      "min_30pct_chars": 9718,
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Sutta DN20",
+      "orig_chars": 11903,
+      "min_30pct_chars": 3571,
+      "orig_file": "orig-ch-20.txt"
+    },
+    {
+      "order": 21,
+      "title": "Sutta DN21",
+      "orig_chars": 28560,
+      "min_30pct_chars": 8568,
+      "orig_file": "orig-ch-21.txt"
+    },
+    {
+      "order": 22,
+      "title": "Sutta DN22",
+      "orig_chars": 30098,
+      "min_30pct_chars": 9030,
+      "orig_file": "orig-ch-22.txt"
+    },
+    {
+      "order": 23,
+      "title": "Sutta DN23",
+      "orig_chars": 44345,
+      "min_30pct_chars": 13304,
+      "orig_file": "orig-ch-23.txt"
+    },
+    {
+      "order": 24,
+      "title": "Sutta DN24",
+      "orig_chars": 37735,
+      "min_30pct_chars": 11321,
+      "orig_file": "orig-ch-24.txt"
+    },
+    {
+      "order": 25,
+      "title": "Sutta DN25",
+      "orig_chars": 29166,
+      "min_30pct_chars": 8750,
+      "orig_file": "orig-ch-25.txt"
+    },
+    {
+      "order": 26,
+      "title": "Sutta DN26",
+      "orig_chars": 27159,
+      "min_30pct_chars": 8148,
+      "orig_file": "orig-ch-26.txt"
+    },
+    {
+      "order": 27,
+      "title": "Sutta DN27",
+      "orig_chars": 21820,
+      "min_30pct_chars": 6546,
+      "orig_file": "orig-ch-27.txt"
+    },
+    {
+      "order": 28,
+      "title": "Sutta DN28",
+      "orig_chars": 25616,
+      "min_30pct_chars": 7685,
+      "orig_file": "orig-ch-28.txt"
+    },
+    {
+      "order": 29,
+      "title": "Sutta DN29",
+      "orig_chars": 33919,
+      "min_30pct_chars": 10176,
+      "orig_file": "orig-ch-29.txt"
+    },
+    {
+      "order": 30,
+      "title": "Sutta DN30",
+      "orig_chars": 40676,
+      "min_30pct_chars": 12203,
+      "orig_file": "orig-ch-30.txt"
+    },
+    {
+      "order": 31,
+      "title": "Sutta DN31",
+      "orig_chars": 16399,
+      "min_30pct_chars": 4920,
+      "orig_file": "orig-ch-31.txt"
+    },
+    {
+      "order": 32,
+      "title": "Sutta DN32",
+      "orig_chars": 12089,
+      "min_30pct_chars": 3627,
+      "orig_file": "orig-ch-32.txt"
+    },
+    {
+      "order": 33,
+      "title": "Sutta DN33",
+      "orig_chars": 87645,
+      "min_30pct_chars": 26294,
+      "orig_file": "orig-ch-33.txt"
+    },
+    {
+      "order": 34,
+      "title": "Sutta DN34",
+      "orig_chars": 58047,
+      "min_30pct_chars": 17415,
+      "orig_file": "orig-ch-34.txt"
+    }
+  ]
+}

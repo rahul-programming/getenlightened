@@ -1,0 +1,315 @@
+{
+  "id": "Y-22",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "canonical_sutra_estimate",
+  "note": "Proportional to canonical Yoga Sutra counts per section (195/196 sutras) plus front/back matter",
+  "total_orig_chars": 1200000,
+  "min_30pct_chars": 360016,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Foreword, Pronunciation Guide, and Pre-Classical Roots of Yoga",
+      "weight": 10,
+      "orig_chars": 24194,
+      "min_30pct_chars": 7259,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Patañjali, the Six Darśanas, and the Commentarial Lineage",
+      "weight": 10,
+      "orig_chars": 24194,
+      "min_30pct_chars": 7259,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 3,
+      "title": "Dualist Ontology, Sāṅkhya Metaphysics, Goals, and Translation Method",
+      "weight": 12,
+      "orig_chars": 29032,
+      "min_30pct_chars": 8710,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 4,
+      "title": "Authority, Definition of Yoga, and the Seer's Two States",
+      "weight": 8.8,
+      "orig_chars": 21290,
+      "min_30pct_chars": 6387,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 5,
+      "title": "The Fivefold Fluctuations of the Mind (Vṛttis)",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 6,
+      "title": "The Twin Pillars: Sustained Practice (Abhyāsa) and Dispassion (Vairāgya)",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 7,
+      "title": "Samprajñāta vs. Asamprajñāta Samādhi and Intensity of Effort",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 8,
+      "title": "Īśvara-Praṇidhāna, Theology of Īśvara, and Contemplation on Oṁ",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 9,
+      "title": "The Nine Obstacles (Antarāyas), Accompaniments, and Single-Principle Remedy",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Purifying Attitudes (Citta-Prasādana) and Optional Stabilization Anchors",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 11,
+      "title": "The Crystal Mind, Samāpatti Gradations, and Sabīja Samādhi",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 12,
+      "title": "Internal Lucidity, Truth-Bearing Wisdom (Ṛtambharā Prajñā), and Nirbīja Samādhi",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Kriyā-Yoga and the Five Root Afflictions (Kleśas)",
+      "weight": 19.8,
+      "orig_chars": 47903,
+      "min_30pct_chars": 14371,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 14,
+      "title": "Subtle Removal of Afflictions and the Karmic Reservoir (Karmāśaya)",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Tripartite Suffering, Future Pain Avoidance, and the Cause of Bondage",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 16,
+      "title": "Metaphysics of the Seen (Dṛśya), the Seer (Draṣṭṛ), and Unbinding (Hāna)",
+      "weight": 17.6,
+      "orig_chars": 42581,
+      "min_30pct_chars": 12775,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 17,
+      "title": "Unbroken Discriminative Insight, Sevenfold Wisdom, and the Eight Limbs",
+      "weight": 8.8,
+      "orig_chars": 21290,
+      "min_30pct_chars": 6387,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 18,
+      "title": "Yamas, Niyamas, and Cognitive Counter-Cultivation (Pratipakṣa-Bhāvana)",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 19,
+      "title": "Fruits and Attainments of Perfected Ethical and Personal Observances",
+      "weight": 24.2,
+      "orig_chars": 58548,
+      "min_30pct_chars": 17565,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 20,
+      "title": "Āsana: Steadiness, Ease, and Transcending the Pairs of Opposites",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 21,
+      "title": "Prāṇāyāma Regulation and Sensory Withdrawal (Pratyāhāra)",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 22,
+      "title": "The Internal Limbs (Antaraṅga), Saṁyama, and Graduated Application",
+      "weight": 17.6,
+      "orig_chars": 42581,
+      "min_30pct_chars": 12775,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 23,
+      "title": "Transformations of Mind and Matter (Pariṇāma-vāda) and Substratum Theory",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 24,
+      "title": "Saṁyama on Transformations, Language (Sphoṭa), Karma Traces, and Invisibility",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 25,
+      "title": "Foreknowledge of Death, Virtuous Strengths, and Subtle Sensory Projection",
+      "weight": 8.8,
+      "orig_chars": 21290,
+      "min_30pct_chars": 6387,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 26,
+      "title": "Cosmological, Somatic-Center, and Intuitive-Heart Saṁyamas",
+      "weight": 19.8,
+      "orig_chars": 47903,
+      "min_30pct_chars": 14371,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 27,
+      "title": "Puruṣa Knowledge, Intuitive Senses, and the Warning Against Siddhi Distraction",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 28,
+      "title": "Subtle Body Mastery, Vital Winds, Space-Flight, and Disembodied Cognition",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 29,
+      "title": "Mastery of the Five Elements (Bhūta-Jaya) and the Senses (Indriya-Jaya)",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 30,
+      "title": "Omniscience, Renunciation of Powers, Moment-Sequence Wisdom, and Liberation",
+      "weight": 15.4,
+      "orig_chars": 37258,
+      "min_30pct_chars": 11178,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 31,
+      "title": "Five Origins of Siddhis, Flowing Nature, and Created Minds (Nirmāṇa-Citta)",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 32,
+      "title": "Yogi Karma, Latent Tendencies (Vāsanās), and Beginningless Existence",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 33,
+      "title": "Existence of Past and Future, Guṇa Essence, and Object Unity",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 34,
+      "title": "Refutation of Buddhist Idealism (Vijñānavāda) and Epistemological Realism",
+      "weight": 6.6,
+      "orig_chars": 15968,
+      "min_30pct_chars": 4791,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 35,
+      "title": "Unchanging Witness Consciousness, Non-Self-Luminous Mind, and Reflection Mechanics",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 36,
+      "title": "Mind Acting for Another, Gravitation Toward Kaivalya, and Residual Traces",
+      "weight": 11.0,
+      "orig_chars": 26613,
+      "min_30pct_chars": 7984,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 37,
+      "title": "Dharmamegha-Samādhi, Cessation of Guṇa Sequence, and Final Kaivalya",
+      "weight": 13.2,
+      "orig_chars": 31935,
+      "min_30pct_chars": 9581,
+      "orig_basis": "canonical_sutra_estimate"
+    },
+    {
+      "order": 38,
+      "title": "Concluding Reflections, Chapter Summaries, and Critical Apparatus",
+      "weight": 35,
+      "orig_chars": 84679,
+      "min_30pct_chars": 25404,
+      "orig_basis": "canonical_sutra_estimate"
+    }
+  ]
+}

@@ -5,12 +5,19 @@ import {
   Bookmark,
   BookmarkCheck,
   BookmarkPlus,
+  CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Circle,
+  Heart,
   Highlighter,
   Layers,
   ListTree,
+  Maximize2,
+  Minimize2,
   NotebookPen,
+  PanelRightClose,
+  PanelRightOpen,
   Trash2,
   X,
 } from "lucide-react";
@@ -34,7 +41,11 @@ interface Props {
   catalogBook: CatalogBook;
   remoteHash?: string;
   inReadingList: boolean;
+  inCompletedList: boolean;
+  inFavouriteList: boolean;
   onToggleReading: () => void;
+  onToggleCompleted: () => void;
+  onToggleFavourite: () => void;
   onBack: () => void;
   onBookCached: (bookId: string) => void;
   onActiveChapterProgress: (pct: number) => void;
@@ -121,7 +132,11 @@ export function BookReader({
   catalogBook,
   remoteHash,
   inReadingList,
+  inCompletedList,
+  inFavouriteList,
   onToggleReading,
+  onToggleCompleted,
+  onToggleFavourite,
   onBack,
   onBookCached,
   onActiveChapterProgress,
@@ -137,6 +152,26 @@ export function BookReader({
   const [cardsMode, setCardsMode] = useState<"deck" | "grid">("deck");
   const [mobileChaptersOpen, setMobileChaptersOpen] = useState(false);
   const [railMode, setRailMode] = useState<"toc" | "study">("toc");
+  const [fullScreen, setFullScreen] = useState(false);
+  const [tocHidden, setTocHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("ge_toc_hidden") === "true";
+    } catch {
+      return false;
+    }
+  });
+
+  const toggleTocHidden = () => {
+    setTocHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem("ge_toc_hidden", String(next));
+      } catch {
+        // ignore quota
+      }
+      return next;
+    });
+  };
 
   // Dictionary, Highlights, Notes state
   const [study, setStudy] = useState<BookStudyData>(() => loadBookStudy(catalogBook.id));
@@ -154,6 +189,23 @@ export function BookReader({
   const articleRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!fullScreen) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.key === "Escape") {
+        setFullScreen(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    document.body.classList.toggle("ge-reader-fullscreen", fullScreen);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.classList.remove("ge-reader-fullscreen");
+    };
+  }, [fullScreen]);
+
+  useEffect(() => {
     let active = true;
     const m = getBookMarker(catalogBook.id);
     setChIndex(m?.chIndex || 0);
@@ -165,6 +217,7 @@ export function BookReader({
     setSelectedText("");
     setDictResult(null);
     setShowNoteComposer(false);
+    setFullScreen(false);
     restoredScrollRef.current = false;
     return () => {
       active = false;
@@ -409,7 +462,31 @@ export function BookReader({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [tab, safeIdx, chapters.length, cardsMode, safeCardIdx, filteredCards.length]);
 
+  const isNoSwipeTarget = (target: EventTarget | null): boolean => {
+    let el = target as HTMLElement | null;
+    while (el) {
+      if (
+        el.dataset?.noSwipe === "true" ||
+        el.classList?.contains("table-wrap") ||
+        el.tagName === "TABLE" ||
+        el.tagName === "SVG"
+      ) {
+        return true;
+      }
+      if (el.scrollWidth > el.clientWidth + 4) {
+        const ox = window.getComputedStyle(el).overflowX;
+        if (ox === "auto" || ox === "scroll") return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  };
+
   const handleTouchStart = (e: React.TouchEvent) => {
+    if (isNoSwipeTarget(e.target)) {
+      touchStartRef.current = null;
+      return;
+    }
     const t = e.touches[0];
     if (t) touchStartRef.current = { x: t.clientX, y: t.clientY };
   };
@@ -574,8 +651,9 @@ export function BookReader({
   return (
     <>
       <div className="book-layout">
-        <div className="reader-measure" style={{ flex: "1 1 680px", margin: 0 }}>
+        <div className="reader-measure">
           <div
+            className="ge-hide-in-fs"
             style={{
               display: "flex",
               justifyContent: "space-between",
@@ -588,7 +666,7 @@ export function BookReader({
             <button className="icon-btn" onClick={onBack}>
               <ArrowLeft size={14} /> All Books
             </button>
-            <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
+            <div style={{ display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }}>
               <button
                 className={`icon-btn ${inReadingList ? "active" : ""}`}
                 onClick={onToggleReading}
@@ -597,13 +675,45 @@ export function BookReader({
                 {inReadingList ? <BookmarkCheck size={14} /> : <BookmarkPlus size={14} />}
                 {inReadingList ? "Reading" : "+ Reading"}
               </button>
+              <button
+                className={`icon-btn ${inCompletedList ? "active" : ""}`}
+                onClick={onToggleCompleted}
+                title={inCompletedList ? "Remove from Completed" : "Move to Completed"}
+              >
+                {inCompletedList ? <CheckCircle2 size={14} /> : <Circle size={14} />}
+                {inCompletedList ? "Completed" : "Mark Done"}
+              </button>
+              <button
+                className={`icon-btn ${inFavouriteList ? "active" : ""}`}
+                onClick={onToggleFavourite}
+                title={inFavouriteList ? "Remove from Favourites" : "Add to Favourites"}
+                aria-label={inFavouriteList ? "Remove from Favourites" : "Add to Favourites"}
+              >
+                <Heart size={14} fill={inFavouriteList ? "currentColor" : "none"} />
+                {inFavouriteList ? "Favourited" : "Favourite"}
+              </button>
+              <button
+                className={`icon-btn ${tocHidden ? "active" : ""}`}
+                onClick={toggleTocHidden}
+                title={tocHidden ? "Show Table of Contents sidebar" : "Hide Table of Contents sidebar"}
+              >
+                {tocHidden ? <PanelRightOpen size={14} /> : <PanelRightClose size={14} />}
+                {tocHidden ? "Show TOC" : "Hide TOC"}
+              </button>
+              <button
+                className="icon-btn"
+                onClick={() => setFullScreen(true)}
+                title="View this tab in full screen (press Esc to exit)"
+              >
+                <Maximize2 size={14} /> Full Screen
+              </button>
               <span className="badge">
                 <Bookmark size={12} /> Ch.{safeIdx + 1}/{chapters.length}
               </span>
             </div>
           </div>
 
-          <div className="card" style={{ padding: "12px 16px" }}>
+          <div className="card ge-hide-in-fs" style={{ padding: "12px 16px" }}>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 4 }}>
               <span className={`badge stream-${book.stream}`}>{book.streamName}</span>
             </div>
@@ -613,7 +723,7 @@ export function BookReader({
             </div>
           </div>
 
-          <div className="pill-tabs">
+          <div className="pill-tabs ge-hide-in-fs">
             {tabs.map((t) => (
               <button
                 key={t.id}
@@ -1264,6 +1374,7 @@ export function BookReader({
         </div>
 
         {/* Right Context Rail: Chapters TOC + Dictionary/Notes toggle */}
+        {!tocHidden && (
         <aside className="right-rail" aria-label="Chapter Table of Contents and Study Tools">
           <div className="pill-tabs" style={{ marginBottom: 10 }}>
             <button
@@ -1290,7 +1401,7 @@ export function BookReader({
                   className={`nav-item ${idx === safeIdx && tab === "chapters" ? "active" : ""}`}
                   onClick={() => jumpToChapter(idx)}
                 >
-                  <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                  <span style={{ lineHeight: 1.35, textAlign: "left", whiteSpace: "normal" }}>
                     <span className="mono" style={{ fontSize: "0.75rem", marginRight: 6 }}>
                       {c.order}.
                     </span>
@@ -1312,9 +1423,10 @@ export function BookReader({
             </div>
           )}
         </aside>
+        )}
       </div>
 
-      {/* Mobile Thumb-Zone Bottom Bar — shown only for Chapters or Idea Cards Deck */}
+      {/* Mobile & Full-Screen Thumb-Zone Bottom Bar */}
       {tab === "chapters" && (
         <div className="mobile-bottom-bar">
           <button
@@ -1327,9 +1439,15 @@ export function BookReader({
           <button className="icon-btn active" onClick={() => setMobileChaptersOpen(true)}>
             <Layers size={14} /> Ch {safeIdx + 1}/{chapters.length}
           </button>
-          <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
-            <NotebookPen size={14} />
-          </button>
+          {fullScreen ? (
+            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+              <Minimize2 size={14} />
+            </button>
+          ) : (
+            <button className="icon-btn" onClick={() => setTab("notes")} title="Dictionary & Notes">
+              <NotebookPen size={14} />
+            </button>
+          )}
           <button
             className="icon-btn"
             disabled={safeIdx >= chapters.length - 1}
@@ -1352,12 +1470,25 @@ export function BookReader({
           <span className="mono" style={{ fontSize: "0.8rem", padding: "0 6px" }}>
             Idea {safeCardIdx + 1}/{filteredCards.length}
           </span>
+          {fullScreen && (
+            <button className="icon-btn" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+              <Minimize2 size={14} />
+            </button>
+          )}
           <button
             className="icon-btn"
             disabled={safeCardIdx >= filteredCards.length - 1}
             onClick={() => setCardIndex(Math.min(filteredCards.length - 1, safeCardIdx + 1))}
           >
             <ChevronRight size={15} />
+          </button>
+        </div>
+      )}
+
+      {fullScreen && tab !== "chapters" && !(tab === "cards" && cardsMode === "deck" && filteredCards.length > 0) && (
+        <div className="mobile-bottom-bar">
+          <button className="icon-btn active" onClick={() => setFullScreen(false)} title="Exit Full Screen (Esc)">
+            <Minimize2 size={14} /> Exit Full Screen
           </button>
         </div>
       )}

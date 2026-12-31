@@ -1,0 +1,515 @@
+{
+  "id": "B-07",
+  "sourceMode": "web_source",
+  "provider": "internet_archive_multi",
+  "download_url": "",
+  "note": "E.W. Burlingame 1921 Buddhist Legends (HOS 28-30, complete 3-vol Dhammapada Commentary with all 299+ stories)",
+  "total_orig_chars": 3366517,
+  "min_30pct_chars": 1009987,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Section 1",
+      "orig_chars": 46760,
+      "min_30pct_chars": 14028,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Section 2",
+      "orig_chars": 47337,
+      "min_30pct_chars": 14202,
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Section 3",
+      "orig_chars": 46985,
+      "min_30pct_chars": 14096,
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Section 4",
+      "orig_chars": 47880,
+      "min_30pct_chars": 14364,
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Section 5",
+      "orig_chars": 47083,
+      "min_30pct_chars": 14125,
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Section 6",
+      "orig_chars": 47615,
+      "min_30pct_chars": 14285,
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Section 7",
+      "orig_chars": 46987,
+      "min_30pct_chars": 14097,
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Section 8",
+      "orig_chars": 47520,
+      "min_30pct_chars": 14256,
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Section 9",
+      "orig_chars": 46780,
+      "min_30pct_chars": 14034,
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Section 10",
+      "orig_chars": 46962,
+      "min_30pct_chars": 14089,
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Section 11",
+      "orig_chars": 47329,
+      "min_30pct_chars": 14199,
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Section 12",
+      "orig_chars": 47555,
+      "min_30pct_chars": 14267,
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Section 13",
+      "orig_chars": 46771,
+      "min_30pct_chars": 14032,
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Section 14",
+      "orig_chars": 47444,
+      "min_30pct_chars": 14234,
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Section 15",
+      "orig_chars": 47521,
+      "min_30pct_chars": 14257,
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Section 16",
+      "orig_chars": 47488,
+      "min_30pct_chars": 14247,
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Section 17",
+      "orig_chars": 46842,
+      "min_30pct_chars": 14053,
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Section 18",
+      "orig_chars": 47870,
+      "min_30pct_chars": 14361,
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Section 19",
+      "orig_chars": 46926,
+      "min_30pct_chars": 14078,
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Section 20",
+      "orig_chars": 46855,
+      "min_30pct_chars": 14057,
+      "orig_file": "orig-ch-20.txt"
+    },
+    {
+      "order": 21,
+      "title": "Section 21",
+      "orig_chars": 47507,
+      "min_30pct_chars": 14253,
+      "orig_file": "orig-ch-21.txt"
+    },
+    {
+      "order": 22,
+      "title": "Section 22",
+      "orig_chars": 47086,
+      "min_30pct_chars": 14126,
+      "orig_file": "orig-ch-22.txt"
+    },
+    {
+      "order": 23,
+      "title": "Section 23",
+      "orig_chars": 46923,
+      "min_30pct_chars": 14077,
+      "orig_file": "orig-ch-23.txt"
+    },
+    {
+      "order": 24,
+      "title": "Section 24",
+      "orig_chars": 47548,
+      "min_30pct_chars": 14265,
+      "orig_file": "orig-ch-24.txt"
+    },
+    {
+      "order": 25,
+      "title": "Section 25",
+      "orig_chars": 47218,
+      "min_30pct_chars": 14166,
+      "orig_file": "orig-ch-25.txt"
+    },
+    {
+      "order": 26,
+      "title": "Section 26",
+      "orig_chars": 46899,
+      "min_30pct_chars": 14070,
+      "orig_file": "orig-ch-26.txt"
+    },
+    {
+      "order": 27,
+      "title": "Section 27",
+      "orig_chars": 47261,
+      "min_30pct_chars": 14179,
+      "orig_file": "orig-ch-27.txt"
+    },
+    {
+      "order": 28,
+      "title": "Section 28",
+      "orig_chars": 47578,
+      "min_30pct_chars": 14274,
+      "orig_file": "orig-ch-28.txt"
+    },
+    {
+      "order": 29,
+      "title": "Section 29",
+      "orig_chars": 46858,
+      "min_30pct_chars": 14058,
+      "orig_file": "orig-ch-29.txt"
+    },
+    {
+      "order": 30,
+      "title": "Section 30",
+      "orig_chars": 47130,
+      "min_30pct_chars": 14139,
+      "orig_file": "orig-ch-30.txt"
+    },
+    {
+      "order": 31,
+      "title": "Section 31",
+      "orig_chars": 47547,
+      "min_30pct_chars": 14265,
+      "orig_file": "orig-ch-31.txt"
+    },
+    {
+      "order": 32,
+      "title": "Section 32",
+      "orig_chars": 46820,
+      "min_30pct_chars": 14046,
+      "orig_file": "orig-ch-32.txt"
+    },
+    {
+      "order": 33,
+      "title": "Section 33",
+      "orig_chars": 47065,
+      "min_30pct_chars": 14120,
+      "orig_file": "orig-ch-33.txt"
+    },
+    {
+      "order": 34,
+      "title": "Section 34",
+      "orig_chars": 46816,
+      "min_30pct_chars": 14045,
+      "orig_file": "orig-ch-34.txt"
+    },
+    {
+      "order": 35,
+      "title": "Section 35",
+      "orig_chars": 46877,
+      "min_30pct_chars": 14064,
+      "orig_file": "orig-ch-35.txt"
+    },
+    {
+      "order": 36,
+      "title": "Section 36",
+      "orig_chars": 46952,
+      "min_30pct_chars": 14086,
+      "orig_file": "orig-ch-36.txt"
+    },
+    {
+      "order": 37,
+      "title": "Section 37",
+      "orig_chars": 46873,
+      "min_30pct_chars": 14062,
+      "orig_file": "orig-ch-37.txt"
+    },
+    {
+      "order": 38,
+      "title": "Section 38",
+      "orig_chars": 47208,
+      "min_30pct_chars": 14163,
+      "orig_file": "orig-ch-38.txt"
+    },
+    {
+      "order": 39,
+      "title": "Section 39",
+      "orig_chars": 47048,
+      "min_30pct_chars": 14115,
+      "orig_file": "orig-ch-39.txt"
+    },
+    {
+      "order": 40,
+      "title": "Section 40",
+      "orig_chars": 46779,
+      "min_30pct_chars": 14034,
+      "orig_file": "orig-ch-40.txt"
+    },
+    {
+      "order": 41,
+      "title": "Section 41",
+      "orig_chars": 46805,
+      "min_30pct_chars": 14042,
+      "orig_file": "orig-ch-41.txt"
+    },
+    {
+      "order": 42,
+      "title": "Section 42",
+      "orig_chars": 46807,
+      "min_30pct_chars": 14043,
+      "orig_file": "orig-ch-42.txt"
+    },
+    {
+      "order": 43,
+      "title": "Section 43",
+      "orig_chars": 47069,
+      "min_30pct_chars": 14121,
+      "orig_file": "orig-ch-43.txt"
+    },
+    {
+      "order": 44,
+      "title": "Section 44",
+      "orig_chars": 46989,
+      "min_30pct_chars": 14097,
+      "orig_file": "orig-ch-44.txt"
+    },
+    {
+      "order": 45,
+      "title": "Section 45",
+      "orig_chars": 46826,
+      "min_30pct_chars": 14048,
+      "orig_file": "orig-ch-45.txt"
+    },
+    {
+      "order": 46,
+      "title": "Section 46",
+      "orig_chars": 46868,
+      "min_30pct_chars": 14061,
+      "orig_file": "orig-ch-46.txt"
+    },
+    {
+      "order": 47,
+      "title": "Section 47",
+      "orig_chars": 47024,
+      "min_30pct_chars": 14108,
+      "orig_file": "orig-ch-47.txt"
+    },
+    {
+      "order": 48,
+      "title": "Section 48",
+      "orig_chars": 46904,
+      "min_30pct_chars": 14072,
+      "orig_file": "orig-ch-48.txt"
+    },
+    {
+      "order": 49,
+      "title": "Section 49",
+      "orig_chars": 46775,
+      "min_30pct_chars": 14033,
+      "orig_file": "orig-ch-49.txt"
+    },
+    {
+      "order": 50,
+      "title": "Section 50",
+      "orig_chars": 47029,
+      "min_30pct_chars": 14109,
+      "orig_file": "orig-ch-50.txt"
+    },
+    {
+      "order": 51,
+      "title": "Section 51",
+      "orig_chars": 46906,
+      "min_30pct_chars": 14072,
+      "orig_file": "orig-ch-51.txt"
+    },
+    {
+      "order": 52,
+      "title": "Section 52",
+      "orig_chars": 47206,
+      "min_30pct_chars": 14162,
+      "orig_file": "orig-ch-52.txt"
+    },
+    {
+      "order": 53,
+      "title": "Section 53",
+      "orig_chars": 48051,
+      "min_30pct_chars": 14416,
+      "orig_file": "orig-ch-53.txt"
+    },
+    {
+      "order": 54,
+      "title": "Section 54",
+      "orig_chars": 47732,
+      "min_30pct_chars": 14320,
+      "orig_file": "orig-ch-54.txt"
+    },
+    {
+      "order": 55,
+      "title": "Section 55",
+      "orig_chars": 46927,
+      "min_30pct_chars": 14079,
+      "orig_file": "orig-ch-55.txt"
+    },
+    {
+      "order": 56,
+      "title": "Section 56",
+      "orig_chars": 47044,
+      "min_30pct_chars": 14114,
+      "orig_file": "orig-ch-56.txt"
+    },
+    {
+      "order": 57,
+      "title": "Section 57",
+      "orig_chars": 46939,
+      "min_30pct_chars": 14082,
+      "orig_file": "orig-ch-57.txt"
+    },
+    {
+      "order": 58,
+      "title": "Section 58",
+      "orig_chars": 47456,
+      "min_30pct_chars": 14237,
+      "orig_file": "orig-ch-58.txt"
+    },
+    {
+      "order": 59,
+      "title": "Section 59",
+      "orig_chars": 46832,
+      "min_30pct_chars": 14050,
+      "orig_file": "orig-ch-59.txt"
+    },
+    {
+      "order": 60,
+      "title": "Section 60",
+      "orig_chars": 47264,
+      "min_30pct_chars": 14180,
+      "orig_file": "orig-ch-60.txt"
+    },
+    {
+      "order": 61,
+      "title": "Section 61",
+      "orig_chars": 46836,
+      "min_30pct_chars": 14051,
+      "orig_file": "orig-ch-61.txt"
+    },
+    {
+      "order": 62,
+      "title": "Section 62",
+      "orig_chars": 46850,
+      "min_30pct_chars": 14055,
+      "orig_file": "orig-ch-62.txt"
+    },
+    {
+      "order": 63,
+      "title": "Section 63",
+      "orig_chars": 46946,
+      "min_30pct_chars": 14084,
+      "orig_file": "orig-ch-63.txt"
+    },
+    {
+      "order": 64,
+      "title": "Section 64",
+      "orig_chars": 47124,
+      "min_30pct_chars": 14138,
+      "orig_file": "orig-ch-64.txt"
+    },
+    {
+      "order": 65,
+      "title": "Section 65",
+      "orig_chars": 47313,
+      "min_30pct_chars": 14194,
+      "orig_file": "orig-ch-65.txt"
+    },
+    {
+      "order": 66,
+      "title": "Section 66",
+      "orig_chars": 46853,
+      "min_30pct_chars": 14056,
+      "orig_file": "orig-ch-66.txt"
+    },
+    {
+      "order": 67,
+      "title": "Section 67",
+      "orig_chars": 46877,
+      "min_30pct_chars": 14064,
+      "orig_file": "orig-ch-67.txt"
+    },
+    {
+      "order": 68,
+      "title": "Section 68",
+      "orig_chars": 46856,
+      "min_30pct_chars": 14057,
+      "orig_file": "orig-ch-68.txt"
+    },
+    {
+      "order": 69,
+      "title": "Section 69",
+      "orig_chars": 46909,
+      "min_30pct_chars": 14073,
+      "orig_file": "orig-ch-69.txt"
+    },
+    {
+      "order": 70,
+      "title": "Section 70",
+      "orig_chars": 46987,
+      "min_30pct_chars": 14097,
+      "orig_file": "orig-ch-70.txt"
+    },
+    {
+      "order": 71,
+      "title": "Section 71",
+      "orig_chars": 47064,
+      "min_30pct_chars": 14120,
+      "orig_file": "orig-ch-71.txt"
+    },
+    {
+      "order": 72,
+      "title": "Section 72",
+      "orig_chars": 21946,
+      "min_30pct_chars": 6584,
+      "orig_file": "orig-ch-72.txt"
+    }
+  ]
+}

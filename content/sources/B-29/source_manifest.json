@@ -1,0 +1,131 @@
+{
+  "id": "B-29",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "published_toc_estimate",
+  "note": "Proportional to BPS Comprehensive Manual of Abhidhamma TOC page ranges (pp. 23-364) and section spans",
+  "total_orig_chars": 325000,
+  "min_30pct_chars": 97507,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Four Ultimate Realities & Sense-Sphere Unwholesome and Rootless Minds",
+      "weight": 19.88,
+      "orig_chars": 18887,
+      "min_30pct_chars": 5667,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Sense-Sphere Beautiful, Jhana, and Supramundane Consciousness",
+      "weight": 33.12,
+      "orig_chars": 31478,
+      "min_30pct_chars": 9444,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 3,
+      "title": "The 52 Mental Factors (Cetasikas) and How They Combine",
+      "weight": 38,
+      "orig_chars": 36111,
+      "min_30pct_chars": 10834,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 4,
+      "title": "Miscellaneous Classifications: Feelings, Roots, Functions, Doors, Objects, and Bases",
+      "weight": 35,
+      "orig_chars": 33260,
+      "min_30pct_chars": 9978,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 5,
+      "title": "Five-Sense-Door and Mind-Door Cognitive Processes",
+      "weight": 19.06,
+      "orig_chars": 18111,
+      "min_30pct_chars": 5434,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 6,
+      "title": "Absorption Processes, Javana Law, and Dying Cognition",
+      "weight": 16.94,
+      "orig_chars": 16099,
+      "min_30pct_chars": 4830,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 7,
+      "title": "Process-Free Consciousness, 31 Realms, Kamma, and Rebirth",
+      "weight": 49,
+      "orig_chars": 46564,
+      "min_30pct_chars": 13970,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 8,
+      "title": "The 28 Material Phenomena (Rupa) and Their Four Origins",
+      "weight": 20.62,
+      "orig_chars": 19600,
+      "min_30pct_chars": 5880,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 9,
+      "title": "Material Groups (Kalapas), Occurrence of Matter, and Nibbana",
+      "weight": 9.38,
+      "orig_chars": 8909,
+      "min_30pct_chars": 2673,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Unwholesome and Mixed Doctrinal Categories",
+      "weight": 10.32,
+      "orig_chars": 9803,
+      "min_30pct_chars": 2941,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 11,
+      "title": "Factors of Enlightenment and Synthesis of the Whole",
+      "weight": 17.68,
+      "orig_chars": 16805,
+      "min_30pct_chars": 5042,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 12,
+      "title": "Dependent Arising (Paticcasamuppada) Across Three Lives",
+      "weight": 10.88,
+      "orig_chars": 10341,
+      "min_30pct_chars": 3103,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 13,
+      "title": "The 24 Conditional Relations (Patthana) and Concepts (Pannatti)",
+      "weight": 26.12,
+      "orig_chars": 24819,
+      "min_30pct_chars": 7446,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 14,
+      "title": "Tranquillity Meditation (Samatha) and the 40 Meditation Subjects",
+      "weight": 17.58,
+      "orig_chars": 16707,
+      "min_30pct_chars": 5013,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Insight Meditation (Vipassana), Seven Purifications, and Liberation",
+      "weight": 18.42,
+      "orig_chars": 17506,
+      "min_30pct_chars": 5252,
+      "orig_basis": "published_toc_estimate"
+    }
+  ]
+}

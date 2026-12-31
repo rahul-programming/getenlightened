@@ -1,0 +1,172 @@
+{
+  "id": "B-100",
+  "sourceMode": "web_source",
+  "provider": "seeingthroughthenet",
+  "download_url": "https://seeingthroughthenet.net/wp-content/uploads/2016/12/The-Law-of-Dependent-Arising_LE_Rev_1.0.pdf",
+  "orig_basis": "measured_web_source",
+  "note": "Official free Dhamma-gift Library Edition PDF (20 Sermons) from seeingthroughthenet.net; measured per sermon via pypdf.",
+  "total_orig_chars": 958482,
+  "min_30pct_chars": 287553,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sermon 1",
+      "orig_chars": 51036,
+      "min_30pct_chars": 15311,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sermon 2",
+      "orig_chars": 49507,
+      "min_30pct_chars": 14853,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sermon 3",
+      "orig_chars": 48632,
+      "min_30pct_chars": 14590,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sermon 4",
+      "orig_chars": 49731,
+      "min_30pct_chars": 14920,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sermon 5",
+      "orig_chars": 45881,
+      "min_30pct_chars": 13765,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sermon 6",
+      "orig_chars": 49517,
+      "min_30pct_chars": 14856,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sermon 7",
+      "orig_chars": 47659,
+      "min_30pct_chars": 14298,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sermon 8",
+      "orig_chars": 53147,
+      "min_30pct_chars": 15945,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sermon 9",
+      "orig_chars": 41805,
+      "min_30pct_chars": 12542,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sermon 10",
+      "orig_chars": 49403,
+      "min_30pct_chars": 14821,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sermon 11",
+      "orig_chars": 54745,
+      "min_30pct_chars": 16424,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sermon 12",
+      "orig_chars": 42001,
+      "min_30pct_chars": 12601,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sermon 13",
+      "orig_chars": 47696,
+      "min_30pct_chars": 14309,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sermon 14",
+      "orig_chars": 46533,
+      "min_30pct_chars": 13960,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sermon 15",
+      "orig_chars": 50798,
+      "min_30pct_chars": 15240,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Sermon 16",
+      "orig_chars": 42170,
+      "min_30pct_chars": 12651,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Sermon 17",
+      "orig_chars": 45030,
+      "min_30pct_chars": 13509,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Sermon 18",
+      "orig_chars": 46083,
+      "min_30pct_chars": 13825,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Sermon 19",
+      "orig_chars": 38106,
+      "min_30pct_chars": 11432,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Sermon 20",
+      "orig_chars": 59002,
+      "min_30pct_chars": 17701,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-20.txt"
+    }
+  ]
+}

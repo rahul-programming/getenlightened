@@ -1,0 +1,131 @@
+{
+  "id": "B-77",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "published_toc_estimate",
+  "note": "Proportional to Wisdom Publications 2024 TOC page ranges (pp. 1-148) and section spans",
+  "total_orig_chars": 325000,
+  "min_30pct_chars": 97508,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Introduction: Emptiness as a Meditative Dwelling",
+      "weight": 4,
+      "orig_chars": 8784,
+      "min_30pct_chars": 2636,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Daily Life: Embodied Mindfulness, Speech, and Thought",
+      "weight": 18,
+      "orig_chars": 39527,
+      "min_30pct_chars": 11859,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 3,
+      "title": "Seclusion: The Buddha's Abiding and the Forest Perception",
+      "weight": 7.71,
+      "orig_chars": 16940,
+      "min_30pct_chars": 5082,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 4,
+      "title": "Seclusion: Empty of Disturbances and Absence",
+      "weight": 10.29,
+      "orig_chars": 22587,
+      "min_30pct_chars": 6777,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 5,
+      "title": "Earth: The Perception of Earth and Earth as a Kasiṇa",
+      "weight": 7.71,
+      "orig_chars": 16940,
+      "min_30pct_chars": 5082,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 6,
+      "title": "Earth: The Four Elements, Tranquility, and Insight",
+      "weight": 10.29,
+      "orig_chars": 22587,
+      "min_30pct_chars": 6777,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 7,
+      "title": "Infinite Space: The Perception of Space and a Spacious Mind",
+      "weight": 6.67,
+      "orig_chars": 14640,
+      "min_30pct_chars": 4392,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 8,
+      "title": "Infinite Space: No Painting on Space and an Unestablished Mind",
+      "weight": 13.33,
+      "orig_chars": 29279,
+      "min_30pct_chars": 8784,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 9,
+      "title": "Infinite Consciousness: Consciousness and Name-and-Form",
+      "weight": 18,
+      "orig_chars": 39527,
+      "min_30pct_chars": 11859,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Empty of Self: Insight, Tranquility, and Impermanence",
+      "weight": 6.0,
+      "orig_chars": 13176,
+      "min_30pct_chars": 3953,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 11,
+      "title": "Empty of Self: Appropriation, Conceit, and Conditionality",
+      "weight": 12.0,
+      "orig_chars": 26351,
+      "min_30pct_chars": 7906,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 12,
+      "title": "Signlessness: The Progression and the Notion of Signlessness",
+      "weight": 4.57,
+      "orig_chars": 10039,
+      "min_30pct_chars": 3012,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Signlessness: Sense Restraint, Bare Awareness, and Abiding",
+      "weight": 11.43,
+      "orig_chars": 25097,
+      "min_30pct_chars": 7530,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 14,
+      "title": "Nirvana: Supreme Emptiness, Truths, and Dependent Arising",
+      "weight": 9.0,
+      "orig_chars": 19764,
+      "min_30pct_chars": 5930,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Nirvana: The Unconditioned, Awakening Factors, and Closing Apparatus",
+      "weight": 9.0,
+      "orig_chars": 19762,
+      "min_30pct_chars": 5929,
+      "orig_basis": "published_toc_estimate"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "B-03",
+  "sourceMode": "web_source",
+  "provider": "suttacentral",
+  "download_url": "",
+  "note": "Majjhima Nikaya complete CC0 Bhikkhu Sujato",
+  "total_orig_chars": 1870600,
+  "min_30pct_chars": 561197,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sutta MN1 – Sutta MN4",
+      "orig_chars": 46891,
+      "min_30pct_chars": 14068,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sutta MN5 – Sutta MN8",
+      "orig_chars": 38784,
+      "min_30pct_chars": 11636,
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sutta MN9 – Sutta MN12",
+      "orig_chars": 74015,
+      "min_30pct_chars": 22205,
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sutta MN13 – Sutta MN16",
+      "orig_chars": 35826,
+      "min_30pct_chars": 10748,
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sutta MN17 – Sutta MN20",
+      "orig_chars": 32236,
+      "min_30pct_chars": 9671,
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sutta MN21 – Sutta MN24",
+      "orig_chars": 52307,
+      "min_30pct_chars": 15693,
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sutta MN25 – Sutta MN28",
+      "orig_chars": 71780,
+      "min_30pct_chars": 21534,
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sutta MN29 – Sutta MN32",
+      "orig_chars": 37631,
+      "min_30pct_chars": 11290,
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sutta MN33 – Sutta MN36",
+      "orig_chars": 62992,
+      "min_30pct_chars": 18898,
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sutta MN37 – Sutta MN40",
+      "orig_chars": 57216,
+      "min_30pct_chars": 17165,
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sutta MN41 – Sutta MN44",
+      "orig_chars": 38383,
+      "min_30pct_chars": 11515,
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sutta MN45 – Sutta MN48",
+      "orig_chars": 31761,
+      "min_30pct_chars": 9529,
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sutta MN49 – Sutta MN52",
+      "orig_chars": 50072,
+      "min_30pct_chars": 15022,
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sutta MN53 – Sutta MN56",
+      "orig_chars": 55158,
+      "min_30pct_chars": 16548,
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sutta MN57 – Sutta MN60",
+      "orig_chars": 49664,
+      "min_30pct_chars": 14900,
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Sutta MN61 – Sutta MN64",
+      "orig_chars": 36557,
+      "min_30pct_chars": 10968,
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Sutta MN65 – Sutta MN68",
+      "orig_chars": 58589,
+      "min_30pct_chars": 17577,
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Sutta MN69 – Sutta MN72",
+      "orig_chars": 36429,
+      "min_30pct_chars": 10929,
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Sutta MN73 – Sutta MN76",
+      "orig_chars": 65120,
+      "min_30pct_chars": 19536,
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Sutta MN77 – Sutta MN80",
+      "orig_chars": 73549,
+      "min_30pct_chars": 22065,
+      "orig_file": "orig-ch-20.txt"
+    },
+    {
+      "order": 21,
+      "title": "Sutta MN81 – Sutta MN84",
+      "orig_chars": 58878,
+      "min_30pct_chars": 17664,
+      "orig_file": "orig-ch-21.txt"
+    },
+    {
+      "order": 22,
+      "title": "Sutta MN85 – Sutta MN88",
+      "orig_chars": 64119,
+      "min_30pct_chars": 19236,
+      "orig_file": "orig-ch-22.txt"
+    },
+    {
+      "order": 23,
+      "title": "Sutta MN89 – Sutta MN92",
+      "orig_chars": 53785,
+      "min_30pct_chars": 16136,
+      "orig_file": "orig-ch-23.txt"
+    },
+    {
+      "order": 24,
+      "title": "Sutta MN93 – Sutta MN96",
+      "orig_chars": 64255,
+      "min_30pct_chars": 19277,
+      "orig_file": "orig-ch-24.txt"
+    },
+    {
+      "order": 25,
+      "title": "Sutta MN97 – Sutta MN100",
+      "orig_chars": 63280,
+      "min_30pct_chars": 18984,
+      "orig_file": "orig-ch-25.txt"
+    },
+    {
+      "order": 26,
+      "title": "Sutta MN101 – Sutta MN104",
+      "orig_chars": 63661,
+      "min_30pct_chars": 19099,
+      "orig_file": "orig-ch-26.txt"
+    },
+    {
+      "order": 27,
+      "title": "Sutta MN105 – Sutta MN108",
+      "orig_chars": 46547,
+      "min_30pct_chars": 13965,
+      "orig_file": "orig-ch-27.txt"
+    },
+    {
+      "order": 28,
+      "title": "Sutta MN109 – Sutta MN112",
+      "orig_chars": 37731,
+      "min_30pct_chars": 11320,
+      "orig_file": "orig-ch-28.txt"
+    },
+    {
+      "order": 29,
+      "title": "Sutta MN113 – Sutta MN116",
+      "orig_chars": 42472,
+      "min_30pct_chars": 12742,
+      "orig_file": "orig-ch-29.txt"
+    },
+    {
+      "order": 30,
+      "title": "Sutta MN117 – Sutta MN120",
+      "orig_chars": 50560,
+      "min_30pct_chars": 15168,
+      "orig_file": "orig-ch-30.txt"
+    },
+    {
+      "order": 31,
+      "title": "Sutta MN121 – Sutta MN124",
+      "orig_chars": 40401,
+      "min_30pct_chars": 12121,
+      "orig_file": "orig-ch-31.txt"
+    },
+    {
+      "order": 32,
+      "title": "Sutta MN125 – Sutta MN128",
+      "orig_chars": 47059,
+      "min_30pct_chars": 14118,
+      "orig_file": "orig-ch-32.txt"
+    },
+    {
+      "order": 33,
+      "title": "Sutta MN129 – Sutta MN132",
+      "orig_chars": 44792,
+      "min_30pct_chars": 13438,
+      "orig_file": "orig-ch-33.txt"
+    },
+    {
+      "order": 34,
+      "title": "Sutta MN133 – Sutta MN136",
+      "orig_chars": 34893,
+      "min_30pct_chars": 10468,
+      "orig_file": "orig-ch-34.txt"
+    },
+    {
+      "order": 35,
+      "title": "Sutta MN137 – Sutta MN140",
+      "orig_chars": 61408,
+      "min_30pct_chars": 18423,
+      "orig_file": "orig-ch-35.txt"
+    },
+    {
+      "order": 36,
+      "title": "Sutta MN141 – Sutta MN144",
+      "orig_chars": 31913,
+      "min_30pct_chars": 9574,
+      "orig_file": "orig-ch-36.txt"
+    },
+    {
+      "order": 37,
+      "title": "Sutta MN145 – Sutta MN148",
+      "orig_chars": 33821,
+      "min_30pct_chars": 10147,
+      "orig_file": "orig-ch-37.txt"
+    },
+    {
+      "order": 38,
+      "title": "Sutta MN149 – Sutta MN152",
+      "orig_chars": 26065,
+      "min_30pct_chars": 7820,
+      "orig_file": "orig-ch-38.txt"
+    }
+  ]
+}

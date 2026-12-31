@@ -11,9 +11,9 @@
 | **1. Yoga** | Upaniṣads, Sāṃkhya, Pātañjala Rāja Yoga, Gītās, Advaita Vedānta, Haṭha/Nātha, Bhakti | **68** | Disidentification from *citta-vṛtti*, selfless action (*niṣkāma karma*), inquiry (*ātma-vicāra*), subtle-body mastery |
 | **2. Tantra** | Śaiva Āgamas, Kaula & Śrī Vidyā, Śākta Purāṇas/Hymns, Kuṇḍalinī, Buddhist Vajrayāna, Mahāmudrā, Dzogchen | **64** | Awakening *through* embodied sensory life, mantra/energy transmutation, sacred perception of ordinary experience |
 | **3. Kashmir Shaivism** | Trika & Bhairava Āgamas, Spanda, Pratyabhijñā, Krama, Aesthetic Mysticism, Living Oral Lineage | **60** | Instantaneous *Pratyabhijñā* (Recognition) & *Spanda* (pulsation) affirming householder *jīvanmukti* |
-| **4. Buddhism** | Pāli Nikāyas & Lay Suttas, Abhidhamma, Theravāda/Vipassanā, Mahāyāna Sūtras, Madhyamaka, Yogācāra, Chán/Zen, Mind Training | **98** | Cessation of craving (*taṇhā*), 4 Foundations of Mindfulness (*Satipaṭṭhāna*), emptiness (*śūnyatā*), bodhicitta |
+| **4. Buddhism** | Pāli Nikāyas & Lay Suttas, Abhidhamma, Theravāda/Vipassanā, Mahāyāna Sūtras, Madhyamaka, Yogācāra, Chán/Zen, Mind Training | **100** | Cessation of craving (*taṇhā*), 4 Foundations of Mindfulness (*Satipaṭṭhāna*), emptiness (*śūnyatā*), bodhicitta |
 | **5. Stoicism** | Imperial Roman Stoa, Early/Middle Stoa & Cicero, Classical Commentators, Academic Synthesis, CBT & Modern Practice | **60** | Moral agency (*prohairesis*), assent discipline, dichotomy of control, *apatheia*, cosmopolitan duty (*oikeiōsis*) |
-| **Total** | **5 Convergent Streams** | **350** | **Integrated Lay Path to Awakening & Inner Freedom** |
+| **Total** | **5 Convergent Streams** | **352** | **Integrated Lay Path to Awakening & Inner Freedom** |
 
 ---
 
@@ -306,7 +306,7 @@
 
 ---
 
-## 4. Buddhism — Early Canon, Mahāyāna, Zen & Vajrayāna (98 Works)
+## 4. Buddhism — Early Canon, Mahāyāna, Zen & Vajrayāna (100 Works)
 
 ### 4A. Pāli Canon — Nikāyas, Poetry & Lay Anthologies
 
@@ -435,6 +435,8 @@
 | `B-96` | **The Living Message of the Dhammapada** | **Bhikkhu Bodhi** | Clear thematic reflections on the Dhammapada's practical path for daily ethical and mental training | Daily ethical and mental training in plain prose |
 | `B-97` | **Thematic Guide to the Aṅguttara Nikāya** | **Bhikkhu Bodhi** | Structured roadmap organizing the Numerical Discourses by topic, doctrine, and practice | Navigating the *Aṅguttara Nikāya* by practical theme |
 | `B-98` | **Collected Essays on Dependent Arising, Refuge, and Insight (BPS Wheel Series)** | **Bhikkhu Bodhi** | Synthesizes Bhikkhu Bodhi's classic BPS treatises: *Transcendental Dependent Arising*, *Going for Refuge*, *Dāna*, and *Facing the Future* | Sustaining refuge, generosity, and liberating insight |
+| `B-99` | **Nibbāna – The Mind Stilled** (33 Sermons, Vols. 1–7) | **Bhikkhu Kaṭukurunde Ñāṇananda** | Landmark 33-sermon Pāli Canon exposition unpacking *Nibbāna* as the stilling of *saṅkhārā* and *papañca* | Direct canonical insight into *Nibbāna* and non-proliferation |
+| `B-100` | **The Law of Dependent Arising: The Secret of Bondage and Release** (20 Sermons) | **Bhikkhu Kaṭukurunde Ñāṇananda** | Deep 20-sermon analysis of *Paṭicca Samuppāda* as immediate phenomenology of bondage and release | Seeing dependent arising in present-moment experience |
 
 ---
 

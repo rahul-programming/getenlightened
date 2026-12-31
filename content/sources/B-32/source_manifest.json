@@ -1,0 +1,131 @@
+{
+  "id": "B-32",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "published_toc_estimate",
+  "note": "Proportional to Windhorse Publications TOC page ranges (pp. 1-272)",
+  "total_orig_chars": 325000,
+  "min_30pct_chars": 97507,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Introduction, Sutta Translation, and General Aspects of the Direct Path",
+      "weight": 30,
+      "orig_chars": 35846,
+      "min_30pct_chars": 10754,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 2,
+      "title": "The 'Definition' Part: Diligence, Clear Knowing, and Balance",
+      "weight": 13,
+      "orig_chars": 15533,
+      "min_30pct_chars": 4660,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 3,
+      "title": "Sati: Understanding the Nature and Role of Mindfulness",
+      "weight": 23,
+      "orig_chars": 27482,
+      "min_30pct_chars": 8245,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 4,
+      "title": "The Relevance of Concentration: Calm, Absorption, and Insight",
+      "weight": 25,
+      "orig_chars": 29871,
+      "min_30pct_chars": 8962,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 5,
+      "title": "The Satipatthana 'Refrain': Impermanence, Conditionality, and Non-Clinging",
+      "weight": 25,
+      "orig_chars": 29871,
+      "min_30pct_chars": 8962,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 6,
+      "title": "Contemplation of the Body: Breath, Postures, Elements, and Mortality",
+      "weight": 39,
+      "orig_chars": 46599,
+      "min_30pct_chars": 13980,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 7,
+      "title": "Contemplation of Feelings: Pleasant, Unpleasant, and Neutral Tones",
+      "weight": 17,
+      "orig_chars": 20312,
+      "min_30pct_chars": 6094,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 8,
+      "title": "Contemplation of the Mind: Non-Reactive Awareness of Mental States",
+      "weight": 9,
+      "orig_chars": 10754,
+      "min_30pct_chars": 3227,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 9,
+      "title": "Dhammas: Recognizing and Understanding the Five Hindrances",
+      "weight": 19,
+      "orig_chars": 22702,
+      "min_30pct_chars": 6811,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Dhammas: The Five Aggregates and the Teaching on Non-Self",
+      "weight": 12,
+      "orig_chars": 14338,
+      "min_30pct_chars": 4302,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 11,
+      "title": "Dhammas: The Six Sense-Spheres, Fetters, and Perceptual Training",
+      "weight": 18,
+      "orig_chars": 21507,
+      "min_30pct_chars": 6453,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 12,
+      "title": "Dhammas: Developing the Seven Awakening Factors",
+      "weight": 10,
+      "orig_chars": 11949,
+      "min_30pct_chars": 3585,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Dhammas: Insight into Dukkha and the Four Noble Truths",
+      "weight": 6,
+      "orig_chars": 7169,
+      "min_30pct_chars": 2151,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 14,
+      "title": "Realization: Gradual and Sudden Awakening and the Nature of Nibbana",
+      "weight": 16,
+      "orig_chars": 19118,
+      "min_30pct_chars": 5736,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Conclusion: Key Aspects and Importance of Satipatthana",
+      "weight": 10,
+      "orig_chars": 11949,
+      "min_30pct_chars": 3585,
+      "orig_basis": "published_toc_estimate"
+    }
+  ]
+}

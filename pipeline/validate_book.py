@@ -204,6 +204,11 @@ def validate_one(book_meta: dict, state_books: dict) -> tuple[bool, list[str], d
 
         gen_total = count_substantive_chars(ch)
         total_gen_content_chars += len(content)
+        basis = (
+            (src_ch or {}).get("orig_basis")
+            or (src_manifest or {}).get("orig_basis")
+            or ("measured_web_source" if src_ch else "calibrated_page_estimate")
+        )
         enriched_chapters.append(
             {
                 **ch,
@@ -212,9 +217,7 @@ def validate_one(book_meta: dict, state_books: dict) -> tuple[bool, list[str], d
                 "generatedContentChars": len(content),
                 "generatedTotalChars": gen_total,
                 "pctOfOriginal": round((len(content) / max(ch_orig, 1)) * 100, 1),
-                "origBasis": "measured_web_source"
-                if src_ch
-                else "calibrated_page_estimate",
+                "origBasis": basis,
             }
         )
 

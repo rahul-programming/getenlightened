@@ -1,0 +1,291 @@
+{
+  "id": "B-05",
+  "sourceMode": "web_source",
+  "provider": "suttacentral",
+  "download_url": "",
+  "note": "Anguttara Nikaya complete CC0 Bhikkhu Sujato",
+  "total_orig_chars": 437507,
+  "min_30pct_chars": 131273,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sutta AN1.1-10 – Sutta AN1.31-40",
+      "orig_chars": 8036,
+      "min_30pct_chars": 2411,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sutta AN1.41-50 – Sutta AN1.71-81",
+      "orig_chars": 10994,
+      "min_30pct_chars": 3299,
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sutta AN1.82-97 – Sutta AN1.150-169",
+      "orig_chars": 11151,
+      "min_30pct_chars": 3346,
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sutta AN1.170-187 – Sutta AN1.209-218",
+      "orig_chars": 4828,
+      "min_30pct_chars": 1449,
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sutta AN1.219-234 – Sutta AN1.258-267",
+      "orig_chars": 2843,
+      "min_30pct_chars": 853,
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sutta AN1.268-277 – Sutta AN1.296-305",
+      "orig_chars": 6927,
+      "min_30pct_chars": 2079,
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sutta AN1.306-315 – Sutta AN1.378-393",
+      "orig_chars": 13209,
+      "min_30pct_chars": 3963,
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sutta AN1.394-574 – Sutta AN2.1-10",
+      "orig_chars": 21374,
+      "min_30pct_chars": 6413,
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sutta AN2.11-20 – Sutta AN2.42-51",
+      "orig_chars": 39985,
+      "min_30pct_chars": 11996,
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sutta AN2.52-63 – Sutta AN2.87-97",
+      "orig_chars": 11671,
+      "min_30pct_chars": 3502,
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sutta AN2.98-117 – Sutta AN2.141-150",
+      "orig_chars": 14098,
+      "min_30pct_chars": 4230,
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sutta AN2.151-162 – Sutta AN2.230-279",
+      "orig_chars": 8835,
+      "min_30pct_chars": 2651,
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sutta AN2.280-309 – Sutta AN3.2",
+      "orig_chars": 6411,
+      "min_30pct_chars": 1924,
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sutta AN3.3 – Sutta AN3.6",
+      "orig_chars": 2948,
+      "min_30pct_chars": 885,
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sutta AN3.7 – Sutta AN3.10",
+      "orig_chars": 2702,
+      "min_30pct_chars": 811,
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Sutta AN3.11 – Sutta AN3.14",
+      "orig_chars": 8461,
+      "min_30pct_chars": 2539,
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Sutta AN3.15 – Sutta AN3.18",
+      "orig_chars": 6959,
+      "min_30pct_chars": 2088,
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Sutta AN3.19 – Sutta AN3.22",
+      "orig_chars": 10138,
+      "min_30pct_chars": 3042,
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Sutta AN3.23 – Sutta AN3.26",
+      "orig_chars": 6998,
+      "min_30pct_chars": 2100,
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Sutta AN3.27 – Sutta AN3.30",
+      "orig_chars": 12481,
+      "min_30pct_chars": 3745,
+      "orig_file": "orig-ch-20.txt"
+    },
+    {
+      "order": 21,
+      "title": "Sutta AN3.31 – Sutta AN3.34",
+      "orig_chars": 8935,
+      "min_30pct_chars": 2681,
+      "orig_file": "orig-ch-21.txt"
+    },
+    {
+      "order": 22,
+      "title": "Sutta AN3.35 – Sutta AN3.38",
+      "orig_chars": 13229,
+      "min_30pct_chars": 3969,
+      "orig_file": "orig-ch-22.txt"
+    },
+    {
+      "order": 23,
+      "title": "Sutta AN3.39 – Sutta AN3.42",
+      "orig_chars": 10019,
+      "min_30pct_chars": 3006,
+      "orig_file": "orig-ch-23.txt"
+    },
+    {
+      "order": 24,
+      "title": "Sutta AN3.43 – Sutta AN3.46",
+      "orig_chars": 1914,
+      "min_30pct_chars": 575,
+      "orig_file": "orig-ch-24.txt"
+    },
+    {
+      "order": 25,
+      "title": "Sutta AN3.47 – Sutta AN3.50",
+      "orig_chars": 4851,
+      "min_30pct_chars": 1456,
+      "orig_file": "orig-ch-25.txt"
+    },
+    {
+      "order": 26,
+      "title": "Sutta AN3.51 – Sutta AN3.54",
+      "orig_chars": 7132,
+      "min_30pct_chars": 2140,
+      "orig_file": "orig-ch-26.txt"
+    },
+    {
+      "order": 27,
+      "title": "Sutta AN3.55 – Sutta AN3.58",
+      "orig_chars": 14250,
+      "min_30pct_chars": 4275,
+      "orig_file": "orig-ch-27.txt"
+    },
+    {
+      "order": 28,
+      "title": "Sutta AN3.59 – Sutta AN3.62",
+      "orig_chars": 26041,
+      "min_30pct_chars": 7813,
+      "orig_file": "orig-ch-28.txt"
+    },
+    {
+      "order": 29,
+      "title": "Sutta AN3.63 – Sutta AN3.66",
+      "orig_chars": 29633,
+      "min_30pct_chars": 8890,
+      "orig_file": "orig-ch-29.txt"
+    },
+    {
+      "order": 30,
+      "title": "Sutta AN3.67 – Sutta AN3.70",
+      "orig_chars": 33118,
+      "min_30pct_chars": 9936,
+      "orig_file": "orig-ch-30.txt"
+    },
+    {
+      "order": 31,
+      "title": "Sutta AN3.71 – Sutta AN3.74",
+      "orig_chars": 11104,
+      "min_30pct_chars": 3332,
+      "orig_file": "orig-ch-31.txt"
+    },
+    {
+      "order": 32,
+      "title": "Sutta AN3.75 – Sutta AN3.78",
+      "orig_chars": 6406,
+      "min_30pct_chars": 1922,
+      "orig_file": "orig-ch-32.txt"
+    },
+    {
+      "order": 33,
+      "title": "Sutta AN3.79 – Sutta AN3.82",
+      "orig_chars": 5932,
+      "min_30pct_chars": 1780,
+      "orig_file": "orig-ch-33.txt"
+    },
+    {
+      "order": 34,
+      "title": "Sutta AN3.83 – Sutta AN3.86",
+      "orig_chars": 5244,
+      "min_30pct_chars": 1574,
+      "orig_file": "orig-ch-34.txt"
+    },
+    {
+      "order": 35,
+      "title": "Sutta AN3.87 – Sutta AN3.90",
+      "orig_chars": 8502,
+      "min_30pct_chars": 2551,
+      "orig_file": "orig-ch-35.txt"
+    },
+    {
+      "order": 36,
+      "title": "Sutta AN3.91 – Sutta AN3.94",
+      "orig_chars": 8204,
+      "min_30pct_chars": 2462,
+      "orig_file": "orig-ch-36.txt"
+    },
+    {
+      "order": 37,
+      "title": "Sutta AN3.95 – Sutta AN3.98",
+      "orig_chars": 7715,
+      "min_30pct_chars": 2315,
+      "orig_file": "orig-ch-37.txt"
+    },
+    {
+      "order": 38,
+      "title": "Sutta AN3.99 – Sutta AN3.102",
+      "orig_chars": 16942,
+      "min_30pct_chars": 5083,
+      "orig_file": "orig-ch-38.txt"
+    },
+    {
+      "order": 39,
+      "title": "Sutta AN3.103 – Sutta AN3.106",
+      "orig_chars": 4337,
+      "min_30pct_chars": 1302,
+      "orig_file": "orig-ch-39.txt"
+    },
+    {
+      "order": 40,
+      "title": "Sutta AN3.107 – Sutta AN3.110",
+      "orig_chars": 2950,
+      "min_30pct_chars": 885,
+      "orig_file": "orig-ch-40.txt"
+    }
+  ]
+}

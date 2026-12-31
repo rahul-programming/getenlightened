@@ -1,0 +1,284 @@
+{
+  "id": "B-99",
+  "sourceMode": "web_source",
+  "provider": "seeingthroughthenet",
+  "download_urls": [
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_1-1.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_2.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_3.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_4.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_5.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_6.pdf",
+    "https://seeingthroughthenet.net/wp-content/uploads/2015/09/Nibbana_Vol_7.pdf"
+  ],
+  "orig_basis": "measured_web_source",
+  "note": "Official free Dhamma-gift PDFs (Volumes 1-7, 33 Sermons, trimmed before Subject/Sutta Indexes) from seeingthroughthenet.net; measured per sermon via pypdf.",
+  "total_orig_chars": 1649414,
+  "min_30pct_chars": 494841,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sermon 1",
+      "orig_chars": 45283,
+      "min_30pct_chars": 13585,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sermon 2",
+      "orig_chars": 53252,
+      "min_30pct_chars": 15976,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-02.txt"
+    },
+    {
+      "order": 3,
+      "title": "Sermon 3",
+      "orig_chars": 59052,
+      "min_30pct_chars": 17716,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-03.txt"
+    },
+    {
+      "order": 4,
+      "title": "Sermon 4",
+      "orig_chars": 50685,
+      "min_30pct_chars": 15206,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-04.txt"
+    },
+    {
+      "order": 5,
+      "title": "Sermon 5",
+      "orig_chars": 63738,
+      "min_30pct_chars": 19122,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-05.txt"
+    },
+    {
+      "order": 6,
+      "title": "Sermon 6",
+      "orig_chars": 50008,
+      "min_30pct_chars": 15003,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-06.txt"
+    },
+    {
+      "order": 7,
+      "title": "Sermon 7",
+      "orig_chars": 48797,
+      "min_30pct_chars": 14640,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-07.txt"
+    },
+    {
+      "order": 8,
+      "title": "Sermon 8",
+      "orig_chars": 58466,
+      "min_30pct_chars": 17540,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-08.txt"
+    },
+    {
+      "order": 9,
+      "title": "Sermon 9",
+      "orig_chars": 53977,
+      "min_30pct_chars": 16194,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-09.txt"
+    },
+    {
+      "order": 10,
+      "title": "Sermon 10",
+      "orig_chars": 63173,
+      "min_30pct_chars": 18952,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-10.txt"
+    },
+    {
+      "order": 11,
+      "title": "Sermon 11",
+      "orig_chars": 46054,
+      "min_30pct_chars": 13817,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-11.txt"
+    },
+    {
+      "order": 12,
+      "title": "Sermon 12",
+      "orig_chars": 43742,
+      "min_30pct_chars": 13123,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-12.txt"
+    },
+    {
+      "order": 13,
+      "title": "Sermon 13",
+      "orig_chars": 51946,
+      "min_30pct_chars": 15584,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-13.txt"
+    },
+    {
+      "order": 14,
+      "title": "Sermon 14",
+      "orig_chars": 44359,
+      "min_30pct_chars": 13308,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-14.txt"
+    },
+    {
+      "order": 15,
+      "title": "Sermon 15",
+      "orig_chars": 62502,
+      "min_30pct_chars": 18751,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-15.txt"
+    },
+    {
+      "order": 16,
+      "title": "Sermon 16",
+      "orig_chars": 44768,
+      "min_30pct_chars": 13431,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-16.txt"
+    },
+    {
+      "order": 17,
+      "title": "Sermon 17",
+      "orig_chars": 41452,
+      "min_30pct_chars": 12436,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-17.txt"
+    },
+    {
+      "order": 18,
+      "title": "Sermon 18",
+      "orig_chars": 38948,
+      "min_30pct_chars": 11685,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-18.txt"
+    },
+    {
+      "order": 19,
+      "title": "Sermon 19",
+      "orig_chars": 41588,
+      "min_30pct_chars": 12477,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-19.txt"
+    },
+    {
+      "order": 20,
+      "title": "Sermon 20",
+      "orig_chars": 59082,
+      "min_30pct_chars": 17725,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-20.txt"
+    },
+    {
+      "order": 21,
+      "title": "Sermon 21",
+      "orig_chars": 41647,
+      "min_30pct_chars": 12495,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-21.txt"
+    },
+    {
+      "order": 22,
+      "title": "Sermon 22",
+      "orig_chars": 49454,
+      "min_30pct_chars": 14837,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-22.txt"
+    },
+    {
+      "order": 23,
+      "title": "Sermon 23",
+      "orig_chars": 50159,
+      "min_30pct_chars": 15048,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-23.txt"
+    },
+    {
+      "order": 24,
+      "title": "Sermon 24",
+      "orig_chars": 41877,
+      "min_30pct_chars": 12564,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-24.txt"
+    },
+    {
+      "order": 25,
+      "title": "Sermon 25",
+      "orig_chars": 62113,
+      "min_30pct_chars": 18634,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-25.txt"
+    },
+    {
+      "order": 26,
+      "title": "Sermon 26",
+      "orig_chars": 53121,
+      "min_30pct_chars": 15937,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-26.txt"
+    },
+    {
+      "order": 27,
+      "title": "Sermon 27",
+      "orig_chars": 39497,
+      "min_30pct_chars": 11850,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-27.txt"
+    },
+    {
+      "order": 28,
+      "title": "Sermon 28",
+      "orig_chars": 44237,
+      "min_30pct_chars": 13272,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-28.txt"
+    },
+    {
+      "order": 29,
+      "title": "Sermon 29",
+      "orig_chars": 43078,
+      "min_30pct_chars": 12924,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-29.txt"
+    },
+    {
+      "order": 30,
+      "title": "Sermon 30",
+      "orig_chars": 60794,
+      "min_30pct_chars": 18239,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-30.txt"
+    },
+    {
+      "order": 31,
+      "title": "Sermon 31",
+      "orig_chars": 49610,
+      "min_30pct_chars": 14883,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-31.txt"
+    },
+    {
+      "order": 32,
+      "title": "Sermon 32",
+      "orig_chars": 51225,
+      "min_30pct_chars": 15368,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-32.txt"
+    },
+    {
+      "order": 33,
+      "title": "Sermon 33",
+      "orig_chars": 41730,
+      "min_30pct_chars": 12519,
+      "orig_basis": "measured_web_source",
+      "orig_file": "orig-ch-33.txt"
+    }
+  ]
+}

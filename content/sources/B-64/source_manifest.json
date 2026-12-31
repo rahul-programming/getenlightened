@@ -1,0 +1,131 @@
+{
+  "id": "B-64",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "canonical_verse_estimate",
+  "note": "Proportional to canonical Bodhicaryavatara verse counts (913 verses across 10 chapters, Vaidya/Padmakara)",
+  "total_orig_chars": 325000,
+  "min_30pct_chars": 97509,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "The Excellence and Power of Bodhicitta",
+      "weight": 36,
+      "orig_chars": 12815,
+      "min_30pct_chars": 3845,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Honest Confession, Refuge, and Clearing Past Harm",
+      "weight": 66,
+      "orig_chars": 23494,
+      "min_30pct_chars": 7049,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 3,
+      "title": "Rejoicing in Goodness and Adopting the Bodhisattva Vow",
+      "weight": 33,
+      "orig_chars": 11747,
+      "min_30pct_chars": 3525,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 4,
+      "title": "Carefulness and Conscientiousness in Keeping the Vow",
+      "weight": 48,
+      "orig_chars": 17087,
+      "min_30pct_chars": 5127,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 5,
+      "title": "Guarding the Mind Through Mindfulness and Introspection",
+      "weight": 55,
+      "orig_chars": 19578,
+      "min_30pct_chars": 5874,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 6,
+      "title": "Practical Conduct, Speech, and Generosity in Daily Action",
+      "weight": 54,
+      "orig_chars": 19222,
+      "min_30pct_chars": 5767,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 7,
+      "title": "Dismantling Anger and Bearing Unavoidable Suffering",
+      "weight": 65,
+      "orig_chars": 23138,
+      "min_30pct_chars": 6942,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 8,
+      "title": "Patience Toward Harm-Doers, Envy, and Respecting All Beings",
+      "weight": 69,
+      "orig_chars": 24562,
+      "min_30pct_chars": 7369,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 9,
+      "title": "Joyful Effort and Overcoming Three Kinds of Laziness",
+      "weight": 76,
+      "orig_chars": 27054,
+      "min_30pct_chars": 8117,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Retreat, Solitude, and Letting Go of Craving",
+      "weight": 88,
+      "orig_chars": 31325,
+      "min_30pct_chars": 9398,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 11,
+      "title": "Equalizing and Exchanging Self and Others",
+      "weight": 99,
+      "orig_chars": 35241,
+      "min_30pct_chars": 10573,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 12,
+      "title": "The Two Truths and Refuting Objections to Emptiness",
+      "weight": 54,
+      "orig_chars": 19222,
+      "min_30pct_chars": 5767,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Refuting a Permanent Self, Partless Atoms, and Mind-Only Views",
+      "weight": 51,
+      "orig_chars": 18154,
+      "min_30pct_chars": 5447,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 14,
+      "title": "Deconstructing Concepts and Awakening Non-Conceptual Compassion",
+      "weight": 62,
+      "orig_chars": 22070,
+      "min_30pct_chars": 6621,
+      "orig_basis": "canonical_verse_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Universal Dedication of Merit to All Suffering Beings",
+      "weight": 57,
+      "orig_chars": 20291,
+      "min_30pct_chars": 6088,
+      "orig_basis": "canonical_verse_estimate"
+    }
+  ]
+}

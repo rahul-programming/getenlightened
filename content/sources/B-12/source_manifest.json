@@ -1,0 +1,25 @@
+{
+  "id": "B-12",
+  "sourceMode": "web_source",
+  "provider": "suttacentral",
+  "download_url": "",
+  "note": "Satipatthana Sutta CC0",
+  "total_orig_chars": 49261,
+  "min_30pct_chars": 14779,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Sutta MN10",
+      "orig_chars": 19163,
+      "min_30pct_chars": 5749,
+      "orig_file": "orig-ch-01.txt"
+    },
+    {
+      "order": 2,
+      "title": "Sutta DN22",
+      "orig_chars": 30098,
+      "min_30pct_chars": 9030,
+      "orig_file": "orig-ch-02.txt"
+    }
+  ]
+}

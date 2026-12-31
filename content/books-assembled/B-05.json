@@ -393,12 +393,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8036,
+      "minTargetChars": 2411,
       "generatedContentChars": 4296,
       "generatedTotalChars": 6389,
-      "pctOfOriginal": 39.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 53.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-02",
@@ -472,12 +472,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 10994,
+      "minTargetChars": 3299,
       "generatedContentChars": 4801,
       "generatedTotalChars": 6843,
-      "pctOfOriginal": 43.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 43.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-03",
@@ -555,12 +555,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 11151,
+      "minTargetChars": 3346,
       "generatedContentChars": 5213,
       "generatedTotalChars": 7605,
-      "pctOfOriginal": 47.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 46.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-04",
@@ -630,12 +630,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 4828,
+      "minTargetChars": 1449,
       "generatedContentChars": 4072,
       "generatedTotalChars": 6181,
-      "pctOfOriginal": 37.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 84.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-05",
@@ -714,12 +714,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 2843,
+      "minTargetChars": 853,
       "generatedContentChars": 3538,
       "generatedTotalChars": 5786,
-      "pctOfOriginal": 32.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 124.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-06",
@@ -800,12 +800,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 6927,
+      "minTargetChars": 2079,
       "generatedContentChars": 3948,
       "generatedTotalChars": 6268,
-      "pctOfOriginal": 36.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 57.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-07",
@@ -879,12 +879,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 13209,
+      "minTargetChars": 3963,
       "generatedContentChars": 5929,
       "generatedTotalChars": 8060,
-      "pctOfOriginal": 54.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 44.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-08",
@@ -954,12 +954,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 21374,
+      "minTargetChars": 6413,
       "generatedContentChars": 7715,
       "generatedTotalChars": 9959,
-      "pctOfOriginal": 70.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 36.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-09",
@@ -1040,12 +1040,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 39985,
+      "minTargetChars": 11996,
       "generatedContentChars": 13156,
       "generatedTotalChars": 15735,
-      "pctOfOriginal": 120.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 32.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-10",
@@ -1120,12 +1120,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 11671,
+      "minTargetChars": 3502,
       "generatedContentChars": 5016,
       "generatedTotalChars": 6912,
-      "pctOfOriginal": 45.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 43.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-11",
@@ -1197,12 +1197,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 14098,
+      "minTargetChars": 4230,
       "generatedContentChars": 5600,
       "generatedTotalChars": 7453,
-      "pctOfOriginal": 51.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 39.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-12",
@@ -1276,12 +1276,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8835,
+      "minTargetChars": 2651,
       "generatedContentChars": 4035,
       "generatedTotalChars": 5800,
-      "pctOfOriginal": 36.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 45.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-13",
@@ -1351,12 +1351,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 6411,
+      "minTargetChars": 1924,
       "generatedContentChars": 3596,
       "generatedTotalChars": 5452,
-      "pctOfOriginal": 32.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 56.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-14",
@@ -1422,12 +1422,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 2948,
+      "minTargetChars": 885,
       "generatedContentChars": 3381,
       "generatedTotalChars": 4990,
-      "pctOfOriginal": 30.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 114.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-15",
@@ -1499,12 +1499,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 2702,
+      "minTargetChars": 811,
       "generatedContentChars": 3494,
       "generatedTotalChars": 5198,
-      "pctOfOriginal": 31.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 129.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-16",
@@ -1575,12 +1575,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8461,
+      "minTargetChars": 2539,
       "generatedContentChars": 3771,
       "generatedTotalChars": 5596,
-      "pctOfOriginal": 34.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 44.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-17",
@@ -1655,12 +1655,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 6959,
+      "minTargetChars": 2088,
       "generatedContentChars": 3519,
       "generatedTotalChars": 5427,
-      "pctOfOriginal": 32.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 50.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-18",
@@ -1735,12 +1735,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 10138,
+      "minTargetChars": 3042,
       "generatedContentChars": 4043,
       "generatedTotalChars": 5903,
-      "pctOfOriginal": 37.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 39.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-19",
@@ -1810,12 +1810,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 6998,
+      "minTargetChars": 2100,
       "generatedContentChars": 3617,
       "generatedTotalChars": 5547,
-      "pctOfOriginal": 33.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 51.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-20",
@@ -1887,12 +1887,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 12481,
+      "minTargetChars": 3745,
       "generatedContentChars": 4805,
       "generatedTotalChars": 6855,
-      "pctOfOriginal": 43.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 38.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-21",
@@ -1964,12 +1964,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8935,
+      "minTargetChars": 2681,
       "generatedContentChars": 4545,
       "generatedTotalChars": 6243,
-      "pctOfOriginal": 41.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 50.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-22",
@@ -2039,12 +2039,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 13229,
+      "minTargetChars": 3969,
       "generatedContentChars": 5053,
       "generatedTotalChars": 6857,
-      "pctOfOriginal": 46.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 38.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-23",
@@ -2119,12 +2119,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 10019,
+      "minTargetChars": 3006,
       "generatedContentChars": 3935,
       "generatedTotalChars": 5830,
-      "pctOfOriginal": 36.0,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 39.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-24",
@@ -2190,12 +2190,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 1914,
+      "minTargetChars": 575,
       "generatedContentChars": 3382,
       "generatedTotalChars": 5056,
-      "pctOfOriginal": 30.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 176.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-25",
@@ -2267,12 +2267,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 4851,
+      "minTargetChars": 1456,
       "generatedContentChars": 3903,
       "generatedTotalChars": 5850,
-      "pctOfOriginal": 35.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 80.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-26",
@@ -2342,12 +2342,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 7132,
+      "minTargetChars": 2140,
       "generatedContentChars": 3378,
       "generatedTotalChars": 5444,
-      "pctOfOriginal": 30.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 47.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-27",
@@ -2421,12 +2421,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 14250,
+      "minTargetChars": 4275,
       "generatedContentChars": 6035,
       "generatedTotalChars": 7911,
-      "pctOfOriginal": 55.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 42.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-28",
@@ -2499,12 +2499,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 26041,
+      "minTargetChars": 7813,
       "generatedContentChars": 8568,
       "generatedTotalChars": 10775,
-      "pctOfOriginal": 78.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 32.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-29",
@@ -2583,12 +2583,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 29633,
+      "minTargetChars": 8890,
       "generatedContentChars": 9151,
       "generatedTotalChars": 11653,
-      "pctOfOriginal": 83.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-30",
@@ -2665,12 +2665,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 33118,
+      "minTargetChars": 9936,
       "generatedContentChars": 10146,
       "generatedTotalChars": 12599,
-      "pctOfOriginal": 92.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 30.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-31",
@@ -2740,12 +2740,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 11104,
+      "minTargetChars": 3332,
       "generatedContentChars": 5123,
       "generatedTotalChars": 6922,
-      "pctOfOriginal": 46.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 46.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-32",
@@ -2811,12 +2811,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 6406,
+      "minTargetChars": 1922,
       "generatedContentChars": 3362,
       "generatedTotalChars": 5012,
-      "pctOfOriginal": 30.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 52.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-33",
@@ -2884,12 +2884,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 5932,
+      "minTargetChars": 1780,
       "generatedContentChars": 4125,
       "generatedTotalChars": 5982,
-      "pctOfOriginal": 37.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 69.5,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-34",
@@ -2955,12 +2955,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 5244,
+      "minTargetChars": 1574,
       "generatedContentChars": 3889,
       "generatedTotalChars": 5618,
-      "pctOfOriginal": 35.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 74.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-35",
@@ -3030,12 +3030,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8502,
+      "minTargetChars": 2551,
       "generatedContentChars": 4351,
       "generatedTotalChars": 6407,
-      "pctOfOriginal": 39.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 51.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-36",
@@ -3105,12 +3105,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 8204,
+      "minTargetChars": 2462,
       "generatedContentChars": 4207,
       "generatedTotalChars": 6235,
-      "pctOfOriginal": 38.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 51.3,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-37",
@@ -3180,12 +3180,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 7715,
+      "minTargetChars": 2315,
       "generatedContentChars": 4134,
       "generatedTotalChars": 5774,
-      "pctOfOriginal": 37.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 53.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-38",
@@ -3255,12 +3255,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 16942,
+      "minTargetChars": 5083,
       "generatedContentChars": 6844,
       "generatedTotalChars": 8601,
-      "pctOfOriginal": 62.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 40.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-39",
@@ -3330,12 +3330,12 @@
           }
         ]
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 4337,
+      "minTargetChars": 1302,
       "generatedContentChars": 3687,
       "generatedTotalChars": 5401,
-      "pctOfOriginal": 33.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 85.0,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-40",
@@ -3403,12 +3403,12 @@
           }
         }
       },
-      "origChars": 10938,
-      "minTargetChars": 3282,
+      "origChars": 2950,
+      "minTargetChars": 885,
       "generatedContentChars": 3351,
       "generatedTotalChars": 5070,
-      "pctOfOriginal": 30.6,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 113.6,
+      "origBasis": "measured_web_source"
     }
   ],
   "mindMap": {
@@ -3720,8 +3720,8 @@
       "explanation": "Intact seeds planted in rich soil and watered with moisture sprout and grow, whereas seeds burned in fire, ground to ash, and winnowed in the wind can never sprout again. The Buddha uses this image in two ways: actions rooted in greed, hate, and delusion are like live seeds watered by craving in the field of kamma, while uprooting those three poisons burns the seeds so suffering cannot regrow."
     }
   ],
-  "actualChars": 318414,
+  "actualChars": 318214,
   "contentChars": 198714,
   "pctOfOriginal": 45.4,
-  "totalPctOfOriginal": 72.8
+  "totalPctOfOriginal": 72.7
 }

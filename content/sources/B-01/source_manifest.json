@@ -1,0 +1,315 @@
+{
+  "id": "B-01",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "published_toc_estimate",
+  "note": "Proportional to Wisdom Publications TOC page ranges (pp. 1-424, Library of Congress record)",
+  "total_orig_chars": 1200000,
+  "min_30pct_chars": 360015,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "General Introduction: Structure and Voice of the Pāli Canon",
+      "weight": 16.0,
+      "orig_chars": 45283,
+      "min_30pct_chars": 13585,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Old Age, Illness, and Death as Universal Messengers",
+      "weight": 6.0,
+      "orig_chars": 16981,
+      "min_30pct_chars": 5095,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 3,
+      "title": "The Tribulations of Unreflective Living",
+      "weight": 6.0,
+      "orig_chars": 16981,
+      "min_30pct_chars": 5095,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 4,
+      "title": "A World in Turmoil: Roots of Conflict and Hatred",
+      "weight": 6.0,
+      "orig_chars": 16981,
+      "min_30pct_chars": 5095,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 5,
+      "title": "Without Discoverable Beginning: The Vastness of Saṁsāra",
+      "weight": 6.0,
+      "orig_chars": 16981,
+      "min_30pct_chars": 5095,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 6,
+      "title": "The Bringer of Light: Rare Appearance and Birth of a Buddha",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 7,
+      "title": "The Quest for Enlightenment and the Awakening",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 8,
+      "title": "The Decision to Teach and the First Discourse",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 9,
+      "title": "Approaching the Dhamma: Openness and Free Inquiry",
+      "weight": 13.0,
+      "orig_chars": 36792,
+      "min_30pct_chars": 11038,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Testing the Teaching, the Teacher, and Steps to Truth",
+      "weight": 13.0,
+      "orig_chars": 36792,
+      "min_30pct_chars": 11038,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 11,
+      "title": "Happiness in This Present Life: Society and Family Duties",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 12,
+      "title": "Present Welfare, Right Livelihood, and Lay Happiness",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Harmony in the Community and Just Governance",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 14,
+      "title": "The Law of Kamma: Intentional Action and Its Fruits",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Merit and Generosity: The Key to Good Fortune",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 16,
+      "title": "The Five Precepts, Observance Days, and Recollecting Deities",
+      "weight": 12.67,
+      "orig_chars": 35849,
+      "min_30pct_chars": 10755,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 17,
+      "title": "Four Wonderful Things and Gratification, Danger, and Escape",
+      "weight": 10.0,
+      "orig_chars": 28302,
+      "min_30pct_chars": 8491,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 18,
+      "title": "Objects of Attachment, Sensual Pitfalls, and Life's Brevity",
+      "weight": 10.0,
+      "orig_chars": 28302,
+      "min_30pct_chars": 8491,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 19,
+      "title": "Four Summaries of the Dhamma and the Danger in Views",
+      "weight": 10.0,
+      "orig_chars": 28302,
+      "min_30pct_chars": 8491,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 20,
+      "title": "From Divine Realms to Infernal, and the Perils of Saṁsāra",
+      "weight": 10.0,
+      "orig_chars": 28302,
+      "min_30pct_chars": 8491,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 21,
+      "title": "Why Enter the Path? Urgency, Heartwood, and Fading Lust",
+      "weight": 11.33,
+      "orig_chars": 32075,
+      "min_30pct_chars": 9623,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 22,
+      "title": "Analysis of the Noble Eightfold Path and Good Friendship",
+      "weight": 11.33,
+      "orig_chars": 32075,
+      "min_30pct_chars": 9623,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 23,
+      "title": "The Graduated Training and Higher Stages with Similes",
+      "weight": 11.33,
+      "orig_chars": 32075,
+      "min_30pct_chars": 9623,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 24,
+      "title": "Mastering the Mind: Key Role of Mind, Serenity, and Insight",
+      "weight": 8.8,
+      "orig_chars": 24906,
+      "min_30pct_chars": 7472,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 25,
+      "title": "The Five Hindrances, Refining the Mind, and Distracting Thoughts",
+      "weight": 8.8,
+      "orig_chars": 24906,
+      "min_30pct_chars": 7472,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 26,
+      "title": "The Mind of Loving-Kindness and the Six Recollections",
+      "weight": 8.8,
+      "orig_chars": 24906,
+      "min_30pct_chars": 7472,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 27,
+      "title": "The Four Establishments of Mindfulness",
+      "weight": 8.8,
+      "orig_chars": 24906,
+      "min_30pct_chars": 7472,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 28,
+      "title": "Mindfulness of Breathing and Mastery of the Jhānas",
+      "weight": 8.8,
+      "orig_chars": 24906,
+      "min_30pct_chars": 7472,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 29,
+      "title": "Shining the Light of Wisdom: Images, Conditions, and Right View",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 30,
+      "title": "Domain of Wisdom: The Five Aggregates and Non-Self",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 31,
+      "title": "Domain of Wisdom: The Six Sense Bases and Emptiness",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 32,
+      "title": "Domain of Wisdom: The Elements",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 33,
+      "title": "Domain of Wisdom: Dependent Origination",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 34,
+      "title": "Domain of Wisdom: The Four Noble Truths",
+      "weight": 12.0,
+      "orig_chars": 33962,
+      "min_30pct_chars": 10189,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 35,
+      "title": "Planes of Realization: Noble Persons as the Field of Merit",
+      "weight": 13.5,
+      "orig_chars": 38208,
+      "min_30pct_chars": 11463,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 36,
+      "title": "Stream-Entry: Entering the Fixed Course of Awakening",
+      "weight": 13.5,
+      "orig_chars": 38208,
+      "min_30pct_chars": 11463,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 37,
+      "title": "Nonreturning and the Arahant: Freedom from Fetters and Conceit",
+      "weight": 13.5,
+      "orig_chars": 38208,
+      "min_30pct_chars": 11463,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 38,
+      "title": "The Tathāgata: The Buddha as Pioneer and Supreme Teacher",
+      "weight": 13.5,
+      "orig_chars": 38209,
+      "min_30pct_chars": 11463,
+      "orig_basis": "published_toc_estimate"
+    }
+  ]
+}

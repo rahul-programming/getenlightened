@@ -1,0 +1,131 @@
+{
+  "id": "B-76",
+  "sourceMode": "memory_only",
+  "provider": "memory_only",
+  "orig_basis": "published_toc_estimate",
+  "note": "Proportional to Pariyatti 2021 / Uni Hamburg PDF page starts (Ch. 11-12 & 14 end interpolated)",
+  "total_orig_chars": 325000,
+  "min_30pct_chars": 97503,
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Introduction: Why Feeling Tones Matter",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 2,
+      "title": "Water Bubbles: The Fragile Nature of Feeling",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 3,
+      "title": "The Six Senses: Where Experience Meets the World",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 4,
+      "title": "Who Feels?: Letting Go of a Fixed Owner",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 5,
+      "title": "Dependence on Contact: Tracing Causes and Conditions",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 6,
+      "title": "Three Perceptions: Training How the Mind Reads Feeling",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 7,
+      "title": "The Underlying Tendencies: How Habits Are Triggered",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 8,
+      "title": "The Abyss of Pain: Facing Difficult Sensations",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 9,
+      "title": "The Dart: Separating Pain from Mental Suffering",
+      "weight": 4,
+      "orig_chars": 32500,
+      "min_30pct_chars": 9750,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 10,
+      "title": "Winds in the Sky: Spaciousness Amid Changing Feelings",
+      "weight": 2,
+      "orig_chars": 16250,
+      "min_30pct_chars": 4875,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 11,
+      "title": "The Guesthouse: Watching Feelings Come and Go",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 12,
+      "title": "The Import of Dukkha: What Unsatisfactoriness Really Means",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 13,
+      "title": "Insight in a Nutshell: The Core Path of Contemplation",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 14,
+      "title": "True Renunciants: Freedom Measured by Non-Clinging",
+      "weight": 3,
+      "orig_chars": 24375,
+      "min_30pct_chars": 7313,
+      "orig_basis": "published_toc_estimate"
+    },
+    {
+      "order": 15,
+      "title": "Worldly and Unworldly: Distinguishing Craving from Calm Joy",
+      "weight": 4,
+      "orig_chars": 32500,
+      "min_30pct_chars": 9750,
+      "orig_basis": "published_toc_estimate"
+    }
+  ]
+}

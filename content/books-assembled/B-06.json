@@ -271,12 +271,12 @@
           }
         }
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 18597,
+      "minTargetChars": 5580,
       "generatedContentChars": 7505,
       "generatedTotalChars": 9908,
-      "pctOfOriginal": 49.2,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 40.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-02",
@@ -355,12 +355,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 17124,
+      "minTargetChars": 5138,
       "generatedContentChars": 6536,
       "generatedTotalChars": 8720,
-      "pctOfOriginal": 42.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 38.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-03",
@@ -439,12 +439,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 11391,
+      "minTargetChars": 3418,
       "generatedContentChars": 6481,
       "generatedTotalChars": 8735,
-      "pctOfOriginal": 42.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 56.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-04",
@@ -523,12 +523,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 12032,
+      "minTargetChars": 3610,
       "generatedContentChars": 5541,
       "generatedTotalChars": 7753,
-      "pctOfOriginal": 36.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 46.1,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-05",
@@ -602,12 +602,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 9602,
+      "minTargetChars": 2881,
       "generatedContentChars": 4695,
       "generatedTotalChars": 6433,
-      "pctOfOriginal": 30.8,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 48.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-06",
@@ -679,12 +679,12 @@
           }
         }
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 20950,
+      "minTargetChars": 6285,
       "generatedContentChars": 6751,
       "generatedTotalChars": 8676,
-      "pctOfOriginal": 44.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 32.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-07",
@@ -761,12 +761,12 @@
           }
         }
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 41750,
+      "minTargetChars": 12525,
       "generatedContentChars": 13231,
       "generatedTotalChars": 15597,
-      "pctOfOriginal": 86.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 31.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-08",
@@ -845,12 +845,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 31651,
+      "minTargetChars": 9496,
       "generatedContentChars": 10203,
       "generatedTotalChars": 12577,
-      "pctOfOriginal": 66.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 32.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-09",
@@ -920,12 +920,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 7759,
+      "minTargetChars": 2328,
       "generatedContentChars": 5805,
       "generatedTotalChars": 7636,
-      "pctOfOriginal": 38.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 74.8,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-10",
@@ -995,12 +995,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 12957,
+      "minTargetChars": 3888,
       "generatedContentChars": 6571,
       "generatedTotalChars": 8427,
-      "pctOfOriginal": 43.1,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 50.7,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-11",
@@ -1079,12 +1079,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 21194,
+      "minTargetChars": 6359,
       "generatedContentChars": 9192,
       "generatedTotalChars": 11243,
-      "pctOfOriginal": 60.3,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 43.4,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-12",
@@ -1154,12 +1154,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 7449,
+      "minTargetChars": 2235,
       "generatedContentChars": 4710,
       "generatedTotalChars": 6410,
-      "pctOfOriginal": 30.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 63.2,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-13",
@@ -1229,12 +1229,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 6228,
+      "minTargetChars": 1869,
       "generatedContentChars": 5144,
       "generatedTotalChars": 6987,
-      "pctOfOriginal": 33.7,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 82.6,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-14",
@@ -1304,12 +1304,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 4617,
+      "minTargetChars": 1386,
       "generatedContentChars": 4707,
       "generatedTotalChars": 6527,
-      "pctOfOriginal": 30.9,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 101.9,
+      "origBasis": "measured_web_source"
     },
     {
       "id": "ch-15",
@@ -1388,12 +1388,12 @@
           }
         ]
       },
-      "origChars": 15255,
-      "minTargetChars": 4577,
+      "origChars": 5523,
+      "minTargetChars": 1657,
       "generatedContentChars": 4655,
       "generatedTotalChars": 6918,
-      "pctOfOriginal": 30.5,
-      "origBasis": "calibrated_page_estimate"
+      "pctOfOriginal": 84.3,
+      "origBasis": "measured_web_source"
     }
   ],
   "mindMap": {
@@ -1680,7 +1680,7 @@
       "explanation": "When Upasīva asks whether a liberated sage ceases to exist or lives forever, the Buddha replies with the simile of a flame blown out by a gust of wind. Once extinguished, the flame cannot be tracked as having gone east, west, north, or south—showing that a sage freed from clinging cannot be measured or described by ordinary categories."
     }
   ],
-  "actualChars": 173050,
+  "actualChars": 172975,
   "contentChars": 101727,
   "pctOfOriginal": 44.5,
   "totalPctOfOriginal": 75.6
