@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T08:07:30.204563+00:00",
+  "updated_at": "2026-12-31T12:26:43.205663+00:00",
   "books": {
     "Y-22": {
       "id": "Y-22",
@@ -50,14 +50,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 782198,
+      "actual_chars": 822545,
       "min_target_chars": 360016,
       "target_chapters": 38,
       "html_path": "books/y-22-the-yoga-sutras-of-patanjali.html",
-      "updated_at": "2026-12-31T08:07:30.184320+00:00",
+      "updated_at": "2026-12-31T12:26:43.177793+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 502791
+      "content_chars": 510967
     },
     "T-26": {
       "id": "T-26",
@@ -141,14 +141,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 575282,
+      "actual_chars": 589590,
       "min_target_chars": 360015,
       "target_chapters": 38,
       "html_path": "books/b-01-in-the-buddhas-words.html",
-      "updated_at": "2026-12-31T08:07:28.879867+00:00",
+      "updated_at": "2026-12-31T12:26:41.539525+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 421181
+      "content_chars": 426559
     },
     "S-01": {
       "id": "S-01",
@@ -300,14 +300,14 @@
         72
       ],
       "extras_done": true,
-      "actual_chars": 1317697,
+      "actual_chars": 1331635,
       "min_target_chars": 1009987,
       "target_chapters": 72,
       "html_path": "books/b-07-the-dhammapada.html",
-      "updated_at": "2026-12-31T08:07:29.653936+00:00",
+      "updated_at": "2026-12-31T12:26:42.515957+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 1060263
+      "content_chars": 1067480
     },
     "S-04": {
       "id": "S-04",
@@ -389,14 +389,14 @@
         2
       ],
       "extras_done": true,
-      "actual_chars": 66733,
+      "actual_chars": 66997,
       "min_target_chars": 14779,
       "target_chapters": 2,
       "html_path": "books/b-12-satipatthana-sutta-mn-10-dn-22.html",
-      "updated_at": "2026-12-31T08:07:29.692667+00:00",
+      "updated_at": "2026-12-31T12:26:42.569104+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 17512
+      "content_chars": 17776
     },
     "S-09": {
       "id": "S-09",
@@ -457,14 +457,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 192815,
+      "actual_chars": 193591,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-51-vimalakirti-nirdesa-sutra.html",
-      "updated_at": "2026-12-31T08:07:29.724935+00:00",
+      "updated_at": "2026-12-31T12:26:42.600722+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 101306
+      "content_chars": 102082
     },
     "S-55": {
       "id": "S-55",
@@ -508,14 +508,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 197811,
+      "actual_chars": 199829,
       "min_target_chars": 97509,
       "target_chapters": 15,
       "html_path": "books/b-64-bodhicaryavatara-way-of-the-bodhisattva.html",
-      "updated_at": "2026-12-31T08:07:29.756829+00:00",
+      "updated_at": "2026-12-31T12:26:42.646444+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 119499
+      "content_chars": 120496
     },
     "Y-02": {
       "id": "Y-02",
@@ -613,14 +613,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 800244,
+      "actual_chars": 827639,
       "min_target_chars": 561197,
       "target_chapters": 38,
       "html_path": "books/b-03-the-middle-length-discourses-of-the-buddha-majjhima-nik.html",
-      "updated_at": "2026-12-31T08:07:28.969797+00:00",
+      "updated_at": "2026-12-31T12:26:41.645463+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 640474
+      "content_chars": 644272
     },
     "S-08": {
       "id": "S-08",
@@ -734,14 +734,14 @@
         38
       ],
       "extras_done": true,
-      "actual_chars": 516049,
+      "actual_chars": 526677,
       "min_target_chars": 360000,
       "target_chapters": 38,
       "html_path": "books/b-46-seeing-that-frees.html",
-      "updated_at": "2026-12-31T08:07:29.835312+00:00",
+      "updated_at": "2026-12-31T12:26:42.730025+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 370680
+      "content_chars": 373271
     },
     "S-15": {
       "id": "S-15",
@@ -827,14 +827,14 @@
         10
       ],
       "extras_done": true,
-      "actual_chars": 112946,
+      "actual_chars": 114520,
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-52-the-heart-sutra-prajnaparamitahrdaya.html",
-      "updated_at": "2026-12-31T08:07:29.866296+00:00",
+      "updated_at": "2026-12-31T12:26:42.778145+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 49154
+      "content_chars": 50210
     },
     "S-23": {
       "id": "S-23",
@@ -920,14 +920,14 @@
         10
       ],
       "extras_done": true,
-      "actual_chars": 112595,
+      "actual_chars": 114174,
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-53-the-diamond-sutra-vajracchedika.html",
-      "updated_at": "2026-12-31T08:07:29.890057+00:00",
+      "updated_at": "2026-12-31T12:26:42.812928+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 49359
+      "content_chars": 50938
     },
     "S-29": {
       "id": "S-29",
@@ -1018,14 +1018,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 183600,
+      "actual_chars": 187068,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-59-mulamadhyamakakarika-fundamental-wisdom-of-the-middle-w.html",
-      "updated_at": "2026-12-31T08:07:29.925127+00:00",
+      "updated_at": "2026-12-31T12:26:42.855799+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 104101
+      "content_chars": 106804
     },
     "S-30": {
       "id": "S-30",
@@ -1095,14 +1095,14 @@
         10
       ],
       "extras_done": true,
-      "actual_chars": 111075,
+      "actual_chars": 113268,
       "min_target_chars": 45000,
       "target_chapters": 10,
       "html_path": "books/b-66-the-platform-sutra-of-the-sixth-patriarch.html",
-      "updated_at": "2026-12-31T08:07:29.952074+00:00",
+      "updated_at": "2026-12-31T12:26:42.891213+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 48939
+      "content_chars": 50112
     },
     "S-51": {
       "id": "S-51",
@@ -1145,14 +1145,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 182440,
+      "actual_chars": 185111,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-70-shobogenzo-opening-the-hand-of-thought.html",
-      "updated_at": "2026-12-31T08:07:29.988293+00:00",
+      "updated_at": "2026-12-31T12:26:42.935499+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 101411
+      "content_chars": 102732
     },
     "B-72": {
       "id": "B-72",
@@ -1179,14 +1179,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 182148,
+      "actual_chars": 185722,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-72-lojong-mind-training-words-of-my-perfect-teacher-lamp-f.html",
-      "updated_at": "2026-12-31T08:07:30.025280+00:00",
+      "updated_at": "2026-12-31T12:26:42.987051+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 102781
+      "content_chars": 105346
     },
     "Y-01": {
       "id": "Y-01",
@@ -1280,14 +1280,14 @@
         34
       ],
       "extras_done": true,
-      "actual_chars": 570322,
+      "actual_chars": 584706,
       "min_target_chars": 338745,
       "target_chapters": 34,
       "html_path": "books/b-02-the-long-discourses-of-the-buddha-digha-nikaya.html",
-      "updated_at": "2026-12-31T08:07:30.095561+00:00",
+      "updated_at": "2026-12-31T12:26:43.077334+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 436757
+      "content_chars": 439698
     },
     "S-02": {
       "id": "S-02",
@@ -1403,14 +1403,14 @@
         40
       ],
       "extras_done": true,
-      "actual_chars": 265514,
+      "actual_chars": 268194,
       "min_target_chars": 51748,
       "target_chapters": 40,
       "html_path": "books/b-04-the-connected-discourses-of-the-buddha-samyutta-nikaya.html",
-      "updated_at": "2026-12-31T08:07:29.045996+00:00",
+      "updated_at": "2026-12-31T12:26:41.725773+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 129098
+      "content_chars": 131241
     },
     "S-03": {
       "id": "S-03",
@@ -1526,14 +1526,14 @@
         40
       ],
       "extras_done": true,
-      "actual_chars": 335880,
+      "actual_chars": 346624,
       "min_target_chars": 131273,
       "target_chapters": 40,
       "html_path": "books/b-05-the-numerical-discourses-of-the-buddha-anguttara-nikaya.html",
-      "updated_at": "2026-12-31T08:07:29.118834+00:00",
+      "updated_at": "2026-12-31T12:26:41.808986+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 199807
+      "content_chars": 202137
     },
     "S-05": {
       "id": "S-05",
@@ -1624,14 +1624,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 179739,
+      "actual_chars": 181469,
       "min_target_chars": 68655,
       "target_chapters": 15,
       "html_path": "books/b-06-the-suttanipata-with-commentaries.html",
-      "updated_at": "2026-12-31T08:07:29.156984+00:00",
+      "updated_at": "2026-12-31T12:26:41.864260+00:00",
       "notes": "",
       "source_mode": "web_source",
-      "content_chars": 102066
+      "content_chars": 103009
     },
     "S-06": {
       "id": "S-06",
@@ -3332,14 +3332,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 222291,
+      "actual_chars": 231899,
       "min_target_chars": 97507,
       "target_chapters": 15,
       "html_path": "books/b-29-abhidhammattha-sangaha-comprehensive-manual-of-abhidham.html",
-      "updated_at": "2026-12-31T08:07:29.193252+00:00",
+      "updated_at": "2026-12-31T12:26:41.910360+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 129424
+      "content_chars": 130664
     },
     "S-33": {
       "id": "S-33",
@@ -3591,14 +3591,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 209388,
+      "actual_chars": 219393,
       "min_target_chars": 97507,
       "target_chapters": 15,
       "html_path": "books/b-32-satipatthana-the-direct-path-to-realization.html",
-      "updated_at": "2026-12-31T08:07:28.231571+00:00",
+      "updated_at": "2026-12-31T12:26:40.558178+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 126829
+      "content_chars": 129936
     },
     "S-36": {
       "id": "S-36",
@@ -3689,14 +3689,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 185000,
+      "actual_chars": 190597,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-33-mindfulness-of-breathing-compassion-and-emptiness.html",
-      "updated_at": "2026-12-31T08:07:28.263314+00:00",
+      "updated_at": "2026-12-31T12:26:40.611423+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 104081
+      "content_chars": 105222
     },
     "S-37": {
       "id": "S-37",
@@ -3787,14 +3787,14 @@
         15
       ],
       "extras_done": true,
-      "actual_chars": 179751,
+      "actual_chars": 189398,
       "min_target_chars": 97500,
       "target_chapters": 15,
       "html_path": "books/b-34-the-noble-eightfold-path.html",
-      "updated_at": "2026-12-31T08:07:29.230637+00:00",
+      "updated_at": "2026-12-31T12:26:41.958183+00:00",
       "notes": "",
       "source_mode": "memory_only",
-      "content_chars": 102063
+      "content_chars": 103573
     },
     "S-38": {
       "id": "S-38",
@@ -5823,11 +5823,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 188011,
-      "content_chars": 100466,
+      "actual_chars": 199137,
+      "content_chars": 102034,
       "target_chapters": 15,
       "html_path": "books/b-73-satipa-h-na-meditation-a-practice-guide.html",
-      "updated_at": "2026-12-31T08:07:28.299419+00:00",
+      "updated_at": "2026-12-31T12:26:40.676259+00:00",
       "notes": ""
     },
     "B-74": {
@@ -5857,11 +5857,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 185475,
-      "content_chars": 104044,
+      "actual_chars": 197187,
+      "content_chars": 104887,
       "target_chapters": 15,
       "html_path": "books/b-74-perspectives-on-satipa-h-na.html",
-      "updated_at": "2026-12-31T08:07:28.328555+00:00",
+      "updated_at": "2026-12-31T12:26:40.739080+00:00",
       "notes": ""
     },
     "B-75": {
@@ -5891,11 +5891,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 190640,
-      "content_chars": 102796,
+      "actual_chars": 197153,
+      "content_chars": 103767,
       "target_chapters": 15,
       "html_path": "books/b-75-mindfulness-in-early-buddhism-characteristics-and-functions.html",
-      "updated_at": "2026-12-31T08:07:28.358209+00:00",
+      "updated_at": "2026-12-31T12:26:40.800450+00:00",
       "notes": ""
     },
     "B-76": {
@@ -5925,11 +5925,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 200060,
-      "content_chars": 118761,
+      "actual_chars": 206355,
+      "content_chars": 119735,
       "target_chapters": 15,
       "html_path": "books/b-76-deepening-insight-teachings-on-vedan-in-the-early-buddhist-discours.html",
-      "updated_at": "2026-12-31T08:07:28.391443+00:00",
+      "updated_at": "2026-12-31T12:26:40.856363+00:00",
       "notes": ""
     },
     "B-77": {
@@ -5959,11 +5959,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 204930,
-      "content_chars": 122623,
+      "actual_chars": 213491,
+      "content_chars": 125260,
       "target_chapters": 15,
       "html_path": "books/b-77-abiding-in-emptiness-a-guide-for-meditative-practice.html",
-      "updated_at": "2026-12-31T08:07:28.422733+00:00",
+      "updated_at": "2026-12-31T12:26:40.902841+00:00",
       "notes": ""
     },
     "B-78": {
@@ -5993,11 +5993,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 192395,
-      "content_chars": 103724,
+      "actual_chars": 197437,
+      "content_chars": 105300,
       "target_chapters": 15,
       "html_path": "books/b-78-mindfully-facing-disease-and-death-compassionate-advice-from-early-.html",
-      "updated_at": "2026-12-31T08:07:28.455979+00:00",
+      "updated_at": "2026-12-31T12:26:40.948704+00:00",
       "notes": ""
     },
     "B-79": {
@@ -6022,11 +6022,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 112609,
-      "content_chars": 48842,
+      "actual_chars": 115476,
+      "content_chars": 49471,
       "target_chapters": 10,
       "html_path": "books/b-79-memento-mori-recollection-of-death-in-early-buddhist-meditation.html",
-      "updated_at": "2026-12-31T08:07:28.483770+00:00",
+      "updated_at": "2026-12-31T12:26:40.991462+00:00",
       "notes": ""
     },
     "B-80": {
@@ -6056,11 +6056,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 190101,
-      "content_chars": 101322,
+      "actual_chars": 192404,
+      "content_chars": 102631,
       "target_chapters": 15,
       "html_path": "books/b-80-rebirth-in-early-buddhism-and-current-research.html",
-      "updated_at": "2026-12-31T08:07:28.518435+00:00",
+      "updated_at": "2026-12-31T12:26:41.023876+00:00",
       "notes": ""
     },
     "B-81": {
@@ -6090,11 +6090,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 179990,
-      "content_chars": 101149,
+      "actual_chars": 189505,
+      "content_chars": 102502,
       "target_chapters": 15,
       "html_path": "books/b-81-a-meditator-s-life-of-the-buddha-based-on-the-early-discourses.html",
-      "updated_at": "2026-12-31T08:07:28.552693+00:00",
+      "updated_at": "2026-12-31T12:26:41.064521+00:00",
       "notes": ""
     },
     "B-82": {
@@ -6124,11 +6124,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 188533,
-      "content_chars": 102076,
+      "actual_chars": 202897,
+      "content_chars": 103145,
       "target_chapters": 15,
       "html_path": "books/b-82-early-buddhist-meditation-studies.html",
-      "updated_at": "2026-12-31T08:07:28.585914+00:00",
+      "updated_at": "2026-12-31T12:26:41.138419+00:00",
       "notes": ""
     },
     "B-83": {
@@ -6158,11 +6158,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 182875,
-      "content_chars": 100479,
+      "actual_chars": 188552,
+      "content_chars": 102205,
       "target_chapters": 15,
       "html_path": "books/b-83-daughters-of-the-buddha-teachings-by-ancient-indian-women.html",
-      "updated_at": "2026-12-31T08:07:28.628035+00:00",
+      "updated_at": "2026-12-31T12:26:41.179873+00:00",
       "notes": ""
     },
     "B-84": {
@@ -6192,11 +6192,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 186078,
-      "content_chars": 103191,
+      "actual_chars": 196313,
+      "content_chars": 104053,
       "target_chapters": 15,
       "html_path": "books/b-84-the-signless-and-the-deathless-on-the-realization-of-nirvana.html",
-      "updated_at": "2026-12-31T08:07:28.656493+00:00",
+      "updated_at": "2026-12-31T12:26:41.225036+00:00",
       "notes": ""
     },
     "B-85": {
@@ -6221,11 +6221,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 123158,
-      "content_chars": 51527,
+      "actual_chars": 126066,
+      "content_chars": 52214,
       "target_chapters": 10,
       "html_path": "books/b-85-introducing-mindfulness-buddhist-background-and-practical-exercises.html",
-      "updated_at": "2026-12-31T08:07:28.680978+00:00",
+      "updated_at": "2026-12-31T12:26:41.275601+00:00",
       "notes": ""
     },
     "B-86": {
@@ -6255,11 +6255,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 182726,
-      "content_chars": 100139,
+      "actual_chars": 191141,
+      "content_chars": 101969,
       "target_chapters": 15,
       "html_path": "books/b-86-facets-of-mindfulness.html",
-      "updated_at": "2026-12-31T08:07:28.710590+00:00",
+      "updated_at": "2026-12-31T12:26:41.319808+00:00",
       "notes": ""
     },
     "B-87": {
@@ -6289,11 +6289,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 190002,
-      "content_chars": 100730,
+      "actual_chars": 197481,
+      "content_chars": 103052,
       "target_chapters": 15,
       "html_path": "books/b-87-superiority-conceit-in-buddhist-traditions-a-historical-perspective.html",
-      "updated_at": "2026-12-31T08:07:28.743644+00:00",
+      "updated_at": "2026-12-31T12:26:41.373865+00:00",
       "notes": ""
     },
     "B-88": {
@@ -6323,11 +6323,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 185174,
-      "content_chars": 100647,
+      "actual_chars": 189554,
+      "content_chars": 101764,
       "target_chapters": 15,
       "html_path": "books/b-88-early-buddhist-oral-tradition-textual-formation-and-transmission.html",
-      "updated_at": "2026-12-31T08:07:28.776282+00:00",
+      "updated_at": "2026-12-31T12:26:41.415144+00:00",
       "notes": ""
     },
     "B-89": {
@@ -6357,11 +6357,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 187961,
-      "content_chars": 101945,
+      "actual_chars": 189246,
+      "content_chars": 103230,
       "target_chapters": 15,
       "html_path": "books/b-89-in-love-with-wisdom-ancient-greek-and-early-buddhist-philosophies.html",
-      "updated_at": "2026-12-31T08:07:28.811871+00:00",
+      "updated_at": "2026-12-31T12:26:41.458828+00:00",
       "notes": ""
     },
     "B-90": {
@@ -6391,11 +6391,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 187871,
-      "content_chars": 102235,
+      "actual_chars": 193380,
+      "content_chars": 103822,
       "target_chapters": 15,
       "html_path": "books/b-90-noble-truths-noble-path-the-heart-essence-of-the-buddha-s-original-.html",
-      "updated_at": "2026-12-31T08:07:29.259595+00:00",
+      "updated_at": "2026-12-31T12:26:42.004654+00:00",
       "notes": ""
     },
     "B-91": {
@@ -6425,11 +6425,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 192472,
-      "content_chars": 109244,
+      "actual_chars": 195649,
+      "content_chars": 110254,
       "target_chapters": 15,
       "html_path": "books/b-91-the-buddha-s-teachings-on-social-and-communal-harmony.html",
-      "updated_at": "2026-12-31T08:07:29.293823+00:00",
+      "updated_at": "2026-12-31T12:26:42.051450+00:00",
       "notes": ""
     },
     "B-92": {
@@ -6459,11 +6459,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 191612,
-      "content_chars": 105016,
+      "actual_chars": 194954,
+      "content_chars": 106989,
       "target_chapters": 15,
       "html_path": "books/b-92-the-great-discourse-on-causation-the-mah-nid-na-sutta-and-its-comme.html",
-      "updated_at": "2026-12-31T08:07:29.324869+00:00",
+      "updated_at": "2026-12-31T12:26:42.095002+00:00",
       "notes": ""
     },
     "B-93": {
@@ -6493,11 +6493,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 197515,
-      "content_chars": 107472,
+      "actual_chars": 203856,
+      "content_chars": 108800,
       "target_chapters": 15,
       "html_path": "books/b-93-the-discourse-on-the-all-embracing-net-of-views-the-brahmaj-la-sutt.html",
-      "updated_at": "2026-12-31T08:07:29.357111+00:00",
+      "updated_at": "2026-12-31T12:26:42.139797+00:00",
       "notes": ""
     },
     "B-94": {
@@ -6527,11 +6527,11 @@
       "source_mode": "memory_only",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 195966,
-      "content_chars": 106334,
+      "actual_chars": 199855,
+      "content_chars": 107717,
       "target_chapters": 15,
       "html_path": "books/b-94-the-root-of-existence-the-m-lapariy-ya-sutta-and-its-commentaries.html",
-      "updated_at": "2026-12-31T08:07:29.391853+00:00",
+      "updated_at": "2026-12-31T12:26:42.179815+00:00",
       "notes": ""
     },
     "B-95": {
@@ -6612,10 +6612,10 @@
       "id": "B-99",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 719245,
-      "content_chars": 560263,
+      "actual_chars": 734131,
+      "content_chars": 563885,
       "html_path": "books/b-99-nibbana-the-mind-stilled.html",
-      "updated_at": "2026-12-31T08:07:29.465079+00:00",
+      "updated_at": "2026-12-31T12:26:42.281826+00:00",
       "notes": ""
     },
     "B-100": {
@@ -6651,10 +6651,10 @@
       "id": "B-100",
       "meta_done": true,
       "extras_done": true,
-      "actual_chars": 446661,
-      "content_chars": 329872,
+      "actual_chars": 466719,
+      "content_chars": 331954,
       "html_path": "books/b-100-the-law-of-dependent-arising.html",
-      "updated_at": "2026-12-31T08:07:29.526693+00:00",
+      "updated_at": "2026-12-31T12:26:42.356355+00:00",
       "notes": ""
     }
   }
