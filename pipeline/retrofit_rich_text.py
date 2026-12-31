@@ -42,8 +42,8 @@ INSTRUCTION_VERB_RE = re.compile(
 
 
 def split_sentences(text: str) -> list[str]:
-    """Split a paragraph into clean sentences without breaking abbreviations like MN 1. or p. 3."""
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"‘'(])", text.strip())
+    """Split a paragraph into clean sentences without breaking abbreviations or ==highlight== wrappers."""
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"‘'(=])|(?<=[.!?]==)\s+(?=[A-Z“\"‘'(=])", text.strip())
     return [p.strip() for p in parts if p.strip()]
 
 
@@ -71,13 +71,16 @@ def score_highlight_sentence(sent: str, key_terms: list[str], takeaway_words: se
 
 
 LIST_INTRO_RE = re.compile(
-    r"^(?P<head>.{12,200}\b(?:"
+    r"^(?P<head>.{10,220}?\b(?:"
     r"such as|including|includes|include|namely|for example|for instance|"
     r"consists? of|consisting of|comprises?|divided into|grouped into|"
     r"covers?|examines?|traces?|describes?|lists?|names?|identifies?|"
-    r"between|among|across|into|through|types of|kinds of|forms of|stages of|"
+    r"observes?|notices?|notes?|cultivates?|arouses?|develops?|practices?|"
+    r"dwells?|abides?|stays?|remains?|becoming|being|"
+    r"between|among|across|into|through|like|called|labeled|marked|defined as|"
+    r"types of|kinds of|forms of|stages of|states of|states like|"
     r"foundations of|factors of|limbs of|steps of|ways of|aspects of|layers of|"
-    r"are|were"
+    r"areas of|qualities of|are|were"
     r"))\s+(?P<tail>[^:]+)$",
     re.I,
 )
@@ -86,6 +89,16 @@ CLAUSE_START_RE = re.compile(
     r"^(?:and |or )?(?:later|then|while|which|who|when|because|where|although|though|"
     r"he|she|they|it|we|you|this|that|these|those|but|yet|so|even|also|still|now|"
     r"before|after|since|until|unless|if|as|how|why|here|there)\b",
+    re.I,
+)
+
+BAD_INTRO_RE = re.compile(r"\b(?:just as|as soon as|even if|no longer|so that)\b", re.I)
+
+TRAILING_CLAUSE_RE = re.compile(
+    r"^(?P<item>.+?)(?:,\s+(?P<trail>(?:putting|setting|letting|leaving|leading|turning|"
+    r"making|bringing|giving|taking|showing|helping|creating|building|causing|"
+    r"moving|stopping|opening|closing|keeping|holding|seeing|knowing|feeling|"
+    r"as they|as it|while|until|before|after|which|who|where|when|so that|in order to)\b.+))$",
     re.I,
 )
 
@@ -114,14 +127,24 @@ def split_top_level_commas(text: str) -> list[str]:
 
 def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
     """Convert a sentence containing a genuine >2-item comma list into intro + bullets."""
-    # Never split inside highlights, quotes, or already-formatted lines
-    if "==" in sent or "\n" in sent or sent.startswith(("#", ">", "|", "-", "*", "•")):
+    # Never split already-formatted block lines
+    if "\n" in sent or sent.startswith(("#", ">", "|", "-", "*", "•")):
         return sent, 0
-    if sent.count(",") < 2:
+
+    stripped = sent.strip()
+    is_highlighted = stripped.startswith("==") and stripped.endswith("==") and len(stripped) > 4
+    if is_highlighted:
+        core = stripped[2:-2].strip()
+    else:
+        # Skip partial inline highlights so we never break ==...== pairs
+        if "==" in stripped:
+            return sent, 0
+        core = stripped
+
+    if core.count(",") < 2:
         return sent, 0
 
     trailing_punct = ""
-    core = sent.strip()
     if core.endswith((".", "!", "?")):
         trailing_punct = core[-1]
         core = core[:-1].strip()
@@ -141,29 +164,57 @@ def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
             return sent, 0
         head = m.group("head").strip()
         tail = m.group("tail").strip()
+        if BAD_INTRO_RE.search(head):
+            return sent, 0
         if not head.endswith(":"):
             head = head + ":"
+    elif BAD_INTRO_RE.search(head):
+        return sent, 0
 
     # Must have an "and" or "or" before the final item
     if not re.search(r",\s+(?:and|or)\s+", tail, re.I):
         return sent, 0
 
     raw_items = split_top_level_commas(tail)
-    if not (3 <= len(raw_items) <= 10):
+    if not (3 <= len(raw_items) <= 12):
         return sent, 0
 
-    # Last item must start with "and " or "or "
-    last = raw_items[-1]
-    if not re.match(r"^(?:and|or)\s+", last, re.I):
+    # Locate the final list item starting with "and " or "or " (may have a trailing clause after it!)
+    and_idx = None
+    for idx in range(len(raw_items) - 1, 1, -1):
+        if re.match(r"^(?:and|or)\s+", raw_items[idx], re.I):
+            and_idx = idx
+            break
+    if and_idx is None:
         return sent, 0
-    raw_items[-1] = re.sub(r"^(?:and|or)\s+", "", last, flags=re.I).strip()
 
-    # Reject if final item contains a trailing independent clause (e.g., "citta) as the Buddha taught...")
-    has_paren_terms = sum(1 for it in raw_items if "(" in it and ")" in it)
+    trailing_note = ""
+    if and_idx < len(raw_items) - 1:
+        trailing_note = ", ".join(raw_items[and_idx + 1 :]).strip()
+        raw_items = raw_items[: and_idx + 1]
+
+    raw_items[-1] = re.sub(r"^(?:and|or)\s+", "", raw_items[-1], flags=re.I).strip()
+
+    # Check if the final item itself carries a trailing adverbial/participial clause
+    tm = TRAILING_CLAUSE_RE.match(raw_items[-1])
+    if tm:
+        raw_items[-1] = tm.group("item").strip()
+        extra_trail = tm.group("trail").strip()
+        trailing_note = f"{extra_trail}, {trailing_note}".strip(", ") if trailing_note else extra_trail
+
+    # Also handle "as they arise and pass" without a comma before "as they"
+    m_as = re.match(r"^(.{2,60}?)\s+((?:as they|as it|while|until|before|after|when)\s+.+)$", raw_items[-1], re.I)
+    if m_as and not tm:
+        raw_items[-1] = m_as.group(1).strip()
+        extra_trail = m_as.group(2).strip()
+        trailing_note = f"{extra_trail}, {trailing_note}".strip(", ") if trailing_note else extra_trail
+
+    if not (3 <= len(raw_items) <= 12):
+        return sent, 0
 
     cleaned_items: list[str] = []
     for idx, it in enumerate(raw_items):
-        if not it or len(it) < 3 or len(it) > 110:
+        if not it or len(it) < 3 or len(it) > 120:
             return sent, 0
         if it.count("(") != it.count(")"):
             return sent, 0
@@ -177,23 +228,15 @@ def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
         # Reject clauses masquerading as list items
         if CLAUSE_START_RE.match(it):
             return sent, 0
-        # Avoid breaking tiny adjective trios like "calm, clear, and bright"
-        # unless there are parenthetical glosses or 4+ items or a colon intro
-        if idx < len(raw_items) - 1 and len(it.split()) == 1 and len(raw_items) == 3 and has_paren_terms < 2 and not core.startswith(head[:-1] + ":"):
-            return sent, 0
-        # Capitalize first letter cleanly
         c = it[0].upper() + it[1:] if it[0].islower() else it
         cleaned_items.append(c)
 
-    # Require substantive list (at least 2 items with >=2 words, OR 4+ items, OR >=2 parenthetical glosses)
-    multi_word = sum(1 for it in cleaned_items if len(it.split()) >= 2)
-    if not (has_paren_terms >= 2 or len(cleaned_items) >= 4 or multi_word >= 2):
-        return sent, 0
-
+    head_out = f"=={head}==" if is_highlighted else head
     bullets = "\n".join(f"- {it}" for it in cleaned_items)
-    # Keep trailing punctuation only out of individual items
-    _ = trailing_punct
-    return f"{head}\n{bullets}", 1
+    if trailing_note:
+        t_clean = trailing_note[0].upper() + trailing_note[1:] if trailing_note[0].islower() else trailing_note
+        return f"{head_out}\n{bullets}\n\n{t_clean}{trailing_punct}", 1
+    return f"{head_out}\n{bullets}", 1
 
 
 def convert_inline_lists_in_para(para: str) -> tuple[str, int]:
