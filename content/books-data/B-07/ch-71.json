@@ -65,5 +65,94 @@
         "sublabel": "Warren's Buddhism in Translations and Burlingame's Buddhist Legends"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 71 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Harvard Oriental Series Descriptive Catalog",
+          "The Harvard Oriental Series united rigorous philology with generous endowment to preserve foundational Buddhist and Hindu texts and foster mutual understanding between East and West."
+        ],
+        [
+          "Key Term",
+          "Tripitaka",
+          "The three-part canon of early Buddhist scriptures, given to Henry Clarke Warren by the King of Siam."
+        ],
+        [
+          "Key Term",
+          "Sodhaya",
+          "A Pali word meaning 'to clear,' used both for cutting a path through the jungle and for removing errors when editing a text."
+        ],
+        [
+          "Key Term",
+          "Mantra",
+          "Sacred Vedic hymns, verses, and liturgical formulas indexed across 119 texts in Bloomfield's Vedic Concordance."
+        ],
+        [
+          "Key Term",
+          "Bhashya",
+          "A detailed prose commentary that unpacks brief memory rules, such as Veda-Vyasa's exposition of Patanjali's Yoga-sutras."
+        ],
+        [
+          "Key Term",
+          "Brahmana",
+          "Ancient priestly prose discourses attached to the Vedas that explain ritual meaning and preserve the oldest Indo-European prose."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Buddhism · Mutual Goodwill (Metta)",
+          "Lanman appeals directly to the Buddha's ancient teaching of universal goodwill as the only cure for war and suspicion between East and West."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Sankhya-Yoga Discipline",
+          "Volumes 2 and 17 pair dualistic Sankhya philosophy with Patanjali's Yoga-sutras, emphasizing mental restraint and clear study over sensationalism."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Selfless Duty and Cosmopolitanism",
+          "Warren's quiet intellectual detachment and Lanman's call for a 'world-family' echo Stoic ideas of serving the common good without chasing praise."
+        ]
+      ]
+    },
+    {
+      "title": "How the Harvard Oriental Series Built a Bridge of Texts",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "1888–1891 Founding",
+          "Lanman and Warren launch the Series with European scholars"
+        ],
+        [
+          2,
+          "Vedic & Philosophical Texts",
+          "Critical editions of Rig-Veda, Atharva-Veda, Sankhya, and Yoga"
+        ],
+        [
+          3,
+          "Drama & World Fables",
+          "Panchatantra, Cakuntala, Little Clay Cart, and Rama's Later History"
+        ],
+        [
+          4,
+          "Pali Buddhist Canon",
+          "Warren's Buddhism in Translations and Burlingame's Buddhist Legends"
+        ]
+      ]
+    }
+  ]
 }

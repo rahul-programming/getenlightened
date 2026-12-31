@@ -72,5 +72,94 @@
         ]
       }
     }
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 38 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Book VII End and Book VIII: Thousands (Stories VIII.1–VIII.2)",
+          "A single clear teaching heard with a quiet, ready mind can cut through decades of guilt or delusion and bring immediate peace."
+        ],
+        [
+          "Key Term",
+          "Vītarāga (Free from Passion)",
+          "Having let go of sensual lust and craving, so peaceful solitude becomes genuinely joyful rather than boring or tempting."
+        ],
+        [
+          "Key Term",
+          "Ekapadaṃ Seyyo (One Meaningful Word)",
+          "The core teaching of Verse 100: a single clear sentence of truth outweighs a thousand empty words if it brings peace."
+        ],
+        [
+          "Key Term",
+          "Sotāpatti (Stream-Entry)",
+          "The first stage of awakening, where doubt and clinging to mere rituals fall away and final liberation is assured."
+        ],
+        [
+          "Key Term",
+          "Anāgāmī (Non-Returner)",
+          "The third stage of awakening, free from sensual desire and ill will, leading to rebirth in a pure Brahmā realm rather than the human world."
+        ],
+        [
+          "Key Term",
+          "In the Seen, Only the Seen",
+          "The Buddha's concise instruction to Bāhiya: experience sights, sounds, and thoughts directly without building a separate 'self' around them."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Pratyabhijñā (Direct Recognition)",
+          "Bāhiya's instant awakening from one brief street-side teaching resembles Kashmir Shaivism's sudden recognition of pure awareness, though Buddhism frames it as the absence of a fixed self rather than union with Śiva."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Dhyāna and Kaivalya (Pure Seeing)",
+          "Both streams separate raw perception from ego-driven stories. Like the Bāhiya teaching ('in the seen, only the seen'), Yoga aims to quiet mental chatter so awareness no longer mistakes thoughts for a personal self."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Bare Impressions (Phantasiai)",
+          "Epictetus and Marcus Aurelius teach stripping away value judgments so we see only the bare event. This closely parallels Bāhiya's practice of leaving the seen as just the seen without adding 'me' or 'mine'."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Shock of Awakening (Śaktipāta / Sudden Insight)",
+          "Both traditions value urgency and a teacher's precise timing. Just as the Buddha waited until Bāhiya's agitation settled before speaking, Tantric masters deliver a pointed instruction only when the student is ripe."
+        ]
+      ]
+    },
+    {
+      "title": "Two Paths to Immediate Peace (vv. 100–101)",
+      "caption": "Side-by-side comparison table from this chapter.",
+      "headers": [
+        "Copper-Tooth (v. 100)",
+        "Bāhiya Dārucīriya (v. 101)"
+      ],
+      "rows": [
+        [
+          "55 years of guilt as executioner",
+          "Trapped in pride from false praise"
+        ],
+        [
+          "Calmed by Sāriputta's skillful question",
+          "Humbled by urgency and two refusals"
+        ],
+        [
+          "Opened to patience and Stream-Entry",
+          "Taught 'in the seen, only the seen'"
+        ],
+        [
+          "One meaningful sentence brings peace",
+          "Awakened instantly to arahantship"
+        ]
+      ]
+    }
+  ]
 }

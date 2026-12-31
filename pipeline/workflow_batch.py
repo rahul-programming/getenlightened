@@ -250,7 +250,14 @@ STRICT FIDELITY, PLAIN-ENGLISH READABILITY & LENGTH RULES FOR EVERY CHAPTER:
 5. Neutral first-person awareness phrasing when explaining inner experience (`open first-person awareness`, `noticing thoughts come and go without identifying with them`).
 6. `keyTerms`: array of 4-6 exact technical terms from this chapter (`{{"term": "...", "meaning": "Clear, 1-2 short-sentence explanation in plain English"}}`).
 7. `crossStreamParallels`: array of 3-5 clear comparisons relating ideas in this chapter to specific concepts in the other streams (`{{"stream": "Buddhism|Stoicism|Kashmir Shaivism|Tantra|Yoga", "concept": "...", "relation": "Clear, simple-English comparison explaining how the two ideas agree or differ"}}`).
-8. `diagram`: one valid visual object (`type` in `["cycle", "flow", "matrix", "comparison", "timeline"]`) mapping the chapter's actual steps or logic in short, plain labels, strictly matching one of these exact key shapes:
+8. RICH-TEXT FORMATTING RULES FOR `content` (CRITICAL FOR READABILITY):
+   - Use **==double equals==** (`==...==`) to highlight the most important definitions, core insights, and key warnings (roughly 6-12 concise highlights per chapter — never whole paragraphs).
+   - Use **bullet lists (`- `) and nested indented sub-bullets (`  - `)** or numbered steps (`1. `) whenever listing factors, stages, signs, obstacles, arguments, or distinctions — NEVER bury multi-item lists inside dense linear paragraphs!
+   - Use `### Heading` for clear section breaks inside long chapters, `> ` blockquotes for exact key verses/sūtras or aphorisms, and inline Markdown tables (`| Col A | Col B |`) whenever comparing terms or views mid-chapter.
+9. `exercises`: whenever the chapter contains a meditation, contemplative, yogic, tantric, or reflective practice/exercise, include its **complete, unabridged step-by-step instructions** as an array of `{{"title": "...", "fullText": "..."}}` (formatted with numbered steps, bullets, and `==highlights==` for cues, posture, object of focus, signs of progress, and obstacles/remedies). Omit or use `[]` only if the chapter contains zero exercises.
+10. `tables`: include **1-2 structured summary tables** at the bottom of EVERY chapter summarizing the most important concepts, steps, commentator positions, or key terms (`{{"title": "...", "caption": "...", "headers": ["...", "..."], "rows": [["...", "..."]]}}`).
+11. `charts`: optional array of visual charts when the chapter has genuine numeric/proportional structure (`{{"type": "bar|horizontal_bar|stacked_bar|line|donut", "title": "...", "caption": "...", "unit": "...", "data": [{{"label": "...", "value": 1, "note": "..."}}]}}`).
+12. `diagram`: one valid visual object (`type` in `["cycle", "flow", "matrix", "comparison", "timeline"]`) mapping the chapter's actual steps or logic in short, plain labels, strictly matching one of these exact key shapes:
    - For `"flow"`, `"cycle"`, or `"timeline"`: `{{"type": "flow", "title": "...", "nodes": [{{"label": "...", "sublabel": "..."}}]}}` (>= 3 items in `nodes`)
    - For `"matrix"`: `{{"type": "matrix", "title": "...", "quadrants": [{{"title": "...", "description": "..."}}]}}` (exactly 4 items in `quadrants`)
    - For `"comparison"`: `{{"type": "comparison", "title": "...", "comparison": {{"sideA": {{"title": "...", "items": ["..."]}}, "sideB": {{"title": "...", "items": ["..."]}}}}}}`
@@ -265,7 +272,10 @@ Exact schema per `ch-XX.json`:
   "keyTerms": [{{"term": "...", "meaning": "..."}}],
   "crossStreamParallels": [{{"stream": "...", "concept": "...", "relation": "..."}}],
   "keyTakeaway": "1 sharp sentence faithful to the text",
-  "diagram": {{ ... }}
+  "exercises": [{{"title": "...", "fullText": "..."}}],
+  "diagram": {{ ... }},
+  "charts": [],
+  "tables": [{{"title": "...", "caption": "...", "headers": ["...", "..."], "rows": [["...", "..."]]}}]
 }}
 After writing all files in this chunk, call `finish` with "done"."""
             return await agent(

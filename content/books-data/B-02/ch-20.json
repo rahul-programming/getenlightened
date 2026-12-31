@@ -65,5 +65,94 @@
         "sublabel": "The Dark Lord’s noisy assault fails against passionless stillness"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 20 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "The Great Congregation (Mahāsamaya Sutta)",
+          "Every power in the cosmos honors an awakened community rooted in steady stillness, while delusion and fear retreat powerless without a single hair being stirred."
+        ],
+        [
+          "Key Term",
+          "Mahāsamaya",
+          "The 'Great Congregation'—the vast assembly of deities from ten solar systems who gathered in the Great Wood to honor the Buddha and his awakened monks."
+        ],
+        [
+          "Key Term",
+          "Suddhāvāsa",
+          "The Pure Abodes, the highest heavenly realms inhabited only by non-returners who are assured of reaching final liberation."
+        ],
+        [
+          "Key Term",
+          "Samādhi",
+          "Deep, steady mental stillness and collectedness, praised by the deities as the foundation of the monks’ sense-restraint."
+        ],
+        [
+          "Key Term",
+          "Nāga and Supaṇṇa",
+          "Serpent-dragons and celestial phoenixes who are natural enemies, yet lay aside hostility and speak gently in the Buddha’s presence."
+        ],
+        [
+          "Key Term",
+          "Māra",
+          "The personification of delusion, craving, and death who tries to trap beings in desire, but retreats powerless before unshakeable mindfulness."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Ahiṃsā (non-harming) calming natural enmity",
+          "Just as Patañjali teaches that hostility ceases in the presence of one established in non-harming, the rival dragons and phoenixes lay aside fear and speak gently around the Buddha."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Unshakeable inner composure",
+          "When Māra strikes the ground like a thundercloud, the monks do not stir a single hair—mirroring the Stoic ideal of a mind unmoved by external shocks or fear."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Cosmic mandala of forces bowing to awakening",
+          "Both traditions map the entire cosmos of spirits, elements, planets, and deities, showing that awakened awareness stands at the center and harmonizes all lesser powers."
+        ]
+      ]
+    },
+    {
+      "title": "Structure of the Great Congregation",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "Pure Abodes Praise",
+          "Four high deities honor the invincible, sense-restrained Saṅgha"
+        ],
+        [
+          2,
+          "Mindful Vision Opens",
+          "The Buddha alerts the monks, who see endless cosmic hosts"
+        ],
+        [
+          3,
+          "Cosmic Roll Call",
+          "Spirits, kings, dragons, titans, sixty god-hosts, and Brahmās gather"
+        ],
+        [
+          4,
+          "Māra Retreats",
+          "The Dark Lord’s noisy assault fails against passionless stillness"
+        ]
+      ]
+    }
+  ]
 }

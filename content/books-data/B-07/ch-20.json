@@ -70,5 +70,99 @@
         "sublabel": "Bull, oxen, goat, bamboo, and his devoted past wife save him every time"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 20 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Book II: Heedfulness — King Udena Cycle (Story II.1c–e)",
+          "Presence of mind and selfless care protect life through the darkest crises, while careless hatred inevitably turns back upon the one who plans it."
+        ],
+        [
+          "Key Term",
+          "Appamāda (Heedfulness)",
+          "Alert, caring attention to one's mind and actions. In the Dhammapada, it is the core quality that protects life and leads toward the Deathless."
+        ],
+        [
+          "Key Term",
+          "Sati (Mindful Awareness)",
+          "Clear presence of mind in the middle of danger or stress, shown by King Parantapa's queen when she stayed silent so the giant bird would not drop her."
+        ],
+        [
+          "Key Term",
+          "Kamma (Intentional Action)",
+          "The moral law that intentional deeds—good or harmful—bring matching results later, as seen in Kotūhalaka being abandoned seven times after abandoning his own son once."
+        ],
+        [
+          "Key Term",
+          "Paccekabuddha (Private Buddha)",
+          "An awakened sage who realizes truth on his own without a teacher and does not establish a public monastic order."
+        ],
+        [
+          "Key Term",
+          "Tāvatiṃsa (World of the Thirty-Three)",
+          "A heavenly realm in Buddhist cosmology where beings with strong merit are reborn, though life there still ends when lifespan, merit, food, or calm runs out."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Presence of Mind Under Crisis (Prohairesis)",
+          "The queen's calm decision not to scream while carried by the giant bird mirrors Stoic training to pause, assess what is in one's control, and act wisely rather than react in panic."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Ahiṃsā (Non-Harming) and Karma-Phala",
+          "The treasurer's plots backfiring onto his own son illustrate both Buddhist kamma and Yoga's teaching on ahiṃsā: harming innocent beings inevitably rebounds as suffering on the actor."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Bhāvanā (Sincere Heartfelt Devotion)",
+          "Just as the dog's simple, uncalculating love for the Private Buddha transforms his future rebirth, Kashmir Shaivism recognizes sincere, undivided devotion as a powerful force that reshapes awareness."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Skillful Means (Upāya) and Transforming Poison",
+          "Ghosaka's wife turning a death warrant into a wedding order echoes the Tantric principle of using alert intelligence to redirect destructive situations toward protection and flourishing."
+        ]
+      ]
+    },
+    {
+      "title": "How Intentional Deeds Ripen in Ghosaka's Cycle",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "1. Past Abandonment",
+          "Kotūhalaka leaves his sleeping son under a bush during famine"
+        ],
+        [
+          2,
+          "2. Simple Devotion",
+          "Reborn as a dog, he loves and guides a Private Buddha"
+        ],
+        [
+          3,
+          "3. Seven Abandonments",
+          "Reborn as Ghosaka, he is cast out seven times by his mother and the treasurer"
+        ],
+        [
+          4,
+          "4. Merit Protects",
+          "Bull, oxen, goat, bamboo, and his devoted past wife save him every time"
+        ]
+      ]
+    }
+  ]
 }

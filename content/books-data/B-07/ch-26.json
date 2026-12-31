@@ -67,5 +67,89 @@
         ]
       }
     }
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 26 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Book III End and Book IV: Flowers (Stories IV.1–IV.3a)",
+          "A mind directed by wisdom and loving-kindness sees the body's fragile, mirage-like nature, conquers inner desire, and gathers truth like a flower."
+        ],
+        [
+          "Key Term",
+          "Mettā",
+          "Loving-kindness or genuine goodwill toward all beings. In Story III.6, chanting the Mettā Sutta turns fearful tree-spirits into protective friends."
+        ],
+        [
+          "Key Term",
+          "Kamma",
+          "Intentional action and its natural moral result over time. Story III.7 shows how past cruelty and past generosity both ripened in Elder Tissa's final life."
+        ],
+        [
+          "Key Term",
+          "Paññā",
+          "Clear wisdom that sees how things truly are, including impermanence. In verse 40, wisdom is the weapon used to defeat Māra."
+        ],
+        [
+          "Key Term",
+          "Sekha",
+          "A disciple still in training on the path of awakening. In verse 45, the sekha is the one who conquers the earth and gathers the Words of Truth like a flower."
+        ],
+        [
+          "Key Term",
+          "Puppha",
+          "A flower, the central image of Book IV. It represents both the fragile beauty of sensual temptation (Māra's flower-tipped arrows) and the living Words of Truth gathered by a wise student."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Inner Citadel and Impermanence of the Body",
+          "Verse 40's advice to make the mind as firm as a walled city while seeing the body as a fragile clay jar closely parallels Marcus Aurelius's inner citadel and Stoic reminders that the body is temporary dust."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Maitrī (Friendliness) and Overcoming Obstacles",
+          "Patañjali's Yoga Sūtra 1.33 recommends cultivating friendliness (maitrī) to steady the mind, much like the Buddha giving the Mettā Sutta to turn hostile forest spirits into allies so the monks can meditate in peace."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Māyā (Illusory Appearance like Mirage and Foam)",
+          "Verse 46 compares the body to foam and a mirage that vanish up close, echoing Tantric and Vedāntic teachings on māyā—seeing through surface solidity so desire loses its grip."
+        ]
+      ]
+    },
+    {
+      "title": "Outer Battle vs. Inner Conquest",
+      "caption": "Side-by-side comparison table from this chapter.",
+      "headers": [
+        "Outer Worldly Way",
+        "Inner Path of Wisdom"
+      ],
+      "rows": [
+        [
+          "Defeating outer enemies that must be fought again",
+          "Conquering inner desire once and for all"
+        ],
+        [
+          "Fleeing from fear or blaming outside conditions",
+          "Using loving-kindness (mettā) to calm hostility"
+        ],
+        [
+          "Chasing solid-looking mirages and foam",
+          "Seeing the body as fragile as a clay jar or mirage"
+        ],
+        [
+          "Talking about outer soil while neglecting the heart",
+          "Guarding the mind like a fortified city"
+        ]
+      ]
+    }
+  ]
 }

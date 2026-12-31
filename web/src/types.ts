@@ -77,6 +77,28 @@ export interface BookDiagram {
   };
 }
 
+export interface ChartDatum {
+  label: string;
+  value: number;
+  color?: string;
+  note?: string;
+}
+
+export interface BookChart {
+  type: "bar" | "horizontal_bar" | "line" | "donut" | "stacked_bar";
+  title: string;
+  caption?: string;
+  unit?: string;
+  data: ChartDatum[];
+}
+
+export interface BookTable {
+  title: string;
+  caption?: string;
+  headers: string[];
+  rows: (string | number)[][];
+}
+
 export interface BookChapter {
   id: string;
   order: number;
@@ -88,6 +110,9 @@ export interface BookChapter {
   crossStreamParallels?: { stream: string; concept: string; relation: string }[];
   keyTakeaway?: string;
   diagram?: BookDiagram;
+  charts?: BookChart[];
+  tables?: BookTable[];
+  exercises?: { title: string; fullText: string }[];
   origChars?: number;
   minTargetChars?: number;
   generatedContentChars?: number;

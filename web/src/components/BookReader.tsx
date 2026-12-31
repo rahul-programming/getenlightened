@@ -34,7 +34,10 @@ import {
   saveBookStudy,
 } from "../lib/study";
 import type { BookDetail, CatalogBook, MindMapNode } from "../types";
+import { ChartRenderer } from "./ChartRenderer";
 import { DiagramRenderer } from "./DiagramRenderer";
+import { RichProse } from "./RichProse";
+import { TableRenderer } from "./TableRenderer";
 import { getBookMarker } from "./LibraryView";
 
 interface Props {
@@ -874,16 +877,12 @@ export function BookReader({
 
               <h2 style={{ margin: "4px 0 14px", fontSize: "1.35rem" }}>{activeChapter.headline}</h2>
 
-              <div className="reader-prose">
-                {activeChapter.content
-                  .split("\n\n")
-                  .filter((p) => p.trim())
-                  .map((para, i) => (
-                    <p key={i}>
-                      {renderParagraphWithHighlights(para, chapterHighlights, removeHighlight)}
-                    </p>
-                  ))}
-              </div>
+              <RichProse
+                content={activeChapter.content}
+                highlights={chapterHighlights}
+                onRemoveHighlight={removeHighlight}
+                renderHighlights={renderParagraphWithHighlights}
+              />
 
               {activeChapter.keyTerms && activeChapter.keyTerms.length > 0 && (
                 <div style={{ marginTop: 22 }}>
@@ -921,7 +920,46 @@ export function BookReader({
                 </div>
               )}
 
+              {activeChapter.exercises && activeChapter.exercises.length > 0 && (
+                <div style={{ marginTop: 18, display: "flex", flexDirection: "column", gap: 12 }}>
+                  {activeChapter.exercises.map((ex, i) => (
+                    <section
+                      key={`ch-ex-${i}`}
+                      className="card-alt"
+                      style={{
+                        borderLeft: "4px solid var(--ok)",
+                        background: "var(--surface)",
+                      }}
+                    >
+                      <div
+                        className="mono"
+                        style={{ fontSize: "0.72rem", color: "var(--ok)", fontWeight: 700, marginBottom: 4 }}
+                      >
+                        FULL TECHNIQUE / PRACTICE EXERCISE{activeChapter.exercises!.length > 1 ? ` ${i + 1}` : ""}
+                      </div>
+                      <h3 style={{ margin: "0 0 10px", fontSize: "1.02rem" }}>{ex.title}</h3>
+                      <div style={{ fontSize: "0.95rem" }}>
+                        <RichProse
+                          content={ex.fullText}
+                          highlights={[]}
+                          onRemoveHighlight={() => {}}
+                          renderHighlights={(text) => text}
+                        />
+                      </div>
+                    </section>
+                  ))}
+                </div>
+              )}
+
               <DiagramRenderer diagram={activeChapter.diagram} />
+
+              {activeChapter.charts?.map((chart, i) => (
+                <ChartRenderer key={`ch-chart-${i}`} chart={chart} />
+              ))}
+
+              {activeChapter.tables?.map((table, i) => (
+                <TableRenderer key={`ch-table-${i}`} table={table} />
+              ))}
 
               <div
                 style={{

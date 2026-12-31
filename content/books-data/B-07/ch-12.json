@@ -78,5 +78,109 @@
         "sublabel": "Guard every sense door, restrain speech, and dwell in the Dhamma"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 12 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Synopses of Books XIX–XXV: Righteous through Monk",
+          "Across Books XIX to XXV, outer robes, titles, and rituals count for nothing without guarding the senses, uprooting craving, and walking the Eightfold Path with heedfulness."
+        ],
+        [
+          "Key Term",
+          "Dhammattha",
+          "One who stands in the Dhamma (the righteous person), who judges fairly without haste, bias, or bribery."
+        ],
+        [
+          "Key Term",
+          "Ariya Atthangika Magga",
+          "The Noble Eightfold Path of wisdom, ethical conduct, and mental training that leads out of suffering."
+        ],
+        [
+          "Key Term",
+          "Anicca, Dukkha, Anattā",
+          "The three marks of conditioned existence: impermanence, unsatisfactoriness (suffering), and non-self."
+        ],
+        [
+          "Key Term",
+          "Jhāna",
+          "A state of deep, calm meditative absorption in which the mind is steady, clear, and free from fear or distraction."
+        ],
+        [
+          "Key Term",
+          "Appamāda",
+          "Heedfulness or steady watchfulness over one's mind, speech, and actions so craving and carelessness do not take root."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Fortifying the Inner Citadel",
+          "Just as Dhammapada xxii.10 urges monks to fortify themselves like a frontier city and xxiii.1 compares the wise to a war elephant enduring arrows, Stoicism teaches building an inner fortress of reason untouched by insults or hardship."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Pratyahara (Withdrawal of the Senses)",
+          "Book XXV's call to guard all five sense doors so temptation cannot devour the mind directly parallels Yoga's practice of pratyahara, drawing attention inward away from sensory pull."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Seeing Essence Over Outer Form",
+          "Book XIX's insistence that neither shaved heads, silence, nor smooth manners make a sage—and xxv.22's teaching that seeing the Dhamma is seeing the Buddha—echoes Kashmir Shaivism's focus on inner recognition over outer roles."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Unshakable Equanimity Under Extreme Conditions",
+          "The renegade monk entering deep meditative absorption even on execution spikes and Sona's mother staying absorbed in the teaching during a robbery reflect a fearless steadiness of awareness similar to Tantric mastery of mind in intense situations."
+        ]
+      ]
+    },
+    {
+      "title": "The Path from Outer Show to Inner Mastery (Books XIX–XXV)",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "XIX. The Righteous",
+          "Drop empty titles, bias, and show; practice fairness and harmlessness"
+        ],
+        [
+          2,
+          "XX. The Path",
+          "Walk the Eightfold Path; see impermanence, suffering, and non-self"
+        ],
+        [
+          3,
+          "XXI–XXII. Choices & Hell",
+          "End cycles of hatred and hypocrisy; fortify the mind like a city"
+        ],
+        [
+          4,
+          "XXIII. The Elephant",
+          "Endure insults calmly and tame your own mind before anything else"
+        ],
+        [
+          5,
+          "XXIV. Craving",
+          "Break the Bond of Craving, stronger than iron chains"
+        ],
+        [
+          6,
+          "XXV. The Monk",
+          "Guard every sense door, restrain speech, and dwell in the Dhamma"
+        ]
+      ]
+    }
+  ]
 }

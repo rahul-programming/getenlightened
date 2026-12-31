@@ -70,5 +70,99 @@
         "sublabel": "Escape the net with strife discarded (SN 2.11)"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 23 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Cutting the Stream and Rescuing Sun and Moon",
+          "Spiritual freedom demands firm, honest effort without laziness, steady recollection of the path in times of fear, and unified meditation that cuts the net of craving."
+        ],
+        [
+          "Key Term",
+          "Devaputta",
+          "A 'godling' or celestial being living in a heavenly realm who visits the Buddha at night to ask questions or offer verses."
+        ],
+        [
+          "Key Term",
+          "Kusa grass",
+          "A sharp-edged grass used in ancient India; grabbing it carelessly cuts the hand, just as careless spiritual practice harms the practitioner."
+        ],
+        [
+          "Key Term",
+          "Buddhānussati",
+          "Recollection of the Buddha—bringing the Buddha's awakened qualities to mind as a source of courage, refuge, and clarity."
+        ],
+        [
+          "Key Term",
+          "Jhāna",
+          "Deep meditative absorption in which the mind settles into calm, unified, alert stillness free from sensory distraction."
+        ],
+        [
+          "Key Term",
+          "Asura",
+          "A titan or powerful anti-god being, represented here by Rāhu, who temporarily blocks the light of the Moon and Sun."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Abhyāsa and Vairāgya (Practice and Non-attachment)",
+          "Tāyana's call to 'cut the stream' and strive staunchly mirrors Patañjali's rule that steadying the mind requires both firm, consistent effort and letting go of sensual craving."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Prosoche (Watchful Attention)",
+          "Like the warning that careless practice cuts like kusa grass, Stoics teach that momentary slackness lets destructive impulses take over; constant self-watchfulness keeps conduct clean."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Mantra and Refuge in Crisis",
+          "Just as the Moon and Sun call on the Buddha's name to break Rāhu's grip, Tantric practice uses invocation and deity-recollection to cut through fear and inner constriction."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Prakāśa (Self-Luminous Awareness)",
+          "The rescue of the Sun and Moon points to clearing away what blocks natural light, much like Kashmir Shaivism's view that awareness shines freely once contraction dissolves."
+        ]
+      ]
+    },
+    {
+      "title": "From Striving to the Far Shore (SN 2.8 – SN 2.11)",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "Cut the Stream",
+          "Drop sensual craving and avoid lazy practice (SN 2.8)"
+        ],
+        [
+          2,
+          "Take Refuge in Fear",
+          "Recollect the Buddha when seized by darkness (SN 2.9–2.10)"
+        ],
+        [
+          3,
+          "Enter Jhāna",
+          "Settle into unified, alert, mindful stillness (SN 2.11)"
+        ],
+        [
+          4,
+          "Reach the Far Shore",
+          "Escape the net with strife discarded (SN 2.11)"
+        ]
+      ]
+    }
+  ]
 }

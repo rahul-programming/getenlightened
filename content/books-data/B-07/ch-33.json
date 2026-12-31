@@ -78,5 +78,109 @@
         "sublabel": "Honest remorse and Dhamma clear the mind"
       }
     ]
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 33 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Book V: The Simpleton — Jambuka and Ghost Tales",
+          "True spiritual maturity is measured not by outer austerities, clever skills, or monastic rank, but by letting go of jealousy, malice, and the craving for status."
+        ],
+        [
+          "Key Term",
+          "Arahat",
+          "A fully awakened person who has completely uprooted greed, hatred, and delusion and will not be reborn."
+        ],
+        [
+          "Key Term",
+          "Ājīvakas",
+          "An ancient Indian order of naked ascetics who practiced severe physical austerities."
+        ],
+        [
+          "Key Term",
+          "Peta",
+          "A hungry ghost, a being reborn into a realm of intense craving and torment due to past stinginess or malice."
+        ],
+        [
+          "Key Term",
+          "Hiri",
+          "Healthy moral shame or conscience—the inner sense of dignity that shrinks back from doing harm."
+        ],
+        [
+          "Key Term",
+          "Paccekabuddha",
+          "A Private Buddha who discovers awakening independently without founding a public teaching community."
+        ],
+        [
+          "Key Term",
+          "Sakadāgāmī",
+          "Once-Returner, the second stage of awakening in which greed and ill-will are greatly weakened."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Virtue vs. External Reputation",
+          "Both Epictetus and Dhammapada vv. 70–74 warn that chasing public status or dramatic hardship for applause ruins inner integrity; real progress happens in quiet character."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Yoga · Abhiniveśa and Ahaṅkāra (Ego-clinging)",
+          "Sudhamma's claim of 'my monastery, my laypeople' in vv. 73–74 mirrors Yoga's view that ego-identification (ahaṅkāra) fuels pride, anger, and suffering."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Buddhism · Kamma (Intentional Action)",
+          "Stories V.11–V.13 illustrate the core Buddhist law that every intentional act—even a hidden theft or a spoken insult—carries its own inevitable fruit like smoldering ash."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Āṇava Mala (Contraction of Ego)",
+          "Both traditions see the urge to control others and take credit ('I alone did this') as a painful contraction of awareness that vanishes when pride is humbled."
+        ]
+      ]
+    },
+    {
+      "title": "How Foolish Motives Ripen into Suffering (vv. 70–74)",
+      "caption": "Tabular view of the chapter's flow structure.",
+      "headers": [
+        "#",
+        "Stage / Node",
+        "Detail"
+      ],
+      "rows": [
+        [
+          1,
+          "Hidden Motive",
+          "Jealousy, anger, greed, or pride for status"
+        ],
+        [
+          2,
+          "Harmful Action",
+          "Insults, arson, violence, or petty fault-finding"
+        ],
+        [
+          3,
+          "Delayed Ripening",
+          "Smolders like ash-covered fire or fresh milk"
+        ],
+        [
+          4,
+          "Self-Inflicted Pain",
+          "Loss of peace, shame, or painful rebirth"
+        ],
+        [
+          5,
+          "Humility & Awakening",
+          "Honest remorse and Dhamma clear the mind"
+        ]
+      ]
+    }
+  ]
 }

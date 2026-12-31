@@ -81,5 +81,99 @@
         ]
       }
     }
-  }
+  },
+  "tables": [
+    {
+      "title": "Chapter 34 Summary Reference",
+      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
+      "headers": [
+        "Category",
+        "Term / Concept",
+        "Meaning & Key Point"
+      ],
+      "rows": [
+        [
+          "Core Takeaway",
+          "Refutation of Buddhist Idealism (Vijñānavāda) and Epistemological Realism",
+          "External objects possess an enduring, public reality in prakṛti independent of any single mind, and individual cognition varies not because minds create objects, but because each conditioned mind is selectively colored by them like iron drawn to a magnet."
+        ],
+        [
+          "Key Term",
+          "Vastu-sāmya and Citta-bheda",
+          "The ontological sameness of a single shared external object (vastu-sāmya) contrasted with the psychological diversity of individual minds (citta-bheda) that react to it with pleasure, pain, delusion, or detachment."
+        ],
+        [
+          "Key Term",
+          "Eka-citta-tantra",
+          "The idealist thesis refuted in Sūtra 4.16 claiming that an object's existence depends entirely on a single perceiving mind, which would absurdly force unperceived objects into non-existence (apramāṇaka)."
+        ],
+        [
+          "Key Term",
+          "Vijñānavāda (Yogācāra)",
+          "The Mahāyāna Buddhist school of subjective idealism asserting that external objects do not exist independently of cognition (citta-mātra / vijñapti-mātra), comparing waking appearances to dream projections."
+        ],
+        [
+          "Key Term",
+          "Uparāga",
+          "The 'coloring,' reflection, or formal impression imprinted upon the receptive mind-field (citta) by an independent external object through sensory contact, determining whether that object is known or unknown."
+        ],
+        [
+          "Key Term",
+          "Ayaskānta-maṇi Analogy",
+          "Vyāsa's lodestone-and-iron metaphor in 4.17 explaining how external objects act like a magnet drawing and shaping the iron-like mind-field (citta) into cognitive conformity without being created by the mind."
+        ],
+        [
+          "Key Term",
+          "Sahopalambha-niyama",
+          "The Buddhist idealist argument that invariable co-apprehension of object and cognition proves their non-difference, refuted by Yoga realists who distinguish epistemic illumination from ontological identity."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Buddhism · Yogācāra / Vijñānavāda Citta-mātra Idealism",
+          "Sūtras 4.15–4.17 constitute an explicit polemical refutation of Yogācāra Buddhism's claim that objects are mere projections of consciousness (vijñapti-mātra) akin to dreams, defending instead a public, extra-mental material world (prakṛti) verified by intersubjective cognition."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Kashmir Shaivism · Pratyabhijñā Critique of Both Vijñānavāda and Dualist Realism",
+          "Like Patañjali, Utpaladeva and Abhinavagupta reject subjective Buddhist solipsism (eka-citta-tantra) because objects remain publicly accessible across finite observers; yet unlike Yoga's dualism of independent prakṛti, Kashmir Shaivism roots shared objectivity in the universal self-manifesting consciousness of Paramaśiva."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Stoicism · Katalēptikē Phantasia vs. Subjective Value Judgment (Hypolēpsis)",
+          "Stoic epistemology similarly distinguishes an objectively real physical cosmos affecting the mind (phantasia) from the individual observer's conditioned judgment (hypolēpsis/assent) that colors the same external event as desirable, terrifying, or indifferent (parallel to 4.15 and 4.17)."
+        ],
+        [
+          "Cross-Stream Parallel",
+          "Tantra · Realism of Prapañca and Sensory Mirroring",
+          "Realistic Śākta and Kaula Tantric traditions agree with Classical Yoga against Buddhist illusionism that the external material world is objectively real rather than a private mental hallucination, though Tantra celebrates sensory coloring (uparāga) as a field of awakening rather than a snare to be transcended."
+        ]
+      ]
+    },
+    {
+      "title": "Vijñānavāda Idealism vs. Pātañjala Epistemological Realism (4.15–4.17)",
+      "caption": "Side-by-side comparison table from this chapter.",
+      "headers": [
+        "Buddhist Vijñānavāda (Yogācāra)",
+        "Sāṅkhya-Yoga Realism"
+      ],
+      "rows": [
+        [
+          "No extra-mental object apart from cognition (nāsty artho vijñāna-visahacaraḥ)",
+          "Public objects (vastu) endure objectively in prakṛti regardless of observation"
+        ],
+        [
+          "Waking objects compared to dream projections (svapna) born of internal vāsanās",
+          "Divergent experiences stem from citta-bheda (diverse karmic/guṇic conditioning, 4.15)"
+        ],
+        [
+          "Co-apprehension rule (sahopalambha) used to collapse object into awareness",
+          "Unperceived objects persist independently rather than vanishing (4.16; omitted by Bhoja)"
+        ],
+        [
+          "Fails 4.15–4.16: cannot explain conflicting reactions to one public object or unperceived endurance",
+          "Cognition occurs as magnet-like objects color iron-like citta (uparāga, 4.17)"
+        ]
+      ]
+    }
+  ]
 }
