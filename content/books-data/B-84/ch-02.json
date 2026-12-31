@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 2 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "How the Mind Builds Experience Through Signs",
-          "Ordinary experience feels solid because the mind rapidly builds a world out of grasped signs (nimitta) and details (anubyañjana), turning neutral contact into fuel for craving and resistance."
-        ],
-        [
-          "Key Term",
-          "Nimitta",
-          "A sign, mark, or causal trigger that perception selects from sensory contact, which often sparks liking or disliking."
-        ],
-        [
-          "Key Term",
-          "Anubyañjana",
-          "Secondary details or finer features of an object that the mind zooms in on after grabbing the main sign."
-        ],
-        [
-          "Key Term",
-          "Subha-nimitta and Paṭigha-nimitta",
-          "The sign of the beautiful (which feeds sensual desire) and the sign of the repulsive or irritating (which feeds ill will), described in SN 46.51."
-        ],
-        [
-          "Key Term",
-          "Ayoniso and Yoniso Manasikāra",
-          "Unwise attention that feeds mental hindrances by dwelling on distorted signs, versus wise attention that sees things clearly and starves them."
-        ],
-        [
-          "Key Term",
-          "Nimitta-karaṇa",
-          "Sign-making; the way greed, hatred, and delusion act like tinted lenses that imprint distorted marks onto experience."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Early Sutta Nimitta vs. Visuddhimagga Visualization Signs",
-          "Later Theravāda commentaries focus on nimitta as a bright inner meditation image for jhāna, whereas Anālayo highlights the earlier sutta meaning of nimitta as any cognitive cue that triggers clinging."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Kataleptike Phantasia (Objective Impression) vs. Added Value Judgments",
-          "Marcus Aurelius advises stripping away added stories to see an event as bare matter, closely matching Anālayo's practice of separating raw sensory contact from subha-nimitta or paṭigha-nimitta."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Intentional Deity Visualization vs. Deconstructing Signs",
-          "Tantric meditation intentionally builds vivid mental signs (deity forms) to transform perception, whereas Anālayo's signless path deconstructs mental signs directly to reveal unconditioned clarity."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Viparyaya (Misconception) and Vikalpa (Mental Construction)",
-          "Patañjali's Yoga Sūtras classify misperception and verbal imagination as mental fluctuations (vṛttis) that obscure clarity, paralleling how nimitta-karaṇa distorts raw sensory experience."
-        ]
-      ]
-    },
-    {
       "title": "How the Mind Constructs Experience Through Signs",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

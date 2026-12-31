@@ -82,67 +82,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 20 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Āsana: Steadiness, Ease, and Transcending the Pairs of Opposites",
-          "Patañjali condenses āsana into three sūtras defining a psychosomatic bridge: releasing extraneous effort and merging attention into boundlessness turns seated posture into steady ease, immunizing awareness against sensory pairs of opposites so breath regulation can begin."
-        ],
-        [
-          "Key Term",
-          "Sthira-sukham Āsanam",
-          "Patañjali's two-word criterion for meditative posture (2.46), uniting structural steadiness free from trembling (sthira) with muscular and mental ease free from strain (sukha)."
-        ],
-        [
-          "Key Term",
-          "Prayatna-śaithilya",
-          "The loosening or relaxation of extraneous physical effort and restless compulsive striving (2.47), allowing skeletal alignment to remain upright without rajasic tension."
-        ],
-        [
-          "Key Term",
-          "Aṅgamejaya",
-          "Trembling or shaking of the limbs—cited by Vyāsa under 2.47 and listed among obstacle accompaniments in 1.31—that ceases once restless somatic effort subsides."
-        ],
-        [
-          "Key Term",
-          "Ananta-samāpatti",
-          "Meditative absorption in the infinite (2.47), interpreted by Vācaspati and Vijñānabhikṣu as visualizing the unmoving cosmic serpent Śeṣa and by Śaṅkara's Vivaraṇa and Bhoja as boundless space (ānantya)."
-        ],
-        [
-          "Key Term",
-          "Dvandvānabhighāta",
-          "Freedom from being assaulted or overpowered by sensory pairs of opposites such as heat and cold, hunger and thirst, or pleasure and pain upon mastering posture (2.48)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Pallaṅka Steadiness & Equanimity Toward Vedanā",
-          "Early Pāli suttas (such as the Ānāpānasati and Satipaṭṭhāna Suttas) likewise specify a steady cross-legged seat (pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya) strictly as a quiet container for breath mindfulness rather than an acrobatic end, while training non-reactive equanimity toward pleasant and painful bodily feelings (vedanā) akin to dvandvānabhighāta (2.48)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Indifference to Bodily Adiaphora (Heat, Cold, Pain)",
-          "Epictetus and Marcus Aurelius treat thermal extremes, discomfort, and physical sensation as external 'indifferents' (adiaphora) incapable of harming the ruling rational center (hēgemonikon) unless assent adds evaluative distress—mirroring Patañjali's dvandvānabhighāta (2.48), though Stoics pursue active civic endurance whereas Yoga stabilizes the seat for prāṇāyāma and meditative cessation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Haṭha Yoga Āsana Expansion vs. Pātañjala Minimalism",
-          "Later Tantric and Haṭha Yoga traditions (Haṭha Yoga Pradīpikā, Śiva Saṁhitā) inherit Patañjali's sthira-sukha ideal and Vyāsa's named seats (padmāsana, bhadrāsana) but expand āsana into elaborate energetic conditioning of nāḍīs, prāṇa, and kuṇḍalinī, contrasting sharply with Patañjali's minimalist three-sūtra bridge to mental stillness."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Spanda Ease & Relaxation of Contracted Effort (Śaithilya)",
-          "Kashmir Shaivism echoes prayatna-śaithilya and ananta-samāpatti (2.47) in practices that relax localized bodily effort so contracted individual consciousness opens into boundless awareness (vyāpti), yet diverges ontologically by treating the body and sensory world as vibrant manifestations of Śiva rather than a purely insentient prakṛtic vehicle to be transcended."
-        ]
-      ]
-    },
-    {
       "title": "Psychosomatic Mechanics of Āsana (Sūtras 2.46–2.48)",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 9 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "The Buddha's Awakening and Abhidharma Shifts",
-          "While later Abhidharma narrowed mindfulness into split-second analysis, early Buddhism frames it as a spacious, embodied presence that turned ancient asceticism into awakening."
-        ],
-        [
-          "Key Term",
-          "Jhāna",
-          "Deep, wholesome meditative absorption marked by calm, joy, and mental stability, free from sensual distraction."
-        ],
-        [
-          "Key Term",
-          "Abhidharma (Abhidhamma)",
-          "The later Buddhist scholastic system that breaks all experience down into lists of basic mental and physical elements called dhammas."
-        ],
-        [
-          "Key Term",
-          "Khaṇika-vāda",
-          "The doctrine of momentariness, which holds that every phenomenon vanishes completely the instant after it arises."
-        ],
-        [
-          "Key Term",
-          "Sabbaññu",
-          "Omniscience—the later belief that the Buddha literally knew every detail in the universe, compared to the early view that he knew the nature of suffering and liberation."
-        ],
-        [
-          "Key Term",
-          "Vipassanā",
-          "Insight meditation, which aims to see impermanence and non-self directly; modern styles often reflect Abhidharma focus on rapid micro-moments."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Nirodha and breath-control precedents",
-          "Both traditions draw on ancient Indian breath and concentration methods, though the Buddha rejected forceful breath-holding in favor of gentle, mindful observation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Spanda (subtle vibration) vs. Momentariness",
-          "Abhidharma breaks reality into discrete vanishing sparks, whereas Kashmir Shaivism sees changing moments as waves within one continuous, living consciousness."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Sage ideal vs. Omniscient Buddha",
-          "Just as later Buddhism elevated the Buddha to literal omniscience, Stoicism debated whether the ideal Sage is practically attainable or a rare theoretical standard."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Embodied bliss vs. Ascetic mortification",
-          "Like the Bodhisatta remembering the wholesome joy of the first jhāna and abandoning self-torture, Tantra rejects harsh denial of the body in favor of wholesome, embodied awareness."
-        ]
-      ]
-    },
-    {
       "title": "How Mindfulness Evolved Across Buddhist History",
       "caption": "Tabular view of the chapter's timeline structure.",
       "headers": [

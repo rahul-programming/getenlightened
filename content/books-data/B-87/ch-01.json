@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Foreword, Book Introduction, and the Problem of Conceit",
-          "By comparing early parallel texts across traditions, Anālayo shows that group pride—whether male, Mahāyāna, Theravāda, or secular—contradicts the core Buddhist task of letting go of conceit (māna)."
-        ],
-        [
-          "Key Term",
-          "Māna",
-          "Conceit or measuring oneself against others as better, equal, or worse; a subtle mental fetter that keeps the sense of ego alive."
-        ],
-        [
-          "Key Term",
-          "Asmimāna",
-          "The basic conceit of 'I am,' referring to the felt sense of a separate self behind all comparisons."
-        ],
-        [
-          "Key Term",
-          "Buddhavacana",
-          "The 'word of the Buddha,' often claimed exclusively by rival traditions to validate their own superiority."
-        ],
-        [
-          "Key Term",
-          "Pāli Nikāyas",
-          "The early collections of Buddhist discourses preserved in the Pāli language by the Theravāda tradition."
-        ],
-        [
-          "Key Term",
-          "Chinese Āgamas",
-          "Early Buddhist discourse collections preserved in Chinese translation, serving as crucial parallels to the Pāli Nikāyas."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Asmitā (ego-sense)",
-          "Both Pātañjala Yoga's asmitā and early Buddhism's asmimāna identify the subtle feeling of 'I am' as a root obstacle to clear awareness, though Anālayo specifically traces how this personal ego turns into sectarian group pride."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Vanity in philosophical learning",
-          "Stoics like Epictetus warned that studying philosophy often inflates pride rather than humility; Anālayo makes a similar point about Buddhist scholars and monastics who use doctrine to rank themselves above others."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Dissolving rigid boundaries",
-          "Kashmir Shaivism views all beings as expressions of one shared consciousness, leaving no ground for superiority; Anālayo reaches a parallel call for humility through historical comparison rather than non-dual metaphysics."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Saṃyojana (fetters)",
-          "Anālayo links his historical critique directly to the classic early Buddhist list of ten fetters, where conceit (māna) is only fully uprooted at the highest stage of awakening."
-        ]
-      ]
-    },
-    {
       "title": "The Four Forms of Superiority Conceit Examined in the Book",
       "caption": "Tabular view of the chapter's four-part matrix.",
       "headers": [

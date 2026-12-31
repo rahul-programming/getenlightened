@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Framing Early Buddhist Orality and Comparative Method",
-          "Comparing independent Pāli, Chinese, Sanskrit, and Tibetan parallel versions lets us move past both blind literalism and total skepticism to see the reliable early core of Buddhist oral tradition."
-        ],
-        [
-          "Key Term",
-          "Bhāṇaka",
-          "A specialized monastic reciter trained to memorize, chant, and pass down a specific collection of early Buddhist texts."
-        ],
-        [
-          "Key Term",
-          "Nikāya",
-          "One of the main collections of early Buddhist discourses preserved in the Pāli language by the Theravāda tradition."
-        ],
-        [
-          "Key Term",
-          "Āgama",
-          "A collection of early Buddhist discourses parallel to the Pāli Nikāyas, preserved mainly in Chinese translations from lost Indian languages."
-        ],
-        [
-          "Key Term",
-          "Mahāpadesa",
-          "One of the four great standards taught in the Mahāparinibbāna-sutta for testing whether a claimed teaching agrees with the Suttas and Vinaya."
-        ],
-        [
-          "Key Term",
-          "Dhamma-Vinaya",
-          "The combined body of the Buddha's practical teachings (Dhamma) and monastic rules (Vinaya) that guided the community after his passing."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Sūtra memorization with teacher gloss",
-          "Both Pātañjala Yoga and early Buddhism relied on memorized core phrasing passed from teacher to student, though Yoga kept short root aphorisms separate from commentary while Buddhist reciters wove explanations into longer talks."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Enchiridion and repeatable maxims",
-          "Stoics like Epictetus condensed philosophy into short spoken maxims ready for daily recall; early Buddhist bhāṇakas used a similar memory strategy on a communal scale through shared chanting."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Living oral lineage over books",
-          "Both early Buddhism and Tantric schools prized living teacher-to-student transmission over silent reading, though Tantra guarded secret rites in small circles while Buddhist reciters chanted openly in monastic halls."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Single-author treatises vs. collective memory",
-          "Kashmir Shaivism relied on named philosophers like Abhinavagupta writing polished treatises, whereas early Buddhist texts grew out of collective monastic chanting designed for group recall."
-        ]
-      ]
-    },
-    {
       "title": "Three Models of Early Oral Transmission",
       "caption": "Side-by-side comparison table from this chapter.",
       "headers": [

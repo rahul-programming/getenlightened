@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 5 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Fourth Tetrad: Contemplation of Dharmas",
-          "The fourth tetrad turns simple breathing into direct insight, moving step by step from seeing impermanence to dispassion, cessation, and complete letting go."
-        ],
-        [
-          "Key Term",
-          "Dhammānupassanā",
-          "Contemplation of dhammas, or observing the universal principles and mental laws of experience in the fourth tetrad."
-        ],
-        [
-          "Key Term",
-          "Aniccānupassanā",
-          "Contemplating impermanence by directly watching each breath and sensation arise, change, and pass away."
-        ],
-        [
-          "Key Term",
-          "Virāga",
-          "Fading away or dispassion, where the fever of craving and emotional clinging naturally cools down."
-        ],
-        [
-          "Key Term",
-          "Nirodha",
-          "Cessation, or the complete stopping of tension, mental fabrications, and conditioned stress."
-        ],
-        [
-          "Key Term",
-          "Paṭinissagga",
-          "Relinquishment or letting go, meaning both abandoning all clinging and opening into unconditioned freedom."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Vairāgya (Dispassion)",
-          "In Patañjali's Yoga Sūtras, vairāgya is non-attachment toward seen and heard objects, which parallels virāga (fading away) as the cooling of craving."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Memento Mori and Impermanence",
-          "Stoic contemplation of constant flux and mortality matches aniccānupassanā in breaking attachment to things that cannot last, though Stoics use reasoning while Anālayo emphasizes direct somatic breath awareness."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Spanda and Dissolution at the Breath Pause",
-          "Kashmir Shaivism observes the quiet gap between inhalation and exhalation as a gateway to stillness, echoing how step fifteen uses the breath's ending to glimpse cessation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Dissolving Fixation into Openness",
-          "Tantric dissolution practices release rigid self-grasping into open awareness, similar to paṭinissagga (letting go), though early Buddhism frames this as releasing all conditioned fabrications rather than merging with deity forms."
-        ]
-      ]
-    },
-    {
       "title": "The Fourth Tetrad: Four Steps of Insight",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

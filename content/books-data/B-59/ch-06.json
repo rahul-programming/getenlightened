@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 6 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Fire, Fuel, and Cosmic Limits",
-          "Just as fire and fuel cannot be separated into independent substances, neither cyclic existence nor any phenomenon has an absolute beginning or end."
-        ],
-        [
-          "Key Term",
-          "Agni & Indhana",
-          "Fire and fuel; Nāgārjuna's central analogy showing that a process and its basis are neither identical nor completely separate."
-        ],
-        [
-          "Key Term",
-          "Pūrva-koṭi & Apara-koṭi",
-          "The prior limit (first beginning) and posterior limit (final end) of cyclic existence or any causal series."
-        ],
-        [
-          "Key Term",
-          "Saṃsāra",
-          "The beginningless cycle of birth, aging, death, and rebirth driven by clinging and ignorance."
-        ],
-        [
-          "Key Term",
-          "Jāti & Jarāmaraṇa",
-          "Birth and aging-and-death, which Nāgārjuna shows cannot be separated into independent, linear blocks of time."
-        ],
-        [
-          "Key Term",
-          "Pratītyasamutpāda",
-          "Dependent origination; the principle that all phenomena arise only in dependence on conditions, without an independent essence."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Anamatagga Saṃyutta (Beginningless Saṃsāra)",
-          "Nāgārjuna directly quotes the early Buddhist teaching that no first point of wandering in saṃsāra can be found, then turns it into a logical proof of emptiness."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Eternal Return & Cosmic Cycles",
-          "Stoics view cosmic cycles as governed by rational fate (Logos), whereas Nāgārjuna denies any inherent essence or fixed cosmic limits to time."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Kāla (Time as a Limiting Veil)",
-          "Kashmir Shaivism treats linear time as a contraction (kañcuka) of pure awareness, while Nāgārjuna deconstructs linear limits to show all things are empty."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Non-duality of Saṃsāra and Nirvāṇa",
-          "Both traditions reject splitting reality into two separate worlds, recognizing liberation within the very flow of conditioned experience."
-        ]
-      ]
-    },
-    {
       "title": "From Fire & Fuel to Beginningless Flow",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

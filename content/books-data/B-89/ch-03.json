@@ -72,67 +72,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 3 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Heraclitus on Knowing Through the Senses",
-          "Heraclitus argued that true knowledge requires pairing direct sensory observation with a sober, self-examining mind able to read the hidden logos behind surface appearances."
-        ],
-        [
-          "Key Term",
-          "logos",
-          "The universal pattern, account, or rational order that guides all change and can be understood by an alert mind."
-        ],
-        [
-          "Key Term",
-          "mathēsis",
-          "A Greek word for learning or direct inquiry, which Heraclitus pairs with sight and hearing (B55) as what he honors most."
-        ],
-        [
-          "Key Term",
-          "barbarian soul",
-          "Heraclitus's metaphor (B107) for an untrained mind that receives sense data as meaningless noise because it cannot understand the logos."
-        ],
-        [
-          "Key Term",
-          "polymathia",
-          "Piling up \"much learning\" or scattered facts without grasping the underlying unity of things (B40)."
-        ],
-        [
-          "Key Term",
-          "physis",
-          "Nature or the true constitution of things, which Heraclitus says \"loves to hide\" beneath surface appearances (B123)."
-        ],
-        [
-          "Key Term",
-          "dry soul",
-          "Heraclitus's image (B118) for a sober, alert, and clear-headed mind, contrasted with a \"wet\" soul dulled by impulse or intoxication."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Six sense spheres and sense development (SN 35.23, MN 18, MN 152)",
-          "Both traditions value direct sensory observation over blind withdrawal, but Buddhism trains equanimity to stop mental proliferation (papañca) rather than seeking an eternal logos."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Rational assent to sense impressions",
-          "Stoics agreed with Heraclitus that eyes and ears report raw impressions, while the trained mind must judge them wisely in harmony with cosmic reason."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Indriya-jaya (mastery of the senses) and svādhyāya (self-study)",
-          "Like Heraclitus's \"I searched myself\" (B101) and \"dry soul\" (B118), Yoga pairs inward self-study with disciplined, steady attention at the sense gates."
-        ]
-      ]
-    },
-    {
       "title": "Heraclitus's Path of Knowing Through the Senses",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

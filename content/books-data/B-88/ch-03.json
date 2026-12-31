@@ -68,62 +68,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 3 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Variations and Adaptations Across Monastic Rule Codes",
-          "Across all surviving Vinaya lineages, major ethical offenses remain identical while total rule counts differ mainly because communities expanded minor Sekhiya etiquette rules and origin stories."
-        ],
-        [
-          "Key Term",
-          "Sekhiya",
-          "The section of minor training rules (called Śaikṣa in Sanskrit) governing everyday monastic etiquette such as dressing, walking, and eating alms food."
-        ],
-        [
-          "Key Term",
-          "Vibhaṅga",
-          "The detailed Vinaya commentary that preserves the origin story and word-by-word legal explanation for each Pātimokkha rule."
-        ],
-        [
-          "Key Term",
-          "Chabbaggiya",
-          "The 'Group of Six' monks who appear repeatedly in Vinaya origin stories as stock troublemakers whose misbehavior prompts new rules."
-        ],
-        [
-          "Key Term",
-          "Padabhājanīya",
-          "The word-by-word legal analysis inside the Vinaya that defines key terms, exceptions, and borderline cases for a rule."
-        ],
-        [
-          "Key Term",
-          "Dharmaguptaka",
-          "An early Buddhist monastic lineage whose 250-rule Pātimokkha, preserved in Chinese, became the standard ordination code in East Asia."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Shared Vinaya core across East and South Asia",
-          "Although Theravāda monks in Southeast Asia follow 227 rules and Dharmaguptaka monastics in East Asia follow 250, both lineages share the exact same major ethical core."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Core principles vs. local customs",
-          "Stoics distinguished universal moral duties from flexible social conventions; similarly, early Vinayas kept core moral rules fixed while adapting everyday etiquette rules to local settings."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Root vows (samaya) vs. outer conduct",
-          "Tantric lineages guard core root vows strictly across sub-schools while varying outer ritual details, mirroring how Buddhist lineages kept Pārājikas identical while varying Sekhiya counts."
-        ]
-      ]
-    },
-    {
       "title": "Stability vs. Variation Across Vinaya Parallels",
       "caption": "Tabular view of the chapter's four-part matrix.",
       "headers": [

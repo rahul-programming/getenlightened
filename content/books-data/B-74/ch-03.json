@@ -75,67 +75,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 3 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Mindfulness: Memory, Presence, and Clear Knowing",
-          "Early Buddhist mindfulness (sati) is not passive blankness, but an alert, remembering presence paired with clear knowing (sampajañña) that guards the senses and balances the mind."
-        ],
-        [
-          "Key Term",
-          "Sati (Smṛti)",
-          "Mindfulness; rooted in the sense of memory, it means remembering to stay alert and present with the meditation object and the Dharma."
-        ],
-        [
-          "Key Term",
-          "Sampajañña",
-          "Clear knowing or clear comprehension; the active understanding that recognizes the context and wholesome or unwholesome nature of an experience."
-        ],
-        [
-          "Key Term",
-          "Sammā-sati",
-          "Right mindfulness in the Noble Eightfold Path, working alongside right view and right effort to recognize and release unwholesome states."
-        ],
-        [
-          "Key Term",
-          "Anussati",
-          "Recollection; using memory intentionally to bring uplifting qualities such as the Buddha, Dharma, or generosity to mind."
-        ],
-        [
-          "Key Term",
-          "Satisambojjhaṅga",
-          "Mindfulness as the first of the seven awakening factors, responsible for monitoring and balancing energy, calm, and concentration."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Smṛti and Abhyāsa (memory and steady practice) in the Yoga Sūtras",
-          "Both traditions use the Sanskrit term smṛti; while Patañjali lists smṛti as one of the five mental fluctuations (memory), early Buddhism elevates sati into active present-moment remembrance that steadies meditation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Prosochē (vigilant attention) and examining impressions at the gate of the mind",
-          "Epictetus teaches Stoics to stand guard over incoming mental impressions before assenting to them, closely matching the Buddhist gatekeeper simile of sati guarding the sense doors."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Pratyabhijñā (recognition) and alert witnessing awareness",
-          "Both streams value alert, non-forgetful presence in daily life, though Kashmir Shaivism frames recognition as remembering one's true divine nature rather than guarding against unwholesome states."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Dran pa (mindfulness) and Shes bzhin (introspective alertness) in Tibetan practice",
-          "Tibetan Tantric and Mahāmudrā instructions preserve the exact early Buddhist pairing of sati (dran pa, remembering the object) and sampajañña (shes bzhin, clear knowing) to balance dullness and agitation."
-        ]
-      ]
-    },
-    {
       "title": "Passive \"Bare Attention\" vs. Early Buddhist Sati",
       "caption": "Side-by-side comparison table from this chapter.",
       "headers": [

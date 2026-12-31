@@ -77,67 +77,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 4 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Parmenides: The Proem and the Way of Truth",
-          "Parmenides argued through strict reason that true being is unborn, undivided, timeless, and unchanging, while sense experience and change belong to confused human opinion."
-        ],
-        [
-          "Key Term",
-          "Alētheia (Truth)",
-          "Unshaken, trustworthy truth revealed by the goddess through strict reasoning rather than sense perception."
-        ],
-        [
-          "Key Term",
-          "To eon (What is)",
-          "True being in Parmenides's poem, which is unborn, deathless, single, continuous, unmoving, and timeless."
-        ],
-        [
-          "Key Term",
-          "Proem",
-          "The opening poetic introduction (DK B1) describing the chariot ride to the goddess who teaches Truth and mortal opinion."
-        ],
-        [
-          "Key Term",
-          "Logos (Reason)",
-          "Careful, reasoned argument, which the goddess tells Parmenides to trust over habit and the physical senses."
-        ],
-        [
-          "Key Term",
-          "Anankē (Necessity)",
-          "The inescapable logical force that binds true being in place so it cannot come to be, perish, or change."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Middle Way beyond existence and non-existence",
-          "Parmenides chose pure, unchanging \"it is\" and rejected \"it is not.\" In the Kaccānagotta Sutta, the Buddha stepped outside both extremes by teaching dependent arising."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Puruṣa (pure unchanging witness)",
-          "Both Parmenides's \"what is\" and Classical Yoga's puruṣa point to a reality that is unborn, unchanging, and beyond shifting sensory impressions, though Yoga pairs it with changing nature (prakṛti)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · One undivided reality",
-          "Kashmir Shaivism shares Parmenides's view that ultimate reality is whole and undivided, yet it sees that reality as dynamic, living consciousness rather than an unmoving sphere."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Trust in logos over raw impressions",
-          "Like Parmenides, Stoics urged people to test raw sense impressions with reason (logos) rather than following unexamined habit, though Stoics accepted a changing material cosmos."
-        ]
-      ]
-    },
-    {
       "title": "Parmenides's Logic on the Way of Truth",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

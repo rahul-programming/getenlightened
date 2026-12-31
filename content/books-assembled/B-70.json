@@ -277,67 +277,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 1 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Universal Call to Just Sitting and Practice-Awakening",
-              "Awakening is not a distant reward won by fighting thoughts or escaping the body, but the direct unity of body, mind, and world when we sit upright and open the hand of thought."
-            ],
-            [
-              "Key Term",
-              "Shikantaza",
-              "Just sitting with an upright posture and full attention, without using breath-counting, mantras, or chasing a future goal."
-            ],
-            [
-              "Key Term",
-              "Hishiryō",
-              "Non-thinking or beyond thinking; resting in open awareness where thoughts are neither chased nor forcibly suppressed."
-            ],
-            [
-              "Key Term",
-              "Jijuyū zanmai",
-              "The samādhi of self-fulfillment, where sitting upright harmonizes body, mind, and the surrounding world as one."
-            ],
-            [
-              "Key Term",
-              "Shushō ittō",
-              "The oneness of practice and realization; meditation is not a tool for future enlightenment, but awakening itself in action."
-            ],
-            [
-              "Key Term",
-              "Shinjin datsuraku",
-              "Dropping off body and mind; releasing ego-clinging and the false split between a physical body and a separate mind."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Śamatha and Vipaśyanā",
-              "Earlier Buddhist meditation often separates calming the mind from analytical insight, whereas Dōgen's shikantaza unites stillness and clear seeing in one act of sitting."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Āsana and Nirodha in Patañjali",
-              "Yoga stills mental fluctuations to isolate pure awareness from matter, while Dōgen rejects separating mind from body and treats upright posture itself as awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda and Pratyabhijñā",
-              "Both traditions reject escaping the physical world for an abstract soul, seeing everyday embodied reality as the direct expression of awakened presence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis (Moral Choice) and Prosoche (Attention)",
-              "Stoics train attention to distinguish what we control from impressions, much like Uchiyama's opening the hand of thought lets impressions pass without gripping them."
-            ]
-          ]
-        },
-        {
           "title": "Ordinary Mind vs. Non-Thinking (Hishiryō)",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -367,7 +306,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6643,
-      "generatedTotalChars": 11397,
+      "generatedTotalChars": 9400,
       "pctOfOriginal": 30.7,
       "origBasis": "calibrated_page_estimate"
     },
@@ -442,62 +381,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 2 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Actualizing the Fundamental Point in Everyday Life",
-              "Reality is not a distant goal to figure out before living; when we forget the narrow self, each ordinary moment and action actualizes the whole truth completely."
-            ],
-            [
-              "Key Term",
-              "Genjōkōan",
-              "Actualizing the fundamental point; the direct appearance of truth in ordinary, present-moment life rather than in abstract ideas."
-            ],
-            [
-              "Key Term",
-              "Forgetting the self",
-              "Letting go of rigid ego-boundaries through close self-study so that all things can manifest naturally without separation."
-            ],
-            [
-              "Key Term",
-              "Dharma position (jūhōi)",
-              "Each thing's full, complete place in time and reality, cut off from past and future rather than being a mere transition."
-            ],
-            [
-              "Key Term",
-              "One side illuminated",
-              "The truth that total, intimate attention to one present experience naturally leaves other aspects in shadow."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Pratītyasamutpāda (Dependent Origination) and Śūnyatā (Emptiness)",
-              "Nāgārjuna shows that things lack a fixed, separate essence, while Dōgen turns this into lived intimacy where myriad things actualize the self."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-dual Embodiment and Sacred Ordinary Action",
-              "Both traditions reject treating spiritual truth as separate from daily movement, insisting that ordinary bodily acts express the whole truth."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Ābhāsa (Manifestation of Reality)",
-              "Like Dōgen's moon in a single drop of dew, Kashmir Shaivism teaches that the whole of consciousness shines completely within every single moment and form."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Living According to Nature and the Present Moment",
-              "Marcus Aurelius urges acting cleanly in the present task without wishing reality were different, echoing Dōgen's acceptance of falling flowers and growing weeds."
-            ]
-          ]
-        },
-        {
           "title": "From Narrow Self to Actualizing Reality",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -532,7 +415,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6718,
-      "generatedTotalChars": 10953,
+      "generatedTotalChars": 9062,
       "pctOfOriginal": 31.0,
       "origBasis": "calibrated_page_estimate"
     },
@@ -541,7 +424,7 @@
       "order": 3,
       "headline": "Wisdom, One Bright Pearl, and Mind as Buddha",
       "sectionScope": "Shōbōgenzō: Makahannya Haramitsu, Ikka Myōju & Sokushin Zebutsu",
-      "content": "In the summer of 1233 at Kōshō-ji, Eihei Dōgen wrote Makahannya Haramitsu, the earliest dated fascicle of the Shōbōgenzō. The Sanskrit title Mahāprajñāpāramitā means the perfection of great wisdom, or the wisdom that reaches the other shore. Most readers approach the Heart Sūtra as an abstract philosophy about emptiness, or as a tool for gaining insight later. Dōgen turns that view upside down from the very first line. He reads the opening of the Heart Sūtra—where the bodhisattva Avalokiteshvara practices deep wisdom and sees that the five skandhas (the five bundles of form, feeling, perception, mental formations, and consciousness) are empty—as a description of reality right now. ==Emptiness, called śūnyatā in Sanskrit, does not mean a blank void or nothingness.== It means that no thing exists on its own, locked inside a private boundary.\n\nDōgen makes a striking shift in how he reads the sūtra's opening words. Translators like Gūdō Wafu Nishijima note that Dōgen emphasizes the whole body and mind acting together, rather than an intellect analyzing concepts from a distance. Kazuaki Tanahashi translates the fascicle's title as Manifestation of Great Prajñā to highlight this same point. For Dōgen, great wisdom is not a hidden treasure inside the skull. It is the living universe itself appearing as sights, sounds, breaths, and steps. When Avalokiteshvara perceives that all five bundles are empty, Dōgen says that this very seeing is wisdom in action. Wisdom does not stand outside the five bundles and judge them. The five bundles themselves are wisdom.\n\nTo break the habit of treating wisdom as one single, rarefied state, Dōgen lists many forms of prajñā (direct, non-conceptual wisdom). Drawing on the vast Mahāprajñāpāramitā Sūtra translated by Xuanzang, he speaks of fivefold wisdom as the five bundles, twelvefold wisdom as the six sense organs and their six objects, and eighteenfold wisdom as the six consciousnesses added to those twelve. He also speaks of two distinct fourfold expressions of wisdom. One is the Four Noble Truths—suffering, the origin of suffering, the end of suffering, and the path. The other is the four everyday postures of the body: walking, standing, sitting, and lying down. By calling walking and lying down wisdom itself, Dōgen removes any gap between sacred insight and ordinary life.\n\nThis refusal to split reality into a pure truth and a messy world continues in Ikka Myōju, written in 1238. The title means One Bright Pearl, or One Bright Jewel, and comes from a famous saying by the Tang-dynasty master Gensha Shibi (Xuansha Shibei), a Dharma heir of Master Seppō (Xuefeng Yicun). ==Gensha told his assembly, \"The entire ten-direction world is one bright pearl.\" A monk stepped forward and asked how a student could understand this pearl.== Gensha replied, \"The entire ten-direction world is one bright pearl. What is the use of understanding it?\" The next day, Gensha turned the question back on the monk and asked him what the pearl was. When the monk repeated Gensha's own words back to him, Gensha scolded him, saying, \"I see you are making a living inside a ghost cave on Black Mountain.\"\n\nEarlier Zen commentators read Gensha's remark about the ghost cave as a sharp warning against dead stillness and intellectual hiding. In their reading, repeating a master's words without living them is like hiding in a dark cave of concepts. Dōgen agrees that shallow imitation misses the point, yet he takes the story one step further. He writes that even taking steps forward and backward inside the ghost cave on Black Mountain is nothing other than the one bright pearl. Nothing sits outside the pearl, not even confusion or everyday struggle. The pearl does not shine only when the mind feels calm and clear. In open first-person awareness, noticing thoughts come and go without identifying with them reveals that clarity and confusion belong to the same undivided whole.\n\nDōgen illustrates this unity by saying that the bright pearl has no fixed inside or outside, and no hidden core waiting to be polished. When you love color, it appears as color; when you listen to sound, it appears as sound. Every fleeting moment—whether joyful or difficult—is the entire jewel turning in the light. Trying to step back and \"understand\" the pearl from the outside creates a false split between a thinker and an object. As Kōshō Uchiyama often explained, our habit of grasping at thoughts turns a single living reality into a divided map. When we stop trying to capture the pearl in concepts, the whole ten-direction world shines on its own.\n\nIn 1239, Dōgen wrote Sokushin Zebutsu, which means \"This Very Mind Is Buddha.\" The phrase comes from the eighth-century Chan master Mazu Daoyi (Baso Dōitsu), who used it to wake students up from seeking enlightenment far away. Mazu's heir Damei Fachang (Daibai Hōjō) heard those four words, awakened deeply, and went to live alone on Mount Damei for decades of quiet practice. Later, Mazu sent a monk to test Damei by saying that Mazu now taught \"Not mind, not Buddha.\" Damei replied calmly that the old master could keep his \"not mind, not Buddha,\" while Damei cared only for \"mind is Buddha.\" Dōgen honors Damei's steady devotion, because Damei did not treat Mazu's words as a lazy excuse to stop practicing.\n\nAt the same time, Dōgen warns fiercely against the most common misunderstanding of \"mind is Buddha.\" Many people hear those words and assume their ordinary, restless thoughts, selfish habits, and fixed opinions are already enlightened just as they are. Dōgen calls this a grave error and compares it to the Senika heresy. In ancient Indian debates, Senika (often linked with non-Buddhist soul theories) taught that an eternal, unchanging spirit lives inside the body and flies away untouched at death, like a bird escaping a burning house. Thinking that \"mind is Buddha\" points to a permanent inner soul or witness—separate from the changing body and the physical world—is not Buddhism at all. It is simply clinging to a hidden ego.\n\nWhat, then, does \"mind\" mean in Sokushin Zebutsu? Dōgen answers that mind is not a private container inside the head. Mind is mountains, rivers, and the great earth, along with the sun, moon, and stars. It is the mind that awakens the wish for truth, practices with the body, realizes awakening, and enters peace. When Dōgen and Nishijima stress action and embodiment here, they point to the same truth: mind and Buddha are not two separate things, and neither is separate from the world around us. ==Wisdom, the one bright pearl, and this very mind are three names for one seamless reality lived moment by moment.==",
+      "content": "In the summer of 1233 at Kōshō-ji, Eihei Dōgen wrote Makahannya Haramitsu, the earliest dated fascicle of the Shōbōgenzō. The Sanskrit title Mahāprajñāpāramitā means the perfection of great wisdom, or the wisdom that reaches the other shore. Most readers approach the Heart Sūtra as an abstract philosophy about emptiness, or as a tool for gaining insight later. Dōgen turns that view upside down from the very first line. He reads the opening of the Heart Sūtra—where the bodhisattva Avalokiteshvara practices deep wisdom and sees that the five skandhas (the five bundles of form, feeling, perception, mental formations, and consciousness) are empty—as a description of reality right now. ==Emptiness, called śūnyatā in Sanskrit, does not mean a blank void or nothingness.== It means that no thing exists on its own, locked inside a private boundary.\n\nDōgen makes a striking shift in how he reads the sūtra's opening words. Translators like Gūdō Wafu Nishijima note that Dōgen emphasizes the whole body and mind acting together, rather than an intellect analyzing concepts from a distance. Kazuaki Tanahashi translates the fascicle's title as Manifestation of Great Prajñā to highlight this same point. For Dōgen, great wisdom is not a hidden treasure inside the skull. It is the living universe itself appearing as sights, sounds, breaths, and steps. When Avalokiteshvara perceives that all five bundles are empty, Dōgen says that this very seeing is wisdom in action. Wisdom does not stand outside the five bundles and judge them. The five bundles themselves are wisdom.\n\nTo break the habit of treating wisdom as one single, rarefied state, Dōgen lists many forms of prajñā (direct, non-conceptual wisdom). Drawing on the vast Mahāprajñāpāramitā Sūtra translated by Xuanzang, he speaks of fivefold wisdom as the five bundles, twelvefold wisdom as the six sense organs and their six objects, and eighteenfold wisdom as the six consciousnesses added to those twelve. He also speaks of two distinct fourfold expressions of wisdom. One is the Four Noble Truths—suffering, the origin of suffering, the end of suffering, and the path.\n\nThe other is the four everyday postures of the body:\n- Walking\n- Standing\n- Sitting\n- Lying down\n\nBy calling walking and lying down wisdom itself, Dōgen removes any gap between sacred insight and ordinary life.\n\nThis refusal to split reality into a pure truth and a messy world continues in Ikka Myōju, written in 1238. The title means One Bright Pearl, or One Bright Jewel, and comes from a famous saying by the Tang-dynasty master Gensha Shibi (Xuansha Shibei), a Dharma heir of Master Seppō (Xuefeng Yicun). ==Gensha told his assembly, \"The entire ten-direction world is one bright pearl.\" A monk stepped forward and asked how a student could understand this pearl.== Gensha replied, \"The entire ten-direction world is one bright pearl. What is the use of understanding it?\" The next day, Gensha turned the question back on the monk and asked him what the pearl was. When the monk repeated Gensha's own words back to him, Gensha scolded him, saying, \"I see you are making a living inside a ghost cave on Black Mountain.\"\n\nEarlier Zen commentators read Gensha's remark about the ghost cave as a sharp warning against dead stillness and intellectual hiding. In their reading, repeating a master's words without living them is like hiding in a dark cave of concepts. Dōgen agrees that shallow imitation misses the point, yet he takes the story one step further. He writes that even taking steps forward and backward inside the ghost cave on Black Mountain is nothing other than the one bright pearl. Nothing sits outside the pearl, not even confusion or everyday struggle. The pearl does not shine only when the mind feels calm and clear. In open first-person awareness, noticing thoughts come and go without identifying with them reveals that clarity and confusion belong to the same undivided whole.\n\nDōgen illustrates this unity by saying that the bright pearl has no fixed inside or outside, and no hidden core waiting to be polished. When you love color, it appears as color; when you listen to sound, it appears as sound. Every fleeting moment—whether joyful or difficult—is the entire jewel turning in the light. Trying to step back and \"understand\" the pearl from the outside creates a false split between a thinker and an object. As Kōshō Uchiyama often explained, our habit of grasping at thoughts turns a single living reality into a divided map. When we stop trying to capture the pearl in concepts, the whole ten-direction world shines on its own.\n\nIn 1239, Dōgen wrote Sokushin Zebutsu, which means \"This Very Mind Is Buddha.\" The phrase comes from the eighth-century Chan master Mazu Daoyi (Baso Dōitsu), who used it to wake students up from seeking enlightenment far away. Mazu's heir Damei Fachang (Daibai Hōjō) heard those four words, awakened deeply, and went to live alone on Mount Damei for decades of quiet practice. Later, Mazu sent a monk to test Damei by saying that Mazu now taught \"Not mind, not Buddha.\" Damei replied calmly that the old master could keep his \"not mind, not Buddha,\" while Damei cared only for \"mind is Buddha.\" Dōgen honors Damei's steady devotion, because Damei did not treat Mazu's words as a lazy excuse to stop practicing.\n\nAt the same time, Dōgen warns fiercely against the most common misunderstanding of \"mind is Buddha.\" Many people hear those words and assume their ordinary, restless thoughts, selfish habits, and fixed opinions are already enlightened just as they are. Dōgen calls this a grave error and compares it to the Senika heresy. In ancient Indian debates, Senika (often linked with non-Buddhist soul theories) taught that an eternal, unchanging spirit lives inside the body and flies away untouched at death, like a bird escaping a burning house. Thinking that \"mind is Buddha\" points to a permanent inner soul or witness—separate from the changing body and the physical world—is not Buddhism at all. It is simply clinging to a hidden ego.\n\nWhat, then, does \"mind\" mean in Sokushin Zebutsu? Dōgen answers that mind is not a private container inside the head. Mind is mountains, rivers, and the great earth, along with the sun, moon, and stars. It is the mind that awakens the wish for truth, practices with the body, realizes awakening, and enters peace. When Dōgen and Nishijima stress action and embodiment here, they point to the same truth: mind and Buddha are not two separate things, and neither is separate from the world around us. ==Wisdom, the one bright pearl, and this very mind are three names for one seamless reality lived moment by moment.==",
       "keyTerms": [
         {
           "term": "Makahannya Haramitsu (Mahāprajñāpāramitā)",
@@ -613,67 +496,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 3 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Wisdom, One Bright Pearl, and Mind as Buddha",
-              "Great wisdom, the one bright pearl, and Buddha-mind are not distant goals or private inner souls, but this undivided world functioning right now in every posture and moment."
-            ],
-            [
-              "Key Term",
-              "Makahannya Haramitsu (Mahāprajñāpāramitā)",
-              "The perfection of great wisdom. In Dōgen's reading, it is not an abstract idea, but reality itself appearing through the five bundles and everyday bodily postures."
-            ],
-            [
-              "Key Term",
-              "Śūnyatā (Emptiness)",
-              "The truth that nothing exists independently on its own. Every person, thought, and object exists only in mutual connection with everything else."
-            ],
-            [
-              "Key Term",
-              "Ikka Myōju (One Bright Pearl)",
-              "Master Gensha's phrase for the whole universe functioning as one undivided, luminous reality with no inside or outside."
-            ],
-            [
-              "Key Term",
-              "Sokushin Zebutsu (This Very Mind Is Buddha)",
-              "Master Mazu's teaching that awakening is not separate from present mind. Dōgen defines this mind as mountains, rivers, earth, and active practice—not private ego thoughts."
-            ],
-            [
-              "Key Term",
-              "Senika Heresy",
-              "The mistaken belief in a permanent, unchanging inner soul or witness that stays untouched while the body and world pass away."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (Divine Vibration) & Cidānanda",
-              "Both traditions see the entire world—including ordinary sensations and movements—as the living radiance of one undivided reality, rather than an illusion to escape."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Sympatheia (Cosmic Interdependence)",
-              "Stoicism teaches that all parts of the cosmos belong to one living whole, echoing Ikka Myōju's unity, though Stoicism keeps a stronger boundary between rational mind and external events."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Puruṣa vs. Prakṛti (Witness vs. Nature)",
-              "Classical Yoga separates the unchanging witness (Puruṣa) from changing nature (Prakṛti), which Dōgen directly rejects through his critique of the Senika heresy."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-Duality of Saṃsāra and Nirvāṇa",
-              "Like Dōgen's reading of the ghost cave on Black Mountain as the bright pearl itself, Tantric non-duality treats everyday struggle and awakening as one seamless ground."
-            ]
-          ]
-        },
-        {
           "title": "Misreading vs. Dōgen's Non-Dual View",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -702,8 +524,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6655,
-      "generatedTotalChars": 11702,
+      "generatedContentChars": 6657,
+      "generatedTotalChars": 9454,
       "pctOfOriginal": 30.7,
       "origBasis": "calibrated_page_estimate"
     },
@@ -712,7 +534,7 @@
       "order": 4,
       "headline": "Posture, Non-Thinking, and the King of Samādhis",
       "sectionScope": "Shōbōgenzō: Zazengi, Zazenshin (Lancet of Seated Meditation) & Zammai Ō Zammai",
-      "content": "In the Shōbōgenzō fascicle Zazengi, written in 1243, Eihei Dōgen sets down clear, physical instructions for seated meditation, known as zazen. For Dōgen, how you place your body is not a warm-up for a mental exercise. The posture itself is the practice. You begin in a quiet room on a thick cushion, wearing loose clothing. You sit in full-lotus posture, placing your right foot on your left thigh and your left foot on your right thigh, or in half-lotus with your left foot resting on your right thigh. Next, you place your right hand on your left foot, your left hand on your right palm, and let the tips of your thumbs touch lightly in an oval called the cosmic mudrā (a traditional hand gesture of balance).\n\nEvery detail of the body receives steady care in Zazengi. You sit straight and upright, leaning neither left nor right, neither forward nor backward. Your ears line up with your shoulders, and your nose lines up with your navel. Your tongue rests gently against the roof of your mouth, with lips and teeth closed, while your eyes stay softly open so you do not drift into sleep or daydreaming. You breathe quietly through your nose. Before settling completely still, you sway your body gently from side to side in smaller and smaller arcs until you find your centered balance. In that stillness, Kōshō Uchiyama explains, you open the hand of thought by letting mental pictures appear and pass without grabbing or pushing them away.\n\n==At the close of Zazengi, Dōgen quotes a short, famous dialogue from the Tang-dynasty master Yaoshan Weiyan (Yakusan Igen) to describe the mind in upright sitting.== A monk approached Yaoshan while he sat steadily and asked, \"In steadfast sitting, what are you thinking?\" Yaoshan replied, \"I am thinking of not-thinking.\" The monk asked, \"How can you think of not-thinking?\" Yaoshan answered, \"Non-thinking.\" In Japanese, the three key terms are shiryō (ordinary, calculating thought), fushiryō (not-thinking, or trying to block thought), and hishiryō (non-thinking, or awareness beyond both grasping and blocking).\n\nDōgen returns to this exact dialogue in Zazenshin, written in 1242. The title means the lancet or acupuncture needle of seated meditation—a sharp medical tool used to pierce swollen illusions about practice. Dōgen opens Zazenshin with Yaoshan's exchange and examines every word with care. Most meditators swing between two traps. First, they follow ordinary thinking (shiryō), chasing stories about the past, plans for the future, and judgments about how well they are sitting. Second, when they notice those thoughts, they fight them and try to force the mind blank (fushiryō). Yaoshan's \"non-thinking\" (hishiryō) steps completely outside that tug-of-war.\n\nNon-thinking does not mean shutting down the brain or entering a dull trance. In open first-person awareness, noticing thoughts come and go without identifying with them lets thinking happen on its own without turning you into its prisoner. As Uchiyama describes it, sitting upright in zazen is like holding an open palm: thoughts drop in and fall away by themselves, because you no longer clench your fist around them. Dōgen also warns against another famous story in Zazenshin—the tale of Mazu Daoyi and his teacher Nanyue Huairang. When Nanyue saw Mazu sitting in meditation to become a Buddha, Nanyue began polishing a roof tile to make a mirror. When Mazu objected that polishing a tile cannot make a mirror, Nanyue asked how sitting in zazen could make a Buddha.\n\nMany readers misread Nanyue's rebuke as a rejection of seated meditation itself. Dōgen insists the opposite is true. Nanyue was not attacking zazen; he was attacking the idea that zazen is a mechanical tool used to manufacture Buddhahood in the future. If you treat sitting as a tile you rub to earn a prize later, you miss the reality already present in upright sitting. To deepen this point, Dōgen quotes and rewrites a famous Zazenshin verse by the Song-dynasty master Hongzhi Zhengjue (Wanshi Shōgaku), a leading voice of silent illumination Zen. Hongzhi wrote of clear water and luminous stillness that knows without touching and illuminates without encountering.\n\nDōgen deeply respected Hongzhi, yet he wrote his own counter-verse to sharpen one vital point. Translators like Kazuaki Tanahashi and Gūdō Wafu Nishijima both highlight how Dōgen pushes past any hint of quietism—the temptation to rest in a cozy, passive glow apart from active life. Where Hongzhi speaks of quiet, radiant stillness, Dōgen emphasizes dynamic functioning: sitting is not waiting for clarity to settle like mud in a jar, nor is it hiding inside an empty mirror. The lancet of seated meditation cuts through both restless seeking and passive quietism, showing that sitting upright is already the full activity of Buddha.\n\nIn 1244 at Kippō-ji, Dōgen wrote Zammai Ō Zammai, which means \"The Samādhi That Is King of Samādhis.\" In Indian and Chinese Buddhist scriptures such as the Samādhirāja Sūtra and the Treatise on the Great Perfection of Wisdom, samādhi refers to deep meditative absorption, and the \"king of samādhis\" is praised as the supreme state above all others. Many traditions describe samādhi as a rare, altered state of trance reached only after years of straining to shut out the senses. Dōgen rejects that view completely. He declares that sitting cross-legged in full-lotus zazen is itself the king of samādhis.\n\nDōgen grounds this claim in the awakening of Śākyamuni Buddha beneath the Bodhi tree. When Śākyamuni sat cross-legged and saw the morning star, his physical posture was not merely a launchpad that he left behind once he became enlightened. According to Dōgen, all Buddhas and ancestors enter and express the king of samādhis by taking this exact cross-legged seat. In this samādhi, you do not pull away from sounds, sensations, or the surrounding world. ==Instead, body and mind drop away (shinjin datsuraku), meaning the rigid wall between \"me inside\" and \"the world outside\" dissolves.==\n\nWhen you sit in Zammai Ō Zammai, Dōgen says that earth, water, fire, wind, space, and every grass and tree sit together with you. One person sitting upright in non-thinking touches and settles the whole universe at once. There is no private achievement to boast about and no higher state waiting around the corner. In Opening the Hand of Thought, Kōshō Uchiyama compares this upright sitting to a tree standing in a forest or a river flowing to the sea. You do not sit to earn points or feel special; you sit simply to be your true self, functioning together with everything around you.\n\n==Across Zazengi, Zazenshin, and Zammai Ō Zammai, Dōgen's message stays direct and unbroken: align the body, open the hand of thought in non-thinking, and let upright sitting stand as awakening itself.== Every breath, posture, and passing thought is already included inside the king of samādhis.",
+      "content": "In the Shōbōgenzō fascicle Zazengi, written in 1243, Eihei Dōgen sets down clear, physical instructions for seated meditation, known as zazen. For Dōgen, how you place your body is not a warm-up for a mental exercise. The posture itself is the practice. You begin in a quiet room on a thick cushion, wearing loose clothing. You sit in full-lotus posture, placing your right foot on your left thigh and your left foot on your right thigh, or in half-lotus with your left foot resting on your right thigh. Next, you place your right hand on your left foot, your left hand on your right palm, and let the tips of your thumbs touch lightly in an oval called the cosmic mudrā (a traditional hand gesture of balance).\n\nEvery detail of the body receives steady care in Zazengi. You sit straight and upright, leaning neither left nor right, neither forward nor backward. Your ears line up with your shoulders, and your nose lines up with your navel. Your tongue rests gently against the roof of your mouth, with lips and teeth closed, while your eyes stay softly open so you do not drift into sleep or daydreaming. You breathe quietly through your nose. Before settling completely still, you sway your body gently from side to side in smaller and smaller arcs until you find your centered balance. In that stillness, Kōshō Uchiyama explains, you open the hand of thought by letting mental pictures appear and pass without grabbing or pushing them away.\n\n==At the close of Zazengi, Dōgen quotes a short, famous dialogue from the Tang-dynasty master Yaoshan Weiyan (Yakusan Igen) to describe the mind in upright sitting.== A monk approached Yaoshan while he sat steadily and asked, \"In steadfast sitting, what are you thinking?\" Yaoshan replied, \"I am thinking of not-thinking.\" The monk asked, \"How can you think of not-thinking?\" Yaoshan answered, \"Non-thinking.\" In Japanese, the three key terms are shiryō (ordinary, calculating thought), fushiryō (not-thinking, or trying to block thought), and hishiryō (non-thinking, or awareness beyond both grasping and blocking).\n\nDōgen returns to this exact dialogue in Zazenshin, written in 1242. The title means the lancet or acupuncture needle of seated meditation—a sharp medical tool used to pierce swollen illusions about practice. Dōgen opens Zazenshin with Yaoshan's exchange and examines every word with care. Most meditators swing between two traps. First, they follow ordinary thinking (shiryō), chasing stories about the past, plans for the future, and judgments about how well they are sitting. Second, when they notice those thoughts, they fight them and try to force the mind blank (fushiryō). Yaoshan's \"non-thinking\" (hishiryō) steps completely outside that tug-of-war.\n\nNon-thinking does not mean shutting down the brain or entering a dull trance. In open first-person awareness, noticing thoughts come and go without identifying with them lets thinking happen on its own without turning you into its prisoner. As Uchiyama describes it, sitting upright in zazen is like holding an open palm: thoughts drop in and fall away by themselves, because you no longer clench your fist around them. Dōgen also warns against another famous story in Zazenshin—the tale of Mazu Daoyi and his teacher Nanyue Huairang. When Nanyue saw Mazu sitting in meditation to become a Buddha, Nanyue began polishing a roof tile to make a mirror. When Mazu objected that polishing a tile cannot make a mirror, Nanyue asked how sitting in zazen could make a Buddha.\n\nMany readers misread Nanyue's rebuke as a rejection of seated meditation itself. Dōgen insists the opposite is true. Nanyue was not attacking zazen; he was attacking the idea that zazen is a mechanical tool used to manufacture Buddhahood in the future. If you treat sitting as a tile you rub to earn a prize later, you miss the reality already present in upright sitting. To deepen this point, Dōgen quotes and rewrites a famous Zazenshin verse by the Song-dynasty master Hongzhi Zhengjue (Wanshi Shōgaku), a leading voice of silent illumination Zen. Hongzhi wrote of clear water and luminous stillness that knows without touching and illuminates without encountering.\n\nDōgen deeply respected Hongzhi, yet he wrote his own counter-verse to sharpen one vital point. Translators like Kazuaki Tanahashi and Gūdō Wafu Nishijima both highlight how Dōgen pushes past any hint of quietism—the temptation to rest in a cozy, passive glow apart from active life. Where Hongzhi speaks of quiet, radiant stillness, Dōgen emphasizes dynamic functioning: sitting is not waiting for clarity to settle like mud in a jar, nor is it hiding inside an empty mirror. The lancet of seated meditation cuts through both restless seeking and passive quietism, showing that sitting upright is already the full activity of Buddha.\n\nIn 1244 at Kippō-ji, Dōgen wrote Zammai Ō Zammai, which means \"The Samādhi That Is King of Samādhis.\" In Indian and Chinese Buddhist scriptures such as:\n- The Samādhirāja Sūtra and the Treatise on the Great Perfection of Wisdom\n- Samādhi refers to deep meditative absorption\n- The \"king of samādhis\" is praised as the supreme state above all others\n\nMany traditions describe samādhi as a rare, altered state of trance reached only after years of straining to shut out the senses. Dōgen rejects that view completely. He declares that sitting cross-legged in full-lotus zazen is itself the king of samādhis.\n\nDōgen grounds this claim in the awakening of Śākyamuni Buddha beneath the Bodhi tree. When Śākyamuni sat cross-legged and saw the morning star, his physical posture was not merely a launchpad that he left behind once he became enlightened. According to Dōgen, all Buddhas and ancestors enter and express the king of samādhis by taking this exact cross-legged seat. In this samādhi, you do not pull away from sounds, sensations, or the surrounding world. ==Instead, body and mind drop away (shinjin datsuraku), meaning the rigid wall between \"me inside\" and \"the world outside\" dissolves.==\n\nWhen you sit in Zammai Ō Zammai, Dōgen says that earth, water, fire, wind, space, and every grass and tree sit together with you. One person sitting upright in non-thinking touches and settles the whole universe at once. There is no private achievement to boast about and no higher state waiting around the corner. In Opening the Hand of Thought, Kōshō Uchiyama compares this upright sitting to a tree standing in a forest or a river flowing to the sea. You do not sit to earn points or feel special; you sit simply to be your true self, functioning together with everything around you.\n\n==Across Zazengi, Zazenshin, and Zammai Ō Zammai, Dōgen's message stays direct and unbroken: align the body, open the hand of thought in non-thinking, and let upright sitting stand as awakening itself.== Every breath, posture, and passing thought is already included inside the king of samādhis.",
       "keyTerms": [
         {
           "term": "Zazengi (Principles of Zazen)",
@@ -782,67 +604,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 4 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Posture, Non-Thinking, and the King of Samādhis",
-              "Upright cross-legged sitting in non-thinking is not a tool to manufacture a future trance, but the king of samādhis where body, mind, and the entire world awaken together."
-            ],
-            [
-              "Key Term",
-              "Zazengi (Principles of Zazen)",
-              "Dōgen's exact physical instructions for upright seated meditation, treating posture, breath, and open eyes as the direct form of awakening."
-            ],
-            [
-              "Key Term",
-              "Hishiryō (Non-Thinking)",
-              "Master Yaoshan's word for awareness beyond both chasing thoughts (shiryō) and trying to suppress thoughts (fushiryō)."
-            ],
-            [
-              "Key Term",
-              "Zazenshin (Lancet of Seated Meditation)",
-              "A sharp needle that pierces illusions about meditation, especially the mistake of sitting as a mere tool to become a Buddha later."
-            ],
-            [
-              "Key Term",
-              "Zammai Ō Zammai (King of Samādhis)",
-              "The supreme meditative state. For Dōgen, it is not a distant trance, but sitting upright cross-legged in full unity with the whole world."
-            ],
-            [
-              "Key Term",
-              "Shinjin Datsuraku (Body and Mind Drop Away)",
-              "Letting go of the rigid separation between a private inner self and the surrounding world during upright sitting."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Citta-Vṛtti-Nirodha (Stillness of Mental Fluctuations)",
-              "Classical Yoga aims to still mental movements through disciplined posture and concentration, whereas Dōgen's hishiryō lets thoughts pass freely without trying to stop them."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prosochē (Watchful Attention)",
-              "Both traditions train steady, present-moment attention without being swept away by inner stories, though Stoicism uses reason to evaluate impressions while zazen simply releases them."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Unmeṣa / Sahaja Samādhi (Natural Absorption)",
-              "Both reject trance-like withdrawal from the senses and teach that true samādhi includes sights, sounds, and the whole world as one living reality."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Mudrā and Embodied Awakening",
-              "Like Tantric practice that treats bodily posture and hand gestures as direct expressions of awakened reality, Dōgen treats full-lotus sitting itself as Buddhahood."
-            ]
-          ]
-        },
-        {
           "title": "From Divided Mind to the King of Samādhis",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -882,8 +643,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6877,
-      "generatedTotalChars": 12487,
+      "generatedContentChars": 6878,
+      "generatedTotalChars": 10303,
       "pctOfOriginal": 31.7,
       "origBasis": "calibrated_page_estimate"
     },
@@ -964,67 +725,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 5 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "All Existence Is Buddha-Nature and Impermanence",
-              "Buddha-nature is not a permanent soul hidden inside us, but the dynamic, impermanent whole of all existence right now."
-            ],
-            [
-              "Key Term",
-              "Busshō",
-              "Buddha-nature, which Dōgen defines not as a hidden seed inside beings, but as total existence itself."
-            ],
-            [
-              "Key Term",
-              "Shitsu-u",
-              "Whole-being or all existence; Dōgen's reading of the Nirvana Sutra phrase to mean all beings are Buddha-nature."
-            ],
-            [
-              "Key Term",
-              "Mujō",
-              "Impermanence or constant change; Dōgen and Huineng teach that impermanence itself is Buddha-nature."
-            ],
-            [
-              "Key Term",
-              "Mu",
-              "Literally 'no' or 'not'; Zhaozhou's famous reply about a dog's Buddha-nature, which Dōgen reads as whole-being free of labels."
-            ],
-            [
-              "Key Term",
-              "Shikantaza",
-              "Just sitting; upright seated meditation without chasing goals or clinging to passing thoughts."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda",
-              "Both see reality as dynamic rather than static; Spanda describes reality as vibrant pulsing energy, while Dōgen sees impermanence itself as Buddha-nature."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Amor fati (Love of fate)",
-              "Stoics accept passing events as part of the natural order, while Dōgen goes further by identifying the changing world itself with awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Puruṣa and Prakṛti",
-              "Classical Yoga separates unchanging awareness (Puruṣa) from changing nature (Prakṛti), whereas Dōgen insists there is no permanent essence apart from change."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-duality of form and emptiness",
-              "Both reject splitting the sacred from the ordinary, treating everyday physical bodies and actions as the direct expression of truth."
-            ]
-          ]
-        },
-        {
           "title": "Two Views of Buddha-Nature",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1054,7 +754,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 7333,
-      "generatedTotalChars": 11281,
+      "generatedTotalChars": 9547,
       "pctOfOriginal": 33.8,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1063,7 +763,7 @@
       "order": 6,
       "headline": "Being as Time and Total Dynamic Working",
       "sectionScope": "Shōbōgenzō: Uji (Existence-Time) & Zenki (Total Dynamic Working)",
-      "content": "In 1240, Eihei Dōgen wrote Uji, a short but powerful chapter of the Shōbōgenzō. The word uji is made of two characters: u, meaning being or existence, and ji, meaning time. In everyday Japanese, uji simply means \"for the time being\" or \"sometimes.\" Dōgen opens the chapter by quoting an ancient Buddha, Zen Master Yaoshan Weiyan. Yaoshan says, \"For the time being, I stand on top of the highest peak. For the time being, I walk at the bottom of the deepest ocean.\" The verse continues through a vivid list: a three-headed eight-armed demon, an eight-foot or sixteen-foot Buddha body, a staff, a whisk, a pillar, a lantern, ordinary people, and the great earth and heavens. By reading uji as \"being-time,\" Dōgen turns a casual phrase into a radical truth about reality.\n\nMost of us picture time as an empty river or an invisible track. We think we are solid objects moving along that track from past to future. Dōgen completely rejects this separation between things and time. He writes that time itself is being, and all being is time. A pine tree is time, a bamboo stalk is time, and the entire universe is made of being-time. You do not exist inside time like a fish swimming in water. Your breathing body, your thoughts, and the room around you are time taking shape right now.\n\nTo explain why we miss this, Dōgen examines how we think about \"passage\" (kyōryaku). Usually, we believe time only flies away into the past. Dōgen uses a simple travel image: climbing mountains and crossing rivers to reach a jeweled palace. Once we arrive at the palace, we assume those mountains and rivers belong to a dead past far behind us. Dōgen says this is a mistake. At the exact time you climbed the mountain, your own being-time was fully present there. Because you only look at time as something running away, you feel cut off from your own life.\n\nDōgen then gives a surprising description of how kyōryaku works. Passage does not move only in one straight line from yesterday to today. It moves from today to tomorrow, from today to yesterday, from yesterday to today, and from today to today. Each moment is complete and stands in its own right without erasing the others. Yesterday's mountain and today's palace are each full expressions of being-time. ==When you see this clearly in open first-person awareness, you stop mourning a lost past or chasing a distant future.==\n\nDōgen deepens this point with the seasons of the year and the twelve hours of the day. People say spring brings blossoms and autumn brings falling leaves, as if seasons belong to an outside calendar. Dōgen insists that you yourself are spring, and you yourself are autumn. Every creature and object in the world is arrayed together as time itself. In this very moment, right now (nikon), all times are present without crowding each other out. He also points to a person riding in a boat and looking out at the shore. If you stare only at the trees on the bank, you might think the shore is moving past you. When you look down at the boat itself, you realize the boat is what carries you, and there is no time apart from this very ride.\n\nDōgen warns against \"half-realized\" views of being-time, citing masters from the lineage of Mazu Daoyi and Yaoshan. Some students think only calm, enlightened moments count as true being-time, while confused or ordinary moments do not. Dōgen sweeps that idea away. Doubt, hesitation, sitting quietly, and washing a bowl are all equally being-time. Even when a person feels lost, that very confusion is time taking form. Nothing in the universe stands outside time waiting for permission to be real. Every single thing is already a complete manifestation of being-time.\n\nTwo years later, in 1242, Dōgen wrote Zenki, which pairs naturally with Uji. Zen means \"total\" or \"whole,\" and ki means \"working,\" \"pivot,\" or \"dynamic function.\" Together, zenki means Total Dynamic Working—the entire universe acting together at once without holding anything back. If Uji shows that every thing is time, Zenki shows that every moment works with absolute wholeness. Nothing is partial, leftover, or broken off from the rest of reality.\n\nIn Zenki, Dōgen returns to the image of riding a boat to show how total dynamic working feels. You hoist the sail, grip the rudder, and feel the wind push the hull forward. Yet your body and mind, the wooden boat, the ocean water, the wind, and the open sky are all working together as one event. Dōgen says the entire earth and the whole empty sky accompany the boat's effort. There is no tiny, separate \"I\" pushing a dead machine from the inside. Life and the boat move as one undivided activity.\n\nDōgen then applies zenki to the deepest human fear: the fear of birth and death. He quotes the Chan tradition, stating, \"Life is the manifestation of total dynamic working, and death is the manifestation of total dynamic working.\" Most people view life as something precious that gets destroyed when death arrives. They imagine life slowly turning into death, or fear losing what they have. Dōgen asks us to drop that linear story and look directly at how each stage actually works.\n\nTo make this vivid, Dōgen compares life and death to winter and spring. We do not say that winter turns into spring, nor do we say that spring turns into summer. Winter is completely winter, with its own cold air and bare branches. Spring is completely spring, with its own warmth and new leaves. In the same way, life is a complete stage of total dynamic working, and death is a complete stage of total dynamic working. Neither one steals from the other, and both express the whole universe completely.\n\nDōgen adds that the Great Path of the Buddhas is \"passage to freedom\" (tōdatsu) and direct actualization. Life passes through life to freedom, and death passes through death to freedom. When it is time for life, there is only the total dynamic working of life. When it is time for death, there is only the total dynamic working of death. Facing this working, Dōgen tells us not to view it as coming or going, or as being or non-being. There is no hidden extra self standing outside life and death to watch them pass by.\n\nKōshō Uchiyama connects Uji and Zenki directly to daily practice in Opening the Hand of Thought. In shikantaza (just sitting), we stop trying to manage time or force our lives into a neat plan. ==Instead, we sit upright and notice thoughts come and go without identifying with them.== When we release our grip on \"my past\" and \"my future,\" this single breath becomes total dynamic working. Time stops feeling like an enemy rushing past us, because we are finally living as time itself.",
+      "content": "In 1240, Eihei Dōgen wrote Uji, a short but powerful chapter of the Shōbōgenzō. The word uji is made of two characters: u, meaning being or existence, and ji, meaning time. In everyday Japanese, uji simply means \"for the time being\" or \"sometimes.\" Dōgen opens the chapter by quoting an ancient Buddha, Zen Master Yaoshan Weiyan. Yaoshan says, \"For the time being, I stand on top of the highest peak.\n\nFor the time being, I walk at the bottom of the deepest ocean.\" The verse continues through a vivid list:\n- A three-headed eight-armed demon\n- An eight-foot or sixteen-foot Buddha body\n- A staff\n- A whisk\n- A pillar\n- A lantern\n- Ordinary people\n- The great earth and heavens\n\nBy reading uji as \"being-time,\" Dōgen turns a casual phrase into a radical truth about reality.\n\nMost of us picture time as an empty river or an invisible track. We think we are solid objects moving along that track from past to future. Dōgen completely rejects this separation between things and time. He writes that time itself is being, and all being is time. A pine tree is time, a bamboo stalk is time, and the entire universe is made of being-time. You do not exist inside time like a fish swimming in water. Your breathing body, your thoughts, and the room around you are time taking shape right now.\n\nTo explain why we miss this, Dōgen examines how we think about \"passage\" (kyōryaku). Usually, we believe time only flies away into the past. Dōgen uses a simple travel image: climbing mountains and crossing rivers to reach a jeweled palace. Once we arrive at the palace, we assume those mountains and rivers belong to a dead past far behind us. Dōgen says this is a mistake. At the exact time you climbed the mountain, your own being-time was fully present there. Because you only look at time as something running away, you feel cut off from your own life.\n\nDōgen then gives a surprising description of how kyōryaku works. Passage does not move only in one straight line from yesterday to today. It moves from today to tomorrow, from today to yesterday, from yesterday to today, and from today to today. Each moment is complete and stands in its own right without erasing the others. Yesterday's mountain and today's palace are each full expressions of being-time. ==When you see this clearly in open first-person awareness, you stop mourning a lost past or chasing a distant future.==\n\nDōgen deepens this point with the seasons of the year and the twelve hours of the day. People say spring brings blossoms and autumn brings falling leaves, as if seasons belong to an outside calendar. Dōgen insists that you yourself are spring, and you yourself are autumn. Every creature and object in the world is arrayed together as time itself. In this very moment, right now (nikon), all times are present without crowding each other out. He also points to a person riding in a boat and looking out at the shore. If you stare only at the trees on the bank, you might think the shore is moving past you. When you look down at the boat itself, you realize the boat is what carries you, and there is no time apart from this very ride.\n\nDōgen warns against \"half-realized\" views of being-time, citing masters from the lineage of Mazu Daoyi and Yaoshan. Some students think only calm, enlightened moments count as true being-time, while confused or ordinary moments do not. Dōgen sweeps that idea away. Doubt, hesitation, sitting quietly, and washing a bowl are all equally being-time. Even when a person feels lost, that very confusion is time taking form. Nothing in the universe stands outside time waiting for permission to be real. Every single thing is already a complete manifestation of being-time.\n\nTwo years later, in 1242, Dōgen wrote Zenki, which pairs naturally with Uji. Zen means \"total\" or \"whole,\" and ki means \"working,\" \"pivot,\" or \"dynamic function.\" Together, zenki means Total Dynamic Working—the entire universe acting together at once without holding anything back. If Uji shows that every thing is time, Zenki shows that every moment works with absolute wholeness. Nothing is partial, leftover, or broken off from the rest of reality.\n\nIn Zenki, Dōgen returns to the image of riding a boat to show how total dynamic working feels. You hoist the sail, grip the rudder, and feel the wind push the hull forward. Yet your body and mind, the wooden boat, the ocean water, the wind, and the open sky are all working together as one event. Dōgen says the entire earth and the whole empty sky accompany the boat's effort. There is no tiny, separate \"I\" pushing a dead machine from the inside. Life and the boat move as one undivided activity.\n\nDōgen then applies zenki to the deepest human fear: the fear of birth and death. He quotes the Chan tradition, stating, \"Life is the manifestation of total dynamic working, and death is the manifestation of total dynamic working.\" Most people view life as something precious that gets destroyed when death arrives. They imagine life slowly turning into death, or fear losing what they have. Dōgen asks us to drop that linear story and look directly at how each stage actually works.\n\nTo make this vivid, Dōgen compares life and death to winter and spring. We do not say that winter turns into spring, nor do we say that spring turns into summer. Winter is completely winter, with its own cold air and bare branches. Spring is completely spring, with its own warmth and new leaves. In the same way, life is a complete stage of total dynamic working, and death is a complete stage of total dynamic working. Neither one steals from the other, and both express the whole universe completely.\n\nDōgen adds that the Great Path of the Buddhas is \"passage to freedom\" (tōdatsu) and direct actualization. Life passes through life to freedom, and death passes through death to freedom. When it is time for life, there is only the total dynamic working of life. When it is time for death, there is only the total dynamic working of death. Facing this working, Dōgen tells us not to view it as coming or going, or as being or non-being. There is no hidden extra self standing outside life and death to watch them pass by.\n\nKōshō Uchiyama connects Uji and Zenki directly to daily practice in Opening the Hand of Thought. In shikantaza (just sitting), we stop trying to manage time or force our lives into a neat plan. ==Instead, we sit upright and notice thoughts come and go without identifying with them.== When we release our grip on \"my past\" and \"my future,\" this single breath becomes total dynamic working. Time stops feeling like an enemy rushing past us, because we are finally living as time itself.",
       "keyTerms": [
         {
           "term": "Uji",
@@ -1129,62 +829,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 6 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Being as Time and Total Dynamic Working",
-              "You do not move through time as a separate passenger; your life, your world, and this very moment are being-time working as one whole."
-            ],
-            [
-              "Key Term",
-              "Uji",
-              "Being-time or existence-time; Dōgen's teaching that all things are time and time itself is existence."
-            ],
-            [
-              "Key Term",
-              "Kyōryaku",
-              "Passage or dynamic unfolding; the movement of being-time across moments without erasing any moment."
-            ],
-            [
-              "Key Term",
-              "Zenki",
-              "Total dynamic working; the entire universe acting together completely in every single event."
-            ],
-            [
-              "Key Term",
-              "Shikantaza",
-              "Just sitting; upright meditation without grasping at thoughts or chasing future results."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Present-moment focus (Prosochē)",
-              "Stoics train attention on the present because only now is in our control, while Dōgen sees each present moment as the whole of being-time itself."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Pratītyasamutpāda (Dependent origination)",
-              "Zenki extends dependent origination by showing that all causes—wind, water, boat, and sailor—function as one whole event."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Śakti (Dynamic power of consciousness)",
-              "Both see reality not as frozen objects, but as a continuous, total, dynamic activity."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Kāla (Time) and Pariṇāma (Transformation)",
-              "Yoga tracks how nature transforms through sequences of time, whereas Dōgen denies that time is an external container apart from things."
-            ]
-          ]
-        },
-        {
           "title": "From Separate Time to Total Dynamic Working",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1218,8 +862,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6625,
-      "generatedTotalChars": 10083,
+      "generatedContentChars": 6631,
+      "generatedTotalChars": 8535,
       "pctOfOriginal": 30.6,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1300,67 +944,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 7 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Mountains, Waters, and Nature as Living Teaching",
-              "Mountains, rivers, and the moon in water are not dead objects or mere symbols, but the complete, living Dharma manifesting right now when we stop dividing observer from world."
-            ],
-            [
-              "Key Term",
-              "Sansuikyō",
-              "The 'Mountains and Waters Sutra,' a Shōbōgenzō chapter where Dōgen presents mountains and rivers as the living scripture of reality."
-            ],
-            [
-              "Key Term",
-              "Tathātā (Suchness)",
-              "Reality just as it is in this present moment, before our minds label, judge, or divide it."
-            ],
-            [
-              "Key Term",
-              "Dharmakāya",
-              "The ultimate truth-body of the Buddha, which Dōgen compares to open sky manifesting everywhere like the moon in water."
-            ],
-            [
-              "Key Term",
-              "Kōan",
-              "A paradoxical Zen teaching story or question, such as 'East Mountain walks on the water,' used to break rigid conceptual thinking."
-            ],
-            [
-              "Key Term",
-              "Preta (Hungry Ghost)",
-              "A classical Buddhist symbol for beings driven by intense, unquenchable craving, who perceive clear water as fire or blood."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (Divine Vibration)",
-              "Both Dōgen's walking mountains and Kashmir Shaivism's Spanda view the seemingly solid physical world as dynamic, pulsing, living consciousness rather than dead matter."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Physis (Living Nature / Cosmos)",
-              "Stoics see the cosmos as one rational, living whole in which humans participate, though Dōgen goes further by dissolving the boundary between observer and observed."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Pure Vision (Sacred World)",
-              "Like Tantric pure vision, Dōgen's Tsuki refuses to treat ordinary appearances as fake illusions, seeing the full absolute present inside every form."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Īśvara and Prakṛti (Nature)",
-              "Classical Yoga often separates pure awareness (Puruṣa) from changing nature (Prakṛti), whereas Dōgen insists that awareness and mountains-and-waters are one undivided reality."
-            ]
-          ]
-        },
-        {
           "title": "Ordinary Dualism vs. Dōgen's Living Nature",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1390,7 +973,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6787,
-      "generatedTotalChars": 11344,
+      "generatedTotalChars": 9361,
       "pctOfOriginal": 31.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1399,7 +982,7 @@
       "order": 8,
       "headline": "Continuous Practice, Twining Vines, and Expression",
       "sectionScope": "Shōbōgenzō: Gyōji (Continuous Practice), Kattō & Dōtoku",
-      "content": "Gyōji, which means \"Continuous Practice\" or \"Sustained Practice,\" is one of the longest and most demanding chapters in the Shōbōgenzō. The word gyō means action or conduct, and ji means to uphold or maintain. ==At the very opening of Gyōji, Dōgen describes what he calls gyōji dōkan, the \"circle of the way.\" He writes that on the great road of buddhas and ancestors, practice is continuous and never cut off.== Between aspiration, practice, awakening, and nirvāṇa (liberation from suffering and rebirth), there is not a single moment's gap. Even one day of sincere practice sustains all buddhas and ancestors across the ten directions.\n\nMost people think of spiritual practice as a straight ladder. We imagine ourselves at the bottom, sweating through effort so that we can climb to a prize called enlightenment at the top. Dōgen turns that ladder into an unbroken circle. Practice is not a tool you use to buy awakening later. ==When you sit upright in shikantaza (just sitting) and stop chasing results, practice itself is already the full expression of awakening right now.== You do not practice to gain personal merit; your practice upholds the whole universe.\n\nTo show what this looks like in flesh and blood, Dōgen fills Gyōji with stories of Indian and Chinese ancestors. He points to Śākyamuni Buddha begging for food each day, and to Bodhidharma sitting facing a wall for nine years. He honors Master Baizhang, who kept working in the fields in old age and declared, \"A day without work is a day without food.\" Dōgen shows masters who kept up their practice through poverty, exile, and ordinary monastery chores like cooking and sweeping. Continuous practice does not mean gritting your teeth in tense willpower. It means meeting each moment cleanly without drifting into regret over the past or daydreaming about the future.\n\nDōgen also reminds us that continuous practice does not wait for a quiet, ideal future. Some students think they will practice seriously once their work slows down or their minds grow calm. Dōgen insists that this very day, with all its noise and limits, is the only place where gyōji can live. Past, present, and future buddhas all stand inside this single moment of honest effort. When you stop postponing life, every step and every breath joins the circle of the way.\n\nModern teachers help unpack how this unbroken circle works in daily life. Gudō Wafu Nishijima emphasizes gyōji as balanced, concrete action in the present moment rather than abstract theory. Kazuaki Tanahashi brings out the poetic sweep of the circle of the way, where every moment supports the whole cosmos. Kōshō Uchiyama connects this directly to Opening the Hand of Thought: noticing thoughts come and go without identifying with them turns every ordinary breath into continuous practice, free from the urge to score points.\n\nIf Gyōji shows how practice moves across time, Kattō shows where practice actually happens. ==Kattō literally means kudzu and wisteria—two climbing vines that twist tightly around trees and around each other.== In everyday Japanese and in older Buddhist writings, kattō meant messy arguments, mental tangles, and complications to be cut away. People assumed that enlightenment meant hacking through all vines to reach a clean, empty peace.\n\nDōgen uses a famous story about Bodhidharma, the First Ancestor of Zen in China, to overturn that idea. Before returning to India, Bodhidharma asked his four main disciples to express their understanding of the Dharma (the truth and teaching of awakening). Daofu spoke about functioning without clinging to words or rejecting them, and Bodhidharma said, \"You have my skin.\" The nun Zongchi compared realization to seeing the pure land of Akṣobhya Buddha once and never again, and received \"my flesh.\" Daoyu said the four elements are empty and the five aggregates (skandhas, the five bundles that make up body and mind) do not exist, and received \"my bones.\" Finally, Huike stepped forward, bowed in silence, and stood in his place, receiving \"my marrow.\"\n\nEarlier Zen commentators almost always read this story as a strict ranking from shallow to deep. They thought skin and flesh were beginner answers, bones were deeper, and Huike's silent bow was the only supreme awakening. In Kattō, Dōgen fiercely rejects this graded ladder. He insists that skin, flesh, bones, and marrow are not four levels of quality. The entire body and mind of the ancestor is skin, flesh, bones, and marrow all at once, and each disciple received the whole Dharma.\n\nBy praising kattō, Dōgen redefines what spiritual transmission means. He writes that vines twine around vines, and that teachers and students clarify the Way through their shared entanglement. Awakening does not happen by cutting yourself free from human relationships, messy conversations, or the tangled world. Instead, the living Dharma passes from teacher to student right inside the twining vines of words, bodies, and daily challenges. You do not escape the tangle to find truth; you wake up as part of the tangle itself.\n\nThis brings us directly to Dōtoku, which means \"Expression\" or \"Being Able to Say.\" The word dō means the Way, and it also means to speak or say; toku means to attain or be able to. Zen is famous for calling itself \"a special transmission outside the scriptures, not relying on words and letters.\" Many students took that slogan too literally and decided that speech is always a trap, while silence is always pure.\n\nIn Dōtoku, Dōgen dismantles that false split between saying and not-saying (fudōtoku, not being able to say). He warns that clinging to silence out of fear of words is just another rigid habit of thought. ==When words arise naturally from open first-person awareness—free from ego, showing off, or grasping—speech itself is the truth expressing itself.== Even a half-spoken phrase or an ordinary greeting can carry the whole Way. At the same time, genuine silence is not an empty blankness; a quiet stone, a tree, or a silent bow is also a vivid, living expression of the Way. Nothing in experience stands outside expression when we stop trying to control it.\n\nTaken together, Gyōji, Kattō, and Dōtoku form one complete picture of Zen life. Gyōji is the unbroken circle of practice across every moment of time. Kattō is the intimate, tangled web of teachers, students, and everyday life where that practice takes root. Dōtoku is the natural voice and action that express awakening—whether through spoken words, quiet work, or silent sitting—without ever needing to escape the world.",
+      "content": "Gyōji, which means \"Continuous Practice\" or \"Sustained Practice,\" is one of the longest and most demanding chapters in the Shōbōgenzō. The word gyō means action or conduct, and ji means to uphold or maintain. ==At the very opening of Gyōji, Dōgen describes what he calls gyōji dōkan, the \"circle of the way.\" He writes that on the great road of buddhas and ancestors, practice is continuous and never cut off.== Between aspiration, practice, awakening, and nirvāṇa (liberation from suffering and rebirth), there is not a single moment's gap. Even one day of sincere practice sustains all buddhas and ancestors across the ten directions.\n\nMost people think of spiritual practice as a straight ladder. We imagine ourselves at the bottom, sweating through effort so that we can climb to a prize called enlightenment at the top. Dōgen turns that ladder into an unbroken circle. Practice is not a tool you use to buy awakening later. ==When you sit upright in shikantaza (just sitting) and stop chasing results, practice itself is already the full expression of awakening right now.== You do not practice to gain personal merit; your practice upholds the whole universe.\n\nTo show what this looks like in flesh and blood, Dōgen fills Gyōji with stories of Indian and Chinese ancestors. He points to Śākyamuni Buddha begging for food each day, and to Bodhidharma sitting facing a wall for nine years. He honors Master Baizhang, who kept working in the fields in old age and declared, \"A day without work is a day without food.\" Dōgen shows masters who kept up their practice through poverty, exile, and ordinary monastery chores like cooking and sweeping. Continuous practice does not mean gritting your teeth in tense willpower. It means meeting each moment cleanly without drifting into regret over the past or daydreaming about the future.\n\nDōgen also reminds us that continuous practice does not wait for a quiet, ideal future. Some students think they will practice seriously once their work slows down or their minds grow calm. Dōgen insists that this very day, with all its noise and limits, is the only place where gyōji can live. Past, present, and future buddhas all stand inside this single moment of honest effort. When you stop postponing life, every step and every breath joins the circle of the way.\n\nModern teachers help unpack how this unbroken circle works in daily life. Gudō Wafu Nishijima emphasizes gyōji as balanced, concrete action in the present moment rather than abstract theory. Kazuaki Tanahashi brings out the poetic sweep of the circle of the way, where every moment supports the whole cosmos. Kōshō Uchiyama connects this directly to Opening the Hand of Thought: noticing thoughts come and go without identifying with them turns every ordinary breath into continuous practice, free from the urge to score points.\n\nIf Gyōji shows how practice moves across time, Kattō shows where practice actually happens. ==Kattō literally means kudzu and wisteria—two climbing vines that twist tightly around trees and around each other.== In everyday Japanese and in older Buddhist writings, kattō meant messy arguments, mental tangles, and complications to be cut away. People assumed that enlightenment meant hacking through all vines to reach a clean, empty peace.\n\nDōgen uses a famous story about Bodhidharma, the First Ancestor of Zen in China, to overturn that idea. Before returning to India, Bodhidharma asked his four main disciples to express their understanding of the Dharma (the truth and teaching of awakening). Daofu spoke about functioning without clinging to words or rejecting them, and Bodhidharma said, \"You have my skin.\" The nun Zongchi compared realization to seeing the pure land of Akṣobhya Buddha once and never again, and received \"my flesh.\" Daoyu said the four elements are empty and the five aggregates (skandhas, the five bundles that make up body and mind) do not exist, and received \"my bones.\" Finally, Huike stepped forward, bowed in silence, and stood in his place, receiving \"my marrow.\"\n\nEarlier Zen commentators almost always read this story as a strict ranking from shallow to deep. They thought skin and flesh were beginner answers, bones were deeper, and Huike's silent bow was the only supreme awakening. In Kattō, Dōgen fiercely rejects this graded ladder. He insists that skin, flesh, bones, and marrow are not four levels of quality. The entire body and mind of the ancestor is skin, flesh, bones, and marrow all at once, and each disciple received the whole Dharma.\n\nBy praising kattō, Dōgen redefines what spiritual transmission means. He writes that vines twine around vines, and that teachers and students clarify the Way through their shared entanglement. Awakening does not happen by cutting yourself free from human relationships, messy conversations, or the tangled world. Instead, the living Dharma passes from teacher to student right inside the twining vines of words, bodies, and daily challenges. You do not escape the tangle to find truth; you wake up as part of the tangle itself.\n\nThis brings us directly to Dōtoku, which means \"Expression\" or \"Being Able to Say.\" The word dō means the Way, and it also means to speak or say; toku means to attain or be able to. Zen is famous for calling itself \"a special transmission outside the scriptures, not relying on words and letters.\" Many students took that slogan too literally and decided that speech is always a trap, while silence is always pure.\n\nIn Dōtoku, Dōgen dismantles that false split between saying and not-saying (fudōtoku, not being able to say). He warns that clinging to silence out of fear of words is just another rigid habit of thought. ==When words arise naturally from open first-person awareness—free from ego, showing off, or grasping—speech itself is the truth expressing itself.== Even a half-spoken phrase or an ordinary greeting can carry the whole Way. At the same time, genuine silence is not an empty blankness; a quiet stone, a tree, or a silent bow is also a vivid, living expression of the Way. Nothing in experience stands outside expression when we stop trying to control it.\n\nTaken together, Gyōji, Kattō, and Dōtoku form one complete picture of Zen life. Gyōji is the unbroken circle of practice across every moment of time. Kattō is the intimate, tangled web of teachers, students, and everyday life where that practice takes root.\n\nDōtoku is the natural voice and action that express awakening—whether through:\n- Spoken words\n- Quiet work\n- Silent sitting—without ever needing to escape the world",
       "keyTerms": [
         {
           "term": "Gyōji Dōkan",
@@ -1469,67 +1052,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 8 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Continuous Practice, Twining Vines, and Expression",
-              "Continuous practice is an unbroken circle lived right inside the tangled vines of human life, expressing awakening naturally through both words and silence."
-            ],
-            [
-              "Key Term",
-              "Gyōji Dōkan",
-              "The 'circle of the way,' Dōgen's term for continuous practice where aspiration, practice, awakening, and nirvāṇa form one unbroken whole."
-            ],
-            [
-              "Key Term",
-              "Kattō",
-              "Literally 'twining vines' (kudzu and wisteria), which Dōgen uses positively for the intimate, tangled transmission of the Dharma between teacher and student."
-            ],
-            [
-              "Key Term",
-              "Dōtoku",
-              "'Expression' or 'being able to say,' meaning the natural manifestation of awakening through both speech and silence."
-            ],
-            [
-              "Key Term",
-              "Skandhas (Five Aggregates)",
-              "The five changing bundles—form, feeling, perception, mental formations, and consciousness—that make up a human being."
-            ],
-            [
-              "Key Term",
-              "Shikantaza",
-              "'Just sitting,' the core Sōtō Zen practice of sitting upright without chasing goals or grasping at thoughts."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Abhyāsa (Sustained Practice)",
-              "Both Patanjali's abhyāsa and Dōgen's gyōji value steady, long-term practice, though Yoga treats it as a gradual means to stillness while Dōgen sees practice and realization as already one."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis in Daily Action",
-              "Stoics practice moment-by-moment right action in ordinary civic and family life, much like Dōgen's ancestors practicing inside daily chores and tangled human ties."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Liberation Within Bondage",
-              "Like Tantra's refusal to flee the world of senses and relationships, Dōgen's Kattō finds awakening right inside the twining vines of existence rather than by cutting them away."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Vāk / Parāvāk (Sacred Speech)",
-              "Both Dōgen's Dōtoku and Kashmir Shaivism's view of speech see language not merely as a human convention or obstacle, but as reality itself expressing its own fullness."
-            ]
-          ]
-        },
-        {
           "title": "The Living Cycle of Practice, Tangle, and Expression",
           "caption": "Tabular view of the chapter's cycle structure.",
           "headers": [
@@ -1563,8 +1085,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6552,
-      "generatedTotalChars": 11038,
+      "generatedContentChars": 6554,
+      "generatedTotalChars": 8994,
       "pctOfOriginal": 30.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1645,67 +1167,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 9 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Studying the Way with Body, Mind, and Space-Flowers",
-              "Awakening happens when we stop treating the mind as an isolated thinker and the world as an illusion, realizing instead that our changing body, the surrounding earth, and every passing moment bloom together as one reality."
-            ],
-            [
-              "Key Term",
-              "Shinjin Gakudō",
-              "Studying the Way with body and mind. It means practicing truth with your whole physical and mental being, not just with abstract thought."
-            ],
-            [
-              "Key Term",
-              "Shushō",
-              "The oneness of practice and realization. Awakening is not a future reward for sitting; the sincere act of practice is already realization."
-            ],
-            [
-              "Key Term",
-              "Kūge",
-              "Flowers in space. Traditionally a metaphor for eye illusions, Dōgen uses it to describe every real, changing thing blooming within emptiness."
-            ],
-            [
-              "Key Term",
-              "Śūnyatā",
-              "Emptiness, meaning that no thing exists on its own as a fixed, separate island. Everything arises together in open, changing relationship."
-            ],
-            [
-              "Key Term",
-              "True Human Body",
-              "Dōgen's phrase for the living reality of birth and death. Rather than a trap to escape, our changing body is the direct vessel of awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (living vibration of consciousness)",
-              "Both reject a dead, blank void. Like Dōgen's flowers in space, Kashmir Shaivism sees all sensory forms as the vibrant, natural play of reality rather than illusions to reject."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Āsana and embodied steadiness",
-              "Classical Yoga treats the body as a tool to quiet the mind for deeper absorption. Dōgen goes a step further by treating the upright body itself as inseparable from awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-duality of saṃsāra and nirvāṇa",
-              "Both traditions refuse to split life into a dirty world and a pure heaven. Daily physical life and impermanence are the very ground of liberation."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Sympatheia (interconnected whole)",
-              "Stoics see the individual mind as part of one living cosmos. Dōgen similarly expands mind to include mountains, rivers, fences, and pebbles, though without Stoic rationalism."
-            ]
-          ]
-        },
-        {
           "title": "Conventional View vs. Dōgen's Non-Dual View",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1735,7 +1196,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6665,
-      "generatedTotalChars": 11637,
+      "generatedTotalChars": 9473,
       "pctOfOriginal": 30.8,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1744,7 +1205,7 @@
       "order": 10,
       "headline": "Bodhisattva Vows and the Twelve-Fascicle Monastic Turn",
       "sectionScope": "Shōbōgenzō: Bodaisatta Shishōhō, Hotsu Bodaishin & Late 12-Fascicle Monastic Writings (Shizen Biku, Hachi Dainin Gaku)",
-      "content": "Sitting upright on a cushion is never meant to make a person cold or selfish. In Shōbōgenzō, Eihei Dōgen pairs deep meditation with fierce compassion and strict daily ethics. This chapter follows his teaching from his mid-career essays on the bodhisattva path to the stark, disciplined writings of his final year. Together, these texts show that awakening is proven in how we speak, give, respect cause and effect, and live simply.\n\nIn 1243, Dōgen wrote Bodaisatta Shishōhō, or The Bodhisattva's Four Methods of Guidance. ==A bodhisattva is someone who seeks awakening not just for personal peace, but to free all living beings.== Dōgen explains four practical ways this care shows up in daily life. The first is giving, or fuse. Giving does not require wealth. Offering a single blade of grass, a sincere Dharma phrase, or even helping someone cross a river without expecting praise or reward is true generosity. As Kōshō Uchiyama often reminded students, letting go of greed opens the hand of thought in human relationships.\n\nThe second method is loving-speech, or aigo. This means speaking with kindness, honesty, and care, remembering that words shape how others feel and act. Dōgen notes that loving-speech has the quiet power to turn enemies into friends and bring peace to an entire community. ==Even a firm correction can be loving-speech if it comes from genuine care rather than anger.== The third method is beneficial action, or rigyō. It means doing what actually helps people, animals, and the world around you, without dividing others into friends and enemies. Even small acts, like saving a struggling turtle or sharing useful work, express this care.\n\nThe fourth method is identity-action, or dōji, which means stepping into the other person's shoes and acting without a wall between self and other. Dōgen compares this to the great ocean, which never refuses any river or stream that flows into it. When you help someone without feeling superior, self and other move as one. You do not help from high above; you share the same ground and the same human struggle.\n\nTo live out these four methods, a practitioner needs a clear inner compass. Dōgen explores this in Hotsu Bodaishin, or Arousing the Mind of Awakening. Bodhicitta, or bodaishin, is the heartfelt resolve to wake up for the benefit of all beings. Most people think arousing this mind is a single dramatic vow you make once at the start of practice. Dōgen overturns that idea. He teaches that every time you bow, sit in shikantaza, or choose kindness over selfishness, the mind of awakening is arousing itself right now. You do not manufacture this resolve from your small ego; you let your life align with the reality of interconnectedness, breath by breath.\n\nLater in life, Dōgen's tone shifted noticeably. After moving to the remote mountains of Echizen to establish Eiheiji monastery, and especially during his final illness in 1253, he compiled the twelve-fascicle collection known as the Jūnikanbon Shōbōgenzō. Earlier essays like Kūge and Shinjin Gakudō celebrated the poetic unity of all things. In his final twelve fascicles, Dōgen focused heavily on monastic discipline, repentance, precepts, and strict karmic causality. Scholars like Gudo Nishijima emphasize how practical and ethical this late turn is, while Kazuaki Tanahashi notes that Dōgen never abandoned non-duality—he simply wanted to protect it from lazy misuse.\n\nWhy did Dōgen become so strict at the end of his life? In medieval Japan, a popular idea called hongaku, or original enlightenment, claimed that since everyone is already Buddha, moral rules and cause-and-effect do not matter. Dōgen saw how dangerous this excuse was. People used lofty non-dual words to justify greed, arrogance, and careless behavior. To counter this, Dōgen wrote Shizen Biku, or The Fourth-Stage Bhikṣu. ==The title refers to a cautionary story from Buddhist scripture about a proud monk who reached the fourth dhyāna, a deep state of calm concentration.==\n\nBecause his mind felt so peaceful and clear, this monk mistakenly believed he had reached full awakening, or arhatship. Filled with pride, he later fell short, misunderstood the Dharma, and slandered the true teaching, leading to a painful karmic downfall. Dōgen uses this story as a sharp warning. Deep calm in meditation or a sudden flash of insight is not the finish line. In his twelve-fascicle writings, Dōgen stresses inga, or cause and effect, saying that no amount of Zen talk can erase the natural results of harmful actions. In open first-person awareness, we notice thoughts and calm states alike come and go without identifying with them or claiming special status. Without humility and respect for cause and effect, spiritual pride turns practice into poison.\n\nThe very last essay Dōgen wrote, in early 1253 before his death later that year, is Hachi Dainin Gaku, or The Eight Awakenings of Great People. His chief disciple, Koun Ejō, later added a moving postscript noting that Dōgen finished it while ill, leaving it as his parting gift. The essay draws on the Butsu Yuikyōgyō, the Sūtra of the Buddha's Last Teachings, which lists eight qualities of a mature practitioner. Dōgen treats these eight points as the bedrock of all Buddhist life, no matter how long someone has practiced.\n\nThe first four qualities guide daily conduct: having few desires rather than chasing endless sensory thrills, knowing when you have enough, enjoying quiet simplicity, and making steady, diligent effort. The next two qualities guard the mind: keeping clear mindfulness without forgetting the path, and practicing balanced meditation, or samādhi. The final two qualities cultivate insight: developing wisdom through listening and reflection, and avoiding idle, divisive chatter.\n\nCommentators often group these eight into the classic three pillars of Buddhism: ethical conduct, meditation, and wisdom. Items one through four build clean conduct. Items five and six steady the mind. Items seven and eight open clear wisdom. Dōgen insists that even the most advanced Zen practitioner never outgrows these eight simple foundations. They keep awakening grounded in humble, everyday restraint.\n\n==Looking across Bodaisatta Shishōhō, Hotsu Bodaishin, Shizen Biku, and the final testament of Hachi Dainin Gaku, a complete picture emerges.== True Zen is never an excuse to ignore ethics or float above ordinary life. Opening the hand of thought on the cushion naturally leads to generous hands, kind speech, humble self-honesty, and a quiet, content way of living. Awakening is not proven by lofty ideas; it is proven by how gently and responsibly we walk through this world.",
+      "content": "Sitting upright on a cushion is never meant to make a person cold or selfish. In Shōbōgenzō, Eihei Dōgen pairs deep meditation with fierce compassion and strict daily ethics. This chapter follows his teaching from his mid-career essays on the bodhisattva path to the stark, disciplined writings of his final year. Together, these texts show that awakening is proven in how we speak, give, respect cause and effect, and live simply.\n\nIn 1243, Dōgen wrote Bodaisatta Shishōhō, or The Bodhisattva's Four Methods of Guidance. ==A bodhisattva is someone who seeks awakening not just for personal peace, but to free all living beings.== Dōgen explains four practical ways this care shows up in daily life. The first is giving, or fuse. Giving does not require wealth. Offering a single blade of grass, a sincere Dharma phrase, or even helping someone cross a river without expecting praise or reward is true generosity. As Kōshō Uchiyama often reminded students, letting go of greed opens the hand of thought in human relationships.\n\nThe second method is loving-speech, or aigo. This means speaking with kindness, honesty, and care, remembering that words shape how others feel and act. Dōgen notes that loving-speech has the quiet power to turn enemies into friends and bring peace to an entire community. ==Even a firm correction can be loving-speech if it comes from genuine care rather than anger.== The third method is beneficial action, or rigyō. It means doing what actually helps people, animals, and the world around you, without dividing others into friends and enemies. Even small acts, like saving a struggling turtle or sharing useful work, express this care.\n\nThe fourth method is identity-action, or dōji, which means stepping into the other person's shoes and acting without a wall between self and other. Dōgen compares this to the great ocean, which never refuses any river or stream that flows into it. When you help someone without feeling superior, self and other move as one. You do not help from high above; you share the same ground and the same human struggle.\n\nTo live out these four methods, a practitioner needs a clear inner compass. Dōgen explores this in Hotsu Bodaishin, or Arousing the Mind of Awakening. Bodhicitta, or bodaishin, is the heartfelt resolve to wake up for the benefit of all beings. Most people think arousing this mind is a single dramatic vow you make once at the start of practice. Dōgen overturns that idea. He teaches that every time you bow, sit in shikantaza, or choose kindness over selfishness, the mind of awakening is arousing itself right now. You do not manufacture this resolve from your small ego; you let your life align with the reality of interconnectedness, breath by breath.\n\nLater in life, Dōgen's tone shifted noticeably. After moving to the remote mountains of Echizen to establish Eiheiji monastery, and especially during his final illness in 1253, he compiled the twelve-fascicle collection known as the Jūnikanbon Shōbōgenzō. Earlier essays like Kūge and Shinjin Gakudō celebrated the poetic unity of all things. In his final twelve fascicles, Dōgen focused heavily on monastic discipline, repentance, precepts, and strict karmic causality. Scholars like Gudo Nishijima emphasize how practical and ethical this late turn is, while Kazuaki Tanahashi notes that Dōgen never abandoned non-duality—he simply wanted to protect it from lazy misuse.\n\nWhy did Dōgen become so strict at the end of his life? In medieval Japan, a popular idea called hongaku, or original enlightenment, claimed that since everyone is already Buddha, moral rules and cause-and-effect do not matter. Dōgen saw how dangerous this excuse was. People used lofty non-dual words to justify greed, arrogance, and careless behavior. To counter this, Dōgen wrote Shizen Biku, or The Fourth-Stage Bhikṣu. ==The title refers to a cautionary story from Buddhist scripture about a proud monk who reached the fourth dhyāna, a deep state of calm concentration.==\n\nBecause his mind felt so peaceful and clear, this monk mistakenly believed he had reached full awakening, or arhatship. Filled with pride, he later fell short, misunderstood the Dharma, and slandered the true teaching, leading to a painful karmic downfall. Dōgen uses this story as a sharp warning. Deep calm in meditation or a sudden flash of insight is not the finish line. In his twelve-fascicle writings, Dōgen stresses inga, or cause and effect, saying that no amount of Zen talk can erase the natural results of harmful actions. In open first-person awareness, we notice thoughts and calm states alike come and go without identifying with them or claiming special status. Without humility and respect for cause and effect, spiritual pride turns practice into poison.\n\nThe very last essay Dōgen wrote, in early 1253 before his death later that year, is Hachi Dainin Gaku, or The Eight Awakenings of Great People. His chief disciple, Koun Ejō, later added a moving postscript noting that Dōgen finished it while ill, leaving it as his parting gift. The essay draws on the Butsu Yuikyōgyō, the Sūtra of the Buddha's Last Teachings, which lists eight qualities of a mature practitioner. Dōgen treats these eight points as the bedrock of all Buddhist life, no matter how long someone has practiced.\n\nThe first four qualities guide daily conduct: having few desires rather than chasing endless sensory thrills, knowing when you have enough, enjoying quiet simplicity, and making steady, diligent effort.\n\nThe next two qualities guard the mind:\n- Keeping clear mindfulness without forgetting the path\n- And practicing balanced meditation\n- Samādhi\n\nThe final two qualities cultivate insight: developing wisdom through listening and reflection, and avoiding idle, divisive chatter.\n\nCommentators often group these eight into the classic three pillars of Buddhism: ethical conduct, meditation, and wisdom. Items one through four build clean conduct. Items five and six steady the mind. Items seven and eight open clear wisdom. Dōgen insists that even the most advanced Zen practitioner never outgrows these eight simple foundations. They keep awakening grounded in humble, everyday restraint.\n\n==Looking across Bodaisatta Shishōhō, Hotsu Bodaishin, Shizen Biku, and the final testament of Hachi Dainin Gaku, a complete picture emerges.== True Zen is never an excuse to ignore ethics or float above ordinary life. Opening the hand of thought on the cushion naturally leads to generous hands, kind speech, humble self-honesty, and a quiet, content way of living. Awakening is not proven by lofty ideas; it is proven by how gently and responsibly we walk through this world.",
       "keyTerms": [
         {
           "term": "Bodaisatta Shishōhō",
@@ -1814,67 +1275,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 10 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Bodhisattva Vows and the Twelve-Fascicle Monastic Turn",
-              "True Zen realization never stands above ethics; it expresses itself through generous action, kind speech, humble vigilance against spiritual pride, and simple, content daily living."
-            ],
-            [
-              "Key Term",
-              "Bodaisatta Shishōhō",
-              "The bodhisattva's four methods of guidance: giving, loving-speech, beneficial action, and identity-action (acting without separating self from others)."
-            ],
-            [
-              "Key Term",
-              "Hotsu Bodaishin",
-              "Arousing the mind of awakening. Rather than a one-time emotional promise, it is renewed in every moment of sincere practice and care."
-            ],
-            [
-              "Key Term",
-              "Jūnikanbon Shōbōgenzō",
-              "The twelve-fascicle collection written near the end of Dōgen's life, emphasizing precepts, repentance, and strict respect for cause and effect."
-            ],
-            [
-              "Key Term",
-              "Shizen Biku",
-              "The Fourth-Stage Bhikṣu, a cautionary story of a monk who mistook deep meditative calm for final awakening and fell into spiritual pride."
-            ],
-            [
-              "Key Term",
-              "Hachi Dainin Gaku",
-              "The eight awakenings of great people: few desires, contentment, quietude, diligence, mindfulness, meditation, wisdom, and avoiding idle chatter."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Cosmopolitan duty and plain living",
-              "Like Dōgen's four methods of guidance and eight awakenings, Stoics link inner clarity directly to service, honest speech, and contentment with little."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Yama and Niyama (ethical foundations)",
-              "Both Patañjali's Yoga and Dōgen's late twelve-fascicle turn insist that meditation without restraint, honesty, and contentment leads to pride and delusion."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Śīla, Samādhi, and Prajñā (Threefold Training)",
-              "Hachi Dainin Gaku directly mirrors the classic Buddhist threefold path, showing that Dōgen's Zen remains rooted in foundational ethics, concentration, and wisdom."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Skillful means and vows (Samaya)",
-              "Both warn against using non-dual philosophy to excuse selfish conduct. High realization must be matched by strict integrity and compassion."
-            ]
-          ]
-        },
-        {
           "title": "From Inner Resolve to Mature Monastic Conduct",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1908,8 +1308,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6655,
-      "generatedTotalChars": 11330,
+      "generatedContentChars": 6657,
+      "generatedTotalChars": 9214,
       "pctOfOriginal": 30.7,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1990,67 +1390,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 11 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Practice, Persimmons, and Depending on Nothing Outside",
-              "True zazen is not a tool to sweeten the ego's sugar bowl, but a way to stop leaning on outside props and rest in the universal self."
-            ],
-            [
-              "Key Term",
-              "Zazen",
-              "Seated Zen meditation practiced with an upright posture and quiet attention to the present moment."
-            ],
-            [
-              "Key Term",
-              "Shikantaza",
-              "Literally 'just sitting'; sitting without aiming for a special goal, visualization, or mental trick."
-            ],
-            [
-              "Key Term",
-              "Jiko (Universal Self)",
-              "The true self that includes all things, in contrast to the narrow, isolated ego."
-            ],
-            [
-              "Key Term",
-              "Shibugaki / Amagaki",
-              "A bitter wild persimmon and a sweet grafted persimmon, used by Uchiyama to show how practice transforms raw human habits."
-            ],
-            [
-              "Key Term",
-              "Dukkha",
-              "Suffering or deep dissatisfaction caused by clinging to changing things and self-centered desires."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Inner Citadel and Indifferents",
-              "Both Stoicism and Uchiyama teach that basing your peace on wealth, status, or praise is unstable because those things are outside your control."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Aparigraha (Non-grasping)",
-              "Uchiyama's warning against treating zazen as a selfish bargain echoes Yoga's call to act without clinging to personal rewards."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Universal Consciousness",
-              "Uchiyama's universal self (jiko) parallels Kashmir Shaivism's view that the individual is not truly separate from the whole of reality."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Anātman (No-Self)",
-              "In Theravāda Buddhism and Uchiyama's Sōtō Zen alike, the isolated ego is seen as a changing mental habit rather than a permanent thing."
-            ]
-          ]
-        },
-        {
           "title": "Ego-Driven Life vs. Zazen",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -2080,7 +1419,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6785,
-      "generatedTotalChars": 10735,
+      "generatedTotalChars": 9010,
       "pctOfOriginal": 31.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2089,7 +1428,7 @@
       "order": 12,
       "headline": "The Reality of Zazen, Letting Go of Thoughts, and Sesshin",
       "sectionScope": "Opening the Hand of Thought: Ch. 3 (The Reality of Zazen) & Ch. 4 (The World of Intensive Practice)",
-      "content": "In Chapter 3, titled The Reality of Zazen, Uchiyama moves from the meaning of sitting to the actual experience of it. Most of the time, we do not live in the physical world right in front of us. Instead, we live inside our own heads, replaying old arguments or rehearsing future worries. We mistake those mental stories for solid reality. Zazen, or seated Zen meditation, pulls us out of that dream by placing our body squarely in the present moment.\n\nUchiyama begins with clear, practical instructions for posture because body and mind are not two separate things. You sit on a firm cushion facing a plain wall, with your knees resting solidly on the mat. Facing a wall removes visual distractions without shutting out the world. You sway your torso gently left and right in smaller and smaller arcs until you settle right in the center. Your spine stays straight and upright, neither slumped forward nor stiffly arched. You tuck your chin slightly, rest your left hand on your right hand with thumbs lightly touching, and keep your eyes half-open looking downward. Keeping the eyes open prevents you from drifting into a sleepy trance. You take one or two quiet breaths, close your mouth, and breathe naturally through your nose. This posture is not a warm-up for meditation; it is the physical shape of awakening itself.\n\nOnce you sit still, your mind immediately starts producing thoughts. ==This brings us to the central metaphor that gives the book its title: opening the hand of thought.== Normally, our minds behave like a tightly clenched fist. When a memory, worry, or plan pops up, we grab onto it and squeeze. We either chase the thought and build a whole story around it, or we fight the thought and try to force our mind completely blank. Uchiyama says both reactions are forms of grasping. Unlike methods that give the mind a task, such as counting breaths, shikantaza (just sitting) asks you to drop every mental grip.\n\n==Opening the hand of thought means letting go of that tight hold.== You do not need to wrestle with your thoughts or scold yourself for thinking. Think of what happens when you hold a pebble in a closed fist and then simply open your fingers. The pebble falls away on its own without any struggle. In the same way, when you stop feeding a thought with your attention, it naturally fades and passes.\n\nUchiyama also warns against trying to make your mind numb like a stone or a piece of dead wood. Sitting still does not mean shutting off your senses. You still hear rain on the roof, feel the cushion beneath you, and notice the air moving in and out. The brain produces thoughts just as naturally as the stomach digests food or the sky holds passing clouds. In open first-person awareness, you practice noticing thoughts come and go without identifying with them. They appear in your head like scenery outside a moving train window. You do not jump off the train to chase the scenery, and you do not pull down the shade to hide it. You simply stay seated in your upright posture.\n\nThrough this image, Uchiyama draws a sharp line between waking up and sleeping. When you grab a thought and follow it into daydreams, regrets, or fantasies, you are asleep inside a private movie. Your eyes might be open, yet you are completely lost in your own head. When you open the hand of thought and return to your posture and breath, you wake up to reality. Zazen is the practice of waking up again and again, hundreds of times in a single sitting.\n\nIn Chapter 4, titled The World of Intensive Practice, Uchiyama describes how this simple sitting unfolds during a sesshin. ==A sesshin is an intensive, multi-day meditation retreat, and the word literally means to touch or collect the heart-mind.== At Antaiji temple, Uchiyama and his students held regular five-day sesshins every month. From before dawn until night, they spent their hours alternating between silent zazen and kinhin, which is slow walking meditation. Even meals were eaten in silence, treating each simple bite as part of the same undivided practice.\n\nUchiyama famously called Antaiji's retreats \"sesshins without toys.\" Many meditation retreats fill the schedule with dharma talks, elaborate ceremonies, chanting, or kōan study, which uses paradoxical questions to challenge the intellect. Uchiyama stripped away all of those extras. During an Antaiji sesshin, there were no lectures, no bells of achievement, and no spiritual entertainment. People simply sat, walked slowly, ate quiet meals, and sat again.\n\nRemoving all the toys forces a practitioner to face what is actually inside their own mind. Without books, conversation, or rituals to distract you, boredom and impatience quickly rise to the surface. Your knees ache, your back grows tired, and your mind complains that nothing special is happening. The ego demands a reward, a peaceful feeling, or a dramatic insight. Uchiyama teaches that this discomfort is not a mistake; it is the exact moment where real practice begins.\n\nUchiyama also contrasts sesshin with an ordinary vacation or hobby. On a vacation, we try to escape work and chase pleasant entertainment for our ego. ==In sesshin, we step away from daily busyness not to amuse ourselves, but to face life directly without distraction.== Sitting silently side by side with others in a plain hall creates a shared steadiness that needs no chatter. Even without speaking a word, everyone supports everyone else simply by keeping their own posture upright.\n\nDuring long hours of shikantaza, our usual sense of time and effort also begins to break down. In daily work, we use \"I-effort\" to push toward a future goal and watch the clock to measure our progress. In intensive practice, watching the clock and asking how many periods remain only multiplies your suffering. When you stop measuring time and drop the \"I\" who is trying to finish or achieve something, each moment stands completely on its own. You enter a reality that exists before time and personal ambition.\n\nUchiyama explains that physical pain, shifting moods, and passing ideas are all just the scenery of sesshin. You do not need to wait for a painless body or a silent mind to touch reality. When the five-day retreat ends and you return to everyday tasks, you carry that same steadiness with you. Washing dishes, walking down a street, or answering a question can be done without anxious \"I-effort.\" By holding your upright posture and opening the hand of thought through hour after hour, the wall between self and world wears thin. What remains is not a private peak experience inside your head, but ordinary life functioning cleanly right where you sit.",
+      "content": "In Chapter 3, titled The Reality of Zazen, Uchiyama moves from the meaning of sitting to the actual experience of it. Most of the time, we do not live in the physical world right in front of us. Instead, we live inside our own heads, replaying old arguments or rehearsing future worries. We mistake those mental stories for solid reality. Zazen, or seated Zen meditation, pulls us out of that dream by placing our body squarely in the present moment.\n\nUchiyama begins with clear, practical instructions for posture because body and mind are not two separate things. You sit on a firm cushion facing a plain wall, with your knees resting solidly on the mat. Facing a wall removes visual distractions without shutting out the world. You sway your torso gently left and right in smaller and smaller arcs until you settle right in the center. Your spine stays straight and upright, neither slumped forward nor stiffly arched. You tuck your chin slightly, rest your left hand on your right hand with thumbs lightly touching, and keep your eyes half-open looking downward. Keeping the eyes open prevents you from drifting into a sleepy trance. You take one or two quiet breaths, close your mouth, and breathe naturally through your nose. This posture is not a warm-up for meditation; it is the physical shape of awakening itself.\n\nOnce you sit still, your mind immediately starts producing thoughts. ==This brings us to the central metaphor that gives the book its title: opening the hand of thought.== Normally, our minds behave like a tightly clenched fist. When a memory, worry, or plan pops up, we grab onto it and squeeze. We either chase the thought and build a whole story around it, or we fight the thought and try to force our mind completely blank. Uchiyama says both reactions are forms of grasping. Unlike methods that give the mind a task, such as counting breaths, shikantaza (just sitting) asks you to drop every mental grip.\n\n==Opening the hand of thought means letting go of that tight hold.== You do not need to wrestle with your thoughts or scold yourself for thinking. Think of what happens when you hold a pebble in a closed fist and then simply open your fingers. The pebble falls away on its own without any struggle. In the same way, when you stop feeding a thought with your attention, it naturally fades and passes.\n\nUchiyama also warns against trying to make your mind numb like a stone or a piece of dead wood. Sitting still does not mean shutting off your senses. You still hear rain on the roof, feel the cushion beneath you, and notice the air moving in and out. The brain produces thoughts just as naturally as the stomach digests food or the sky holds passing clouds. In open first-person awareness, you practice noticing thoughts come and go without identifying with them. They appear in your head like scenery outside a moving train window. You do not jump off the train to chase the scenery, and you do not pull down the shade to hide it. You simply stay seated in your upright posture.\n\nThrough this image, Uchiyama draws a sharp line between waking up and sleeping. When you grab a thought and follow it into daydreams, regrets, or fantasies, you are asleep inside a private movie. Your eyes might be open, yet you are completely lost in your own head. When you open the hand of thought and return to your posture and breath, you wake up to reality. Zazen is the practice of waking up again and again, hundreds of times in a single sitting.\n\nIn Chapter 4, titled The World of Intensive Practice, Uchiyama describes how this simple sitting unfolds during a sesshin. ==A sesshin is an intensive, multi-day meditation retreat, and the word literally means to touch or collect the heart-mind.== At Antaiji temple, Uchiyama and his students held regular five-day sesshins every month. From before dawn until night, they spent their hours alternating between silent zazen and kinhin, which is slow walking meditation. Even meals were eaten in silence, treating each simple bite as part of the same undivided practice.\n\nUchiyama famously called Antaiji's retreats \"sesshins without toys.\" Many meditation retreats fill the schedule with dharma talks, elaborate ceremonies, chanting, or kōan study, which uses paradoxical questions to challenge the intellect. Uchiyama stripped away all of those extras.\n\nDuring an Antaiji sesshin, there were:\n- No lectures\n- No bells of achievement\n- No spiritual entertainment\n\nPeople simply sat, walked slowly, ate quiet meals, and sat again.\n\nRemoving all the toys forces a practitioner to face what is actually inside their own mind. Without books, conversation, or rituals to distract you, boredom and impatience quickly rise to the surface. Your knees ache, your back grows tired, and your mind complains that nothing special is happening. The ego demands a reward, a peaceful feeling, or a dramatic insight. Uchiyama teaches that this discomfort is not a mistake; it is the exact moment where real practice begins.\n\nUchiyama also contrasts sesshin with an ordinary vacation or hobby. On a vacation, we try to escape work and chase pleasant entertainment for our ego. ==In sesshin, we step away from daily busyness not to amuse ourselves, but to face life directly without distraction.== Sitting silently side by side with others in a plain hall creates a shared steadiness that needs no chatter. Even without speaking a word, everyone supports everyone else simply by keeping their own posture upright.\n\nDuring long hours of shikantaza, our usual sense of time and effort also begins to break down. In daily work, we use \"I-effort\" to push toward a future goal and watch the clock to measure our progress. In intensive practice, watching the clock and asking how many periods remain only multiplies your suffering. When you stop measuring time and drop the \"I\" who is trying to finish or achieve something, each moment stands completely on its own. You enter a reality that exists before time and personal ambition.\n\nUchiyama explains that physical pain, shifting moods, and passing ideas are all just the scenery of sesshin. You do not need to wait for a painless body or a silent mind to touch reality. When the five-day retreat ends and you return to everyday tasks, you carry that same steadiness with you. Washing dishes, walking down a street, or answering a question can be done without anxious \"I-effort.\" By holding your upright posture and opening the hand of thought through hour after hour, the wall between self and world wears thin. What remains is not a private peak experience inside your head, but ordinary life functioning cleanly right where you sit.",
       "keyTerms": [
         {
           "term": "Opening the Hand of Thought",
@@ -2159,67 +1498,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 12 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Reality of Zazen, Letting Go of Thoughts, and Sesshin",
-              "Opening the hand of thought means dropping our tight grip on passing mental stories so that upright posture and bare reality can stand on their own."
-            ],
-            [
-              "Key Term",
-              "Opening the Hand of Thought",
-              "Letting go of mental grasping by neither chasing thoughts nor fighting them, like opening a clenched fist."
-            ],
-            [
-              "Key Term",
-              "Sesshin",
-              "An intensive, multi-day Zen meditation retreat dedicated to silent sitting and mindful daily activity; literally 'touching the heart-mind.'"
-            ],
-            [
-              "Key Term",
-              "Kinhin",
-              "Slow, mindful walking meditation practiced between periods of seated zazen."
-            ],
-            [
-              "Key Term",
-              "Sesshin Without Toys",
-              "Uchiyama's approach to retreats that removes lectures, rituals, and kōan puzzles so practitioners face bare sitting."
-            ],
-            [
-              "Key Term",
-              "Kōan",
-              "A paradoxical Zen story or question used in some traditions to push the mind beyond ordinary logic."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Dhyāna and Pratyāhāra",
-              "Both Uchiyama's posture-grounded sitting and Yoga's withdrawal of attention from distractions train the mind to stop chasing every passing impulse."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Not Assenting to Impressions",
-              "Opening the hand of thought resembles the Stoic practice of noticing a mental impression without agreeing to the story it tells."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Vipassanā (Insight Mindfulness)",
-              "Both watch thoughts arise and pass without identifying with them, though shikantaza avoids labeling or analyzing each thought."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Body as the Vehicle",
-              "Like Tantra's respect for the physical body, Uchiyama treats the upright sitting posture itself as awakened reality rather than a mere tool."
-            ]
-          ]
-        },
-        {
           "title": "Opening the Hand of Thought in Zazen",
           "caption": "Tabular view of the chapter's cycle structure.",
           "headers": [
@@ -2259,8 +1537,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6633,
-      "generatedTotalChars": 11449,
+      "generatedContentChars": 6635,
+      "generatedTotalChars": 9670,
       "pctOfOriginal": 30.6,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2269,7 +1547,7 @@
       "order": 13,
       "headline": "Universal Self, Self Settling on Itself, and Middle Way",
       "sectionScope": "Opening the Hand of Thought: Ch. 5 (Zazen and the True Self) & Ch. 6 (The World of Self Unfolds)",
-      "content": "In Chapter 5 of Opening the Hand of Thought, Kōshō Uchiyama asks a simple but piercing question: what is the true self? Most people assume the self is a small, private person trapped inside a skin bag. We call that small person 'me,' and we spend all day defending it, feeding its desires, and worrying about its future. Uchiyama calls this the narrow personal self, built out of habit, memory, and comparison. Yet when we sit upright in zazen (seated meditation) and open the clenched fist of our thinking, that cramped sense of 'me' begins to loosen. ==What remains is not an empty blankness, but a vast, immediate reality that Uchiyama calls the universal self (jiko).==\n\nUchiyama often compares thoughts to natural secretions of the brain, much like saliva in the mouth or tears in the eyes. Because thoughts appear automatically, fighting them is pointless. When Eihei Dōgen trained in China under Master Tiantong Rujing, he heard Rujing call out, 'Zen is dropping off body and mind' (shinjin datsuraku). Uchiyama explains this famous phrase in plain words. Dropping off body and mind does not mean destroying your physical body or erasing your brain. It means releasing your tight grip on the idea of a separate 'me' who owns those thoughts and sensations.\n\nTo explain this shift, Uchiyama draws on his teacher Kōdō Sawaki, who summed up zazen in a bold phrase: 'self making self out of self' (jiko ga jiko o jiko suru). In ordinary life, we treat meditation as a tool. We say, 'I am sitting so that I can become calm or enlightened later.' That splits life into a doer, a method, and a future prize. Sawaki's phrase collapses that split completely. In shikantaza (just sitting), there is no separate ego using zazen to fix itself. There is only the whole of life functioning as itself right here and now.\n\n==Uchiyama adds his own phrase to guard against turning this universal self into another abstract idea: 'a self that is only self' (jiko giri no jiko).== You cannot step outside your own life to inspect it like an object on a table. Your breathing, the floor beneath your knees, the sound of rain, and the warmth of the room are not outside visitors. Together, they are the single, living reality of the self in this moment. In open first-person awareness, you notice thoughts come and go without identifying with them, and you see that the sky of awareness holds every cloud without being stained by any of them.\n\nThis direct experience connects straight to Eihei Dōgen's teaching in Bendōwa (Talk on Practicing the Way) on jijuyū zanmai, often translated as the samādhi of self-fulfilling activity. Samādhi means a state of settled, undivided presence. In Dōgen's view, jijuyū zanmai is not a trance where you shut out the world. It is the natural joy of the self freely receiving and using its own true life. Every blade of grass, every sound, and every breath participates in this single activity. When you sit without chasing personal gain, you do not earn awakening; you step directly into this shared activity of the reality of life.\n\nUchiyama also echoes Dōgen's famous lines from Genjōkōan (Actualizing the Fundamental Point): 'To study the Buddha way is to study the self. To study the self is to forget the self.' Forgetting the self does not mean erasing your memory or becoming numb. It means dropping the habit of filtering every sight and sound through 'What does this do for me?' When that self-centered filter drops away, the ten thousand things—every person, tree, and passing moment—step forward and confirm you. Life stops feeling like a battle between an inside 'me' and a hostile outside world.\n\nIn Chapter 6, 'The World of Self Unfolds,' Uchiyama turns from the cushion to the wider trouble of modern human life. He observes that people today enjoy more material comfort and speed than any generation in history, yet feel deeply restless. Why does progress never satisfy us? Uchiyama compares the greedy ego to a person carrying a bottomless 'bag of desires.' Every time we invent a new comfort or achieve a new goal, we reach back into that bag and pull out a fresh dissatisfaction. Because the ego defines itself by what it lacks, it can never rest in what it already has.\n\nClassical Buddhist commentators and modern teachers alike point out that chasing desires always breeds two opposite traps. One trap is indulgence, where we run after every pleasant thought, object, or status symbol to fill the void. The other trap is harsh rejection, where we fight our own minds, hate our weaknesses, and try to force ourselves into artificial purity. Both traps keep the small ego in charge, because both are forms of grasping. Whether you cling to a good feeling or push away a bad one, your fist is still clenched tight.\n\n==Against this restless cycle, Uchiyama introduces the principle of 'self settling on itself' (jiko ga jiko ni ochitsuku).== A restless ego tries to lean on money, praise, beliefs, or even spiritual experiences for support. When those props wobble, panic follows. The personal ego also lives by constant comparison, measuring whether it is richer, smarter, or more spiritual than someone else. That habit of comparing keeps the mind anxious and divided. In zazen, you stop leaning on outside props and stop measuring yourself against others. You sit straight, breathe out, and let the self settle onto its own ground. Because that ground is the universal self—interdependent with the whole cosmos—it cannot be shaken by gain or loss.\n\nWhen the self settles on its own ground, comparison loses its grip. A pine tree does not envy a bamboo stalk, and a mountain does not compete with a river. Each thing functions fully as itself within the whole web of existence. In the same way, when you stop trying to borrow worth from outside labels, your own life stands firm right where you are. You no longer need to prove that you matter, because your existence is already woven into everything around you.\n\nThis settling reveals what Uchiyama calls the Middle Way (chūdō), a core teaching running back to the Buddha's earliest sermons and deepened by Nāgārjuna and Dōgen. The Middle Way is not a lukewarm compromise halfway between two opinions. It is stepping completely free from the tug-of-war between 'I like this' and 'I hate that.' When a painful knee or an anxious thought arises during sitting, you neither obey the urge to flee nor wage war against the discomfort. You open the hand of thought and let reality unfold as it is, neither indulging nor suppressing.\n\n==When the small self settles on itself in this Middle Way, the world of self unfolds naturally.== Delusion is nothing more than insisting that our private thoughts are the whole truth. Zazen is the quiet act of putting down those private demands so that life's real interdependence shines through. Nothing magical needs to be added from outside. When you stop squeezing the moment to fit your preferences, each breath, sound, and step stands complete on its own, and ordinary life becomes the living field of awakening.",
+      "content": "In Chapter 5 of Opening the Hand of Thought, Kōshō Uchiyama asks a simple but piercing question: what is the true self? Most people assume the self is a small, private person trapped inside a skin bag. We call that small person 'me,' and we spend all day defending it, feeding its desires, and worrying about its future. Uchiyama calls this the narrow personal self, built out of habit, memory, and comparison. Yet when we sit upright in zazen (seated meditation) and open the clenched fist of our thinking, that cramped sense of 'me' begins to loosen. ==What remains is not an empty blankness, but a vast, immediate reality that Uchiyama calls the universal self (jiko).==\n\nUchiyama often compares thoughts to natural secretions of the brain, much like saliva in the mouth or tears in the eyes. Because thoughts appear automatically, fighting them is pointless. When Eihei Dōgen trained in China under Master Tiantong Rujing, he heard Rujing call out, 'Zen is dropping off body and mind' (shinjin datsuraku). Uchiyama explains this famous phrase in plain words. Dropping off body and mind does not mean destroying your physical body or erasing your brain. It means releasing your tight grip on the idea of a separate 'me' who owns those thoughts and sensations.\n\nTo explain this shift, Uchiyama draws on his teacher Kōdō Sawaki, who summed up zazen in a bold phrase: 'self making self out of self' (jiko ga jiko o jiko suru). In ordinary life, we treat meditation as a tool.\n\nWe say, 'I am sitting so that I can become calm or enlightened later.' That splits life into:\n- A doer\n- A method\n- A future prize\n\nSawaki's phrase collapses that split completely. In shikantaza (just sitting), there is no separate ego using zazen to fix itself. There is only the whole of life functioning as itself right here and now.\n\n==Uchiyama adds his own phrase to guard against turning this universal self into another abstract idea: 'a self that is only self' (jiko giri no jiko).== You cannot step outside your own life to inspect it like an object on a table. Your breathing, the floor beneath your knees, the sound of rain, and the warmth of the room are not outside visitors. Together, they are the single, living reality of the self in this moment. In open first-person awareness, you notice thoughts come and go without identifying with them, and you see that the sky of awareness holds every cloud without being stained by any of them.\n\nThis direct experience connects straight to Eihei Dōgen's teaching in Bendōwa (Talk on Practicing the Way) on jijuyū zanmai, often translated as the samādhi of self-fulfilling activity. Samādhi means a state of settled, undivided presence. In Dōgen's view, jijuyū zanmai is not a trance where you shut out the world. It is the natural joy of the self freely receiving and using its own true life. Every blade of grass, every sound, and every breath participates in this single activity. When you sit without chasing personal gain, you do not earn awakening; you step directly into this shared activity of the reality of life.\n\nUchiyama also echoes Dōgen's famous lines from Genjōkōan (Actualizing the Fundamental Point): 'To study the Buddha way is to study the self. To study the self is to forget the self.' Forgetting the self does not mean erasing your memory or becoming numb.\n\nIt means dropping the habit of filtering every sight and sound through:\n- 'What does this do for me?' When that self-centered filter drops away\n- The ten thousand things—every person\n- Tree\n- Passing moment—step forward and confirm you\n\nLife stops feeling like a battle between an inside 'me' and a hostile outside world.\n\nIn Chapter 6, 'The World of Self Unfolds,' Uchiyama turns from the cushion to the wider trouble of modern human life. He observes that people today enjoy more material comfort and speed than any generation in history, yet feel deeply restless. Why does progress never satisfy us? Uchiyama compares the greedy ego to a person carrying a bottomless 'bag of desires.' Every time we invent a new comfort or achieve a new goal, we reach back into that bag and pull out a fresh dissatisfaction. Because the ego defines itself by what it lacks, it can never rest in what it already has.\n\nClassical Buddhist commentators and modern teachers alike point out that chasing desires always breeds two opposite traps. One trap is indulgence, where we run after every pleasant thought, object, or status symbol to fill the void. The other trap is harsh rejection, where we fight our own minds, hate our weaknesses, and try to force ourselves into artificial purity. Both traps keep the small ego in charge, because both are forms of grasping. Whether you cling to a good feeling or push away a bad one, your fist is still clenched tight.\n\n==Against this restless cycle, Uchiyama introduces the principle of 'self settling on itself' (jiko ga jiko ni ochitsuku).== A restless ego tries to lean on money, praise, beliefs, or even spiritual experiences for support. When those props wobble, panic follows. The personal ego also lives by constant comparison, measuring whether it is richer, smarter, or more spiritual than someone else. That habit of comparing keeps the mind anxious and divided. In zazen, you stop leaning on outside props and stop measuring yourself against others. You sit straight, breathe out, and let the self settle onto its own ground. Because that ground is the universal self—interdependent with the whole cosmos—it cannot be shaken by gain or loss.\n\nWhen the self settles on its own ground, comparison loses its grip. A pine tree does not envy a bamboo stalk, and a mountain does not compete with a river. Each thing functions fully as itself within the whole web of existence. In the same way, when you stop trying to borrow worth from outside labels, your own life stands firm right where you are. You no longer need to prove that you matter, because your existence is already woven into everything around you.\n\nThis settling reveals what Uchiyama calls the Middle Way (chūdō), a core teaching running back to the Buddha's earliest sermons and deepened by Nāgārjuna and Dōgen. The Middle Way is not a lukewarm compromise halfway between two opinions. It is stepping completely free from the tug-of-war between 'I like this' and 'I hate that.' When a painful knee or an anxious thought arises during sitting, you neither obey the urge to flee nor wage war against the discomfort. You open the hand of thought and let reality unfold as it is, neither indulging nor suppressing.\n\n==When the small self settles on itself in this Middle Way, the world of self unfolds naturally.== Delusion is nothing more than insisting that our private thoughts are the whole truth. Zazen is the quiet act of putting down those private demands so that life's real interdependence shines through. Nothing magical needs to be added from outside. When you stop squeezing the moment to fit your preferences, each breath, sound, and step stands complete on its own, and ordinary life becomes the living field of awakening.",
       "keyTerms": [
         {
           "term": "Universal Self (Jiko)",
@@ -2341,67 +1619,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 13 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Universal Self, Self Settling on Itself, and Middle Way",
-              "When we stop chasing desires and drop the narrow ego by opening the hand of thought, the universal self settles peacefully onto itself in the Middle Way of this present moment."
-            ],
-            [
-              "Key Term",
-              "Universal Self (Jiko)",
-              "The all-inclusive reality of life beyond the narrow, anxious ego, where body, breath, and surroundings function together without separation."
-            ],
-            [
-              "Key Term",
-              "Jijuyū Zanmai",
-              "Dōgen's term for the samādhi of self-fulfilling activity, in which practice and awakening are already one rather than a means to a future goal."
-            ],
-            [
-              "Key Term",
-              "Jiko ga Jiko o Jiko Suru",
-              "Kōdō Sawaki's phrase meaning 'self makes self out of self,' showing that in just sitting there is no separate ego using meditation as a tool."
-            ],
-            [
-              "Key Term",
-              "Self Settling on Itself",
-              "Uchiyama's description of dropping external props and ego-driven striving so the universal self rests naturally on its own unshakeable ground."
-            ],
-            [
-              "Key Term",
-              "Middle Way (Chūdō)",
-              "Freedom from both chasing pleasant desires and fighting unpleasant experiences, meeting each moment openly without grasping or rejection."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Anattā (Non-Self) and Nāgārjuna's Middle Way",
-              "Both early Buddhism and Madhyamaka dismantle the illusion of an isolated, permanent ego; Uchiyama translates this insight into lived posture by showing how opening the hand of thought lets the universal self settle without extremes."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Oikeiōsis (Expanding Circle of Concern) and Sympatheia",
-              "Stoicism teaches that a wise person recognizes their kinship with the whole rational cosmos and stops chasing external luxuries, though Stoics use active rational judgment while Zen drops conceptual judging altogether."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (Universal Throb) and Non-Dual Reality",
-              "Both traditions see the entire world of sights and sounds as one living, undivided reality rather than a dead illusion; Kashmir Shaivism names this playful Consciousness (Śiva), while Zen speaks of universal self and emptiness without a creator."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Abhiniveśa (Clinging) and Vairāgya (Non-Attachment)",
-              "Pātañjala Yoga also diagnoses restless suffering as clinging to a false identity and prescribes steady non-attachment, though classical Yoga aims to separate pure awareness (puruṣa) from nature while Dōgen unites self and world."
-            ]
-          ]
-        },
-        {
           "title": "Personal Ego vs. Universal Self Settling on Itself",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -2430,8 +1647,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 7039,
-      "generatedTotalChars": 12774,
+      "generatedContentChars": 7044,
+      "generatedTotalChars": 10282,
       "pctOfOriginal": 32.5,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2440,7 +1657,7 @@
       "order": 14,
       "headline": "Living Wide Awake, Vow, Repentance, and Magnanimous Mind",
       "sectionScope": "Opening the Hand of Thought: Ch. 7 (Living Wide Awake)",
-      "content": "In Chapter 7 of Opening the Hand of Thought, 'Living Wide Awake,' Kōshō Uchiyama asks how zazen (seated meditation) shapes ordinary life once we stand up from the cushion. If sitting only makes you calm inside a quiet room, then it is just another private hobby. Real zazen must wake up the way you walk, cook, speak, and meet trouble. Most people drift through the day half asleep, pushed around by old habits, social fears, and restless cravings. Living wide awake means bringing the same open, upright presence of shikantaza (just sitting) into every task right in front of you.\n\nUchiyama warns against a common mistake: turning Zen into cold detachment or passive floating. Some people think that if they let go of thoughts on the cushion, they should care about nothing off the cushion. Uchiyama shows that true awakening creates the exact opposite—deep care and clear direction. To explain how a practitioner stays grounded without becoming arrogant or lazy, he pairs two essential attitudes: vow (seigan or dōshin) and repentance (sange). Together, vow and repentance form the living backbone of daily Zen practice.\n\nVow is the forward-looking energy of the universal self. In everyday life, a goal is something the small ego chases for personal profit, like fame, comfort, or praise. A Bodhisattva vow is completely different. It is not a bargain with the universe, nor is it a wish to make yourself look noble. Vow is the natural commitment to live for the whole of life, taking care of whatever person, chore, or difficulty you meet as your own true self. Vow gives you steady courage when work feels heavy or when results do not go your way.\n\nYet vow alone can easily harden into spiritual pride. When people try hard to be good, they start judging others and congratulating themselves. That is where repentance comes in. In Uchiyama's teaching, repentance (sange) does not mean drowning in guilt, self-hatred, or theatrical shame. Instead, it means honestly seeing how small, stubborn, and habit-bound our personal ego still is when measured against the vast universal self. Repentance melts human arrogance. It reminds you that no matter how long you have practiced, you still stumble, and you must begin fresh in this very moment.\n\nUchiyama compares vow and repentance to two wings of a bird or two wheels of a cart. Without vow, repentance turns into weak self-pity that gives up on life. Without repentance, vow turns into rigid pride that looks down on others. He also links both to karma, meaning the deep habits shaped by our past actions, family, and society. Repentance means seeing those inherited habits clearly without blaming other people or sinking into despair. Vow means choosing to orient your life toward truth anyway, even while knowing you are imperfect. In open first-person awareness, you notice ego-driven reactions arise without pretending they are not there, and you quietly return to your vow to meet the moment honestly.\n\nTo show what this awake attitude looks like in action, Uchiyama turns to Eihei Dōgen's famous instruction manual for monastery cooks, Tenzo Kyōkun (Instructions for the Cook). ==In that text, Dōgen teaches that anyone caring for daily life must cultivate three minds: joyful mind (kishin), parental mind (rōshin), and magnanimous mind (daishin).== Uchiyama focuses deeply on these three minds because they translate high philosophy into kitchen-level reality. Washing rice, cleaning a floor, or answering a difficult person is not an interruption to practice; it is practice itself.\n\nJoyful mind (kishin) does not mean forcing a fake smile when things go wrong. It is quiet gratitude for the chance to be alive and to serve the Dharma right where you stand, even with simple tools or tired hands. ==Parental mind (rōshin) means caring for every task, object, and living being with the patient tenderness a loving parent shows a small child.== You do not throw a pot around because it is cheap, nor do you brush off a neighbor because they are inconvenient.\n\nMagnanimous mind (daishin) is the widest of the three, like a great mountain or a vast ocean that never plays favorites. Normally, our narrow ego splits the world into two piles: 'things I like' and 'things I hate.' We welcome sunny days and kind words, while we grumble at rain, delays, and sharp criticism. ==Magnanimous mind drops that picky habit of sorting life into good and bad scraps.== It receives every circumstance—pleasant or painful, smooth or chaotic—equally as the raw material of your own life.\n\nDōgen illustrates this in Tenzo Kyōkun by telling the story of an elderly chief cook he met in China who was drying mushrooms in the scorching midday sun. When young Dōgen asked why the old monk did not let a helper do such hot work, the cook replied, 'Others are not me.' Uchiyama highlights this exchange because it reveals what living wide awake truly means. When you live from the universal self, you do not push hard or messy duties onto someone else while saving the easy moments for yourself. Whatever sits in front of you right now is yours to care for completely.\n\nUchiyama also connects living wide awake to the simple Zen teaching of 'just doing' (shikan)—doing one thing thoroughly when it is time to do it. When you eat, just eat; when you walk, just walk; when you listen, just listen. You do not split your attention in half by wishing you were somewhere else or rehearsing old arguments in your head. By bringing wholehearted attention to ordinary actions, you stop wasting your life in daydreams about a better future.\n\nThis wholeheartedness frees us from what Zen teachers call calculating mind (hakarai)—always asking, 'What will I get back from this?' When you act out of calculation, even good deeds feel heavy because you keep score of praise and results. When you act from magnanimous mind, you pour your full energy into the work itself. You serve the meal, sweep the path, or listen to a friend without demanding a reward. The outcome belongs to the whole universe, while your job is simply to act cleanly right now.\n\n==In the end, living wide awake does not mean achieving a permanent state of bliss where nothing ever hurts or annoys you.== Deluded thoughts, anger, and fatigue will still knock on the door. The difference is that you no longer obey them blindly. Anchored by vow, humbled by repentance, and widened by magnanimous, joyful, and parental mind, you meet each passing hour with open hands. Every ordinary chore becomes a direct expression of awakening, and the whole world becomes your practice hall.",
+      "content": "In Chapter 7 of Opening the Hand of Thought, 'Living Wide Awake,' Kōshō Uchiyama asks how zazen (seated meditation) shapes ordinary life once we stand up from the cushion. If sitting only makes you calm inside a quiet room, then it is just another private hobby. Real zazen must wake up the way you walk, cook, speak, and meet trouble.\n\nMost people drift through:\n- The day half asleep\n- Pushed around by old habits\n- Social fears\n- Restless cravings\n\nLiving wide awake means bringing the same open, upright presence of shikantaza (just sitting) into every task right in front of you.\n\nUchiyama warns against a common mistake: turning Zen into cold detachment or passive floating. Some people think that if they let go of thoughts on the cushion, they should care about nothing off the cushion. Uchiyama shows that true awakening creates the exact opposite—deep care and clear direction. To explain how a practitioner stays grounded without becoming arrogant or lazy, he pairs two essential attitudes: vow (seigan or dōshin) and repentance (sange). Together, vow and repentance form the living backbone of daily Zen practice.\n\nVow is the forward-looking energy of the universal self. In everyday life, a goal is something the small ego chases for personal profit, like fame, comfort, or praise. A Bodhisattva vow is completely different. It is not a bargain with the universe, nor is it a wish to make yourself look noble. Vow is the natural commitment to live for the whole of life, taking care of whatever person, chore, or difficulty you meet as your own true self. Vow gives you steady courage when work feels heavy or when results do not go your way.\n\nYet vow alone can easily harden into spiritual pride. When people try hard to be good, they start judging others and congratulating themselves. That is where repentance comes in. In Uchiyama's teaching, repentance (sange) does not mean drowning in guilt, self-hatred, or theatrical shame. Instead, it means honestly seeing how small, stubborn, and habit-bound our personal ego still is when measured against the vast universal self. Repentance melts human arrogance. It reminds you that no matter how long you have practiced, you still stumble, and you must begin fresh in this very moment.\n\nUchiyama compares vow and repentance to two wings of a bird or two wheels of a cart. Without vow, repentance turns into weak self-pity that gives up on life. Without repentance, vow turns into rigid pride that looks down on others. He also links both to karma, meaning the deep habits shaped by our past actions, family, and society. Repentance means seeing those inherited habits clearly without blaming other people or sinking into despair. Vow means choosing to orient your life toward truth anyway, even while knowing you are imperfect. In open first-person awareness, you notice ego-driven reactions arise without pretending they are not there, and you quietly return to your vow to meet the moment honestly.\n\nTo show what this awake attitude looks like in action, Uchiyama turns to Eihei Dōgen's famous instruction manual for monastery cooks, Tenzo Kyōkun (Instructions for the Cook). ==In that text, Dōgen teaches that anyone caring for daily life must cultivate three minds: joyful mind (kishin), parental mind (rōshin), and magnanimous mind (daishin).== Uchiyama focuses deeply on these three minds because they translate high philosophy into kitchen-level reality. Washing rice, cleaning a floor, or answering a difficult person is not an interruption to practice; it is practice itself.\n\nJoyful mind (kishin) does not mean forcing a fake smile when things go wrong. It is quiet gratitude for the chance to be alive and to serve the Dharma right where you stand, even with simple tools or tired hands. ==Parental mind (rōshin) means caring for every task, object, and living being with the patient tenderness a loving parent shows a small child.== You do not throw a pot around because it is cheap, nor do you brush off a neighbor because they are inconvenient.\n\nMagnanimous mind (daishin) is the widest of the three, like a great mountain or a vast ocean that never plays favorites. Normally, our narrow ego splits the world into two piles: 'things I like' and 'things I hate.' We welcome sunny days and kind words, while we grumble at rain, delays, and sharp criticism. ==Magnanimous mind drops that picky habit of sorting life into good and bad scraps.== It receives every circumstance—pleasant or painful, smooth or chaotic—equally as the raw material of your own life.\n\nDōgen illustrates this in Tenzo Kyōkun by telling the story of an elderly chief cook he met in China who was drying mushrooms in the scorching midday sun. When young Dōgen asked why the old monk did not let a helper do such hot work, the cook replied, 'Others are not me.' Uchiyama highlights this exchange because it reveals what living wide awake truly means. When you live from the universal self, you do not push hard or messy duties onto someone else while saving the easy moments for yourself. Whatever sits in front of you right now is yours to care for completely.\n\nUchiyama also connects living wide awake to the simple Zen teaching of 'just doing' (shikan)—doing one thing thoroughly when it is time to do it. When you eat, just eat; when you walk, just walk; when you listen, just listen. You do not split your attention in half by wishing you were somewhere else or rehearsing old arguments in your head. By bringing wholehearted attention to ordinary actions, you stop wasting your life in daydreams about a better future.\n\nThis wholeheartedness frees us from what Zen teachers call calculating mind (hakarai)—always asking, 'What will I get back from this?' When you act out of calculation, even good deeds feel heavy because you keep score of praise and results. When you act from magnanimous mind, you pour your full energy into the work itself. You serve the meal, sweep the path, or listen to a friend without demanding a reward. The outcome belongs to the whole universe, while your job is simply to act cleanly right now.\n\n==In the end, living wide awake does not mean achieving a permanent state of bliss where nothing ever hurts or annoys you.== Deluded thoughts, anger, and fatigue will still knock on the door. The difference is that you no longer obey them blindly. Anchored by vow, humbled by repentance, and widened by magnanimous, joyful, and parental mind, you meet each passing hour with open hands. Every ordinary chore becomes a direct expression of awakening, and the whole world becomes your practice hall.",
       "keyTerms": [
         {
           "term": "Vow (Seigan / Dōshin)",
@@ -2510,67 +1727,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 14 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Living Wide Awake, Vow, Repentance, and Magnanimous Mind",
-              "Living wide awake means carrying zazen off the cushion through humble repentance, courageous vow, and a magnanimous, joyful, and parental mind that cares for every ordinary moment as your own life."
-            ],
-            [
-              "Key Term",
-              "Vow (Seigan / Dōshin)",
-              "A selfless commitment to live for the whole of existence and care for whatever you encounter as your own true life, giving courage without ego-driven goals."
-            ],
-            [
-              "Key Term",
-              "Repentance (Sange)",
-              "Honest recognition of how limited and habit-bound the personal ego remains compared to the universal self, dissolving arrogance without falling into guilt."
-            ],
-            [
-              "Key Term",
-              "Magnanimous Mind (Daishin)",
-              "A vast, ocean-like attitude from Dōgen's Tenzo Kyōkun that meets every situation openly without sorting experience into 'I like' and 'I hate.'"
-            ],
-            [
-              "Key Term",
-              "Parental Mind (Rōshin)",
-              "The patient, protective care shown toward every task, object, and person, treating ordinary things with the tenderness of a loving parent."
-            ],
-            [
-              "Key Term",
-              "Joyful Mind (Kishin)",
-              "Quiet, steady gratitude for the opportunity to practice and serve life right where you are, regardless of outer comfort."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Bodhicitta (Awakened Heart) and Pāramitās (Perfections)",
-              "Uchiyama's pairing of vow and magnanimous mind directly reflects Mahāyāna Bodhisattva training, turning seated insight into patient, generous service for all beings."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Amor Fati (Loving What Happens) and Duty to the Whole",
-              "Marcus Aurelius similarly urges welcoming whatever fate brings without complaining and doing one's human duty with care; Zen grounds this acceptance in dropping the judging ego rather than relying on rational willpower."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Sacredness of Ordinary Action",
-              "Both Tantric paths and Dōgen's Tenzo Kyōkun refuse to separate spiritual life from everyday work, though Tantra uses ritualized deity-view while Zen uses plain, unadorned attentiveness to chopping vegetables or drying mushrooms."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Īśvara-praṇidhāna (Surrender) and Karma Yoga",
-              "Karma Yoga and Īśvara-praṇidhāna teach acting wholeheartedly without clinging to personal reward, paralleling Uchiyama's view of vow and 'just doing' without chasing ego-profit."
-            ]
-          ]
-        },
-        {
           "title": "How Living Wide Awake Unfolds in Daily Life",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -2604,8 +1760,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6571,
-      "generatedTotalChars": 11672,
+      "generatedContentChars": 6574,
+      "generatedTotalChars": 9297,
       "pctOfOriginal": 30.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2614,7 +1770,7 @@
       "order": 15,
       "headline": "Seven Points of Practice and Classical Commentarial Lineage",
       "sectionScope": "Opening the Hand of Thought: Ch. 8 (The Wayseeker) & Classical Commentators (Senne/Kyōgō, Menzan Zuihō, Nishiari Bokusan)",
-      "content": "In Chapter 8 of Opening the Hand of Thought, titled The Wayseeker (Gudō), Kōshō Uchiyama gathers his lifelong teaching into a final farewell talk. He gave this address in February 1975 when retiring as abbot of Antaiji monastery in Japan. ==Rather than offering grand metaphysical claims, Uchiyama speaks directly to sincere practitioners about how to live and sit after he steps down.== He begins by defending a small, practical choice at the monastery: placing an electric fan right above the Buddha statue in the meditation hall so people sitting in summer heat could stay cool. Some visitors complained that putting a fan above a sacred image was disrespectful. Uchiyama replies that wooden statues do not suffer from heat, while living people sitting in zazen (seated meditation) do. A true wayseeker does not worship empty forms or religious rules at the expense of real human practice. Respect belongs to the living Dharma unfolding right here and now.\n\nTo guide students forward, Uchiyama lays out his famous Seven Points of Practice. The first point states: study and practice the Buddha-dharma only for the sake of the Buddha-dharma, not for human emotions and worldly ideas. Most people approach meditation hoping to feel calmer, earn praise, or fix a broken self-image. Uchiyama warns that using practice as a tool for ego comfort turns the Dharma into a mere hobby. The second point declares that zazen is the most venerable and only true teacher. Charismatic masters, books, and rituals can point the way, yet none of them can sit for you. When you sit upright in shikantaza (just sitting) with open first-person awareness, the posture itself teaches what no words can explain.\n\nThe third point brings sitting straight into daily life. Zazen must work concretely through two practices—vow and repentance—and three minds: magnanimous mind (daishin, a wide heart that includes everything), nurturing mind (rōshin, caring like a parent), and joyful mind (kishin, gladness in serving). Here Uchiyama quotes his own teacher, Kōdō Sawaki: gaining is delusion, losing is enlightenment. In ordinary life, we measure worth by what we collect, whether money, status, or special spiritual experiences. In zazen, we practice opening the hand of thought so nothing sticks. Noticing thoughts come and go without identifying with them lets the small, grasping ego fall away. What remains when you stop trying to gain is enlightenment itself.\n\nThe remaining four points map out the steadiness needed over a whole lifetime. Point four urges practitioners to live by vow (seigan) and root it deeply, rather than drifting wherever passing moods or outside pressures blow. Point five reminds each person that progress and backsliding are their responsibility alone. Blaming a bad teacher, noisy neighbors, or busy schedules only hides from the work right in front of you. Point six cuts through impatience: sit silently for ten years, then ten more years, and then another ten years. Awakening is not a weekend trophy; it matures slowly like a tree growing in all seasons. Point seven turns inward steadiness outward: cooperate with one another to build a place where sincere practitioners can sit without trouble.\n\nUchiyama's direct, plain-spoken style did not appear out of thin air. It stands at the end of a seven-hundred-year line of commentators who fought to keep Eihei Dōgen's Shōbōgenzō alive and readable. Dōgen wrote in an inventive thirteenth-century Japanese packed with Chinese Chan wordplay and bold twists of grammar. Without careful guides, later monks could easily misread his essays as either dry puzzles or excuses for lazy sitting. ==Across the centuries, three major waves of commentators—Senne and Kyōgō, Menzan Zuihō, and Nishiari Bokusan—shaped how Sōtō Zen understands Dōgen's words.==\n\nThe earliest commentators were Senne and his student Kyōgō in the thirteenth and fourteenth centuries. Senne was one of Dōgen's direct disciples and had trained in the Tendai school before joining Dōgen. Together, Senne's lecture notes and Kyōgō's explanations formed the Shōbōgenzō Kikigakishō, often called the Goshō. Because they stood close to Dōgen's own voice, their notes give priceless clues to his strange phrasing. For example, in Genjōkōan (Actualizing the Fundamental Point), they explain the word kōan not as a clever riddle, but through old Chinese public law—meaning a universal standard that applies equally to every person and thing. Yet Senne's Tendai background also caused tension. He often read Dōgen alongside Tendai hongaku (original enlightenment), the idea that all beings are already awakened from the start. Later readers worried this could make rigorous sitting look optional, even though Dōgen himself insisted on shushō ittō (the oneness of practice and awakening).\n\nFor several centuries after Senne and Kyōgō, many fascicles of the Shōbōgenzō were locked inside temple vaults as secret treasures. During the Edo period, the great reformer Menzan Zuihō (1683–1769) spent his life hunting down scattered manuscripts, comparing copies, and publishing clean editions. Menzan standardized Sōtō monastic training and defended the early Goshō notes against rival Edo teachers such as Tenkei Denson. Tenkei dismissed Senne and Kyōgō and even rewrote parts of Dōgen's grammar to fit standard Zen slogans. Menzan strongly opposed this. He argued that bending Dōgen's exact words to sound smoother destroys the sharp edge of his teaching. Thanks to Menzan's patient scholarship, the Shōbōgenzō became an open, reliable text rather than a hidden relic.\n\nIn the Meiji era, Nishiari Bokusan (1821–1910), abbot of Sōjiji, carried Menzan's textual revival into living oral teaching. Nishiari's famous lectures, collected as the Shōbōgenzō Keiteki (The Opening Way to the Shōbōgenzō), taught modern monks how to read Dōgen's philosophy through real-life sitting. He pushed back against treating the Shōbōgenzō as abstract book learning. Instead, Nishiari showed that every line points back to body, breath, and shushō ittō in the present moment. His own students—including Oka Sōtan, the first abbot of Antaiji—passed this down-to-earth approach straight to Kōdō Sawaki and then to Kōshō Uchiyama.\n\nSeeing Uchiyama's Chapter 8 alongside Senne, Kyōgō, Menzan, and Nishiari reveals one continuous thread. From early medieval notes to Edo text-saving and Meiji lectures, every true commentator refused to let Zen shrink into either secret formulas or selfish self-improvement. Each generation stripped away dead formality—whether rewriting Dōgen's grammar or worrying about an electric fan above a statue—to point back to the same simple act. ==Sit upright on the cushion, open the hand of thought, take responsibility for your own steps, and let this very moment live cleanly without chasing a prize.==",
+      "content": "In Chapter 8 of Opening the Hand of Thought, titled The Wayseeker (Gudō), Kōshō Uchiyama gathers his lifelong teaching into a final farewell talk. He gave this address in February 1975 when retiring as abbot of Antaiji monastery in Japan. ==Rather than offering grand metaphysical claims, Uchiyama speaks directly to sincere practitioners about how to live and sit after he steps down.== He begins by defending a small, practical choice at the monastery: placing an electric fan right above the Buddha statue in the meditation hall so people sitting in summer heat could stay cool. Some visitors complained that putting a fan above a sacred image was disrespectful. Uchiyama replies that wooden statues do not suffer from heat, while living people sitting in zazen (seated meditation) do. A true wayseeker does not worship empty forms or religious rules at the expense of real human practice. Respect belongs to the living Dharma unfolding right here and now.\n\nTo guide students forward, Uchiyama lays out his famous Seven Points of Practice. The first point states: study and practice the Buddha-dharma only for the sake of the Buddha-dharma, not for human emotions and worldly ideas. Most people approach meditation hoping to feel calmer, earn praise, or fix a broken self-image. Uchiyama warns that using practice as a tool for ego comfort turns the Dharma into a mere hobby. The second point declares that zazen is the most venerable and only true teacher. Charismatic masters, books, and rituals can point the way, yet none of them can sit for you. When you sit upright in shikantaza (just sitting) with open first-person awareness, the posture itself teaches what no words can explain.\n\nThe third point brings sitting straight into daily life.\n\nZazen must work concretely through two practices—vow and repentance—and three minds:\n- Magnanimous mind (daishin, a wide heart that includes everything)\n- Nurturing mind (rōshin, caring like a parent)\n- Joyful mind (kishin, gladness in serving)\n\nHere Uchiyama quotes his own teacher, Kōdō Sawaki: gaining is delusion, losing is enlightenment. In ordinary life, we measure worth by what we collect, whether money, status, or special spiritual experiences. In zazen, we practice opening the hand of thought so nothing sticks. Noticing thoughts come and go without identifying with them lets the small, grasping ego fall away. What remains when you stop trying to gain is enlightenment itself.\n\nThe remaining four points map out the steadiness needed over a whole lifetime. Point four urges practitioners to live by vow (seigan) and root it deeply, rather than drifting wherever passing moods or outside pressures blow. Point five reminds each person that progress and backsliding are their responsibility alone. Blaming a bad teacher, noisy neighbors, or busy schedules only hides from the work right in front of you. Point six cuts through impatience: sit silently for ten years, then ten more years, and then another ten years. Awakening is not a weekend trophy; it matures slowly like a tree growing in all seasons. Point seven turns inward steadiness outward: cooperate with one another to build a place where sincere practitioners can sit without trouble.\n\nUchiyama's direct, plain-spoken style did not appear out of thin air. It stands at the end of a seven-hundred-year line of commentators who fought to keep Eihei Dōgen's Shōbōgenzō alive and readable. Dōgen wrote in an inventive thirteenth-century Japanese packed with Chinese Chan wordplay and bold twists of grammar. Without careful guides, later monks could easily misread his essays as either dry puzzles or excuses for lazy sitting. ==Across the centuries, three major waves of commentators—Senne and Kyōgō, Menzan Zuihō, and Nishiari Bokusan—shaped how Sōtō Zen understands Dōgen's words.==\n\nThe earliest commentators were Senne and his student Kyōgō in the thirteenth and fourteenth centuries. Senne was one of Dōgen's direct disciples and had trained in the Tendai school before joining Dōgen. Together, Senne's lecture notes and Kyōgō's explanations formed the Shōbōgenzō Kikigakishō, often called the Goshō. Because they stood close to Dōgen's own voice, their notes give priceless clues to his strange phrasing. For example, in Genjōkōan (Actualizing the Fundamental Point), they explain the word kōan not as a clever riddle, but through old Chinese public law—meaning a universal standard that applies equally to every person and thing. Yet Senne's Tendai background also caused tension. He often read Dōgen alongside Tendai hongaku (original enlightenment), the idea that all beings are already awakened from the start. Later readers worried this could make rigorous sitting look optional, even though Dōgen himself insisted on shushō ittō (the oneness of practice and awakening).\n\nFor several centuries after Senne and Kyōgō, many fascicles of the Shōbōgenzō were locked inside temple vaults as secret treasures. During the Edo period, the great reformer Menzan Zuihō (1683–1769) spent his life hunting down scattered manuscripts, comparing copies, and publishing clean editions. Menzan standardized Sōtō monastic training and defended the early Goshō notes against rival Edo teachers such as Tenkei Denson. Tenkei dismissed Senne and Kyōgō and even rewrote parts of Dōgen's grammar to fit standard Zen slogans. Menzan strongly opposed this. He argued that bending Dōgen's exact words to sound smoother destroys the sharp edge of his teaching. Thanks to Menzan's patient scholarship, the Shōbōgenzō became an open, reliable text rather than a hidden relic.\n\nIn the Meiji era, Nishiari Bokusan (1821–1910), abbot of Sōjiji, carried Menzan's textual revival into living oral teaching. Nishiari's famous lectures, collected as the Shōbōgenzō Keiteki (The Opening Way to the Shōbōgenzō), taught modern monks how to read Dōgen's philosophy through real-life sitting. He pushed back against treating the Shōbōgenzō as abstract book learning. Instead, Nishiari showed that every line points back to body, breath, and shushō ittō in the present moment. His own students—including Oka Sōtan, the first abbot of Antaiji—passed this down-to-earth approach straight to Kōdō Sawaki and then to Kōshō Uchiyama.\n\nSeeing Uchiyama's Chapter 8 alongside Senne, Kyōgō, Menzan, and Nishiari reveals one continuous thread. From early medieval notes to Edo text-saving and Meiji lectures, every true commentator refused to let Zen shrink into either secret formulas or selfish self-improvement. Each generation stripped away dead formality—whether rewriting Dōgen's grammar or worrying about an electric fan above a statue—to point back to the same simple act. ==Sit upright on the cushion, open the hand of thought, take responsibility for your own steps, and let this very moment live cleanly without chasing a prize.==",
       "keyTerms": [
         {
           "term": "Gudō (The Wayseeker)",
@@ -2684,67 +1840,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 15 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Seven Points of Practice and Classical Commentarial Lineage",
-              "Across seven hundred years from Senne and Menzan to Nishiari and Uchiyama, true Zen practice means dropping ego-driven chasing and empty formality to live upright, responsible awareness in this very moment."
-            ],
-            [
-              "Key Term",
-              "Gudō (The Wayseeker)",
-              "A sincere practitioner who seeks the living truth of the Buddha-dharma directly, rather than chasing religious titles, outward formality, or personal comfort."
-            ],
-            [
-              "Key Term",
-              "Hongaku (Original Enlightenment)",
-              "A Tendai Buddhist teaching that all beings are inherently awakened from the beginning, which early commentators like Senne compared with Dōgen's non-dual view of practice."
-            ],
-            [
-              "Key Term",
-              "Shushō Ittō (Oneness of Practice and Awakening)",
-              "Dōgen's core principle that seated meditation is not a ladder to a future prize, because sincere sitting itself is already the full expression of awakening."
-            ],
-            [
-              "Key Term",
-              "Goshō (Shōbōgenzō Kikigakishō)",
-              "The oldest surviving commentary on Dōgen's Shōbōgenzō, compiled from the oral explanations of Dōgen's direct disciple Senne and his student Kyōgō."
-            ],
-            [
-              "Key Term",
-              "Shōbōgenzō Keiteki",
-              "The landmark Meiji-era lecture series by Nishiari Bokusan that brought Menzan Zuihō's restored texts back into practical, living monastic study."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Amor Fati & Inner Responsibility",
-              "Both Uchiyama's fifth point (progress and backsliding are your responsibility alone) and Stoic ethics reject blaming outside events, focusing instead on how we meet the present moment."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Abhyāsa and Vairāgya (Steady Practice and Non-Attachment)",
-              "Uchiyama's call to sit for thirty years without chasing spiritual gains closely mirrors Patañjali's pairing of long-term patient effort with letting go of results."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Pratyabhijñā (Recognition of Present Reality)",
-              "Both traditions teach that awakening is not manufactured from scratch; however, Dōgen and Nishiari insist recognition must be lived directly through upright bodily sitting."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Three Minds (Daishin, Rōshin, Kishin)",
-              "Uchiyama's third point connects silent zazen to Dōgen's Tenzo Kyōkun (Instructions for the Cook), showing that awakening appears as magnanimous, caring, and joyful service."
-            ]
-          ]
-        },
-        {
           "title": "Seven-Hundred-Year Lineage of Shōbōgenzō Practice",
           "caption": "Tabular view of the chapter's timeline structure.",
           "headers": [
@@ -2778,8 +1873,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6822,
-      "generatedTotalChars": 12312,
+      "generatedContentChars": 6823,
+      "generatedTotalChars": 9917,
       "pctOfOriginal": 31.5,
       "origBasis": "calibrated_page_estimate"
     }
@@ -3093,8 +2188,8 @@
       "explanation": "Throughout Opening the Hand of Thought, Uchiyama likens clinging to thoughts during zazen to tightly clenching a fist around whatever appears in the mind. When you try to fight thoughts or chase their storylines, your hand stays locked in tension. Opening the hand of thought means simply releasing that grip so mental secretions appear and dissolve naturally without disturbing upright posture."
     }
   ],
-  "actualChars": 213088,
-  "contentChars": 101360,
+  "actualChars": 182413,
+  "contentChars": 101384,
   "pctOfOriginal": 31.2,
-  "totalPctOfOriginal": 65.6
+  "totalPctOfOriginal": 56.1
 }

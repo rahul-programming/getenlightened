@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Forewords and Introduction: Framing an Open Inquiry",
-          "Rebirth is woven into the earliest Buddhist teachings, and Anālayo invites readers to examine both ancient texts and modern evidence without confirmation bias."
-        ],
-        [
-          "Key Term",
-          "Nikāyas and Āgamas",
-          "The earliest collections of Buddhist discourses, preserved respectively in Pāli (Theravāda) and in Chinese translation. Comparing them helps identify the oldest shared layer of teaching."
-        ],
-        [
-          "Key Term",
-          "Confirmation bias",
-          "The human habit of seeking out and favoring information that supports what one already believes, while ignoring or dismissing evidence that challenges it."
-        ],
-        [
-          "Key Term",
-          "Apaṇṇaka",
-          "A Pāli term meaning guaranteed or safe bet. In Majjhima Nikāya 60, the Buddha uses it to show that living ethically benefits a person whether or not rebirth is true."
-        ],
-        [
-          "Key Term",
-          "Sammā-diṭṭhi (Right View)",
-          "Clear understanding of how actions have moral consequences and how suffering arises and ends. In early texts, it includes recognizing continuity beyond this single life."
-        ],
-        [
-          "Key Term",
-          "Ponobhavikā",
-          "A Pāli term meaning leading to re-becoming or renewed existence, used in the Four Noble Truths to describe how craving drives the cycle of rebirth."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Pramāṇa (valid means of knowledge)",
-          "Both Pātañjala Yoga and Anālayo's approach value careful standards of evidence—combining direct observation, sound reasoning, and reliable testimony—before accepting a claim."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Suspension of hasty judgment (epoche)",
-          "Stoic thinkers warn against assenting to unexamined impressions, much like Anālayo warns against confirmation bias on both the believing and skeptical sides."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Vikalpa (conceptual framing)",
-          "Kashmir Shaivism notes how fixed mental concepts filter what we notice; Anālayo similarly highlights how prior beliefs distort how people read texts and empirical data."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Continuity of consciousness across lives",
-          "As the Dalai Lama's foreword notes, Tibetan and Tantric traditions share early Buddhism's view that consciousness continues without an absolute beginning, motivating ethical care and awakening."
-        ]
-      ]
-    },
-    {
       "title": "Anālayo's Four-Part Inquiry in the Introduction",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

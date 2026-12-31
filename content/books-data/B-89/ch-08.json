@@ -77,67 +77,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 8 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Socrates: Teaching, Ethics, and Self-Knowledge",
-          "Socrates shifted philosophy from studying the cosmos to examining human life, teaching that admitting ignorance and caring for the soul matter more than wealth or status."
-        ],
-        [
-          "Key Term",
-          "Elenchus",
-          "Socrates's method of cross-examination, testing a person's beliefs through questions until hidden contradictions appear."
-        ],
-        [
-          "Key Term",
-          "Aporia",
-          "A state of puzzlement or being at a loss when old certainties break down, opening the way for genuine inquiry."
-        ],
-        [
-          "Key Term",
-          "Epimeleia tēs psychēs (Care of the Soul)",
-          "Socrates's core teaching that tending to truth, wisdom, and moral character matters far more than wealth or fame."
-        ],
-        [
-          "Key Term",
-          "Aretē (Virtue)",
-          "Moral excellence or goodness of character, which Socrates closely linked to true knowledge of what benefits the soul."
-        ],
-        [
-          "Key Term",
-          "Daimonion",
-          "Socrates's inner divine sign or warning voice that stopped him from taking wrong or harmful actions."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Right View and Examining Ignorance",
-          "Both Socrates and early Buddhism trace wrongdoing to ignorance and urge self-examination, though Socrates uses spoken debate while Buddhism uses mindful observation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Virtue as the Sole Good",
-          "Later Stoics directly adopted Socrates's teaching that moral character is the only true good and that outer harm cannot corrupt a wise person's integrity."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Svādhyāya (Self-Study)",
-          "Socrates's call to know thyself and examine one's life parallels Yoga's practice of svādhyāya, turning attention inward to spot false habits and delusions."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Awakening Inner Knowing",
-          "Like Socrates's midwife image, Kashmir Shaivism treats wisdom not as an external object to acquire, but as an inner clarity uncovered by removing false notions."
-        ]
-      ]
-    },
-    {
       "title": "How the Socratic Method Works",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

@@ -72,67 +72,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 2 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Heraclitus on Flux: The River Fragments and Fire",
-          "Heraclitus used the river, the stirred barley-drink, and ever-living fire to show that things stay whole through constant, balanced change rather than static stillness."
-        ],
-        [
-          "Key Term",
-          "panta rhei",
-          "A Greek phrase meaning \"everything flows,\" used by later writers to sum up Heraclitus's view of constant change."
-        ],
-        [
-          "Key Term",
-          "kykeōn",
-          "A traditional Greek drink of barley, cheese, and wine that Heraclitus used (B125) to show how stirring keeps a mixture unified."
-        ],
-        [
-          "Key Term",
-          "kosmos",
-          "An ancient Greek word meaning an ordered, harmonious universe rather than random chaos."
-        ],
-        [
-          "Key Term",
-          "pyr (ever-living fire)",
-          "Heraclitus's central symbol (B30) for reality: a dynamic process that lives only by continually transforming in balanced measures."
-        ],
-        [
-          "Key Term",
-          "tropai (turnings)",
-          "The measured transformations of fire into water, earth, and fiery storm-wind, and back again (B31)."
-        ],
-        [
-          "Key Term",
-          "unity of opposites",
-          "Heraclitus's idea that pairs like up and down, waking and sleeping, or life and death are linked facets of one continuous process."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Anicca (impermanence) and the river similes (SN 22.93, AN 7.74)",
-          "Both Heraclitus and early Buddhism use rushing rivers to show constant flux, but Buddhism rejects any lasting cosmic fire or order behind change and urges letting go of clinging."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Cosmic fire and measured cycles",
-          "The later Stoics borrowed Heraclitus's ever-living fire directly, turning it into a divine creative breath that periodically renews the universe."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Pariṇāma (constant transformation of nature)",
-          "Like Heraclitus's elemental turnings, classical Yoga sees material nature (prakṛti) as always shifting, though Yoga pairs it with an unchanging witness (puruṣa)."
-        ]
-      ]
-    },
-    {
       "title": "Heraclitus's Measured Turnings of Fire (DK 22 B30–B31, B36)",
       "caption": "Tabular view of the chapter's cycle structure.",
       "headers": [

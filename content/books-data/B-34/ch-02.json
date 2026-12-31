@@ -72,67 +72,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 2 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Architecture of the Path and Threefold Training",
-          "The eight factors of the path operate as one interdependent training—grounded in ethical conduct, steadied by concentration, and guided from start to finish by maturing wisdom."
-        ],
-        [
-          "Key Term",
-          "Sammā",
-          "Usually translated as 'right'; in the Eightfold Path it means complete, accurate, balanced, and aligned with truth rather than a rigid moralistic rule."
-        ],
-        [
-          "Key Term",
-          "Tisso Sikkhā",
-          "The Threefold Training—ethical conduct (sīla), concentration (samādhi), and wisdom (paññā)—into which all eight factors of the path are grouped."
-        ],
-        [
-          "Key Term",
-          "Sīla",
-          "Ethical conduct; the training of Right Speech, Right Action, and Right Livelihood that brings harmony to behavior and frees the mind from remorse."
-        ],
-        [
-          "Key Term",
-          "Samādhi",
-          "Concentration or mental discipline; the training of Right Effort, Right Mindfulness, and Right Concentration that gathers scattered attention into calm stillness."
-        ],
-        [
-          "Key Term",
-          "Paññā",
-          "Wisdom or direct insight; the training of Right View and Right Intention that sees reality clearly and uproots ignorance."
-        ],
-        [
-          "Key Term",
-          "Preliminary vs. Consummate Right View",
-          "The two stages of Right View: first as a guiding conceptual understanding at the start of the path, and later as direct, liberating insight after virtue and concentration mature."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Aṣṭāṅga Yoga (Eight Limbs of Patañjali)",
-          "Both systems organize spiritual growth into eight interconnected practices moving from ethical restraints (yama/niyama ≈ sīla) through mental steadiness (dhāraṇā/dhyāna ≈ samādhi) to liberating insight (samādhi/kaivalya ≈ paññā)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Interdependence of the Virtues",
-          "Like the eight path factors reinforcing each other as one rope, Stoics hold that wisdom, courage, justice, and temperance are inseparable—you cannot truly perfect one without the others."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Upāya and Prajñā (Skillful Means and Wisdom)",
-          "Both traditions emphasize that right conduct and energetic discipline must be paired with clear wisdom; method without insight is blind, and insight without method cannot transform daily life."
-        ]
-      ]
-    },
-    {
       "title": "How the Threefold Training Unfolds",
       "caption": "Tabular view of the chapter's cycle structure.",
       "headers": [

@@ -243,67 +243,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 1 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Huineng's Origins and Awakening to the Diamond Sutra",
-              "Awakening does not belong to scholars or elites; it opens the moment your mind stops clinging to any fixed place or label."
-            ],
-            [
-              "Key Term",
-              "Diamond Sutra",
-              "An early Mahayana Buddhist scripture teaching prajna, or wisdom that sees through fixed concepts and mental attachment."
-            ],
-            [
-              "Key Term",
-              "Buddha-nature",
-              "The innate, unconditioned capacity for awakening already present in all beings, regardless of background or education."
-            ],
-            [
-              "Key Term",
-              "Chan",
-              "The Chinese school of meditation Buddhism (from Sanskrit dhyana) that emphasizes direct awakening in everyday life."
-            ],
-            [
-              "Key Term",
-              "Prajna",
-              "Direct, intuitive wisdom that sees reality clearly without clinging to ideas or words."
-            ],
-            [
-              "Key Term",
-              "Dharma",
-              "The fundamental truth of reality and the Buddhist teachings that point directly to it."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Isvara-pranidhana and non-attachment (Vairagya)",
-              "Both teach letting go of mental clinging, though Yoga often trains detachment through steady practice while Huineng points to instant non-dwelling."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Cosmopolitanism and inner freedom",
-              "Like Huineng saying Buddha-nature has no north or south, Stoics hold that true worth belongs to every human regardless of birth or status."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Pratyabhijna (Recognition)",
-              "Both traditions emphasize that our true nature is already complete and needs sudden recognition rather than gradual construction."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Sunyata (Emptiness)",
-              "The Diamond Sutra line that awakened Huineng expresses emptiness directly by refusing to let the mind fixate on any single thing."
-            ]
-          ]
-        },
-        {
           "title": "Huineng's Path to East Mountain",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -338,7 +277,7 @@
       "origChars": 15000,
       "minTargetChars": 4500,
       "generatedContentChars": 5148,
-      "generatedTotalChars": 8998,
+      "generatedTotalChars": 7244,
       "pctOfOriginal": 34.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -419,67 +358,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 2 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Mirror Verse Contest and Midnight Transmission",
-              "True awakening is not scrubbing a dusty mirror bit by bit; it is seeing that your original awareness was never stained at all."
-            ],
-            [
-              "Key Term",
-              "Gatha",
-              "A short, poetic verse used in Buddhist traditions to express direct spiritual insight."
-            ],
-            [
-              "Key Term",
-              "Self-nature",
-              "One's fundamental, unconditioned awareness that is naturally clear and complete before thoughts arise."
-            ],
-            [
-              "Key Term",
-              "Gradual Awakening",
-              "The Northern Chan view, linked to Shenxiu, that the mind must be slowly purified over time like polishing a dusty mirror."
-            ],
-            [
-              "Key Term",
-              "Sudden Awakening",
-              "The Southern Chan view, taught by Huineng, that one's true nature is already pure and can be recognized all at once."
-            ],
-            [
-              "Key Term",
-              "Original Face",
-              "A Chan expression for your basic, unconditioned awareness before labels like good, evil, or personal identity take shape."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Innate purity of awareness",
-              "Both Tantra and Huineng reject the idea that reality is inherently dirty and must be scrubbed clean through harsh suppression."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Nirodha (stilling mental fluctuations) vs. non-polishing",
-              "Yoga stills the mind's ripples gradually through steady practice, while Huineng points directly to the stillness already behind every thought."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Anupaya (the pathless path)",
-              "Like Huineng's counter-verse, Kashmir Shaivism's highest insight recognizes that nothing needs to be built or polished to reach truth."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Suspending value judgments",
-              "Stoics pause before labeling events as good or bad; Huineng goes further by pointing to the bare awareness present before any judgment forms."
-            ]
-          ]
-        },
-        {
           "title": "Shenxiu's Gradual Verse vs. Huineng's Sudden Verse",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -509,7 +387,7 @@
       "origChars": 15000,
       "minTargetChars": 4500,
       "generatedContentChars": 4816,
-      "generatedTotalChars": 8908,
+      "generatedTotalChars": 7102,
       "pctOfOriginal": 32.1,
       "origBasis": "calibrated_page_estimate"
     },
@@ -590,67 +468,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 3 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Inherent Wisdom (Prajñā) and Buddha-Nature",
-              "Ordinary people and Buddhas share one vast, pure self-nature, separated only by a single moment of clinging versus clear, unattached seeing."
-            ],
-            [
-              "Key Term",
-              "Mahāprajñāpāramitā",
-              "Great wisdom that reaches the other shore. Huineng defines it not as a verbal chant, but as clear, unattached awareness in everyday life."
-            ],
-            [
-              "Key Term",
-              "Self-nature (svabhāva)",
-              "Your original, pure, unmade mind. Like empty space, it holds all experiences without being stained or limited by them."
-            ],
-            [
-              "Key Term",
-              "Pāramitā (Reaching the other shore)",
-              "Stepping out of clinging and suffering into freedom. Clinging keeps you on this shore; non-attachment places you on the other shore right away."
-            ],
-            [
-              "Key Term",
-              "Bodhi (Awakening)",
-              "Clear, direct seeing of your own true nature. It is not separate from ordinary life and can appear in a single moment of clarity."
-            ],
-            [
-              "Key Term",
-              "Kleśa (Affliction)",
-              "Mental distress caused by greed, anger, and delusion. When seen clearly without clinging, it loses its power and reveals awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Pratyabhijñā (Recognition)",
-              "Both teach that your true nature is already complete and pure. Liberation comes from sudden recognition of what is already here, not from building something new."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis (Ruling Center) and Non-attachment to Impressions",
-              "Stoics train the mind to see impressions without being swept away by false judgments. Huineng goes further by pointing to an empty, boundless self-nature beyond any personal self."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Draṣṭṛ (The Seer) vs. Vṛtti (Thought-waves)",
-              "Patañjali distinguishes the pure Seer from shifting thoughts, much like Huineng's clear awareness. However, Yoga often uses gradual stillness practices, while Huineng stresses instant seeing."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Poisons Transformed into Wisdom",
-              "Both traditions teach that mental afflictions do not need to be destroyed as enemies. When met with clear awareness without clinging, confusion itself becomes the doorway to wisdom."
-            ]
-          ]
-        },
-        {
           "title": "Deluded Thought vs. Awakened Seeing",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -680,7 +497,7 @@
       "origChars": 15000,
       "minTargetChars": 4500,
       "generatedContentChars": 4835,
-      "generatedTotalChars": 9699,
+      "generatedTotalChars": 7532,
       "pctOfOriginal": 32.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -689,7 +506,7 @@
       "order": 4,
       "headline": "The Formless Precepts and Inner Three Jewels",
       "sectionScope": "Dunhuang Sections 19-21 (Taking refuge in internal Buddha, Dharma, and Sangha; purifying the mind-ground through formless vows)",
-      "content": "After explaining inherent wisdom, Huineng turns to the practical heart of religious life: precepts, repentance, and taking refuge. In traditional Buddhism, these are formal ceremonies done before statues and senior monks. People kneel, receive robes, and promise to follow rules about outer behavior. Huineng does not mock outer ethics, yet he refuses to let rituals become a substitute for inner clarity. ==He tells the crowd that he will give them the formless precepts (wuxiang jie, vows of the mind that do not depend on outer ceremonies or labels).==\n\nWhy does Huineng call these precepts formless? Because true discipline begins in the mind-ground (xindi, the fertile base where all thoughts and actions grow). ==If your mind-ground is clouded by greed, anger, and pride, keeping outer rules will only make you rigid or boastful.== On the other hand, when your mind-ground is clear and unattached, ethical conduct flows naturally without strain. You do not need a robe or a title to guard your own mind.\n\nBefore giving the vows, Huineng guides the assembly through formless repentance (chanhui, seeing and releasing past mistakes). Usually, people confess wrongdoings and hope a higher power or priest will wipe their slate clean. Huineng teaches a direct, personal way to repent. You look honestly at past, present, and future errors—especially greed, anger, and delusion—and simply stop feeding them. Repentance means seeing clearly so that deluded thoughts do not keep arising moment after moment.\n\nNext, Huineng leads the crowd in taking the Three Refuges (san guiyi). Normally, Buddhists take refuge in three external treasures: the historical Buddha, the written Dharma teachings, and the monastic Sangha community. Huineng turns all three inward, rooting them inside your own self-nature (svabhāva). He tells his listeners to take refuge in their own inner Buddha, inner Dharma, and inner Sangha.\n\nFirst, taking refuge in the Buddha means taking refuge in awakening itself. In your own mind, this means refusing to let delusion, arrogance, and false pride take over. When you stay free from craving and see clearly, your own mind is the Buddha—the most honored guide you will ever meet. Second, taking refuge in the Dharma means taking refuge in truth and straightness. It means keeping your mind free from crookedness, jealousy, and deceit, seeing things as they are without clinging.\n\nThird, taking refuge in the Sangha means taking refuge in purity. In daily life, your senses constantly meet sights, sounds, tastes, and opinions. Taking refuge in purity means not letting those outer conditions stain or pull your awareness off balance. When you notice thoughts come and go without identifying with them, your mind stays naturally clean and undivided. Huineng tells the assembly that from this day forward, they should take awakening as their true teacher and verify these Three Jewels directly inside themselves.\n\nHuineng also brings the Three Bodies of the Buddha (Trikāya) down from the clouds into ordinary experience. He reminds the crowd that the body of skin and flesh is only a temporary house, not the true Buddha. Inside your own self-nature, however, all three Buddha-bodies already live. First is the pure Dharmakāya (Truth Body), which is your own fundamentally pure self-nature. Second is the Sambhogakāya (Reward Body), which is the bright light of wisdom shining through clear, wholesome thoughts—like one lamp lighting up a room dark for a thousand years. Third is the Nirmāṇakāya (Transformation Body), which is the countless helpful, skillful actions that flow naturally when your mind is clear.\n\nTo explain why people miss these inner treasures, Huineng uses the image of the sun and moon covered by clouds. The sun and moon are always bright, yet floating clouds can hide them from view below. In the same way, your self-nature is always clear, even when false thoughts and worries cover it up. When you meet a wise teaching and turn your awareness inward, the wind of wisdom blows the clouds away. Suddenly, the bright sky is visible inside and out.\n\nTo seal this inner commitment, Huineng leads the assembly in the Four Great Vows of self-nature.\n\n- **First:** he vows to save all infinite living beings—meaning both the people around you and the endless shifting thoughts inside your own mind-ground.\n- **Second:** he vows to cut off endless afflictions of greed, anger, and delusion right at their root.\n- **Third:** he vows to study inexhaustible Dharma-doors, the many ways clear awareness meets life.\n- **Fourth:** he vows to attain the supreme Buddha-way by awakening to his own true nature.\n\nIn his commentary, Red Pine highlights how radical this move was in Tang-dynasty China. By turning repentance, the Three Refuges, the Three Bodies, and the Four Great Vows inward, Huineng opened the deepest core of Buddhist practice to everyone in the hall. Laypeople, officials, and scholars no longer had to feel inferior to cloistered monks. ==With open first-person awareness, anyone can purify the mind-ground right where they stand.==",
+      "content": "After explaining inherent wisdom, Huineng turns to the practical heart of religious life: precepts, repentance, and taking refuge. In traditional Buddhism, these are formal ceremonies done before statues and senior monks. People kneel, receive robes, and promise to follow rules about outer behavior. Huineng does not mock outer ethics, yet he refuses to let rituals become a substitute for inner clarity. ==He tells the crowd that he will give them the formless precepts (wuxiang jie, vows of the mind that do not depend on outer ceremonies or labels).==\n\nWhy does Huineng call these precepts formless? Because true discipline begins in the mind-ground (xindi, the fertile base where all thoughts and actions grow). ==If your mind-ground is clouded by greed, anger, and pride, keeping outer rules will only make you rigid or boastful.== On the other hand, when your mind-ground is clear and unattached, ethical conduct flows naturally without strain. You do not need a robe or a title to guard your own mind.\n\nBefore giving the vows, Huineng guides the assembly through formless repentance (chanhui, seeing and releasing past mistakes). Usually, people confess wrongdoings and hope a higher power or priest will wipe their slate clean. Huineng teaches a direct, personal way to repent. You look honestly at past, present, and future errors—especially greed, anger, and delusion—and simply stop feeding them. Repentance means seeing clearly so that deluded thoughts do not keep arising moment after moment.\n\nNext, Huineng leads the crowd in taking the Three Refuges (san guiyi).\n\nNormally, Buddhists take refuge in three external treasures:\n- The historical Buddha\n- The written Dharma teachings\n- The monastic Sangha community\n\nHuineng turns all three inward, rooting them inside your own self-nature (svabhāva). He tells his listeners to take refuge in their own inner Buddha, inner Dharma, and inner Sangha.\n\nFirst, taking refuge in the Buddha means taking refuge in awakening itself. In your own mind, this means refusing to let delusion, arrogance, and false pride take over. When you stay free from craving and see clearly, your own mind is the Buddha—the most honored guide you will ever meet. Second, taking refuge in the Dharma means taking refuge in truth and straightness. It means keeping your mind free from crookedness, jealousy, and deceit, seeing things as they are without clinging.\n\nThird, taking refuge in the Sangha means taking refuge in purity. In daily life, your senses constantly meet sights, sounds, tastes, and opinions. Taking refuge in purity means not letting those outer conditions stain or pull your awareness off balance. When you notice thoughts come and go without identifying with them, your mind stays naturally clean and undivided. Huineng tells the assembly that from this day forward, they should take awakening as their true teacher and verify these Three Jewels directly inside themselves.\n\nHuineng also brings the Three Bodies of the Buddha (Trikāya) down from the clouds into ordinary experience. He reminds the crowd that the body of skin and flesh is only a temporary house, not the true Buddha. Inside your own self-nature, however, all three Buddha-bodies already live. First is the pure Dharmakāya (Truth Body), which is your own fundamentally pure self-nature. Second is the Sambhogakāya (Reward Body), which is the bright light of wisdom shining through clear, wholesome thoughts—like one lamp lighting up a room dark for a thousand years. Third is the Nirmāṇakāya (Transformation Body), which is the countless helpful, skillful actions that flow naturally when your mind is clear.\n\nTo explain why people miss these inner treasures, Huineng uses the image of the sun and moon covered by clouds. The sun and moon are always bright, yet floating clouds can hide them from view below. In the same way, your self-nature is always clear, even when false thoughts and worries cover it up. When you meet a wise teaching and turn your awareness inward, the wind of wisdom blows the clouds away. Suddenly, the bright sky is visible inside and out.\n\nTo seal this inner commitment, Huineng leads the assembly in the Four Great Vows of self-nature.\n\n- **First:** he vows to save all infinite living beings—meaning both the people around you and the endless shifting thoughts inside your own mind-ground.\n- **Second:** he vows to cut off endless afflictions of greed, anger, and delusion right at their root.\n- **Third:** he vows to study inexhaustible Dharma-doors, the many ways clear awareness meets life.\n- **Fourth:** he vows to attain the supreme Buddha-way by awakening to his own true nature.\n\nIn his commentary, Red Pine highlights how radical this move was in Tang-dynasty China. By turning repentance, the Three Refuges, the Three Bodies, and the Four Great Vows inward, Huineng opened the deepest core of Buddhist practice to everyone in the hall. Laypeople, officials, and scholars no longer had to feel inferior to cloistered monks. ==With open first-person awareness, anyone can purify the mind-ground right where they stand.==",
       "keyTerms": [
         {
           "term": "Formless Precepts (Wuxiang jie)",
@@ -759,67 +576,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 4 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Formless Precepts and Inner Three Jewels",
-              "True precepts and refuge are not outer ceremonies; they mean purifying your own mind-ground by taking refuge in awakening, truth, and purity within."
-            ],
-            [
-              "Key Term",
-              "Formless Precepts (Wuxiang jie)",
-              "Inner commitments rooted in clear awareness rather than outer rituals, robes, or rigid rule-keeping."
-            ],
-            [
-              "Key Term",
-              "Mind-ground (Xindi)",
-              "The fertile base of your awareness where all thoughts, habits, and actions arise. Purifying it is the root of all ethics."
-            ],
-            [
-              "Key Term",
-              "Inner Three Jewels",
-              "Taking refuge inside your own self-nature: Buddha as awakening, Dharma as truth and straightness, and Sangha as inner purity."
-            ],
-            [
-              "Key Term",
-              "Trikāya (Three Buddha-Bodies)",
-              "Three aspects of your own nature: pure essence (Dharmakāya), clear wisdom light (Sambhogakāya), and helpful action (Nirmāṇakāya)."
-            ],
-            [
-              "Key Term",
-              "Formless Repentance (Chanhui)",
-              "Seeing past, present, and future delusion clearly and stopping it from arising again, rather than begging an outside savior for pardon."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Guarding the Inner Citadel (Hegemonikon)",
-              "Both teach that true moral strength lives inside your own mind, not in outer ceremonies or public approval. Purity comes from how you meet impressions."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Yama and Niyama (Inner Restraints and Observances)",
-              "Yoga's ethical vows purify the mind-field before deeper meditation. Huineng makes the same link, placing the root of all precepts in a clear, unattached mind-ground."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Inner Worship over Outer Ritual",
-              "Kashmir Shaivism treats outer temple rituals as secondary to recognizing Shiva inside your own awareness. Huineng similarly turns external Buddha-refuge into inner awakening."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Three-fold Embodiment and Daily Vow",
-              "Tantra maps awakened qualities onto body, speech, and mind in daily life. Huineng likewise brings the Three Buddha-Bodies down into pure nature, clear thought, and kind action."
-            ]
-          ]
-        },
-        {
           "title": "Purifying the Mind-Ground Through Formless Vows",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -853,8 +609,8 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 5079,
-      "generatedTotalChars": 9688,
+      "generatedContentChars": 5080,
+      "generatedTotalChars": 7595,
       "pctOfOriginal": 33.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -863,7 +619,7 @@
       "order": 5,
       "headline": "Meditation and Wisdom as Lamp and Light",
       "sectionScope": "Dunhuang Sections 22-26 (Non-duality of samādhi and prajñā, critique of rigid seated stillness, non-attachment in all postures)",
-      "content": "In Dunhuang Sections 22 through 26 of the Platform Sutra, Huineng turns directly to how awakening actually works in practice. Many teachers in his day treated meditation and wisdom as two separate stages. They told students to sit quietly for years first, and only later expect wisdom to appear. Huineng rejects this split right away. ==He calls meditation samādhi (steady, unshaken stillness of mind) and wisdom prajñā (clear, direct seeing of reality).== In his view, you never find one without the other.\n\nTo make this clear, Huineng offers one of his most famous images: a lamp and its light. If there is a lamp, there is light. If there is no lamp, there is no light. The lamp is the body, or substance, of the light. The light is the function, or active expression, of the lamp. They carry two different names, yet they are one single thing.\n\nSamādhi and prajñā work in the exact same way. Stillness is the body of clear seeing, and clear seeing is the living function of stillness. When your mind is truly steady, clear awareness is already shining through it. When you see things clearly without clinging, your mind is already steady. Trying to separate them is like trying to peel light away from a burning lamp.\n\nHuineng warns his listeners not to argue about which one comes first. Some people claim that samādhi gives birth to prajñā. Others insist that prajñā gives birth to samādhi. Huineng says both camps fall into a dualistic trap. The moment you turn stillness and wisdom into two rival steps, you create an inner divide and miss your own original nature.\n\nRed Pine notes in his translation that this teaching challenged the gradual methods of the Northern Chan school. Northern teachers often emphasized kanxin (watching the mind) as a slow effort to scrub away defilements. Huineng instead points to sudden recognition. ==In open first-person awareness, stillness and clarity do not need to be built one brick at a time.== They operate together the instant you stop dividing your experience into a meditator and a goal.\n\nNext, Huineng explains what he calls One-Practice Samādhi (yixing sanmei, a single, unified absorption). Many monks thought this meant locking the body in one posture and shutting out the world. Huineng defines it in a completely different way. One-Practice Samādhi means keeping a straightforward mind (zhixin, an honest, direct, and uncrooked mind) at all times. It applies whether you are walking, standing, sitting, or lying down.\n\nTo back up this point, Huineng quotes the Vimalakīrti Sūtra, a major Mahāyāna text. The sutra declares that a straightforward mind is the bodhimaṇḍa (the true seat or place of awakening). It also states that a straightforward mind is the Pure Land itself. Awakening does not live in a special cushion or a quiet hall. It lives in the honesty and directness of your present awareness.\n\nHuineng then calls out a common form of spiritual hypocrisy. Some people talk endlessly about having a straightforward mind while their hearts stay crooked, jealous, and scheming. They praise the dharma with their lips, yet they never look closely at their own habits. True straightforwardness means meeting every moment without pretense, flattery, or hidden motives.\n\nFrom there, Huineng delivers a sharp critique of rigid seated stillness. He describes deluded students who cling to outer appearances and misunderstand One-Practice Samādhi. They sit upright without moving a muscle, force their thoughts to stop, and stare at blankness. They believe that freezing the mind in this way is the highest realization. Huineng says this habit turns a living human being into a lifeless block of wood or stone.\n\nInstead of opening the Way, rigid blankness blocks it up. Huineng insists that the Way must flow freely through all activities. When you fasten your attention onto stillness, emptiness, or a fixed mental object, you tie yourself in knots. He reminds his audience of the famous scene in the Vimalakīrti Sūtra where the lay master Vimalakīrti scolds Śāriputra for hiding in the forest in rigid meditation. True stillness is never trapped by a posture.\n\nIn the closing part of these sections, Huineng shows what non-attachment looks like across all four postures. Walking, standing, sitting, and lying down all become expressions of the same unclouded awareness. ==In open first-person awareness, thoughts, sounds, and feelings arise and pass on their own.== You neither chase what feels pleasant nor fight what feels uncomfortable.\n\nBecause your mind does not cling to any single thing, stillness and wisdom stay united in motion. You do not need to shut down thinking to be at peace, and you do not need to leave daily movement to be still. ==When the lamp of samādhi is present, the light of prajñā shines naturally into every ordinary moment.==",
+      "content": "In Dunhuang Sections 22 through 26 of the Platform Sutra, Huineng turns directly to how awakening actually works in practice. Many teachers in his day treated meditation and wisdom as two separate stages. They told students to sit quietly for years first, and only later expect wisdom to appear. Huineng rejects this split right away. ==He calls meditation samādhi (steady, unshaken stillness of mind) and wisdom prajñā (clear, direct seeing of reality).== In his view, you never find one without the other.\n\nTo make this clear, Huineng offers one of his most famous images: a lamp and its light. If there is a lamp, there is light. If there is no lamp, there is no light. The lamp is the body, or substance, of the light. The light is the function, or active expression, of the lamp. They carry two different names, yet they are one single thing.\n\nSamādhi and prajñā work in the exact same way. Stillness is the body of clear seeing, and clear seeing is the living function of stillness. When your mind is truly steady, clear awareness is already shining through it. When you see things clearly without clinging, your mind is already steady. Trying to separate them is like trying to peel light away from a burning lamp.\n\nHuineng warns his listeners not to argue about which one comes first. Some people claim that samādhi gives birth to prajñā. Others insist that prajñā gives birth to samādhi. Huineng says both camps fall into a dualistic trap. The moment you turn stillness and wisdom into two rival steps, you create an inner divide and miss your own original nature.\n\nRed Pine notes in his translation that this teaching challenged the gradual methods of the Northern Chan school. Northern teachers often emphasized kanxin (watching the mind) as a slow effort to scrub away defilements. Huineng instead points to sudden recognition. ==In open first-person awareness, stillness and clarity do not need to be built one brick at a time.== They operate together the instant you stop dividing your experience into a meditator and a goal.\n\nNext, Huineng explains what he calls One-Practice Samādhi (yixing sanmei, a single, unified absorption). Many monks thought this meant locking the body in one posture and shutting out the world. Huineng defines it in a completely different way. One-Practice Samādhi means keeping a straightforward mind (zhixin, an honest, direct, and uncrooked mind) at all times.\n\nIt applies whether you are:\n- Walking\n- Standing\n- Sitting\n- Lying down\n\nTo back up this point, Huineng quotes the Vimalakīrti Sūtra, a major Mahāyāna text. The sutra declares that a straightforward mind is the bodhimaṇḍa (the true seat or place of awakening). It also states that a straightforward mind is the Pure Land itself. Awakening does not live in a special cushion or a quiet hall. It lives in the honesty and directness of your present awareness.\n\nHuineng then calls out a common form of spiritual hypocrisy. Some people talk endlessly about having a straightforward mind while their hearts stay crooked, jealous, and scheming. They praise the dharma with their lips, yet they never look closely at their own habits. True straightforwardness means meeting every moment without pretense, flattery, or hidden motives.\n\nFrom there, Huineng delivers a sharp critique of rigid seated stillness. He describes deluded students who cling to outer appearances and misunderstand One-Practice Samādhi. They sit upright without moving a muscle, force their thoughts to stop, and stare at blankness. They believe that freezing the mind in this way is the highest realization. Huineng says this habit turns a living human being into a lifeless block of wood or stone.\n\nInstead of opening the Way, rigid blankness blocks it up. Huineng insists that the Way must flow freely through all activities. When you fasten your attention onto stillness, emptiness, or a fixed mental object, you tie yourself in knots. He reminds his audience of the famous scene in the Vimalakīrti Sūtra where the lay master Vimalakīrti scolds Śāriputra for hiding in the forest in rigid meditation. True stillness is never trapped by a posture.\n\nIn the closing part of these sections, Huineng shows what non-attachment looks like across all four postures. Walking, standing, sitting, and lying down all become expressions of the same unclouded awareness. ==In open first-person awareness, thoughts, sounds, and feelings arise and pass on their own.== You neither chase what feels pleasant nor fight what feels uncomfortable.\n\nBecause your mind does not cling to any single thing, stillness and wisdom stay united in motion. You do not need to shut down thinking to be at peace, and you do not need to leave daily movement to be still. ==When the lamp of samādhi is present, the light of prajñā shines naturally into every ordinary moment.==",
       "keyTerms": [
         {
           "term": "Samādhi (Dìng)",
@@ -935,67 +691,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 5 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Meditation and Wisdom as Lamp and Light",
-              "Meditation and wisdom are as inseparable as a lamp and its light, operating together as honest, unattached awareness across every ordinary posture."
-            ],
-            [
-              "Key Term",
-              "Samādhi (Dìng)",
-              "Steady, unshaken stillness of mind. Huineng teaches that it is the inner substance of wisdom rather than a separate stage."
-            ],
-            [
-              "Key Term",
-              "Prajñā (Huì)",
-              "Clear, direct seeing into reality without conceptual clinging. It is the active function of samādhi, like light shining from a lamp."
-            ],
-            [
-              "Key Term",
-              "One-Practice Samādhi (Yīxíng Sānmèi)",
-              "Maintaining a straightforward, unattached mind at all times, whether walking, standing, sitting, or lying down."
-            ],
-            [
-              "Key Term",
-              "Straightforward Mind (Zhíxīn)",
-              "An honest, direct mind free of deceit, pretense, or grasping. Huineng identifies it as the true place of awakening."
-            ],
-            [
-              "Key Term",
-              "Bodhimaṇḍa",
-              "The true seat or place of awakening. In the Platform Sutra, it is not a physical temple but an honest, unattached mind."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Dhyāna and Prajñā in Patanjali's Yoga Sūtra",
-              "Classical Yoga often presents concentration (samādhi) as a stepped climb toward discriminative insight, whereas Huineng insists stillness and clear seeing are one unified reality from the start."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Prakāśa and Vimarśa (Light and Self-Awareness)",
-              "Just as Huineng compares stillness and wisdom to a lamp and its light, Kashmir Shaivism sees pure luminosity and active awareness as inseparable aspects of one consciousness."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis (Clear Moral Judgment in Action)",
-              "Both traditions reject retreating from daily life into passive blankness; clarity of mind must operate right inside ordinary walking, speaking, and acting."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Mahāmudrā / Non-dual Presence in Postures",
-              "Like Huineng's teaching on all four postures, Tantric non-dual practice treats movement and stillness alike as expressions of awakened awareness when clinging drops."
-            ]
-          ]
-        },
-        {
           "title": "Rigid Seated Stillness vs. Lamp and Light Practice",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1024,8 +719,8 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 4814,
-      "generatedTotalChars": 9715,
+      "generatedContentChars": 4817,
+      "generatedTotalChars": 7626,
       "pctOfOriginal": 32.1,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1034,7 +729,7 @@
       "order": 6,
       "headline": "The Pure Land Within and No-Thought Practice",
       "sectionScope": "Dunhuang Sections 27-30 (Western Pure Land vs. purified mind, clearing the ten unwholesome habits, practice in ordinary life)",
-      "content": "In Dunhuang Sections 27 through 30 of the Platform Sutra, Huineng answers a question from Prefect Wei, the local governor who invited him to speak at Dafan Temple. Prefect Wei asks about a popular Buddhist belief of the time. ==Many people chanted the name of Amitābha Buddha hoping to be reborn in the Western Pure Land, a paradise said to lie 108,000 li (ancient Chinese miles) away.== Wei wants to know whether ordinary people can truly reach that distant realm through devotion.\n\nHuineng replies by turning the entire map inside out. He tells the assembly that the Western Pure Land is not a physical place across the sky. When deluded people chant Amitābha's name while keeping selfish, angry minds, they look outward for a rescue that never arrives. For a person who wakes up to their own self-nature, the Pure Land is right here. Geographical distance means nothing compared to the state of the mind.\n\nTo prove his point, Huineng decodes the traditional number of 108,000 li. He explains that the 100,000 li stand for the ten unwholesome habits (often translated as the ten evils) inside each person. The remaining 8,000 li stand for the eight wrong paths (or eight distorted ways of seeing and acting). ==As long as these habits rule your heart, the Pure Land stays far away, no matter how many prayers you recite.==\n\nHuineng then lays out what those ten unwholesome habits are in plain terms. Three belong to the body: killing, stealing, and sexual misconduct. Four belong to speech: lying, harsh words, divisive gossip, and idle chatter. Three belong to the mind: greed, anger, and deluded views. Together, these ten habits cloud our natural clarity and create suffering for ourselves and others.\n\nWhenever you see someone chanting externally without letting go of these habits, Huineng asks a sharp question. ==If the ten unwholesome habits are still active in your mind, what Buddha could possibly come to escort you?== No outer savior can carry an impure heart into a pure realm. Clearing those habits from your own conduct and awareness is the real journey.\n\nOnce you clear the ten unwholesome habits, you cross 100,000 li in an instant. Once you let go of the eight distorted views, you cross the remaining 8,000 li. Huineng quotes the Vimalakīrti Sūtra once more: as the mind is purified, the Buddha-land is purified. Seeing your own true nature moment by moment and acting with fairness and directness reveals Amitābha right in front of you, in the snap of a finger.\n\nHuineng also reminds his audience that East and West do not matter. A person born in the West with an impure mind is no closer to awakening than anyone else. A person living in the East with a clear, unattached mind is already standing in the Pure Land. Purity is a quality of awareness, never a spot on a compass.\n\nIn Section 30, Huineng addresses another common doubt among laypeople. Many listeners worried that awakening was only for monks who shaved their heads and left their families behind. Huineng firmly rejects that idea. If you want to practice the Way, you can do it right at home in the middle of ordinary life. Leaving the world does not guarantee awakening, and staying in daily work does not prevent it.\n\nTo practice in ordinary life, Huineng points to no-thought (wúniàn, literally no-thought or non-abiding thought). As Red Pine emphasizes, wúniàn never means turning off your brain or forcing your mind into a blank void. If you try to stop all thinking, you bind yourself with a one-sided view and become as dull as a stone. True no-thought means seeing all things clearly without getting stuck on any single thought.\n\nIn the sutra, Huineng compares ordinary sensory life to the six sense doors—eyes, ears, nose, tongue, body, and mind. When we are deluded, these six senses act like thieves that steal our peace by pulling us into craving or anger. When we practice wúniàn, the senses still see colors, hear sounds, and feel textures, yet they no longer rob us. The mind stays open and unstained while staying completely engaged with what is happening.\n\nThis is why Huineng tells laypeople that awakening belongs right inside family and work life. If you treat neighbors with fairness, keep your speech honest, and drop resentment when plans go wrong, you are walking the path. If you shave your head and live in a quiet temple while nursing pride and anger, you remain far from the Way. Outer robes and quiet walls cannot purify a mind that refuses to let go.\n\nIn open first-person awareness, your six senses meet sights, sounds, and thoughts all day long. You notice thoughts come and go without identifying with them or building stories around them. You remain clear and responsive while cooking, working, or speaking with family. ==When you neither cling to pleasant experiences nor push away unpleasant ones, ordinary life itself becomes the Pure Land.==",
+      "content": "In Dunhuang Sections 27 through 30 of the Platform Sutra, Huineng answers a question from Prefect Wei, the local governor who invited him to speak at Dafan Temple. Prefect Wei asks about a popular Buddhist belief of the time. ==Many people chanted the name of Amitābha Buddha hoping to be reborn in the Western Pure Land, a paradise said to lie 108,000 li (ancient Chinese miles) away.== Wei wants to know whether ordinary people can truly reach that distant realm through devotion.\n\nHuineng replies by turning the entire map inside out. He tells the assembly that the Western Pure Land is not a physical place across the sky. When deluded people chant Amitābha's name while keeping selfish, angry minds, they look outward for a rescue that never arrives. For a person who wakes up to their own self-nature, the Pure Land is right here. Geographical distance means nothing compared to the state of the mind.\n\nTo prove his point, Huineng decodes the traditional number of 108,000 li. He explains that the 100,000 li stand for the ten unwholesome habits (often translated as the ten evils) inside each person. The remaining 8,000 li stand for the eight wrong paths (or eight distorted ways of seeing and acting). ==As long as these habits rule your heart, the Pure Land stays far away, no matter how many prayers you recite.==\n\nHuineng then lays out what those ten unwholesome habits are in plain terms. Three belong to the body: killing, stealing, and sexual misconduct.\n\nFour belong to speech:\n- Lying\n- Harsh words\n- Divisive gossip\n- Idle chatter\n\nThree belong to the mind: greed, anger, and deluded views. Together, these ten habits cloud our natural clarity and create suffering for ourselves and others.\n\nWhenever you see someone chanting externally without letting go of these habits, Huineng asks a sharp question. ==If the ten unwholesome habits are still active in your mind, what Buddha could possibly come to escort you?== No outer savior can carry an impure heart into a pure realm. Clearing those habits from your own conduct and awareness is the real journey.\n\nOnce you clear the ten unwholesome habits, you cross 100,000 li in an instant. Once you let go of the eight distorted views, you cross the remaining 8,000 li. Huineng quotes the Vimalakīrti Sūtra once more: as the mind is purified, the Buddha-land is purified. Seeing your own true nature moment by moment and acting with fairness and directness reveals Amitābha right in front of you, in the snap of a finger.\n\nHuineng also reminds his audience that East and West do not matter. A person born in the West with an impure mind is no closer to awakening than anyone else. A person living in the East with a clear, unattached mind is already standing in the Pure Land. Purity is a quality of awareness, never a spot on a compass.\n\nIn Section 30, Huineng addresses another common doubt among laypeople. Many listeners worried that awakening was only for monks who shaved their heads and left their families behind. Huineng firmly rejects that idea. If you want to practice the Way, you can do it right at home in the middle of ordinary life. Leaving the world does not guarantee awakening, and staying in daily work does not prevent it.\n\nTo practice in ordinary life, Huineng points to no-thought (wúniàn, literally no-thought or non-abiding thought). As Red Pine emphasizes, wúniàn never means turning off your brain or forcing your mind into a blank void. If you try to stop all thinking, you bind yourself with a one-sided view and become as dull as a stone. True no-thought means seeing all things clearly without getting stuck on any single thought.\n\nIn the sutra, Huineng compares ordinary sensory life to the six sense doors—eyes, ears, nose, tongue, body, and mind. When we are deluded, these six senses act like thieves that steal our peace by pulling us into craving or anger. When we practice wúniàn, the senses still see colors, hear sounds, and feel textures, yet they no longer rob us. The mind stays open and unstained while staying completely engaged with what is happening.\n\nThis is why Huineng tells laypeople that awakening belongs right inside family and work life. If you treat neighbors with fairness, keep your speech honest, and drop resentment when plans go wrong, you are walking the path. If you shave your head and live in a quiet temple while nursing pride and anger, you remain far from the Way. Outer robes and quiet walls cannot purify a mind that refuses to let go.\n\nIn open first-person awareness, your six senses meet sights, sounds, and thoughts all day long. You notice thoughts come and go without identifying with them or building stories around them. You remain clear and responsive while cooking, working, or speaking with family. ==When you neither cling to pleasant experiences nor push away unpleasant ones, ordinary life itself becomes the Pure Land.==",
       "keyTerms": [
         {
           "term": "Western Pure Land",
@@ -1104,67 +799,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 6 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Pure Land Within and No-Thought Practice",
-              "The Pure Land is not a distant paradise reached by chanting alone, but your own mind cleared of unwholesome habits and free of clinging in ordinary life."
-            ],
-            [
-              "Key Term",
-              "Western Pure Land",
-              "Traditionally a distant paradise of Amitābha Buddha, which Huineng reinterprets as the present mind cleared of delusion and selfishness."
-            ],
-            [
-              "Key Term",
-              "Ten Unwholesome Habits (Ten Evils)",
-              "Three harmful bodily acts (killing, stealing, sexual misconduct), four harmful speech acts (lying, harsh speech, slander, idle talk), and three mental poisons (greed, anger, wrong views)."
-            ],
-            [
-              "Key Term",
-              "Eight Wrong Paths (Eight Heterodoxies)",
-              "Distorted ways of viewing reality and acting in the world, symbolized by the remaining 8,000 li separating a person from the Pure Land."
-            ],
-            [
-              "Key Term",
-              "No-Thought (Wúniàn)",
-              "Not blanking out the mind, but letting thoughts and sensory experiences arise and pass freely without clinging or mental fixation."
-            ],
-            [
-              "Key Term",
-              "Purified Mind",
-              "Awareness free of the ten unwholesome habits and conceptual grasping, which directly reveals the Buddha-land here and now."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Pure Land Devotion (Nianfo / Nembutsu)",
-              "Traditional Pure Land practice relies on reciting Amitābha's name for rebirth in a distant western realm, whereas Huineng internalizes the distance as mental habits to clear right now."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Yamas and Niyamas (Ethical Restraints)",
-              "Clearing the ten unwholesome habits mirrors Yoga's ethical foundation—non-harming, truthfulness, and non-greed—as essential for clearing mental fog."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prosochē (Attention in Ordinary Roles)",
-              "Both Huineng and the Stoics insist you do not need to flee society or family life; inner freedom is practiced right inside everyday civic and household duties."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda and Unattached Perception",
-              "Like Huineng's no-thought (wúniàn), Kashmir Shaivism teaches that ordinary sensory life is not an obstacle to awakening when experienced without egoic clinging."
-            ]
-          ]
-        },
-        {
           "title": "From Faraway Paradise to Pure Mind",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1198,9 +832,9 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 4866,
-      "generatedTotalChars": 9579,
-      "pctOfOriginal": 32.4,
+      "generatedContentChars": 4868,
+      "generatedTotalChars": 7410,
+      "pctOfOriginal": 32.5,
       "origBasis": "calibrated_page_estimate"
     },
     {
@@ -1208,7 +842,7 @@
       "order": 7,
       "headline": "Formless Repentance and the Four Great Vows",
       "sectionScope": "Dunhuang Sections 31-34 (Kṣāma repentance of mental delusions, internalizing the four bodhisattva vows, non-dual precepts)",
-      "content": "==In Dunhuang Sections 31 through 34, Huineng stands before the large crowd at Dafan Temple to lead them in repentance, vows, and precepts.== Most Buddhists of his time treated these acts as outer ceremonies performed before a statue or altar. They believed that bowing, burning incense, and reciting fixed formulas would wash away bad karma. Huineng turns every part of this ritual inward so that it points directly to your own self-nature (zixing, the pure, original nature of the mind).\n\nHuineng begins by explaining the meaning of kṣāma, a Sanskrit word meaning asking pardon or repentance, which Chinese Buddhists translate as chanhui. Instead of treating chanhui as a single guilty feeling, Huineng splits the word into two clear acts of awareness. Chan means regretting all past errors so completely that you cut them off at the root. Hui means staying awake in the present so that future errors never arise again.\n\nThis inner repentance targets three specific mental poisons across past, present, and future thoughts, purifying thought, speech, and action together. The first poison is delusion and ignorance (michi), where the mind forgets its own natural clarity. The second poison is arrogance and deceit (jiao kuang), where the ego puffs itself up and hides behind false appearances. The third poison is envy and jealousy (jidu), where the mind resents the goodness or success of others. Huineng leads the crowd to cut off all three poisons at once, vowing never to let them arise again in any future thought-moment.\n\nHuineng calls this practice Formless Repentance (wuxiang chanhui) because it does not depend on any outer shape or shrine. Ordinary people think repentance means confessing physical deeds aloud in front of a painted Buddha. Huineng teaches that sins have no solid, independent life outside a confused mind. ==When open first-person awareness shines on delusion, arrogance, and jealousy, those dark habits vanish like clouds before the sun.==\n\nImmediately after repentance, Huineng leads the assembly in the Four Great Vows (si hong shiyuan) of a bodhisattva, one who seeks awakening for the sake of all beings. Traditional Buddhists recited these vows as promises about the outer world and distant future lives. Huineng asks the crowd to repeat each vow, and then he reveals its hidden, immediate meaning inside their own mind-ground. Every vow becomes a direct tool for seeing your true nature right now.\n\nThe first vow says, \"I vow to save the limitless beings of my own mind.\" Huineng explains that he does not save you from the outside; each person saves the countless beings inside their own heart. Those inner beings are your shifting thoughts of fear, greed, anger, and doubt, which only your own wisdom (prajñā) can set free. ==The second vow says, \"I vow to end the inexhaustible afflictions of my own mind,\" meaning you sweep away false desires through clear seeing rather than fighting them by force.==\n\nThe third vow says, \"I vow to study the limitless teachings of my own nature.\" True study does not mean memorizing thousands of dusty pages written by someone else. It means looking inward to read the living truth of your own clear, unattached mind. The fourth vow says, \"I vow to realize the supreme Buddha Way of my own nature,\" because awakening is never an outer prize earned later; it is your original face here and now.\n\nNext, Huineng gives the Formless Precepts of the Three Refuges (wuxiang guiyi). In standard Buddhism, seekers take refuge in the Buddha, the Dharma (the teaching), and the Sangha (the monastic community) as outer guides. Huineng warns the assembly not to look for refuge in external statues, books, or robes. Instead, he instructs everyone to take refuge in the Three Treasures already present inside their own self-nature.\n\nHuineng defines each of these three inner treasures in plain, direct terms. Taking refuge in the Buddha means turning toward awakening (jue), the clear knowing that sees through confusion. Taking refuge in the Dharma means turning toward truth (zheng), the honest straightness that stays free from distorted views. Taking refuge in the Sangha means turning toward purity (jing), the unstained stillness that no outer event can soil. As Red Pine and other translators note, these three are not separate gods or institutions; they are three names for one single, undivided mind-ground.\n\nHuineng then connects these Three Refuges to the Formless Precepts of self-nature. Ordinary precepts list dozens of outer rules about what not to eat, say, or touch. Huineng teaches that when your own nature is free from wrong views, afflictions, and delusion, you naturally hold the precepts of self-discipline, stillness, and wisdom. You do not need to force yourself to follow rules from the outside when your inner seeing is already clear.\n\nThis non-dual view stands in sharp contrast to the gradual, rule-bound style of Northern Chan. In gradualism, you polish the mind step by step, keeping outer rules and counting years of effort. In Huineng's sudden teaching, repentance, vows, and precepts are one single act of waking up. When you notice thoughts come and go without identifying with them, you keep every precept naturally in that very moment.",
+      "content": "==In Dunhuang Sections 31 through 34, Huineng stands before the large crowd at Dafan Temple to lead them in repentance, vows, and precepts.== Most Buddhists of his time treated these acts as outer ceremonies performed before a statue or altar. They believed that bowing, burning incense, and reciting fixed formulas would wash away bad karma. Huineng turns every part of this ritual inward so that it points directly to your own self-nature (zixing, the pure, original nature of the mind).\n\nHuineng begins by explaining the meaning of kṣāma, a Sanskrit word meaning asking pardon or repentance, which Chinese Buddhists translate as chanhui. Instead of treating chanhui as a single guilty feeling, Huineng splits the word into two clear acts of awareness. Chan means regretting all past errors so completely that you cut them off at the root. Hui means staying awake in the present so that future errors never arise again.\n\nThis inner repentance targets three specific mental poisons across:\n- Past\n- Present\n- And future thoughts\n- Purifying thought\n- Speech\n- Action together\n\nThe first poison is delusion and ignorance (michi), where the mind forgets its own natural clarity. The second poison is arrogance and deceit (jiao kuang), where the ego puffs itself up and hides behind false appearances. The third poison is envy and jealousy (jidu), where the mind resents the goodness or success of others. Huineng leads the crowd to cut off all three poisons at once, vowing never to let them arise again in any future thought-moment.\n\nHuineng calls this practice Formless Repentance (wuxiang chanhui) because it does not depend on any outer shape or shrine. Ordinary people think repentance means confessing physical deeds aloud in front of a painted Buddha. Huineng teaches that sins have no solid, independent life outside a confused mind. ==When open first-person awareness shines on delusion, arrogance, and jealousy, those dark habits vanish like clouds before the sun.==\n\nImmediately after repentance, Huineng leads the assembly in the Four Great Vows (si hong shiyuan) of a bodhisattva, one who seeks awakening for the sake of all beings. Traditional Buddhists recited these vows as promises about the outer world and distant future lives. Huineng asks the crowd to repeat each vow, and then he reveals its hidden, immediate meaning inside their own mind-ground. Every vow becomes a direct tool for seeing your true nature right now.\n\nThe first vow says, \"I vow to save the limitless beings of my own mind.\" Huineng explains that he does not save you from the outside; each person saves the countless beings inside their own heart. Those inner beings are your shifting thoughts of fear, greed, anger, and doubt, which only your own wisdom (prajñā) can set free. ==The second vow says, \"I vow to end the inexhaustible afflictions of my own mind,\" meaning you sweep away false desires through clear seeing rather than fighting them by force.==\n\nThe third vow says, \"I vow to study the limitless teachings of my own nature.\" True study does not mean memorizing thousands of dusty pages written by someone else. It means looking inward to read the living truth of your own clear, unattached mind. The fourth vow says, \"I vow to realize the supreme Buddha Way of my own nature,\" because awakening is never an outer prize earned later; it is your original face here and now.\n\nNext, Huineng gives the Formless Precepts of the Three Refuges (wuxiang guiyi). In standard Buddhism, seekers take refuge in the Buddha, the Dharma (the teaching), and the Sangha (the monastic community) as outer guides. Huineng warns the assembly not to look for refuge in external statues, books, or robes. Instead, he instructs everyone to take refuge in the Three Treasures already present inside their own self-nature.\n\nHuineng defines each of these three inner treasures in plain, direct terms. Taking refuge in the Buddha means turning toward awakening (jue), the clear knowing that sees through confusion. Taking refuge in the Dharma means turning toward truth (zheng), the honest straightness that stays free from distorted views. Taking refuge in the Sangha means turning toward purity (jing), the unstained stillness that no outer event can soil. As Red Pine and other translators note, these three are not separate gods or institutions; they are three names for one single, undivided mind-ground.\n\nHuineng then connects these Three Refuges to the Formless Precepts of self-nature. Ordinary precepts list dozens of outer rules about what not to eat, say, or touch. Huineng teaches that when your own nature is free from wrong views, afflictions, and delusion, you naturally hold the precepts of self-discipline, stillness, and wisdom. You do not need to force yourself to follow rules from the outside when your inner seeing is already clear.\n\nThis non-dual view stands in sharp contrast to the gradual, rule-bound style of Northern Chan. In gradualism, you polish the mind step by step, keeping outer rules and counting years of effort. In Huineng's sudden teaching, repentance, vows, and precepts are one single act of waking up. When you notice thoughts come and go without identifying with them, you keep every precept naturally in that very moment.",
       "keyTerms": [
         {
           "term": "Kṣāma (Chanhui)",
@@ -1278,67 +912,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 7 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Formless Repentance and the Four Great Vows",
-              "True repentance, vows, and precepts do not happen before an outer altar; they happen the instant open awareness sees through delusion and returns to its own pure nature."
-            ],
-            [
-              "Key Term",
-              "Kṣāma (Chanhui)",
-              "Repentance split into two acts: chan, cutting off past delusions, and hui, staying awake so they do not return."
-            ],
-            [
-              "Key Term",
-              "Wuxiang Chanhui (Formless Repentance)",
-              "Inner repentance that clears delusion, arrogance, and jealousy directly in the mind rather than before an outer statue."
-            ],
-            [
-              "Key Term",
-              "Si Hong Shiyuan (Four Great Vows)",
-              "The four bodhisattva vows to save beings, end afflictions, master teachings, and realize Buddhahood within one's own mind."
-            ],
-            [
-              "Key Term",
-              "Wuxiang Guiyi (Formless Three Refuges)",
-              "Taking refuge inside one's own self-nature in Awakening (Buddha), Truth (Dharma), and Purity (Sangha)."
-            ],
-            [
-              "Key Term",
-              "Zixing (Self-Nature)",
-              "The fundamentally pure, unconditioned nature of your own mind, which already contains wisdom and stillness."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Inner Citadel and Prosochē",
-              "Both Huineng and Stoics like Epictetus reject outer rituals as powerless and place moral responsibility inside present-moment attention to one's own judgments."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Yamas and Niyamas as Inner Restraint",
-              "Patañjali's ethical precepts purify the mind for stillness, whereas Huineng treats non-dual awareness itself as the root from which all precepts flow."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Pratyabhijñā (Recognition)",
-              "Like Huineng's inner Three Treasures, Kashmir Shaivism teaches that liberation is recognizing the pure consciousness already present rather than earning it from outside."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Northern Gradual School",
-              "Northern Chan emphasized gradual purification and strict formal precepts, while Huineng's Southern view internalizes all vows and precepts into immediate insight."
-            ]
-          ]
-        },
-        {
           "title": "Internalizing Rituals in Self-Nature",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1372,8 +945,8 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 5236,
-      "generatedTotalChars": 9654,
+      "generatedContentChars": 5240,
+      "generatedTotalChars": 7645,
       "pctOfOriginal": 34.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1382,7 +955,7 @@
       "order": 8,
       "headline": "Encounter Dialogues and Refuting Gradualism",
       "sectionScope": "Dunhuang Sections 35-45 (Ordinary mind as Buddha, Zhicheng's conversion from Shenxiu's school, dialogues with Fada, Shenhui, and Fahai)",
-      "content": "In Dunhuang Sections 35 through 45, the Platform Sutra shifts from public sermons to sharp, personal dialogues. Visiting monks, scholars, and rival students arrive at Caoxi to test Huineng's teaching of sudden awakening. Through these live encounters, Huineng exposes the limits of gradualism and shows how ordinary mind is already Buddha. Each meeting turns a rigid habit into a direct doorway to freedom.\n\n==At the heart of these dialogues sits Huineng's view of the straightforward, ordinary mind (zhixin).== Many seekers imagine that Buddha-nature hides behind special trance states or distant monastic routines. Huineng teaches that the awakened mind is not separate from everyday seeing, hearing, walking, and speaking. When the mind stops clinging and judging, ordinary open first-person awareness itself is Buddha.\n\nThe first major test comes through Zhicheng, a bright monk sent by Shenxiu, the leader of the Northern Gradual School. Shenxiu's followers practiced fixing the mind to stare at purity and sitting upright without lying down. Shenxiu sent Zhicheng to spy on Huineng and report back on his secret method. Huineng immediately saw through Zhicheng's disguise during the assembly and called him forward.\n\nZhicheng then explained Shenxiu's gradual system, which treated discipline (śīla), meditation (samādhi), and wisdom (prajñā) as separate steps. ==Huineng rejected this split, warning that forcing the mind to sit stiffly like a stone is a sickness, not true Chan.== In Huineng's teaching, not letting harm arise is discipline, not being confused is wisdom, and not being shaken by outer objects is meditation. All three operate together as one single, natural clarity.\n\nTo seal this lesson, Huineng taught Zhicheng the meaning of no-thought (wunian). No-thought does not mean shutting down all thinking or blanking out the mind. It means noticing thoughts come and go without getting stuck on any single object or story. Hearing this, Zhicheng saw the flaw in gradualism, bowed deeply, and converted to Huineng's Southern School.\n\nNext comes the famous encounter with Fada, a monk proud of reciting the Lotus Sutra three thousand times. When Fada bowed to Huineng, his forehead stopped short of the floor. Huineng asked what heavy thing sat inside his heart to keep his head so high. Fada admitted he felt proud of his years of faithful chanting.\n\nHuineng gave Fada a sharp, unforgettable lesson on how to read scripture. \"When the mind is deluded, the sutra turns you; when the mind is awakened, you turn the sutra.\" Reciting sacred words with the mouth while ignoring your own mind is like a blind person holding a lamp. Fada also asked why the Lotus Sutra speaks of three different paths before revealing the One Buddha Vehicle (ekayāna). Huineng explained that the teaching itself is never split; only the listener's attachment creates divisions, and Fada awakened on the spot.\n\nAnother key dialogue features the young monk Shenhui, who later became the fiercest champion of Huineng's sudden teaching. When Shenhui arrived and gave clever, abstract answers, Huineng struck him with his staff and asked if it hurt. Shenhui replied that he felt both pain and no pain, trying to sound enlightened. Huineng cut through his wordplay, showing that borrowed philosophy is useless if you have not directly seen your own nature.\n\nThe closing sections also highlight Fahai, Huineng's close attendant and the traditional recorder of the Platform Sutra. Fahai asked how the disciples should pass on the teaching of Mind is Buddha after Huineng's death. Huineng gathered Fahai, Zhicheng, Fada, Shenhui, and his other senior students to give his final instructions. He taught them to explain the Dharma using thirty-six pairs of opposites, such as motion and stillness, birth and death, and purity and impurity. By pairing opposites together, a teacher prevents students from clinging to either side and points them back to the non-dual root of self-nature.\n\nIn the same farewell guidance, Huineng reminded his disciples not to copy the gradual method of wiping a mirror clean bit by bit. If a student asks about existence, answer with non-existence; if they cling to stillness, point to movement in stillness. In this way, words act like medicine for a specific confusion rather than rigid dogma to memorize. The teacher's job is never to build a new system of rules, but to spark direct recognition in the listener's own mind.\n\nThese encounters also carry real historical weight for Chan Buddhism. Scholars point out that Shenhui's prominent role in the Dunhuang text reflects how his followers later promoted Huineng's sudden path against Shenxiu's Northern School. Yet across every story, the practical point stays clear and timeless. ==Rigid sitting, counting sutras, and clever debate all fail when they overlook the living clarity of this very moment.==",
+      "content": "In Dunhuang Sections 35 through 45, the Platform Sutra shifts from public sermons to sharp, personal dialogues. Visiting monks, scholars, and rival students arrive at Caoxi to test Huineng's teaching of sudden awakening. Through these live encounters, Huineng exposes the limits of gradualism and shows how ordinary mind is already Buddha. Each meeting turns a rigid habit into a direct doorway to freedom.\n\n==At the heart of these dialogues sits Huineng's view of the straightforward, ordinary mind (zhixin).== Many seekers imagine that Buddha-nature hides behind special trance states or distant monastic routines. Huineng teaches that the awakened mind is not separate from everyday seeing, hearing, walking, and speaking. When the mind stops clinging and judging, ordinary open first-person awareness itself is Buddha.\n\nThe first major test comes through Zhicheng, a bright monk sent by Shenxiu, the leader of the Northern Gradual School. Shenxiu's followers practiced fixing the mind to stare at purity and sitting upright without lying down. Shenxiu sent Zhicheng to spy on Huineng and report back on his secret method. Huineng immediately saw through Zhicheng's disguise during the assembly and called him forward.\n\nZhicheng then explained Shenxiu's gradual system, which treated discipline (śīla), meditation (samādhi), and wisdom (prajñā) as separate steps. ==Huineng rejected this split, warning that forcing the mind to sit stiffly like a stone is a sickness, not true Chan.== In Huineng's teaching, not letting harm arise is discipline, not being confused is wisdom, and not being shaken by outer objects is meditation. All three operate together as one single, natural clarity.\n\nTo seal this lesson, Huineng taught Zhicheng the meaning of no-thought (wunian). No-thought does not mean shutting down all thinking or blanking out the mind. It means noticing thoughts come and go without getting stuck on any single object or story. Hearing this, Zhicheng saw the flaw in gradualism, bowed deeply, and converted to Huineng's Southern School.\n\nNext comes the famous encounter with Fada, a monk proud of reciting the Lotus Sutra three thousand times. When Fada bowed to Huineng, his forehead stopped short of the floor. Huineng asked what heavy thing sat inside his heart to keep his head so high. Fada admitted he felt proud of his years of faithful chanting.\n\nHuineng gave Fada a sharp, unforgettable lesson on how to read scripture. \"When the mind is deluded, the sutra turns you; when the mind is awakened, you turn the sutra.\" Reciting sacred words with the mouth while ignoring your own mind is like a blind person holding a lamp. Fada also asked why the Lotus Sutra speaks of three different paths before revealing the One Buddha Vehicle (ekayāna). Huineng explained that the teaching itself is never split; only the listener's attachment creates divisions, and Fada awakened on the spot.\n\nAnother key dialogue features the young monk Shenhui, who later became the fiercest champion of Huineng's sudden teaching. When Shenhui arrived and gave clever, abstract answers, Huineng struck him with his staff and asked if it hurt. Shenhui replied that he felt both pain and no pain, trying to sound enlightened. Huineng cut through his wordplay, showing that borrowed philosophy is useless if you have not directly seen your own nature.\n\nThe closing sections also highlight Fahai, Huineng's close attendant and the traditional recorder of the Platform Sutra. Fahai asked how the disciples should pass on the teaching of Mind is Buddha after Huineng's death. Huineng gathered Fahai, Zhicheng, Fada, Shenhui, and his other senior students to give his final instructions.\n\nHe taught them to explain the Dharma using thirty-six pairs of opposites, such as:\n- Motion and stillness\n- Birth and death\n- Purity and impurity\n\nBy pairing opposites together, a teacher prevents students from clinging to either side and points them back to the non-dual root of self-nature.\n\nIn the same farewell guidance, Huineng reminded his disciples not to copy the gradual method of wiping a mirror clean bit by bit. If a student asks about existence, answer with non-existence; if they cling to stillness, point to movement in stillness. In this way, words act like medicine for a specific confusion rather than rigid dogma to memorize. The teacher's job is never to build a new system of rules, but to spark direct recognition in the listener's own mind.\n\nThese encounters also carry real historical weight for Chan Buddhism. Scholars point out that Shenhui's prominent role in the Dunhuang text reflects how his followers later promoted Huineng's sudden path against Shenxiu's Northern School. Yet across every story, the practical point stays clear and timeless. ==Rigid sitting, counting sutras, and clever debate all fail when they overlook the living clarity of this very moment.==",
       "keyTerms": [
         {
           "term": "Zhixin (Straightforward Mind)",
@@ -1454,67 +1027,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 8 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Encounter Dialogues and Refuting Gradualism",
-              "Rigid sitting, counting scriptures, and clever words cannot manufacture awakening; freedom is recognizing the clear, unattached ordinary mind right where you are."
-            ],
-            [
-              "Key Term",
-              "Zhixin (Straightforward Mind)",
-              "An honest, uncontrived ordinary mind free from pretense, which Huineng identifies directly with Buddha-nature."
-            ],
-            [
-              "Key Term",
-              "Wunian (No-Thought)",
-              "Not blanking out the mind, but letting thoughts arise and pass without clinging to or staining awareness."
-            ],
-            [
-              "Key Term",
-              "Turning the Sutra",
-              "Huineng's teaching to Fada that awakened awareness uses scripture with wisdom, whereas deluded minds are controlled by words."
-            ],
-            [
-              "Key Term",
-              "Gradualism (Northern School)",
-              "Shenxiu's approach of slowly polishing the mind through fixed sitting and sequential stages of discipline, stillness, and wisdom."
-            ],
-            [
-              "Key Term",
-              "Sudden Awakening (Southern School)",
-              "Huineng's teaching that enlightenment is immediate recognition of one's own pure nature, not a distant goal."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Sahaja (Spontaneous Presence)",
-              "Like Huineng's ordinary mind as Buddha, Tantric Sahaja teaches that awakening is found in natural, everyday experience rather than rigid asceticism."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Anupaya (The Effortless Way)",
-              "Both Huineng and Anupaya point out that trying to force stillness through effort only reinforces the ego, whereas direct recognition frees it at once."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Walking the Talk vs. Book Learning",
-              "Epictetus scolded students who memorized Chrysippus without living it, just as Huineng rebuked Fada for reciting the Lotus Sutra without inner clarity."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Abhyāsa (Gradual Practice) vs. Sudden Insight",
-              "Classical Yoga relies on steady, gradual practice over time, which resembles Shenxiu's gradualism more than Huineng's sudden awakening."
-            ]
-          ]
-        },
-        {
           "title": "Northern Gradualism vs. Huineng's Sudden Teaching",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1543,8 +1055,8 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 4872,
-      "generatedTotalChars": 9441,
+      "generatedContentChars": 4874,
+      "generatedTotalChars": 7470,
       "pctOfOriginal": 32.5,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1553,7 +1065,7 @@
       "order": 9,
       "headline": "Declining Imperial Favor and Avoiding Extremes",
       "sectionScope": "Dunhuang Sections 46-54 (Refusing Emperors Zhongzong and Ruizong, egalitarian Dharma, warning disciples against clinging to emptiness or existence)",
-      "content": "Near the end of his teaching life, Huineng faced two major tests. One test came from the imperial throne. The other came from how his own students used words. In Dunhuang Sections 46 through 54, he answers both tests with the same clarity. Awakening does not belong to royal palaces. It also cannot be trapped inside one-sided speech.\n\nIn 705 CE, during the Shenlong era, the Tang court invited Huineng to the capital. Empress Wu Zetian and Emperor Zhongzong had already honored northern masters like Shenxiu and Hui'an. Those elders told the throne that the true Dharma also lived in the south with Huineng. Emperor Zhongzong sent a palace envoy named Xue Jian to bring Huineng north. Later, Emperor Ruizong offered him similar royal favor and gifts.\n\nHuineng politely refused both invitations. He wrote back that he was old, frail, and suited only to the mountain forests. More importantly, he explained that the Dharma (the liberating truth taught by the Buddha) is egalitarian. It has no north or south, and no royal or common rank. A palace in the capital cannot make a mind pure. A quiet valley in the south cannot block awakening.\n\nThe envoy Xue Jian stayed to ask Huineng about practice. He asked whether seated meditation was the only path to liberation, as some capital teachers claimed. Huineng corrected him gently. He said the Way is realized through the mind, not through holding a stiff sitting posture. ==In open first-person awareness, a person can see their own true nature while walking, standing, or speaking.== Royal patronage and rigid posture are both outward forms. Neither one is the essence of freedom.\n\nHuineng's reply deeply moved Xue Jian. The envoy saw that awakening does not require leaving daily life or winning a ruler's praise. He returned to the court and shared Huineng's words with the emperor. The throne then honored Huineng's monastery in the south instead of forcing him to travel. Still, Huineng reminded his students never to rely on imperial titles or temple wealth.\n\nTo keep his disciples from turning his teachings into new rules, Huineng taught the thirty-six pairs of opposites. Whenever a seeker asks a question that leans toward one extreme, the teacher answers with its opposite. Light is paired with darkness, and coming is paired with going. Purity is paired with defilement, and birth is paired with death. Each side depends on its partner to exist. Holding both sides cancels out the trap of taking either side as absolute.\n\nHuineng grouped these thirty-six pairs into three clear sets. Five pairs cover the natural world, such as heaven and earth, sun and moon, water and fire, and yin and yang. Twelve pairs cover language and how things appear, such as speech and meaning, being and non-being, ordinary and holy. Nineteen pairs cover how self-nature (our basic, unconditioned awareness) functions in daily life. These include wisdom and ignorance, stillness and movement, and passion and enlightenment.\n\nThis method protects students from two classic mistakes. Some students cling to existence and think things are solid and permanent. To them, the teacher points to emptiness (śūnyatā, the lack of a separate, fixed self in things). Other students hear \"emptiness\" and fall into blankness or nihilism. To them, the teacher points back to active, living function. ==By noticing thoughts come and go without identifying with them, the mind rests free without leaning either way.==\n\nHuineng also warned his assembly against turning the Platform Sutra itself into a dead relic. He told them that anyone who receives, copies, and practices this teaching receives the Dharma directly from him. The true lineage is not passed down like a royal title or a piece of cloth. It passes from mind to mind whenever a student sees their own original clarity. ==Even someone who never met Huineng in person can awaken through this direct seeing.==\n\nAs he prepared his ten close disciples—including Fahai, Zhicheng, Fada, and Shenhui—to teach on their own, he stressed humility. He reminded them that Buddha-nature (the innate capacity for awakening present in every being) is identical in rulers, monks, and laypeople. A teacher who boasts of high rank or secret status has already lost the Way. Every person already possesses the same clear awareness.\n\nTaken together, Sections 46 through 54 show how Huineng guarded the sudden teaching from corruption. Imperial favor could have turned Chan into a court ornament. Rigid speech could have turned it into dry philosophy. By refusing the palace and dissolving conceptual extremes, Huineng left his students with nothing to lean on. They had only direct, immediate awareness in every ordinary moment.",
+      "content": "Near the end of his teaching life, Huineng faced two major tests. One test came from the imperial throne. The other came from how his own students used words. In Dunhuang Sections 46 through 54, he answers both tests with the same clarity. Awakening does not belong to royal palaces. It also cannot be trapped inside one-sided speech.\n\nIn 705 CE, during the Shenlong era, the Tang court invited Huineng to the capital. Empress Wu Zetian and Emperor Zhongzong had already honored northern masters like Shenxiu and Hui'an. Those elders told the throne that the true Dharma also lived in the south with Huineng. Emperor Zhongzong sent a palace envoy named Xue Jian to bring Huineng north. Later, Emperor Ruizong offered him similar royal favor and gifts.\n\nHuineng politely refused both invitations. He wrote back that he was old, frail, and suited only to the mountain forests. More importantly, he explained that the Dharma (the liberating truth taught by the Buddha) is egalitarian. It has no north or south, and no royal or common rank. A palace in the capital cannot make a mind pure. A quiet valley in the south cannot block awakening.\n\nThe envoy Xue Jian stayed to ask Huineng about practice. He asked whether seated meditation was the only path to liberation, as some capital teachers claimed. Huineng corrected him gently. He said the Way is realized through the mind, not through holding a stiff sitting posture. ==In open first-person awareness, a person can see their own true nature while walking, standing, or speaking.== Royal patronage and rigid posture are both outward forms. Neither one is the essence of freedom.\n\nHuineng's reply deeply moved Xue Jian. The envoy saw that awakening does not require leaving daily life or winning a ruler's praise. He returned to the court and shared Huineng's words with the emperor. The throne then honored Huineng's monastery in the south instead of forcing him to travel. Still, Huineng reminded his students never to rely on imperial titles or temple wealth.\n\nTo keep his disciples from turning his teachings into new rules, Huineng taught the thirty-six pairs of opposites. Whenever a seeker asks a question that leans toward one extreme, the teacher answers with its opposite. Light is paired with darkness, and coming is paired with going. Purity is paired with defilement, and birth is paired with death. Each side depends on its partner to exist. Holding both sides cancels out the trap of taking either side as absolute.\n\nHuineng grouped these thirty-six pairs into three clear sets.\n\nFive pairs cover the natural world, such as:\n- Heaven and earth\n- Sun and moon\n- Water and fire\n- Yin and yang\n\nTwelve pairs cover language and how things appear, such as speech and meaning, being and non-being, ordinary and holy. Nineteen pairs cover how self-nature (our basic, unconditioned awareness) functions in daily life. These include wisdom and ignorance, stillness and movement, and passion and enlightenment.\n\nThis method protects students from two classic mistakes. Some students cling to existence and think things are solid and permanent. To them, the teacher points to emptiness (śūnyatā, the lack of a separate, fixed self in things). Other students hear \"emptiness\" and fall into blankness or nihilism. To them, the teacher points back to active, living function. ==By noticing thoughts come and go without identifying with them, the mind rests free without leaning either way.==\n\nHuineng also warned his assembly against turning the Platform Sutra itself into a dead relic. He told them that anyone who receives, copies, and practices this teaching receives the Dharma directly from him. The true lineage is not passed down like a royal title or a piece of cloth. It passes from mind to mind whenever a student sees their own original clarity. ==Even someone who never met Huineng in person can awaken through this direct seeing.==\n\nAs he prepared his ten close disciples—including Fahai, Zhicheng, Fada, and Shenhui—to teach on their own, he stressed humility. He reminded them that Buddha-nature (the innate capacity for awakening present in every being) is identical in rulers, monks, and laypeople. A teacher who boasts of high rank or secret status has already lost the Way. Every person already possesses the same clear awareness.\n\nTaken together, Sections 46 through 54 show how Huineng guarded the sudden teaching from corruption. Imperial favor could have turned Chan into a court ornament. Rigid speech could have turned it into dry philosophy. By refusing the palace and dissolving conceptual extremes, Huineng left his students with nothing to lean on. They had only direct, immediate awareness in every ordinary moment.",
       "keyTerms": [
         {
           "term": "Self-nature (zìxìng)",
@@ -1625,67 +1137,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 9 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Declining Imperial Favor and Avoiding Extremes",
-              "True awakening belongs equally to everyone and survives only when we refuse worldly status and avoid clinging to either existence or emptiness."
-            ],
-            [
-              "Key Term",
-              "Self-nature (zìxìng)",
-              "The innate, unconditioned awareness present in every person before any thought or label arises."
-            ],
-            [
-              "Key Term",
-              "Thirty-six pairs of opposites",
-              "A teaching tool using paired contrasts (five natural, twelve linguistic, nineteen functional) to dissolve one-sided thinking."
-            ],
-            [
-              "Key Term",
-              "Emptiness (śūnyatā)",
-              "The fact that things have no separate, permanent self, which frees the mind from clinging without falling into blankness."
-            ],
-            [
-              "Key Term",
-              "Buddha-nature (fo-xing)",
-              "The natural capacity for awakening shared equally by monks, rulers, and ordinary people."
-            ],
-            [
-              "Key Term",
-              "Dharma",
-              "The liberating truth of reality and the Buddha's teaching, which cannot be owned by any palace or school."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Indifference to political status",
-              "Like Epictetus and Marcus Aurelius treating imperial rank as an external indifferent, Huineng refuses royal patronage because inner freedom does not depend on courtly honor."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (living vibration of awareness)",
-              "Both traditions reject dead, blank emptiness; Huineng's nineteen functional pairs align with Shaiva recognition of awareness active in every movement of life."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Vairāgya (non-attachment to extremes)",
-              "Just as Patañjali teaches steadiness free from craving and aversion, Huineng uses pairs of opposites to keep the mind from clinging to either existence or non-existence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Madhyamaka Middle Way",
-              "Huineng's rule of answering each extreme with its opposite echoes Nāgārjuna's method of refuting both eternalism and nihilism to reveal non-dual reality."
-            ]
-          ]
-        },
-        {
           "title": "Huineng's Twofold Guard Against Distortion",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1714,8 +1165,8 @@
       ],
       "origChars": 15000,
       "minTargetChars": 4500,
-      "generatedContentChars": 4692,
-      "generatedTotalChars": 9335,
+      "generatedContentChars": 4695,
+      "generatedTotalChars": 7391,
       "pctOfOriginal": 31.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1790,67 +1241,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 10 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Final Instructions, Passing, and Later Additions",
-              "Huineng met death without sorrow because true self-nature never comes or goes, and later editions only elaborated on that single, timeless insight."
-            ],
-            [
-              "Key Term",
-              "Parinirvāṇa",
-              "The final passing away of an awakened master, marking complete release from the physical body."
-            ],
-            [
-              "Key Term",
-              "Stupa",
-              "A memorial monument built to house the remains of a respected teacher or Buddha."
-            ],
-            [
-              "Key Term",
-              "Dunhuang manuscript",
-              "The earliest surviving version of the Platform Sutra, dating from the ninth century and preserving a concise record of Huineng's talks."
-            ],
-            [
-              "Key Term",
-              "Zongbao edition (1291 CE)",
-              "The expanded Yuan-dynasty version of the Platform Sutra that added famous legends and became the standard ten-chapter text."
-            ],
-            [
-              "Key Term",
-              "Mind-to-mind transmission",
-              "Passing on awakening through direct recognition of self-nature rather than relying on physical objects like a robe or bowl."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Mahāparinibbāna Sutta (The Buddha's final instructions)",
-              "Just as the historical Buddha told Ānanda not to weep and to take the Dharma as his refuge, Huineng tells his disciples not to mourn his body because true nature never dies."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Calm acceptance of mortality",
-              "Huineng's quiet preparation for death in 713 CE mirrors Seneca and Marcus Aurelius treating death as a natural return rather than a loss."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Oral transmission to qualified students",
-              "Huineng's rule to share the Platform Sutra only with sincere practitioners parallels tantric safeguards against turning direct teachings into empty debate."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Pratyabhijñā (Recognition of timeless awareness)",
-              "Both traditions hold that the real teacher is unchanging awareness itself, which remains untouched by the birth or death of any physical form."
-            ]
-          ]
-        },
-        {
           "title": "From Huineng's Passing to the Standard Sutra",
           "caption": "Tabular view of the chapter's timeline structure.",
           "headers": [
@@ -1880,7 +1270,7 @@
       "origChars": 15000,
       "minTargetChars": 4500,
       "generatedContentChars": 4539,
-      "generatedTotalChars": 9088,
+      "generatedTotalChars": 7127,
       "pctOfOriginal": 30.3,
       "origBasis": "calibrated_page_estimate"
     }
@@ -2169,8 +1559,8 @@
       "explanation": "In Section 55, Huineng quotes Bodhidharma's transmission verse comparing the Dharma to a single flower unfolding five petals. The image shows how one root of awakening branches naturally into future generations of Chán teachers without needing a physical robe as proof."
     }
   ],
-  "actualChars": 131011,
-  "contentChars": 48897,
+  "actualChars": 111048,
+  "contentChars": 48912,
   "pctOfOriginal": 32.6,
-  "totalPctOfOriginal": 87.3
+  "totalPctOfOriginal": 74.0
 }

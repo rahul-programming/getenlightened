@@ -64,57 +64,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Setting the Stage and Mindful Eating",
-          "Early Buddhist mindfulness combines present-moment clarity with active memory and Right View, turning even simple acts like eating into a path of health and insight."
-        ],
-        [
-          "Key Term",
-          "Sati",
-          "The Pāli word for mindfulness, literally meaning memory or calling to mind. It helps us remember wholesome teachings in the present and strengthens clear recall later."
-        ],
-        [
-          "Key Term",
-          "Sammā-sati",
-          "Right Mindfulness, the seventh factor of the Noble Eightfold Path. It is awareness guided toward letting go of greed, anger, and confusion."
-        ],
-        [
-          "Key Term",
-          "Sammā-diṭṭhi",
-          "Right View, a clear understanding of how actions have results and how suffering arises and ends. It gives direction and purpose to mindfulness practice."
-        ],
-        [
-          "Key Term",
-          "Doṇapāka Sutta",
-          "An early Buddhist discourse (Saṃyutta Nikāya 3.13) where the Buddha teaches King Pasenadi to practice mindfulness at meals to overcome overeating."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Prosochē (continuous moral attention)",
-          "Both sati guided by Right View and Stoic prosochē require remembering core principles in the middle of daily habits, rather than merely watching sensations passively."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Mitāhāra (moderation in diet)",
-          "Like the Buddha's advice to King Pasenadi, classical Yoga treats moderate, attentive eating as a basic support for bodily ease and clear meditation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Camatkāra (savoring sensory wonder)",
-          "Both traditions value full, unhurried tasting of sensory experience, though early Buddhism uses mindful tasting to see impermanence and soften craving."
-        ]
-      ]
-    },
-    {
       "title": "Mindful Eating Sequence",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

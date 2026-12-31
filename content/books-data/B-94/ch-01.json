@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Preface, Source Texts, and Purpose of the Book",
-          "Bhikkhu Bodhi pairs the terse Mūlapariyāya Sutta with Buddhaghosa's commentary and Dhammapāla's subcommentary so modern readers can uncover the exact mental root of suffering without guessing."
-        ],
-        [
-          "Key Term",
-          "Mūlapariyāya",
-          "Literally 'the root sequence' or 'method of showing the root,' referring to how suffering grows from the first steps of noticing and conceiving."
-        ],
-        [
-          "Key Term",
-          "Aṭṭhakathā",
-          "A classical Pāli commentary that explains the stories, definitions, and hidden meaning of the Buddha's discourses; here, Buddhaghosa's Papañcasūdanī."
-        ],
-        [
-          "Key Term",
-          "Ṭīkā",
-          "A subcommentary written to clarify subtle grammar, logic, and difficult passages inside an aṭṭhakathā; here, Dhammapāla's Līnatthappakāsinī."
-        ],
-        [
-          "Key Term",
-          "Papañcasūdanī",
-          "Buddhaghosa's fifth-century commentary on the Majjhima Nikāya; the title means 'the dispeller of mental proliferation.'"
-        ],
-        [
-          "Key Term",
-          "Līnatthappakāsinī",
-          "The Majjhima Nikāya-ṭīkā by Ācariya Dhammapāla, meaning 'the illuminator of hidden meanings.'"
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Root text with layered commentary (bhāṣya and ṭīkā)",
-          "Just as Patañjali's terse Yoga Sūtras rely on Vyāsa's commentary and Vācaspati Miśra's subcommentary to unpack dense formulas, MN 1 relies on Buddhaghosa and Dhammapāla."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Preserving oral teachings through textual editions",
-          "Comparing the Pali Text Society and Sixth Council editions mirrors the wider Buddhist concern for preserving exact wording so subtle meditative meanings are not lost."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Texts as tools for direct self-examination",
-          "Like Epictetus's short handbook meant to be tested inside daily awareness rather than admired as theory, Bhikkhu Bodhi frames MN 1 as a practical mirror for noticing ego habits."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Tracing surface experience back to its root",
-          "Both traditions place high value on foundational texts that examine how ordinary perception arises from a deeper root, though their conclusions about the self sharply differ."
-        ]
-      ]
-    },
-    {
       "title": "The Three Textual Layers of the Book",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

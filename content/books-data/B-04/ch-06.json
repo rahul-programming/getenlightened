@@ -64,57 +64,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 6 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Untying the Tangle and Guarding the Mind",
-          "Suffering ends not by shutting out the world, but by uprooting the illusion of a fixed self through ethics, a steady mind, and clear wisdom."
-        ],
-        [
-          "Key Term",
-          "Sakkāyadiṭṭhi (Substantialist View)",
-          "The mistaken belief that a solid, permanent self exists inside or owns the changing body and mind."
-        ],
-        [
-          "Key Term",
-          "Sīla, Citta, Paññā (Ethics, Mind, Wisdom)",
-          "The three-part Buddhist training: harmless conduct, a steady collected mind, and clear insight into reality."
-        ],
-        [
-          "Key Term",
-          "Āsava (Defilements / Taints)",
-          "Deep-rooted mental outflows of sensual desire, craving for existence, and ignorance that cloud the mind."
-        ],
-        [
-          "Key Term",
-          "Paṭigha (Sensory Impact)",
-          "The friction or impingement between sense organs and sense objects that triggers reactive perception."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Asmitā (Ego-Sense) as a Root Affliction",
-          "In SN 1.21, the Buddha points past surface desires to the view of a solid self. Yoga likewise identifies asmitā (mistaking awareness for a separate ego) as a root klesha that feeds other suffering."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Guarding the Ruling Center (Hegemonikon)",
-          "In SN 1.24, the Buddha says we do not block out the whole world, only unwholesome reactions. Stoics similarly teach that external events are neutral; only our inner judgment needs guarding."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Embracing Experience Without Contraction",
-          "The Buddha rejects shutting the mind off from everything in SN 1.24. Kashmir Shaivism also teaches that liberation comes from clear awareness within experience, not from suppressing the senses."
-        ]
-      ]
-    },
-    {
       "title": "How to Untangle the Inner and Outer Knot (SN 1.21–1.24)",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

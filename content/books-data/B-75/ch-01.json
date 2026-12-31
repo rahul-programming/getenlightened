@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 1 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Forewords and Introduction: Purpose and Comparative Method",
-          "By comparing Pāli Nikāyas with their Chinese Āgama parallels, Bhikkhu Anālayo uncovers the earliest shared model of mindfulness as an alert, ethical breadth of mind rather than a modern stress-reduction technique."
-        ],
-        [
-          "Key Term",
-          "Sati",
-          "The Pāli word for mindfulness, literally meaning remembering or keeping something actively in mind. In early Buddhism, it functions as an alert, receptive presence of mind."
-        ],
-        [
-          "Key Term",
-          "Nikāyas",
-          "The collections of early Buddhist discourses preserved in the Pāli language by the Theravāda tradition."
-        ],
-        [
-          "Key Term",
-          "Āgamas",
-          "The parallel collections of early Buddhist discourses preserved in Chinese translation, derived from Sanskrit and related Indian dialects of other early schools."
-        ],
-        [
-          "Key Term",
-          "Comparative Method",
-          "The scholarly practice of placing Pāli Nikāya texts side by side with their Chinese Āgama parallels to identify the earliest shared teachings and spot later additions."
-        ],
-        [
-          "Key Term",
-          "Lakkhaṇa and Kicca",
-          "Two Pāli analytical terms meaning characteristic (what a mental state is like) and function (what that mental state actually does)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Patañjali's Yoga Sūtras",
-          "Both traditions use classical root texts paired with careful commentary to distinguish true mental discipline from vague relaxation, though Anālayo uses cross-lineage textual comparison rather than a single commentarial lineage."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Prosochē (Moral Attention)",
-          "Like Stoic prosochē, which keeps ethical principles active in daily life, early Buddhist sati combines present-moment vigilance with remembering what is wholesome rather than acting as neutral stress relief."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Vimarśa (Reflective Awareness)",
-          "Both traditions emphasize an open, clear awareness that knows experience directly, though early Buddhism pairs this awareness with ethical restraint and liberation from clinging rather than cosmic self-recognition."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Integrative Practice",
-          "Just as tantric manuals link philosophical theory directly to embodied practice, Anālayo pairs text-critical study with step-by-step meditation instructions at the end of each thematic chapter."
-        ]
-      ]
-    },
-    {
       "title": "Anālayo's Comparative Method",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

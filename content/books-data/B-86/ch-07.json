@@ -75,67 +75,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 7 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Understanding the Present Moment in Context",
-          "Early Buddhist texts clearly ground mindfulness in direct, present-moment awareness, while keeping that presence connected to ethical memory and insight into impermanence."
-        ],
-        [
-          "Key Term",
-          "Satipaṭṭhāna",
-          "The establishment or presence of mindfulness, combining sati (mindfulness) and upaṭṭhāna (standing near) to describe steady attention to present experience."
-        ],
-        [
-          "Key Term",
-          "Bhaddekaratta Sutta (MN 131)",
-          "An early discourse teaching practitioners not to chase the past or yearn for the future, but to see present phenomena clearly as they arise."
-        ],
-        [
-          "Key Term",
-          "Sampajañña",
-          "Clear knowing or clear comprehension, which pairs with mindfulness to understand bodily actions and mental states in context."
-        ],
-        [
-          "Key Term",
-          "Ānāpānasati",
-          "Mindfulness of breathing, where the practitioner stays aware of each in-breath and out-breath as it happens in the present."
-        ],
-        [
-          "Key Term",
-          "Khandha",
-          "The five aggregates of experience—body, feeling, perception, mental formations, and consciousness—that are observed in present-moment insight."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Prosochē (attentiveness to the present)",
-          "Both Anālayo's early Buddhist model and Stoics like Epictetus stress watching impressions right now instead of dwelling on past regret or future anxiety."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Dhāraṇā and Ekāgratā (steady attention)",
-          "Both train the mind to stay anchored in immediate experience rather than wandering, though Yoga narrows attention onto one object while early mindfulness keeps a broader, receptive field."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Present-moment recognition (Pratyabhijñā)",
-          "Both value immediate, direct knowing in the present moment, though Kashmir Shaivism recognizes divine consciousness in the moment while early Buddhism observes impermanence."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Zen 'just sitting' and immediate presence",
-          "Later Zen emphasis on being fully present in everyday acts like eating and walking grows directly out of the early satipaṭṭhāna and sampajañña practices Anālayo documents."
-        ]
-      ]
-    },
-    {
       "title": "Modern vs. Early Buddhist Present-Moment Focus",
       "caption": "Side-by-side comparison table from this chapter.",
       "headers": [

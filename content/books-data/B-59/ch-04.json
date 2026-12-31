@@ -75,67 +75,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 4 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Desire, the Desirous, and Conditioned Change",
-          "Neither inner desire nor the three marks of conditioned change possess an independent essence, appearing instead like a dream or mirage."
-        ],
-        [
-          "Key Term",
-          "Rāga and Rakta",
-          "Desire or passion (rāga) and the person who experiences that desire (rakta), which Nāgārjuna shows cannot exist independently of each other."
-        ],
-        [
-          "Key Term",
-          "Saṁskṛta",
-          "Conditioned or compounded phenomena that depend on causes, traditionally defined by arising, abiding, and ceasing."
-        ],
-        [
-          "Key Term",
-          "Trilakṣaṇa",
-          "The three marks of a conditioned thing: arising (utpāda), abiding (sthiti), and ceasing (bhaṅga)."
-        ],
-        [
-          "Key Term",
-          "Anavasthā",
-          "Infinite regress, the logical flaw where explaining one arising requires an endless chain of prior arisings."
-        ],
-        [
-          "Key Term",
-          "Gandharva-nagara",
-          "A mythical city of celestial musicians in the clouds, used as a simile for things that appear vividly yet lack solid substance."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Passions (pathe) and assent",
-          "Stoics view passions as mistaken judgments by a unified ruling center, whereas Nāgārjuna dissolves both the passion and the separate experiencer into mutual dependence."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Pariṇāma (transformation) and kleśas",
-          "Yoga treats mental afflictions (kleśas) and material change (pariṇāma) as real modifications of nature, while Nāgārjuna shows that change itself lacks inherent essence."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Spanda (creative pulsation)",
-          "Kashmir Shaivism views arising and dissolving as the real, joyful pulse of consciousness, whereas Nāgārjuna compares arising, abiding, and ceasing to a dream or illusion."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Transmuting desire",
-          "Because desire has no fixed, solid essence (svabhāva), Tantric paths hold that emotional energy can be recognized and freed rather than fought as a solid enemy."
-        ]
-      ]
-    },
-    {
       "title": "Abhidharma Realism vs. Nāgārjuna's Critique (Ch. 6–7)",
       "caption": "Side-by-side comparison table from this chapter.",
       "headers": [

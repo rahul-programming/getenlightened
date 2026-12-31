@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 10 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Orality and Preserving the Teachings",
-          "Early Buddhist mindfulness grew inside an oral culture where steady awareness and faithful memory worked together to guard and apply the Buddha's teachings."
-        ],
-        [
-          "Key Term",
-          "Bhāṇaka",
-          "A monastic reciter in early Buddhism responsible for memorizing, chanting, and passing down a specific collection of oral teachings."
-        ],
-        [
-          "Key Term",
-          "Pericope",
-          "A standardized, repeatable block of wording used across different discourses to make long oral texts easier to remember accurately."
-        ],
-        [
-          "Key Term",
-          "Source monitoring",
-          "The mental process of identifying where a memory came from, such as distinguishing an original teaching from a later explanation."
-        ],
-        [
-          "Key Term",
-          "Āgamas",
-          "Early Buddhist discourse collections preserved mainly in Chinese translation that parallel the Pāli Nikāyas."
-        ],
-        [
-          "Key Term",
-          "Sati",
-          "Mindfulness; in early Buddhism, a broad, steady awareness that includes remembering helpful teachings and staying present."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Sūtra memorization and guru-paramparā",
-          "Both early Buddhism and classical Yoga relied on short, rhythmic formulas passed down orally from teacher to student to guard exact meaning before writing became common."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Hypomnemata (personal reminder notebooks) and pithy maxims",
-          "Stoics used short written sayings to keep core principles ready for daily crises, whereas early Buddhists used spoken pericopes and communal chanting to keep teachings active in memory."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Oral transmission (śruti / āmnāya) from teacher to disciple",
-          "Like Tantric lineages that stress receiving living instructions directly from a teacher's mouth, early Buddhist orality treated spoken sound and personal presence as vital to practice."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Textual comparison between Theravāda and Mahāyāna roots",
-          "Comparing Pāli Nikāyas with Chinese Āgamas shows how different reciter lineages preserved a shared early core while gradually adding local explanations."
-        ]
-      ]
-    },
-    {
       "title": "How Oral Transmission Shaped Early Mindfulness",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

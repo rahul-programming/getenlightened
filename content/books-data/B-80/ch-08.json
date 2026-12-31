@@ -77,67 +77,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 8 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Historical Debates Across India and Early China",
-          "Across India and China, Buddhist thinkers debated how to explain karmic continuity across lives without slipping back into belief in a permanent soul."
-        ],
-        [
-          "Key Term",
-          "Anattā",
-          "Non-self, the core early Buddhist teaching that no permanent, unchanging soul or self exists inside or behind experience."
-        ],
-        [
-          "Key Term",
-          "Pudgala",
-          "The \"person\" proposed by the Pudgalavāda schools as a carrier of karma and rebirth that is neither the same as nor separate from the body and mind."
-        ],
-        [
-          "Key Term",
-          "Santāna",
-          "A continuous stream or series of conditioned mental moments that carries habits forward without needing a permanent soul."
-        ],
-        [
-          "Key Term",
-          "Antarābhava",
-          "The intermediate state or transition phase between physical death and the next rebirth, defended by Vasubandhu and rejected by later Theravāda commentary."
-        ],
-        [
-          "Key Term",
-          "Shen bu mie",
-          "A Chinese phrase meaning \"the spirit does not perish,\" used by Master Huiyuan to explain karmic continuity to Confucian and Daoist critics."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Tibetan Bardo and Intermediate Transition",
-          "Vasubandhu's defense of antarābhava in India directly underpins later Vajrayāna teachings on the bardo, the intermediate state between death and rebirth."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Saṃskāras (Latent Impressions) vs. Mental Stream",
-          "Yoga explains continuity across lives through latent impressions (saṃskāras) attached to a subtle mind, much like Vasubandhu's stream, though Yoga still posits an eternal witness (puruṣa)."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Individual Consciousness vs. Universal Awareness",
-          "While Huiyuan's indestructible spirit sounds somewhat like a lasting essence, Kashmir Shaivism views individual lives as contractions of one universal Śiva consciousness, unlike early Buddhism's separate conditioned streams."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Dispersal of Elements vs. Karmic Continuity",
-          "Early Chinese critics who saw death as the scattering of vital energy (qi) closely resemble Stoic views of physical elements returning to the cosmos without personal rebirth."
-        ]
-      ]
-    },
-    {
       "title": "Historical Explanations of Continuity Without a Soul",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

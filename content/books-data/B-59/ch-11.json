@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 11 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Time, Causal Combinations, and Becoming",
-          "Time, causal combinations, and becoming are not solid realities with inherent existence, but mutually dependent labels we use to navigate changing experience."
-        ],
-        [
-          "Key Term",
-          "Kāla (Time)",
-          "Time divided into past, present, and future. Nāgārjuna shows it is a mental label based on changing events, not a real standalone container."
-        ],
-        [
-          "Key Term",
-          "Sāmagrī (Causal Combination)",
-          "A complete gathering of causes and conditions thought to produce an effect. It works conventionally, but has no inherent power of its own."
-        ],
-        [
-          "Key Term",
-          "Sambhava and Vibhava (Becoming and Dissolution)",
-          "The arising and passing away of things. They depend on each other conceptually and cannot occur as solid, independent events."
-        ],
-        [
-          "Key Term",
-          "Saṃtati (Continuum)",
-          "An ongoing stream of existence across past, present, and future. Nāgārjuna argues it cannot be found as a real entity in any of the three times."
-        ],
-        [
-          "Key Term",
-          "Śāśvatavāda and Ucchedavāda (Eternalism and Annihilationism)",
-          "The two extreme views that real things either last forever or vanish into total nothingness. Both arise from assuming inherent existence."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Present-moment focus and impermanence (Marcus Aurelius)",
-          "Stoics view the past as gone and the future as unformed, urging attention to the present. Nāgārjuna goes further by showing that even the present has no independent reality apart from past and future."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Pariṇāma (Transformation across time in the Yoga Sūtras)",
-          "Classical Yoga explains change as real transformations of underlying nature (prakṛti) across past, present, and future. Nāgārjuna rejects any underlying real substance that endures through those three times."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Kāla-śakti (Power of time within awareness)",
-          "Kashmir Shaivism sees time as a creative contraction of one unified consciousness. Nāgārjuna instead deconstructs time completely, leaving no single cosmic substance behind it."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Kṣaṇikavāda (Theory of momentariness in Abhidharma)",
-          "Earlier Buddhist schools broke time into tiny, real, momentary events (dharmas). Nāgārjuna dismantles this view by showing that even a brief moment cannot arise or vanish on its own."
-        ]
-      ]
-    },
-    {
       "title": "How Inherent Time and Causation Dissolve",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

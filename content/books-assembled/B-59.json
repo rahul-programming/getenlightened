@@ -269,72 +269,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 1 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Homage and the Examination of Conditions",
-              "Because nothing arises from itself, from another, from both, or without cause, conditions have no rigid essence and work only through fluid dependent arising."
-            ],
-            [
-              "Key Term",
-              "Pratītyasamutpāda",
-              "Dependent arising: the principle that all things come into being and change only in dependence on other conditions, never on their own."
-            ],
-            [
-              "Key Term",
-              "Svabhāva",
-              "Intrinsic or inherent nature: the imagined quality of a thing existing independently by its own fixed essence, which Nāgārjuna refutes."
-            ],
-            [
-              "Key Term",
-              "Catuṣkoṭi",
-              "The fourfold negation: rejecting all four logical options for how an inherently real thing could arise (from self, from other, from both, or from no cause)."
-            ],
-            [
-              "Key Term",
-              "Prapañca",
-              "Conceptual proliferation: the mind's restless habit of spinning rigid labels and stories around fluid experience."
-            ],
-            [
-              "Key Term",
-              "Pratyaya",
-              "Condition: one of four supporting factors (primary cause, objective support, proximate condition, and dominant condition) examined in Chapter 1."
-            ],
-            [
-              "Key Term",
-              "Prasajyapratiṣedha",
-              "Non-implicative negation: Candrakīrti's term for a pure denial that clears away a false view without implying a hidden counter-claim."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Vaibhāṣika Abhidharma Causation",
-              "Nāgārjuna directly borrows the Abhidharma list of four conditions (pratyaya) in Verse 2, then turns their own definitions against them to show that conditions work conventionally without any intrinsic essence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Sympatheia (Cosmic Interdependence)",
-              "Stoics see all events woven together in one rational chain of fate, whereas Nāgārjuna uses interdependence to dissolve the idea of any inherently existing links or ultimate substance."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Pariṇāmavāda (Transformation of Prakṛti)",
-              "Classical Yoga and Sāṃkhya hold that effects pre-exist in their material cause (self-production), which Nāgārjuna explicitly rejects as the first corner of the fourfold negation in Verse 1."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Svātantrya (Free Dynamic Manifestation)",
-              "While Kashmir Shaivism treats reality as the dynamic self-expression of one pure consciousness, Nāgārjuna refuses to posit even a single ultimate source, resting instead in the pacification of all conceptual claims."
-            ]
-          ]
-        },
-        {
           "title": "The Fourfold Negation of Arising (MMK 1.1)",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -374,7 +308,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6764,
-      "generatedTotalChars": 11837,
+      "generatedTotalChars": 9460,
       "pctOfOriginal": 31.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -383,7 +317,7 @@
       "order": 2,
       "headline": "The Puzzle of Motion: Going and Coming",
       "sectionScope": "Chapter 2 (Gatāgataparīkṣā, vv. 1–25)",
-      "content": "Chapter 2, titled Gatāgataparīkṣā (The Examination of Going and Coming), turns the lens of emptiness onto something we take completely for granted: simple physical movement. Everyone knows what it means to walk across a room. Yet Nāgārjuna asks a sharp question across twenty-five verses. Suppose a walker, a path, and the act of walking each had svabhāva—an independent, fixed essence. If they did, could movement actually happen? As Jay Garfield notes, Nāgārjuna is not denying that we walk in everyday life. Instead, he cuts into our habit of freezing a fluid process into separate, solid building blocks. Mark Siderits and Shōryū Katsura point out that everyday grammar tricks us here. Because we say \"the walker walks,\" we assume there is a solid \"walker\" over here and a solid \"action of walking\" over there.\n\nIn Verses 1 through 4, Nāgārjuna divides any path into three parts. There is what has already been gone over (gata). There is what has not yet been gone over (agata). And there is what is currently being gone over (gamyamāna). First, motion cannot exist in what has already been traversed, because the walking there is finished. Second, motion cannot exist in what has not yet been traversed, because the walker has not reached it yet. Common sense immediately replies that motion lives in the third part: what is currently being gone over. Nāgārjuna answers in Verses 2 through 4 that we cannot isolate a \"currently being gone over\" on its own. If you strip away the part already crossed and the part still ahead, no third slice of space remains to hold the motion.\n\nVerses 5 through 8 expose a hidden trap if we insist that motion resides in what is \"currently being gone over.\" Suppose we say, \"Motion belongs to the path currently being moved upon.\" Nāgārjuna points out that this forces us to accept two separate motions at the same time. First, there must be a motion that makes the path count as \"currently being moved upon.\" Second, there must be the motion of the traveler actually moving across it. As Candrakīrti explains in his commentary Prasannapadā, two distinct actions of going would logically require two distinct goers! Yet there is only one person walking down the road. Thus, trying to pin motion down inside a present moment of space breaks down into absurdity.\n\nNext, in Verses 9 through 11, Nāgārjuna tests the mover directly. Who is it that goes? There are only three options: a mover (gantṛ), a non-mover, or both. Obviously, a non-mover does not go, or else it would not be a non-mover. But what about a \"mover\"? If a mover already possesses the action of going, why do we say \"the mover goes\"? That would mean one mover performs two separate goings: the one that makes them a mover, and the one they are currently doing. Otherwise, \"mover\" and \"going\" are just redundant. Just as a non-mover cannot go, a real, self-existent mover cannot go either without falling into the two-motions trap. And a combination of mover and non-mover makes no sense at all.\n\nVerses 12 through 14 turn to the starting point of motion. Where does going actually begin? It cannot begin in what has already been gone over, because the trip there is finished. It cannot begin in what has not yet been gone over, because no movement has started there. And it cannot begin in what is currently being gone over. Why? First, as already shown, there is no independent \"currently going\" slice of space. Second, if movement is already happening there, it cannot be the beginning! Because no starting point can be found in any of the three times, a real beginning of motion cannot be established. Candrakīrti adds that early Buddhist realists who broke time into tiny, static atomic moments could never explain how movement leaps from one moment to the next.\n\nIn Verses 15 through 18, Nāgārjuna applies the exact same logic to standing still (sthāna) and stopping. If you cannot explain how a mover moves, can you at least explain how someone stands still? No. Neither a mover, nor a non-mover, nor both can inherently stand still. A mover cannot stand still while moving. Meanwhile, a non-mover is already still, so it has no need to \"stop\" or begin standing. Verses 17 and 18 show that a person cannot stop from what has been gone over, what has not been gone over, or what is currently being gone over. Standing is simply the absence of going. Because going itself has no inherent essence, its opposite—standing still—has no inherent essence either.\n\nVerses 19 through 21 deliver the core logical blow against treating agent and action as two real, independent things. Nāgārjuna asks whether the mover and the act of moving are identical or completely different. If they are identical, then the person walking and the act of walking collapse into one single thing. That is absurd: a runner is not the same thing as running. If they were identical, the runner would cease to exist the moment they sat down. On the other hand, what if the mover and the act of moving are completely different? Then you could have a mover sitting still with no motion, and motion happening by itself with no mover! Because neither identity nor complete difference works, the pair cannot exist inherently.\n\nIn the closing Verses 22 through 25, Nāgārjuna wraps up the entire analysis. Verse 22 asks a final sharp question: by which motion is a mover revealed as a mover? A mover does not move with the very motion by which they are defined as a mover, because that would mean a single motion is doing double duty. Nor do they move with some other, separate motion, as Verse 23 shows, because then one mover would have two goings at once. In truth, a real, self-existent mover does not perform any of the three kinds of motion—not real motion, not non-motion, and not both (Verse 24). Therefore, the entire triad of the mover, the path, and the act of going is completely empty of svabhāva (Verse 25). Candrakīrti stresses that this does not leave us paralyzed in nihilism. Motion exists as prajñaptisat—a conventional, dependent label that works smoothly in everyday life.\n\nWe can see how this plays out in direct experience. ==In open first-person awareness, we can notice footsteps, breath, or passing thoughts unfold smoothly.== We do not need to freeze them into a solid \"doer\" pushing a solid \"action.\" Just like a flame passing across a row of lamps or a wave moving across water, nothing solid travels from one moment to the next. Movement works in everyday life precisely because mover, path, and motion depend on one another, with no fixed core at all.",
+      "content": "Chapter 2, titled Gatāgataparīkṣā (The Examination of Going and Coming), turns the lens of emptiness onto something we take completely for granted: simple physical movement. Everyone knows what it means to walk across a room. Yet Nāgārjuna asks a sharp question across twenty-five verses. Suppose a walker, a path, and the act of walking each had svabhāva—an independent, fixed essence. If they did, could movement actually happen? As Jay Garfield notes, Nāgārjuna is not denying that we walk in everyday life. Instead, he cuts into our habit of freezing a fluid process into separate, solid building blocks. Mark Siderits and Shōryū Katsura point out that everyday grammar tricks us here. Because we say \"the walker walks,\" we assume there is a solid \"walker\" over here and a solid \"action of walking\" over there.\n\nIn Verses 1 through 4, Nāgārjuna divides any path into three parts. There is what has already been gone over (gata). There is what has not yet been gone over (agata). And there is what is currently being gone over (gamyamāna). First, motion cannot exist in what has already been traversed, because the walking there is finished. Second, motion cannot exist in what has not yet been traversed, because the walker has not reached it yet. Common sense immediately replies that motion lives in the third part: what is currently being gone over. Nāgārjuna answers in Verses 2 through 4 that we cannot isolate a \"currently being gone over\" on its own. If you strip away the part already crossed and the part still ahead, no third slice of space remains to hold the motion.\n\nVerses 5 through 8 expose a hidden trap if we insist that motion resides in what is \"currently being gone over.\" Suppose we say, \"Motion belongs to the path currently being moved upon.\" Nāgārjuna points out that this forces us to accept two separate motions at the same time. First, there must be a motion that makes the path count as \"currently being moved upon.\" Second, there must be the motion of the traveler actually moving across it. As Candrakīrti explains in his commentary Prasannapadā, two distinct actions of going would logically require two distinct goers! Yet there is only one person walking down the road. Thus, trying to pin motion down inside a present moment of space breaks down into absurdity.\n\nNext, in Verses 9 through 11, Nāgārjuna tests the mover directly. Who is it that goes?\n\nThere are only three options:\n- A mover (gantṛ)\n- A non-mover\n- Both\n\nObviously, a non-mover does not go, or else it would not be a non-mover. But what about a \"mover\"? If a mover already possesses the action of going, why do we say \"the mover goes\"? That would mean one mover performs two separate goings: the one that makes them a mover, and the one they are currently doing. Otherwise, \"mover\" and \"going\" are just redundant. Just as a non-mover cannot go, a real, self-existent mover cannot go either without falling into the two-motions trap. And a combination of mover and non-mover makes no sense at all.\n\nVerses 12 through 14 turn to the starting point of motion. Where does going actually begin? It cannot begin in what has already been gone over, because the trip there is finished. It cannot begin in what has not yet been gone over, because no movement has started there. And it cannot begin in what is currently being gone over. Why? First, as already shown, there is no independent \"currently going\" slice of space. Second, if movement is already happening there, it cannot be the beginning! Because no starting point can be found in any of the three times, a real beginning of motion cannot be established. Candrakīrti adds that early Buddhist realists who broke time into tiny, static atomic moments could never explain how movement leaps from one moment to the next.\n\nIn Verses 15 through 18, Nāgārjuna applies the exact same logic to standing still (sthāna) and stopping. If you cannot explain how a mover moves, can you at least explain how someone stands still? No. Neither a mover, nor a non-mover, nor both can inherently stand still. A mover cannot stand still while moving. Meanwhile, a non-mover is already still, so it has no need to \"stop\" or begin standing. Verses 17 and 18 show that a person cannot stop from what has been gone over, what has not been gone over, or what is currently being gone over. Standing is simply the absence of going. Because going itself has no inherent essence, its opposite—standing still—has no inherent essence either.\n\nVerses 19 through 21 deliver the core logical blow against treating agent and action as two real, independent things. Nāgārjuna asks whether the mover and the act of moving are identical or completely different. If they are identical, then the person walking and the act of walking collapse into one single thing. That is absurd: a runner is not the same thing as running. If they were identical, the runner would cease to exist the moment they sat down. On the other hand, what if the mover and the act of moving are completely different? Then you could have a mover sitting still with no motion, and motion happening by itself with no mover! Because neither identity nor complete difference works, the pair cannot exist inherently.\n\nIn the closing Verses 22 through 25, Nāgārjuna wraps up the entire analysis. Verse 22 asks a final sharp question: by which motion is a mover revealed as a mover? A mover does not move with the very motion by which they are defined as a mover, because that would mean a single motion is doing double duty. Nor do they move with some other, separate motion, as Verse 23 shows, because then one mover would have two goings at once.\n\nIn truth, a real, self-existent mover does not perform any of the three kinds of:\n- Motion—not real motion\n- Not non-motion\n- Not both (Verse 24)\n\nTherefore, the entire triad of the mover, the path, and the act of going is completely empty of svabhāva (Verse 25). Candrakīrti stresses that this does not leave us paralyzed in nihilism. Motion exists as prajñaptisat—a conventional, dependent label that works smoothly in everyday life.\n\nWe can see how this plays out in direct experience. ==In open first-person awareness, we can notice footsteps, breath, or passing thoughts unfold smoothly.== We do not need to freeze them into a solid \"doer\" pushing a solid \"action.\" Just like a flame passing across a row of lamps or a wave moving across water, nothing solid travels from one moment to the next. Movement works in everyday life precisely because mover, path, and motion depend on one another, with no fixed core at all.",
       "keyTerms": [
         {
           "term": "Gata / Agata / Gamyamāna",
@@ -453,67 +387,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 2 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Puzzle of Motion: Going and Coming",
-              "Motion cannot be found in the past, future, or present path, nor as identical to or separate from a mover, proving that mover, path, and going exist only in mutual dependence."
-            ],
-            [
-              "Key Term",
-              "Gata / Agata / Gamyamāna",
-              "The three divisions of a path: what has already been traversed (gone), what has not yet been traversed (ungone), and what is currently being traversed."
-            ],
-            [
-              "Key Term",
-              "Gantṛ",
-              "The mover or agent: the person or thing said to perform the act of going, which cannot exist independently of motion."
-            ],
-            [
-              "Key Term",
-              "Gati",
-              "The act of going or motion itself, which Nāgārjuna shows cannot be separated from or equated with the mover."
-            ],
-            [
-              "Key Term",
-              "Sthāna",
-              "Standing still or rest: the opposite of motion, which is equally empty because it depends entirely on the concept of going."
-            ],
-            [
-              "Key Term",
-              "Prajñaptisat",
-              "Conventional or dependent designation: Candrakīrti's term for how things like motion exist as practical mental labels rather than solid, independent realities."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Vaibhāṣika Momentariness (Kṣaṇikavāda)",
-              "Abhidharma realists held that reality consists of tiny, momentary events replacing each other, whereas Nāgārjuna shows that even motion across moments cannot be pinned down as an inherently real essence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (Dynamic Vibration)",
-              "Kashmir Shaivism sees all motion and change as the living pulse of one consciousness, while Nāgārjuna refuses to anchor motion in any single substance, showing mover, path, and act are mutually empty."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Present-Moment Attention",
-              "Stoics urge focusing on the present action rather than past or future, whereas Nāgārjuna goes further—showing that even the present moment of action cannot be isolated as an independent thing."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Vṛtti (Fluctuations of Mind)",
-              "Yoga observes mental movements (vṛttis) as separate from a witnessing seer (puruṣa), whereas Nāgārjuna dismantles the strict split between the doer and the doing altogether."
-            ]
-          ]
-        },
-        {
           "title": "Why Mover and Motion Cannot Be Inherently Real",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -538,9 +411,9 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6554,
-      "generatedTotalChars": 11215,
-      "pctOfOriginal": 30.2,
+      "generatedContentChars": 6558,
+      "generatedTotalChars": 9067,
+      "pctOfOriginal": 30.3,
       "origBasis": "calibrated_page_estimate"
     },
     {
@@ -548,7 +421,7 @@
       "order": 3,
       "headline": "Senses, Aggregates, and Basic Elements",
       "sectionScope": "Chapters 3–5 (Cakṣurādīndriya, Skandha, & Dhātu)",
-      "content": "In Chapters 3 through 5 of the Mūlamadhyamakakārikā, Nāgārjuna turns his attention to the basic building blocks of experience. Early Buddhist schools, especially the Abhidharma thinkers, sorted all of reality into three neat lists: the sense faculties, the five aggregates, and the basic elements. They believed these items held svabhāva, meaning inherent, independent existence on their own. Nāgārjuna examines each list step by step to show that none of these parts can stand alone without depending on other conditions. By walking through each category carefully, he clears away the habit of treating mental labels as solid, self-made things.\n\nChapter 3, Cakṣurādīndriyaparīkṣā (Examination of the Sense Faculties), begins by listing the six senses in Verse 3.1: seeing, hearing, smelling, tasting, touching, and thinking. In Buddhist psychology, the mind itself counts as a sixth sense that perceives thoughts and ideas. In Verse 3.2, Nāgārjuna raises a sharp puzzle about vision. Seeing does not see its own self. If the power of sight cannot act upon itself, how can it reach out and see anything else? Realist opponents assumed that the eye holds a built-in power to perceive before any act of seeing actually occurs.\n\nIn Verse 3.3, an opponent tries to defend this view using the example of fire. Fire cannot burn itself, yet it still burns other things like wood and dry grass. Why can't the eye work the same way? Nāgārjuna replies that this comparison fails because he already disproved independent motion and action in Chapter 2. An action cannot exist without an actor and an object, and neither can exist before the action happens. In Verses 3.4 and 3.5, he shows that without the act of seeing, there is no separate seer (draṣṭṛ) and no seen object. Mark Siderits and Shōryū Katsura note that this directly targets the realist claim that a sense organ exists as a ready-made agent waiting for an object.\n\nVerse 3.6 asks whether a seer exists apart from seeing or inside seeing, and rejects both options. If the seer were separate from seeing, a blind person could be a seer, and sight would not belong to anyone. If the seer were identical to seeing, there would be no one doing the seeing. Verses 3.7 and 3.8 trace how perception actually arises from a meeting of three things: the sense organ, the object, and consciousness (vijñāna), which then give rise to contact (sparśa), feeling (vedanā), and craving. Just as a father and son only exist in relation to each other, seer and seen arise together. Verse 3.9 extends this same reasoning to hearing, smelling, tasting, touching, and mind. ==As Candrakīrti and Jay Garfield explain, in open first-person awareness, perception appears as a flowing web of conditions rather than a solid subject staring at a solid object.==\n\nChapter 4, Skandhaparīkṣā (Examination of the Aggregates), moves from how we sense the world to what we think we are. Early Buddhism describes a person as five skandhas, or aggregates, which are shifting bundles of physical and mental events: form (rūpa), feeling (vedanā), perception (saṁjñā), mental formations (saṁskāra), and consciousness (vijñāna). Many realists treated these five bundles as the ultimate bricks of reality. In Verses 4.1 and 4.2, Nāgārjuna examines physical form. Form is never found apart from its causes, such as the four great elements of earth, water, fire, and air. Yet those causes are never found apart from form either, because we only know the elements through formed objects.\n\nVerses 4.3 and 4.4 show that if form existed without its causes, it would be uncaused, and nothing in the world is ever seen without causes. Even a clay pot requires clay, water, a wheel, and a potter's hands. Verses 4.5 and 4.6 then test whether an effect resembles its cause or differs from it. If form resembled its causes, it would just be a copy of them; if it differed completely, anything could produce anything, like sand producing oil. Verse 4.7 states that feeling, perception, mental formations, and consciousness follow the exact same rule. ==None of the five aggregates possesses an independent core, and the sense of a solid self built out of them dissolves.==\n\nIn Verses 4.8 and 4.9, Nāgārjuna addresses a key rule of philosophical debate. When someone argues against emptiness (śūnyatā, the lack of inherent existence) by assuming that things already exist on their own, they beg the question and prove nothing. Every example they cite is just as empty as the point they are trying to defend. Candrakīrti highlights these verses in his Prasannapadā to show that Nāgārjuna does not offer a rival rigid theory of his own; he simply exposes contradictions in the opponent's claims. Bhāviveka, by contrast, prefers to recast Nāgārjuna's points as formal logical proofs, while Siderits and Katsura show how these final two verses block circular reasoning in debate.\n\nChapter 5, Dhātuparīkṣā (Examination of the Elements), examines the dhātus, the basic elements of the cosmos: earth, water, fire, air, space, and consciousness. Nāgārjuna focuses on space (ākāśa) because Abhidharma schools treated space as a permanent, unconditioned reality that does not depend on causes. Verse 5.1 states that space does not exist prior to its defining mark (lakṣaṇa), such as the absence of solid obstruction. If space existed before its mark, it would be completely featureless and impossible to recognize. Verse 5.2 adds that nothing anywhere exists without a defining mark, so an unmarked space is impossible.\n\nVerses 5.3 and 5.4 ask where a defining mark could possibly apply. A mark cannot land on something that already has a mark, because that would be redundant, like adding wetness to water. Nor can it land on something that has no mark, because an unmarked thing does not exist. There is no third option between marked and unmarked. Verse 5.5 concludes that without a defining mark, there is no marked thing (lakṣya), and without a marked thing, there is no mark at all. Mark and marked thing depend on each other like two sides of a coin.\n\nIn Verse 5.6, Nāgārjuna asks what remains if neither a thing nor its mark can be found, and rejects the idea of a bare non-existent thing. Saying something does not exist still depends on the concept of existence. Verse 5.7 sums up the result: space is neither an existent entity, nor a non-existent void, nor a marked thing, nor a mark. The remaining five elements—earth, water, fire, air, and consciousness—fall to the exact same analysis. Verse 5.8 closes with a clear warning: people of little wisdom who cling to rigid ideas of existence or non-existence fail to see the peaceful quieting (śiva) of all mental fabrication.\n\nTaken together, Chapters 3, 4, and 5 dismantle the three great pillars of early Buddhist realism: the senses that know, the aggregates that form a person, and the elements that build the world. Garfield emphasizes that this critique does not destroy everyday life or practical experience. Sights still appear, feelings still arise, and space still lets us move around. ==Instead, noticing sights, feelings, and thoughts come and go without identifying with them reveals that everything works through mutual dependence, free from any fixed, hidden essence.==",
+      "content": "In Chapters 3 through 5 of the Mūlamadhyamakakārikā, Nāgārjuna turns his attention to the basic building blocks of experience.\n\nEarly Buddhist schools, especially the Abhidharma thinkers, sorted all of reality into three neat lists:\n- The sense faculties\n- The five aggregates\n- The basic elements\n\nThey believed these items held svabhāva, meaning inherent, independent existence on their own. Nāgārjuna examines each list step by step to show that none of these parts can stand alone without depending on other conditions. By walking through each category carefully, he clears away the habit of treating mental labels as solid, self-made things.\n\nChapter 3, Cakṣurādīndriyaparīkṣā (Examination of the Sense Faculties), begins by listing the six senses in Verse 3.1:\n- Seeing\n- Hearing\n- Smelling\n- Tasting\n- Touching\n- Thinking\n\nIn Buddhist psychology, the mind itself counts as a sixth sense that perceives thoughts and ideas. In Verse 3.2, Nāgārjuna raises a sharp puzzle about vision. Seeing does not see its own self. If the power of sight cannot act upon itself, how can it reach out and see anything else? Realist opponents assumed that the eye holds a built-in power to perceive before any act of seeing actually occurs.\n\nIn Verse 3.3, an opponent tries to defend this view using the example of fire. Fire cannot burn itself, yet it still burns other things like wood and dry grass. Why can't the eye work the same way? Nāgārjuna replies that this comparison fails because he already disproved independent motion and action in Chapter 2. An action cannot exist without an actor and an object, and neither can exist before the action happens. In Verses 3.4 and 3.5, he shows that without the act of seeing, there is no separate seer (draṣṭṛ) and no seen object. Mark Siderits and Shōryū Katsura note that this directly targets the realist claim that a sense organ exists as a ready-made agent waiting for an object.\n\nVerse 3.6 asks whether a seer exists apart from seeing or inside seeing, and rejects both options.\n\nIf the seer were:\n- Separate from seeing\n- A blind person could be a seer\n- Sight would not belong to anyone\n\nIf the seer were identical to seeing, there would be no one doing the seeing. Verses 3.7 and 3.8 trace how perception actually arises from a meeting of three things: the sense organ, the object, and consciousness (vijñāna), which then give rise to contact (sparśa), feeling (vedanā), and craving. Just as a father and son only exist in relation to each other, seer and seen arise together. Verse 3.9 extends this same reasoning to hearing, smelling, tasting, touching, and mind. ==As Candrakīrti and Jay Garfield explain, in open first-person awareness, perception appears as a flowing web of conditions rather than a solid subject staring at a solid object.==\n\nChapter 4, Skandhaparīkṣā (Examination of the Aggregates), moves from how we sense the world to what we think we are.\n\nEarly Buddhism describes a person as five skandhas, or aggregates, which are shifting bundles of physical and mental events:\n- Form (rūpa)\n- Feeling (vedanā)\n- Perception (saṁjñā)\n- Mental formations (saṁskāra)\n- Consciousness (vijñāna)\n\nMany realists treated these five bundles as the ultimate bricks of reality. In Verses 4.1 and 4.2, Nāgārjuna examines physical form.\n\nForm is never found apart from its causes, such as:\n- The four great elements of earth\n- Water\n- Fire\n- Air\n\nYet those causes are never found apart from form either, because we only know the elements through formed objects.\n\nVerses 4.3 and 4.4 show that if form existed without its causes, it would be uncaused, and nothing in the world is ever seen without causes. Even a clay pot requires clay, water, a wheel, and a potter's hands. Verses 4.5 and 4.6 then test whether an effect resembles its cause or differs from it. If form resembled its causes, it would just be a copy of them; if it differed completely, anything could produce anything, like sand producing oil. Verse 4.7 states that feeling, perception, mental formations, and consciousness follow the exact same rule. ==None of the five aggregates possesses an independent core, and the sense of a solid self built out of them dissolves.==\n\nIn Verses 4.8 and 4.9, Nāgārjuna addresses a key rule of philosophical debate. When someone argues against emptiness (śūnyatā, the lack of inherent existence) by assuming that things already exist on their own, they beg the question and prove nothing. Every example they cite is just as empty as the point they are trying to defend. Candrakīrti highlights these verses in his Prasannapadā to show that Nāgārjuna does not offer a rival rigid theory of his own; he simply exposes contradictions in the opponent's claims. Bhāviveka, by contrast, prefers to recast Nāgārjuna's points as formal logical proofs, while Siderits and Katsura show how these final two verses block circular reasoning in debate.\n\nChapter 5, Dhātuparīkṣā (Examination of the Elements), examines the dhātus, the basic elements of the cosmos:\n- Earth\n- Water\n- Fire\n- Air\n- Space\n- Consciousness\n\nNāgārjuna focuses on space (ākāśa) because Abhidharma schools treated space as a permanent, unconditioned reality that does not depend on causes. Verse 5.1 states that space does not exist prior to its defining mark (lakṣaṇa), such as the absence of solid obstruction. If space existed before its mark, it would be completely featureless and impossible to recognize. Verse 5.2 adds that nothing anywhere exists without a defining mark, so an unmarked space is impossible.\n\nVerses 5.3 and 5.4 ask where a defining mark could possibly apply. A mark cannot land on something that already has a mark, because that would be redundant, like adding wetness to water. Nor can it land on something that has no mark, because an unmarked thing does not exist. There is no third option between marked and unmarked. Verse 5.5 concludes that without a defining mark, there is no marked thing (lakṣya), and without a marked thing, there is no mark at all. Mark and marked thing depend on each other like two sides of a coin.\n\nIn Verse 5.6, Nāgārjuna asks what remains if neither a thing nor its mark can be found, and rejects the idea of a bare non-existent thing. Saying something does not exist still depends on the concept of existence. Verse 5.7 sums up the result: space is neither an existent entity, nor a non-existent void, nor a marked thing, nor a mark. The remaining five elements—earth, water, fire, air, and consciousness—fall to the exact same analysis. Verse 5.8 closes with a clear warning: people of little wisdom who cling to rigid ideas of existence or non-existence fail to see the peaceful quieting (śiva) of all mental fabrication.\n\nTaken together, Chapters 3, 4, and 5 dismantle the three great pillars of early Buddhist realism:\n- The senses that know\n- The aggregates that form a person\n- The elements that build the world\n\nGarfield emphasizes that this critique does not destroy everyday life or practical experience. Sights still appear, feelings still arise, and space still lets us move around. ==Instead, noticing sights, feelings, and thoughts come and go without identifying with them reveals that everything works through mutual dependence, free from any fixed, hidden essence.==",
       "keyTerms": [
         {
           "term": "Cakṣurādīndriya",
@@ -618,67 +491,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 3 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Senses, Aggregates, and Basic Elements",
-              "Because the senses, the five aggregates, and the basic elements only exist in mutual dependence, none of them possesses an independent essence."
-            ],
-            [
-              "Key Term",
-              "Cakṣurādīndriya",
-              "The six sense faculties—eye, ear, nose, tongue, body, and mind—through which experience occurs."
-            ],
-            [
-              "Key Term",
-              "Skandha",
-              "The five aggregates or bundles (form, feeling, perception, mental formations, and consciousness) that make up a person."
-            ],
-            [
-              "Key Term",
-              "Dhātu",
-              "The basic elements of reality—earth, water, fire, air, space, and consciousness—often treated by realists as ultimate building blocks."
-            ],
-            [
-              "Key Term",
-              "Lakṣaṇa and Lakṣya",
-              "A defining mark (such as heat for fire or non-obstruction for space) and the thing characterized by that mark."
-            ],
-            [
-              "Key Term",
-              "Svabhāva",
-              "Inherent, independent self-existence; the imagined fixed essence that Nāgārjuna shows nothing actually possesses."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Indriyas and Prakṛti",
-              "Classical Yoga treats the senses and material elements as real products of Prakṛti (nature), whereas Nāgārjuna argues that senses and elements have no independent existence outside mutual dependence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Sense impressions (phantasiai)",
-              "Stoics distinguish raw sense impressions from the mind's assent to them; Nāgārjuna goes further by showing that the seer, the act of seeing, and the seen object have no separate essence at all."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Tattvas as expressions of consciousness",
-              "Both traditions reject the idea of dead, independent material atoms, though Kashmir Shaivism grounds the elements in unified consciousness while Nāgārjuna leaves them empty of any ultimate ground."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Purification of the elements and aggregates",
-              "Tantric practice treats the five aggregates and elements as fluid and empty of fixed identity, building directly on Madhyamaka's view that they lack rigid svabhāva."
-            ]
-          ]
-        },
-        {
           "title": "Dismantling the Three Pillars of Realism (Ch. 3–5)",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -712,9 +524,9 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 7236,
-      "generatedTotalChars": 11888,
-      "pctOfOriginal": 33.4,
+      "generatedContentChars": 7251,
+      "generatedTotalChars": 9870,
+      "pctOfOriginal": 33.5,
       "origBasis": "calibrated_page_estimate"
     },
     {
@@ -794,67 +606,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 4 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Desire, the Desirous, and Conditioned Change",
-              "Neither inner desire nor the three marks of conditioned change possess an independent essence, appearing instead like a dream or mirage."
-            ],
-            [
-              "Key Term",
-              "Rāga and Rakta",
-              "Desire or passion (rāga) and the person who experiences that desire (rakta), which Nāgārjuna shows cannot exist independently of each other."
-            ],
-            [
-              "Key Term",
-              "Saṁskṛta",
-              "Conditioned or compounded phenomena that depend on causes, traditionally defined by arising, abiding, and ceasing."
-            ],
-            [
-              "Key Term",
-              "Trilakṣaṇa",
-              "The three marks of a conditioned thing: arising (utpāda), abiding (sthiti), and ceasing (bhaṅga)."
-            ],
-            [
-              "Key Term",
-              "Anavasthā",
-              "Infinite regress, the logical flaw where explaining one arising requires an endless chain of prior arisings."
-            ],
-            [
-              "Key Term",
-              "Gandharva-nagara",
-              "A mythical city of celestial musicians in the clouds, used as a simile for things that appear vividly yet lack solid substance."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Passions (pathe) and assent",
-              "Stoics view passions as mistaken judgments by a unified ruling center, whereas Nāgārjuna dissolves both the passion and the separate experiencer into mutual dependence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Pariṇāma (transformation) and kleśas",
-              "Yoga treats mental afflictions (kleśas) and material change (pariṇāma) as real modifications of nature, while Nāgārjuna shows that change itself lacks inherent essence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Spanda (creative pulsation)",
-              "Kashmir Shaivism views arising and dissolving as the real, joyful pulse of consciousness, whereas Nāgārjuna compares arising, abiding, and ceasing to a dream or illusion."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Transmuting desire",
-              "Because desire has no fixed, solid essence (svabhāva), Tantric paths hold that emotional energy can be recognized and freed rather than fought as a solid enemy."
-            ]
-          ]
-        },
-        {
           "title": "Abhidharma Realism vs. Nāgārjuna's Critique (Ch. 6–7)",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -884,7 +635,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6537,
-      "generatedTotalChars": 11379,
+      "generatedTotalChars": 9438,
       "pctOfOriginal": 30.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -965,67 +716,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 5 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Agent, Action, and the Prior Subject",
-              "Neither an independent doer nor a pre-existing subject stands behind experience, because agent, action, and awareness arise only in mutual dependence."
-            ],
-            [
-              "Key Term",
-              "Kāraka / Kartṛ",
-              "The agent or doer of an action, which Nāgārjuna shows exists only in dependence on the action itself."
-            ],
-            [
-              "Key Term",
-              "Karma",
-              "An action or deed, which cannot be established independently of an agent or conditions."
-            ],
-            [
-              "Key Term",
-              "Pūrva",
-              "A 'prior' entity or pre-existing subject supposed to stand behind seeing, hearing, and feeling."
-            ],
-            [
-              "Key Term",
-              "Upādāna",
-              "Grasping or appropriation, the mental clinging to a fixed self and its objects."
-            ],
-            [
-              "Key Term",
-              "Kalpanā",
-              "Conceptual fabrication or rigid mental labeling, such as insisting an independent self 'exists' or 'does not exist'."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Anattā (Non-self) in Early Nikāyas",
-              "Both reject a permanent owner behind the five aggregates, while Nāgārjuna extends the critique to show that the aggregates themselves lack independent essence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Svātantrya (Free Agency of Consciousness)",
-              "Kashmir Shaivism affirms a dynamic, unified awareness as the true actor, whereas Nāgārjuna deconstructs any separate, inherent agent behind actions."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Puruṣa as Pure Witness",
-              "Classical Yoga posits a distinct, pre-existing seer (Puruṣa) apart from experience, which directly contrasts with Nāgārjuna's refutation of a prior subject."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis (Moral Choice)",
-              "Stoics treat moral agency as an inner faculty to cultivate in daily life, whereas Nāgārjuna analyzes agency at the ultimate level to dissolve rigid ego-clinging."
-            ]
-          ]
-        },
-        {
           "title": "Substantialist View vs. Middle Way Dependence",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1055,7 +745,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 7053,
-      "generatedTotalChars": 11229,
+      "generatedTotalChars": 9434,
       "pctOfOriginal": 32.6,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1134,67 +824,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 6 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Fire, Fuel, and Cosmic Limits",
-              "Just as fire and fuel cannot be separated into independent substances, neither cyclic existence nor any phenomenon has an absolute beginning or end."
-            ],
-            [
-              "Key Term",
-              "Agni & Indhana",
-              "Fire and fuel; Nāgārjuna's central analogy showing that a process and its basis are neither identical nor completely separate."
-            ],
-            [
-              "Key Term",
-              "Pūrva-koṭi & Apara-koṭi",
-              "The prior limit (first beginning) and posterior limit (final end) of cyclic existence or any causal series."
-            ],
-            [
-              "Key Term",
-              "Saṃsāra",
-              "The beginningless cycle of birth, aging, death, and rebirth driven by clinging and ignorance."
-            ],
-            [
-              "Key Term",
-              "Jāti & Jarāmaraṇa",
-              "Birth and aging-and-death, which Nāgārjuna shows cannot be separated into independent, linear blocks of time."
-            ],
-            [
-              "Key Term",
-              "Pratītyasamutpāda",
-              "Dependent origination; the principle that all phenomena arise only in dependence on conditions, without an independent essence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Anamatagga Saṃyutta (Beginningless Saṃsāra)",
-              "Nāgārjuna directly quotes the early Buddhist teaching that no first point of wandering in saṃsāra can be found, then turns it into a logical proof of emptiness."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Eternal Return & Cosmic Cycles",
-              "Stoics view cosmic cycles as governed by rational fate (Logos), whereas Nāgārjuna denies any inherent essence or fixed cosmic limits to time."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Kāla (Time as a Limiting Veil)",
-              "Kashmir Shaivism treats linear time as a contraction (kañcuka) of pure awareness, while Nāgārjuna deconstructs linear limits to show all things are empty."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-duality of Saṃsāra and Nirvāṇa",
-              "Both traditions reject splitting reality into two separate worlds, recognizing liberation within the very flow of conditioned experience."
-            ]
-          ]
-        },
-        {
           "title": "From Fire & Fuel to Beginningless Flow",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1229,7 +858,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6685,
-      "generatedTotalChars": 10938,
+      "generatedTotalChars": 9044,
       "pctOfOriginal": 30.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1238,7 +867,7 @@
       "order": 7,
       "headline": "Suffering, Compounded Things, and Connection",
       "sectionScope": "Chapters 12–14 (Duḥkha, Saṁskāra, & Saṁsarga)",
-      "content": "In Chapters 12 through 14 of the Mūlamadhyamakakārikā, Nāgārjuna turns his lens on three pillars of everyday experience: suffering, changing things, and how things connect. After showing in earlier chapters that motion, fire, and karma lack a fixed core, he now tests the hardest facts of Buddhist life. Everyone feels pain, watches things age and break, and experiences seeing, wanting, and touching the world. Nāgārjuna does not deny these experiences in daily life. ==Instead, he asks whether they exist as solid, self-contained blocks that could stand on their own.==\n\nChapter 12, Duḥkhaparīkṣā (Examination of Suffering), begins with a direct question about how duḥkha (suffering, distress, or the painful weight of conditioned life) comes to be. In verse 12.1, Nāgārjuna lists four ways thinkers of his day tried to explain its origin. Some claim suffering is made by oneself (svayaṁ kṛtam), some say it is made by another (parakṛtam), some say by both, and some say it arises with no cause at all (ahetukam). Realist Buddhist schools, known as Abhidharmikas, treated the five aggregates of body and mind as real, basic building blocks of suffering. Nāgārjuna tests every single one of these four options and shows that none of them holds up.\n\nFirst, in verse 12.2, Nāgārjuna examines the claim that suffering is made by oneself. If suffering created itself, it would not need any causes or conditions outside itself. Yet pain clearly depends on bodies, feelings, and events. Furthermore, if the person or aggregate that makes suffering were the exact same thing as the suffering itself, there would be no difference between maker and result. A thing cannot act on itself in that way, just as a finger cannot touch its own tip. So self-made suffering makes no sense.\n\nNext, in verses 12.3 through 12.8, Nāgārjuna dismantles the idea that suffering is made by another. Opponents argue that past actions or separate aggregates produce present pain, or that an outside agent inflicts it. Nāgārjuna asks in verse 12.6: if another person or thing makes suffering and hands it over, who is that maker apart from the suffering itself? In verses 12.7 and 12.8, he sharpens the trap. For that 'other' maker to produce suffering, suffering would first have to be established on its own side—meaning it would be self-made for that maker. Since self-made suffering was already ruled out, other-made suffering collapses too.\n\nIn verses 12.9 and 12.10, Nāgārjuna closes Chapter 12 by sweeping away the final two options. Suffering cannot be made by both self and other, because combining two broken explanations does not create one working one. Nor can suffering arise without a cause, because then pain would pop up anywhere at random without reason. Verse 12.10 expands this lesson beyond pain: just as suffering is neither self-made nor other-made, all internal and external things lack independent origin. As Jay L. ==Garfield notes from the Tibetan tradition, this frees us from clinging to a solid 'me' who owns pain.== As Mark Siderits and Shōryū Katsura emphasize from the Sanskrit commentaries of Buddhapālita and Candrakīrti, it shows early realists that even the five aggregates arise only in dependence on conditions.\n\n==Chapter 13, Saṁskāraparīkṣā (Examination of Compounded Things), shifts from suffering to saṁskāras (compounded or conditioned things built out of parts and causes).== In verse 13.1, Nāgārjuna quotes a famous saying of the Buddha from the Dhātuvibhaṅga-sūtra: whatever has a deceptive nature (moṣadharma) is false (mṛṣā), and all compounded things have a deceptive nature. At first, this sounds like the world is a trick. In verse 13.2, Nāgārjuna asks a sharp follow-up: if compounded things are false, who is being deceived? He explains that the Buddha did not call things false to claim nothing exists at all, but to point directly to śūnyatā (emptiness, the lack of an independent core).\n\nIn verses 13.3 through 13.6, Nāgārjuna proves that changing things cannot have svabhāva (inherent, self-made essence). In verse 13.3, he points out a simple fact we all see: things change and become otherwise (anyathābhāva). Because they change, they lack a fixed own-nature (niḥsvabhāva). In verses 13.4 and 13.5, he asks what it is that actually changes. A truly fixed thing with an unchanging essence can never become different. Yet a thing that has no fixed identity cannot 'change' either, because what would be doing the 'changing'? As verse 13.5 puts it, youth does not grow old, and an already old person does not grow old. Verse 13.6 adds a vivid picture: if a thing kept its own essence while changing, milk itself would already be curd.\n\nThe final two verses of Chapter 13 guard against a dangerous mistake. In verse 13.7, Nāgārjuna states that if even one tiny thing were non-empty—possessing its own solid core—then emptiness would exist alongside it as a separate thing. Since nothing has a solid core, emptiness is not a hidden substance either. Verse 13.8 delivers one of the most famous warnings in the entire book: the Buddhas taught emptiness as the release from all rigid views (dṛṣṭi), and anyone who turns emptiness itself into a rigid belief is incurable (asādhya). Candrakīrti compares emptiness to a strong medicine that clears out sickness; if the medicine itself stays stuck inside as a new lump, it becomes a poison.\n\nChapter 14, Saṁsargaparīkṣā (Examination of Connection), asks how separate things could ever meet, touch, or join together (saṁsarga). Verse 14.1 looks at the simple act of seeing, which has three parts: the object seen (draṣṭavya), the act of seeing (darśana), and the seer (draṣṭṛ). Nāgārjuna states that these three never truly meet or combine, neither in pairs nor all three at once. Verse 14.2 applies the exact same logic to desire (rāga), the person who desires (rakta), and the desired object, as well as to anger, confusion, and all other mental states.\n\nIn verses 14.3 through 14.8, Nāgārjuna explains why separate, self-standing things cannot connect. Two things can only 'meet' if they are genuinely different (anyatva) from one another. Yet in verses 14.5 through 14.7, he shows that difference is never an independent property sitting inside a thing. A thing is only called 'different' in relation to something else. If you try to locate pure difference apart from that comparison, it vanishes. You cannot find difference in things that are already separate, nor in things that are identical. Verse 14.8 concludes that without fixed, separate essences, no real collision or glue between independent blocks ever takes place.\n\nTogether, Chapters 12 through 14 clear away our deepest habits of reifying inner life. Pain is real as a passing experience, yet it is not a solid object owned by a solid self. Thoughts, bodies, and moments of seeing flow and shift without a hidden core that ages or a separate soul that bumps into objects. When we rest in open first-person awareness, noticing thoughts come and go without identifying with them, we directly see what Nāgārjuna argues: nothing stands apart to collide, and nothing stays frozen to break.",
+      "content": "In Chapters 12 through 14 of the Mūlamadhyamakakārikā, Nāgārjuna turns his lens on three pillars of everyday experience: suffering, changing things, and how things connect. After showing in earlier chapters that motion, fire, and karma lack a fixed core, he now tests the hardest facts of Buddhist life. Everyone feels pain, watches things age and break, and experiences seeing, wanting, and touching the world. Nāgārjuna does not deny these experiences in daily life. ==Instead, he asks whether they exist as solid, self-contained blocks that could stand on their own.==\n\nChapter 12, Duḥkhaparīkṣā (Examination of Suffering), begins with a direct question about how duḥkha (suffering, distress, or the painful weight of conditioned life) comes to be. In verse 12.1, Nāgārjuna lists four ways thinkers of his day tried to explain its origin. Some claim suffering is made by oneself (svayaṁ kṛtam), some say it is made by another (parakṛtam), some say by both, and some say it arises with no cause at all (ahetukam). Realist Buddhist schools, known as Abhidharmikas, treated the five aggregates of body and mind as real, basic building blocks of suffering. Nāgārjuna tests every single one of these four options and shows that none of them holds up.\n\nFirst, in verse 12.2, Nāgārjuna examines the claim that suffering is made by oneself. If suffering created itself, it would not need any causes or conditions outside itself. Yet pain clearly depends on bodies, feelings, and events. Furthermore, if the person or aggregate that makes suffering were the exact same thing as the suffering itself, there would be no difference between maker and result. A thing cannot act on itself in that way, just as a finger cannot touch its own tip. So self-made suffering makes no sense.\n\nNext, in verses 12.3 through 12.8, Nāgārjuna dismantles the idea that suffering is made by another. Opponents argue that past actions or separate aggregates produce present pain, or that an outside agent inflicts it. Nāgārjuna asks in verse 12.6: if another person or thing makes suffering and hands it over, who is that maker apart from the suffering itself? In verses 12.7 and 12.8, he sharpens the trap. For that 'other' maker to produce suffering, suffering would first have to be established on its own side—meaning it would be self-made for that maker. Since self-made suffering was already ruled out, other-made suffering collapses too.\n\nIn verses 12.9 and 12.10, Nāgārjuna closes Chapter 12 by sweeping away the final two options. Suffering cannot be made by both self and other, because combining two broken explanations does not create one working one. Nor can suffering arise without a cause, because then pain would pop up anywhere at random without reason. Verse 12.10 expands this lesson beyond pain: just as suffering is neither self-made nor other-made, all internal and external things lack independent origin. As Jay L. ==Garfield notes from the Tibetan tradition, this frees us from clinging to a solid 'me' who owns pain.== As Mark Siderits and Shōryū Katsura emphasize from the Sanskrit commentaries of Buddhapālita and Candrakīrti, it shows early realists that even the five aggregates arise only in dependence on conditions.\n\n==Chapter 13, Saṁskāraparīkṣā (Examination of Compounded Things), shifts from suffering to saṁskāras (compounded or conditioned things built out of parts and causes).== In verse 13.1, Nāgārjuna quotes a famous saying of the Buddha from the Dhātuvibhaṅga-sūtra: whatever has a deceptive nature (moṣadharma) is false (mṛṣā), and all compounded things have a deceptive nature. At first, this sounds like the world is a trick. In verse 13.2, Nāgārjuna asks a sharp follow-up: if compounded things are false, who is being deceived? He explains that the Buddha did not call things false to claim nothing exists at all, but to point directly to śūnyatā (emptiness, the lack of an independent core).\n\nIn verses 13.3 through 13.6, Nāgārjuna proves that changing things cannot have svabhāva (inherent, self-made essence). In verse 13.3, he points out a simple fact we all see: things change and become otherwise (anyathābhāva). Because they change, they lack a fixed own-nature (niḥsvabhāva). In verses 13.4 and 13.5, he asks what it is that actually changes. A truly fixed thing with an unchanging essence can never become different. Yet a thing that has no fixed identity cannot 'change' either, because what would be doing the 'changing'? As verse 13.5 puts it, youth does not grow old, and an already old person does not grow old. Verse 13.6 adds a vivid picture: if a thing kept its own essence while changing, milk itself would already be curd.\n\nThe final two verses of Chapter 13 guard against a dangerous mistake. In verse 13.7, Nāgārjuna states that if even one tiny thing were non-empty—possessing its own solid core—then emptiness would exist alongside it as a separate thing. Since nothing has a solid core, emptiness is not a hidden substance either. Verse 13.8 delivers one of the most famous warnings in the entire book: the Buddhas taught emptiness as the release from all rigid views (dṛṣṭi), and anyone who turns emptiness itself into a rigid belief is incurable (asādhya). Candrakīrti compares emptiness to a strong medicine that clears out sickness; if the medicine itself stays stuck inside as a new lump, it becomes a poison.\n\nChapter 14, Saṁsargaparīkṣā (Examination of Connection), asks how separate things could ever meet, touch, or join together (saṁsarga).\n\nVerse 14.1 looks at the simple act of seeing, which has three parts:\n- The object seen (draṣṭavya)\n- The act of seeing (darśana)\n- The seer (draṣṭṛ)\n\nNāgārjuna states that these three never truly meet or combine, neither in pairs nor all three at once. Verse 14.2 applies the exact same logic to desire (rāga), the person who desires (rakta), and the desired object, as well as to anger, confusion, and all other mental states.\n\nIn verses 14.3 through 14.8, Nāgārjuna explains why separate, self-standing things cannot connect. Two things can only 'meet' if they are genuinely different (anyatva) from one another. Yet in verses 14.5 through 14.7, he shows that difference is never an independent property sitting inside a thing. A thing is only called 'different' in relation to something else. If you try to locate pure difference apart from that comparison, it vanishes. You cannot find difference in things that are already separate, nor in things that are identical. Verse 14.8 concludes that without fixed, separate essences, no real collision or glue between independent blocks ever takes place.\n\nTogether, Chapters 12 through 14 clear away our deepest habits of reifying inner life. Pain is real as a passing experience, yet it is not a solid object owned by a solid self. Thoughts, bodies, and moments of seeing flow and shift without a hidden core that ages or a separate soul that bumps into objects. When we rest in open first-person awareness, noticing thoughts come and go without identifying with them, we directly see what Nāgārjuna argues: nothing stands apart to collide, and nothing stays frozen to break.",
       "keyTerms": [
         {
           "term": "Duḥkha",
@@ -1312,72 +941,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 7 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Suffering, Compounded Things, and Connection",
-              "Suffering, changing things, and sensory contact cannot exist as solid, separate blocks; recognizing their mutual dependence frees the mind from rigid views, including clinging to emptiness itself."
-            ],
-            [
-              "Key Term",
-              "Duḥkha",
-              "Suffering, distress, or the basic unsatisfactoriness of conditioned existence. Nāgārjuna shows it arises dependently rather than from an independent self, another agent, both, or no cause."
-            ],
-            [
-              "Key Term",
-              "Saṁskāra",
-              "Compounded or conditioned things built out of parts and causes. Because they constantly change, they lack any permanent, self-made essence."
-            ],
-            [
-              "Key Term",
-              "Moṣadharma",
-              "Having a deceptive or misleading nature. The Buddha used this term for conditioned things because they appear solid while constantly slipping away."
-            ],
-            [
-              "Key Term",
-              "Saṁsarga",
-              "Contact, meeting, or connection between distinct elements, such as a seer, seeing, and a seen object. Nāgārjuna argues truly independent entities could never connect."
-            ],
-            [
-              "Key Term",
-              "Anyatva",
-              "Difference or otherness. Nāgārjuna shows that difference is always relative and never an independent trait belonging to a thing on its own."
-            ],
-            [
-              "Key Term",
-              "Asādhya",
-              "Incurable or beyond help. Used in verse 13.8 for anyone who turns emptiness from a tool that dissolves rigid views into a new rigid dogma."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Pariṇāma and Kleśa (Change and Afflictions)",
-              "Classical Yoga explains suffering through real transformations (pariṇāma) of matter (prakṛti) witnessed by a separate pure awareness (puruṣa). Nāgārjuna agrees that clinging drives suffering, but rejects both a separate witness and a real substance undergoing change."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Propatheiai and Impressions (Phantasiai)",
-              "Stoics separate raw sensory impressions from the mental assent that turns them into distress, showing pain is not simply an external blow. Nāgārjuna goes further by dissolving the sharp boundary between an inner subject and an outer object."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Prakāśa-Vimarśa (Light and Self-Awareness)",
-              "Kashmir Shaivism agrees with Nāgārjuna that seer, seeing, and seen are not three separate blocks colliding from outside. However, it explains their unity as the dynamic play of one Consciousness, whereas Nāgārjuna refuses to posit any underlying ground."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Dhātuvibhaṅga-sūtra and Pratītyasamutpāda",
-              "Nāgārjuna directly cites the Buddha's teaching on deceptive conditioned things and dependent origination to show that emptiness is not a new invention, but the true meaning of the early discourses."
-            ]
-          ]
-        },
-        {
           "title": "Dismantling Solid Experience (MMK 12–14)",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1411,8 +974,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 7121,
-      "generatedTotalChars": 12934,
+      "generatedContentChars": 7122,
+      "generatedTotalChars": 10255,
       "pctOfOriginal": 32.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1421,7 +984,7 @@
       "order": 8,
       "headline": "Dismantling Inherent Essence (Svabhāva)",
       "sectionScope": "Chapter 15 (Svabhāvaparīkṣā)",
-      "content": "Chapter 15 of the Mūlamadhyamakakārikā, titled Svabhāvaparīkṣā (Examination of Inherent Essence), stands at the very heart of Nāgārjuna's entire work. In just eleven compact verses, Nāgārjuna attacks the single idea that supports almost every mistake in human thinking: svabhāva (own-nature, inherent existence, or an independent core). Throughout earlier chapters, he chipped away at specific concepts like causation, motion, and suffering. Here, he aims directly at the root assumption behind them all—the belief that anything exists on its own, independent of causes, parts, and labels.\n\nIn verses 15.1 and 15.2, Nāgārjuna sets up a crisp, devastating test. What would svabhāva actually have to be if it existed? In verse 15.1, he states that it makes no sense for an inherent essence to arise from causes and conditions (hetupratyaya). If something is produced by causes and conditions, it is manufactured (kṛtaka). Verse 15.2 spells out the contradiction: an inherent essence, by definition, must be unmade (akṛtrima) and completely independent of anything else (nirapekṣa). A 'created essence' is like a 'square circle'—the two words cancel each other out. ==Anything in our world that comes into being through conditions cannot possibly possess svabhāva.==\n\nNext, in verse 15.3, Nāgārjuna blocks an easy escape route. An opponent might admit that a thing lacks its own essence, yet still claim it exists through parabhāva (other-nature, or borrowing its reality from something else). Nāgārjuna replies that where there is no own-nature, there cannot be any other-nature either. Why? Because 'other-nature' simply means the own-nature of some other thing. If nothing anywhere has an independent core of its own, then nothing can lend an independent core to anything else.\n\nIn verses 15.4 and 15.5, Nāgārjuna follows this logic to its conclusion for existence (bhāva) and nonexistence (abhāva). Verse 15.4 asks: apart from own-nature and other-nature, how could any inherently existent thing (bhāva) be established? Without one of those two foundations, a solid, self-standing 'thing' cannot stand. Verse 15.5 then knocks down the opposite extreme: if inherent existence is not established, inherent nonexistence (abhāva) is not established either. People only call something 'nonexistent' when an existent thing changes into something else or disappears. Nonexistence is just the shadow of existence; when the solid thing vanishes, its absolute absence vanishes too.\n\nVerse 15.6 states the stakes plainly. Those who see the world through the four rigid categories of own-nature, other-nature, existence, and nonexistence do not see the true reality taught by the Buddhas. Then, in verse 15.7, Nāgārjuna grounds his whole argument in the Buddha's own words. He cites the Kātyāyanāvavāda (the Discourse to Kātyāyana), an early canonical text where the Buddha—who clearly understood both existence and nonexistence—explicitly rejected both extremes: 'it is' (astīti) and 'it is not' (nāstīti). Nāgārjuna is showing his Buddhist opponents that rejecting inherent existence is not a radical new invention; it is the original Middle Way.\n\nIn verses 15.8 and 15.9, Nāgārjuna exposes the hidden absurdity of believing in an unchanging core. Verse 15.8 declares that if something existed by way of inherent essence (svabhāvena), it could never cease to exist. An intrinsic nature (prakṛti) can never alter into another state (anyathābhāva). If fire's essence were truly unmade and independent, you could never put a fire out. If a person had an immutable essence, learning, growth, and healing would all be impossible. Verse 15.9 presses the dilemma from both sides: if an intrinsic nature is present, what could ever change? And if an intrinsic nature is absent, what is there to change?\n\nVerse 15.10 delivers the famous summary of the two traps that catch the mind. To cling to 'it exists' as an absolute, self-standing fact is eternalism (śāśvatagrāha)—the mistaken view that things have a permanent, frozen identity. To swing to 'it does not exist' as an absolute fact is annihilationism (ucchedadarśana)—the mistaken view that things were once solidly real and then get wiped out into pure nothingness. Therefore, Nāgārjuna advises, a wise person does not lean on either absolute existence or absolute nonexistence. Verse 15.11 (included in the standard Sanskrit and Tibetan recensions) reinforces this: whatever exists by way of essence cannot become nonexistent, which forces eternalism, while saying 'it existed before and does not now' forces annihilationism.\n\nClassical and modern commentators highlight how sharp and liberating this chapter is. In the Sanskrit commentarial tradition, Candrakīrti (in his Prasannapadā) reads Chapter 15 as pure Prāsaṅgika method: Nāgārjuna does not put forward a new hidden essence to replace the old one, but uses the opponent's own definitions to show that svabhāva destroys itself. Earlier Indian commentators like Bhāviveka used formal logical proofs to refute svabhāva, whereas Buddhapālita and Candrakīrti preferred showing how the opponent's own claim collapses from within. Both agree on the core point: no independent essence survives scrutiny.\n\nMark Siderits and Shōryū Katsura emphasize how this directly refutes Abhidharma realists. Those realists admitted that everyday things like chariots and pots are merely convenient labels (prajñaptisat) built from smaller parts. Yet they still claimed the tiniest basic factors (dharmas) possessed real, substantial essence (dravyasat). ==Chapter 15 closes that loophole completely: if even a tiny basic factor arises from conditions, it is manufactured (kṛtaka) and therefore empty of svabhāva.== Jay L. Garfield, following the Tibetan Gelug tradition of Tsongkhapa, stresses that rejecting svabhāva does not mean rejecting everyday reality. Tables, thoughts, and kindness still work conventionally—they just work without an invisible, rigid core.\n\nA simple example makes verses 15.8 and 15.9 crystal clear. Imagine a lump of clay turning into a pot, or a seed growing into a sprout. If the clay or seed had a fixed, unmade essence, that essence could never alter into something else. A truly permanent nature cannot become 'otherwise' (anyathābhāva). Yet if you say there is no fixed essence, people worry that nothing is left to change at all. Nāgārjuna's answer is that change only happens because things lack svabhāva. ==Dependent arising allows a seed to become a sprout and a confused mind to become clear, precisely because nothing is locked inside a rigid essence.==\n\nFor everyday inner life, Chapter 15 is deeply practical. Much of our anxiety comes from treating ourselves, our fears, and our goals as if they had svabhāva—fixed, unchangeable traits that define us forever or could suddenly be wiped out. In open first-person awareness, noticing thoughts come and go without identifying with them reveals the exact truth of verse 15.1 and 15.8. Every feeling arises from conditions, shifts from moment to moment, and fades when its conditions change. Nothing is frozen in eternalism, and nothing vanishes into a bleak void; everything lives in the open, workable space of dependent arising.",
+      "content": "Chapter 15 of the Mūlamadhyamakakārikā, titled Svabhāvaparīkṣā (Examination of Inherent Essence), stands at the very heart of Nāgārjuna's entire work. In just eleven compact verses, Nāgārjuna attacks the single idea that supports almost every mistake in human thinking: svabhāva (own-nature, inherent existence, or an independent core). Throughout earlier chapters, he chipped away at specific concepts like causation, motion, and suffering. Here, he aims directly at the root assumption behind them all—the belief that anything exists on its own, independent of causes, parts, and labels.\n\nIn verses 15.1 and 15.2, Nāgārjuna sets up a crisp, devastating test. What would svabhāva actually have to be if it existed? In verse 15.1, he states that it makes no sense for an inherent essence to arise from causes and conditions (hetupratyaya). If something is produced by causes and conditions, it is manufactured (kṛtaka). Verse 15.2 spells out the contradiction: an inherent essence, by definition, must be unmade (akṛtrima) and completely independent of anything else (nirapekṣa). A 'created essence' is like a 'square circle'—the two words cancel each other out. ==Anything in our world that comes into being through conditions cannot possibly possess svabhāva.==\n\nNext, in verse 15.3, Nāgārjuna blocks an easy escape route. An opponent might admit that a thing lacks its own essence, yet still claim it exists through parabhāva (other-nature, or borrowing its reality from something else). Nāgārjuna replies that where there is no own-nature, there cannot be any other-nature either. Why? Because 'other-nature' simply means the own-nature of some other thing. If nothing anywhere has an independent core of its own, then nothing can lend an independent core to anything else.\n\nIn verses 15.4 and 15.5, Nāgārjuna follows this logic to its conclusion for existence (bhāva) and nonexistence (abhāva). Verse 15.4 asks: apart from own-nature and other-nature, how could any inherently existent thing (bhāva) be established? Without one of those two foundations, a solid, self-standing 'thing' cannot stand. Verse 15.5 then knocks down the opposite extreme: if inherent existence is not established, inherent nonexistence (abhāva) is not established either. People only call something 'nonexistent' when an existent thing changes into something else or disappears. Nonexistence is just the shadow of existence; when the solid thing vanishes, its absolute absence vanishes too.\n\nVerse 15.6 states the stakes plainly.\n\nThose who see the world through:\n- The four rigid categories of own-nature\n- Other-nature\n- Existence\n- Nonexistence do not see the true reality taught by the Buddhas\n\nThen, in verse 15.7, Nāgārjuna grounds his whole argument in the Buddha's own words. He cites the Kātyāyanāvavāda (the Discourse to Kātyāyana), an early canonical text where the Buddha—who clearly understood both existence and nonexistence—explicitly rejected both extremes: 'it is' (astīti) and 'it is not' (nāstīti). Nāgārjuna is showing his Buddhist opponents that rejecting inherent existence is not a radical new invention; it is the original Middle Way.\n\nIn verses 15.8 and 15.9, Nāgārjuna exposes the hidden absurdity of believing in an unchanging core. Verse 15.8 declares that if something existed by way of inherent essence (svabhāvena), it could never cease to exist. An intrinsic nature (prakṛti) can never alter into another state (anyathābhāva). If fire's essence were truly unmade and independent, you could never put a fire out. If a person had an immutable essence, learning, growth, and healing would all be impossible. Verse 15.9 presses the dilemma from both sides: if an intrinsic nature is present, what could ever change? And if an intrinsic nature is absent, what is there to change?\n\nVerse 15.10 delivers the famous summary of the two traps that catch the mind. To cling to 'it exists' as an absolute, self-standing fact is eternalism (śāśvatagrāha)—the mistaken view that things have a permanent, frozen identity. To swing to 'it does not exist' as an absolute fact is annihilationism (ucchedadarśana)—the mistaken view that things were once solidly real and then get wiped out into pure nothingness. Therefore, Nāgārjuna advises, a wise person does not lean on either absolute existence or absolute nonexistence. Verse 15.11 (included in the standard Sanskrit and Tibetan recensions) reinforces this: whatever exists by way of essence cannot become nonexistent, which forces eternalism, while saying 'it existed before and does not now' forces annihilationism.\n\nClassical and modern commentators highlight how sharp and liberating this chapter is. In the Sanskrit commentarial tradition, Candrakīrti (in his Prasannapadā) reads Chapter 15 as pure Prāsaṅgika method: Nāgārjuna does not put forward a new hidden essence to replace the old one, but uses the opponent's own definitions to show that svabhāva destroys itself. Earlier Indian commentators like Bhāviveka used formal logical proofs to refute svabhāva, whereas Buddhapālita and Candrakīrti preferred showing how the opponent's own claim collapses from within. Both agree on the core point: no independent essence survives scrutiny.\n\nMark Siderits and Shōryū Katsura emphasize how this directly refutes Abhidharma realists. Those realists admitted that everyday things like chariots and pots are merely convenient labels (prajñaptisat) built from smaller parts. Yet they still claimed the tiniest basic factors (dharmas) possessed real, substantial essence (dravyasat). ==Chapter 15 closes that loophole completely: if even a tiny basic factor arises from conditions, it is manufactured (kṛtaka) and therefore empty of svabhāva.== Jay L. Garfield, following the Tibetan Gelug tradition of Tsongkhapa, stresses that rejecting svabhāva does not mean rejecting everyday reality. Tables, thoughts, and kindness still work conventionally—they just work without an invisible, rigid core.\n\nA simple example makes verses 15.8 and 15.9 crystal clear. Imagine a lump of clay turning into a pot, or a seed growing into a sprout. If the clay or seed had a fixed, unmade essence, that essence could never alter into something else. A truly permanent nature cannot become 'otherwise' (anyathābhāva). Yet if you say there is no fixed essence, people worry that nothing is left to change at all. Nāgārjuna's answer is that change only happens because things lack svabhāva. ==Dependent arising allows a seed to become a sprout and a confused mind to become clear, precisely because nothing is locked inside a rigid essence.==\n\nFor everyday inner life, Chapter 15 is deeply practical. Much of our anxiety comes from treating ourselves, our fears, and our goals as if they had svabhāva—fixed, unchangeable traits that define us forever or could suddenly be wiped out. In open first-person awareness, noticing thoughts come and go without identifying with them reveals the exact truth of verse 15.1 and 15.8. Every feeling arises from conditions, shifts from moment to moment, and fades when its conditions change. Nothing is frozen in eternalism, and nothing vanishes into a bleak void; everything lives in the open, workable space of dependent arising.",
       "keyTerms": [
         {
           "term": "Svabhāva",
@@ -1497,72 +1060,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 8 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Dismantling Inherent Essence (Svabhāva)",
-              "Because everything arises from causes and conditions, nothing can possess an unmade, independent essence (svabhāva)—freeing the mind from both eternalism and nihilism."
-            ],
-            [
-              "Key Term",
-              "Svabhāva",
-              "Own-nature, inherent essence, or independent existence. Nāgārjuna defines it as something unmade and independent, then proves nothing in a conditioned world can have it."
-            ],
-            [
-              "Key Term",
-              "Kṛtaka",
-              "Manufactured, made, or produced by causes and conditions. Because every ordinary thing is kṛtaka, it cannot possess unmade svabhāva."
-            ],
-            [
-              "Key Term",
-              "Parabhāva",
-              "Other-nature, or existence borrowed from another thing's own-nature. Since nothing has svabhāva, parabhāva collapses right alongside it."
-            ],
-            [
-              "Key Term",
-              "Śāśvatagrāha",
-              "Grasping at permanence or eternalism—the mistake of believing things exist with a fixed, unchanging core."
-            ],
-            [
-              "Key Term",
-              "Ucchedadarśana",
-              "The view of annihilation or nihilism—the mistake of believing things are utterly destroyed into absolute nothingness."
-            ],
-            [
-              "Key Term",
-              "Kātyāyanāvavāda",
-              "The Buddha's early Discourse to Kātyāyana, cited in verse 15.7, which rejects both extremes of absolute existence ('it is') and absolute nonexistence ('it is not')."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Abhidharma Dharmas vs. Śūnyatā",
-              "Abhidharma thinkers accepted that carts and people are only labels, yet claimed basic mental and physical factors (dharmas) have svabhāva. Nāgārjuna uses Chapter 15 to prove that even basic factors are empty because they depend on conditions."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Flux and the Nature of the Whole",
-              "Marcus Aurelius constantly reminds himself that all things are in steady change, so clinging to them as permanent is an error. Nāgārjuna shares this view of impermanence, but goes further by denying that even a hidden cosmic substance stays fixed."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Puruṣa and Prakṛti as Eternal Realities",
-              "Yoga posits two eternal, unmade realities: pure awareness (puruṣa) and primal matter (prakṛti). From Nāgārjuna's view in Chapter 15, any unmade, independent essence could never interact with or enter into changing experience."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Rejection of Rigid Dualism",
-              "Both traditions reject the idea of dead, self-contained objects sitting apart in the world. Kashmir Shaivism dissolves separate essences into one living Awareness, while Nāgārjuna stops at showing that all essences are empty and dependently arisen."
-            ]
-          ]
-        },
-        {
           "title": "The Middle Way Beyond Extremes (MMK 15)",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -1591,8 +1088,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 7196,
-      "generatedTotalChars": 13170,
+      "generatedContentChars": 7199,
+      "generatedTotalChars": 10637,
       "pctOfOriginal": 33.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1675,67 +1172,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 9 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Bondage, Liberation, and the Fruit of Karma",
-              "Bondage, liberation, and karmic consequences work reliably in everyday life precisely because they lack any rigid, independent essence."
-            ],
-            [
-              "Key Term",
-              "Bandha and Mokṣa",
-              "Bondage and liberation. Nāgārjuna shows that neither exists as an independent, fixed state, because they depend on each other like up and down."
-            ],
-            [
-              "Key Term",
-              "Upādāna",
-              "Clinging, grasping, or appropriation. It is the mental habit of holding onto things or even onto the idea of liberation as 'mine.'"
-            ],
-            [
-              "Key Term",
-              "Cetanā",
-              "Intention or mental volition. In Buddhist ethics, it is the core of karma that gives rise to bodily and spoken actions."
-            ],
-            [
-              "Key Term",
-              "Avipraṇāśa",
-              "The 'non-perishing' or imperishable karmic link proposed by realist schools. It was imagined as a promissory note connecting past deeds to future fruits."
-            ],
-            [
-              "Key Term",
-              "Gandharvanagara",
-              "A mythical city of celestial musicians appearing in the sky. Nāgārjuna uses it with dreams and mirages to show how karma appears real without having an independent core."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Two Truths (Saṃvṛti and Paramārtha)",
-              "Both Chapters 16 and 17 rely on distinguishing everyday convention, where karma and ethics work reliably, from ultimate analysis, where no independent agent or fruit is found."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Karmāśaya (Latent Karmic Impressions)",
-              "Classical Yoga explains delayed results through a subtle storehouse of impressions in the mind, similar to the Abhidharma seed and promissory-note models that Nāgārjuna critiques."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Prohairesis (Moral Choice)",
-              "Like Nāgārjuna's focus on intention (cetanā), Stoicism places moral responsibility in inner intention rather than external outcomes, though Stoics still treat the rational soul as real."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Non-duality of Saṃsāra and Liberation",
-              "Both traditions reject the idea that liberation is a separate physical place; however, Kashmir Shaivism roots freedom in pure universal consciousness, whereas Nāgārjuna roots it in emptiness."
-            ]
-          ]
-        },
-        {
           "title": "How Empty Karma Operates Without Essence",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1775,7 +1211,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 7662,
-      "generatedTotalChars": 12553,
+      "generatedTotalChars": 10396,
       "pctOfOriginal": 35.4,
       "origBasis": "calibrated_page_estimate"
     },
@@ -1858,67 +1294,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 10 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Examination of Self and Phenomena",
-              "When the illusion of an independent 'I' and 'mine' dissolves, mental proliferation quiets down and reality is seen directly in peace."
-            ],
-            [
-              "Key Term",
-              "Ātman",
-              "An independent, permanent self. Nāgārjuna shows it cannot be found either inside the five aggregates or separate from them."
-            ],
-            [
-              "Key Term",
-              "Prapañca",
-              "Mental proliferation, or the mind's habit of spinning endless labels, stories, and dualities. It drives conceptual thought and emotional grasping, and ceases in emptiness."
-            ],
-            [
-              "Key Term",
-              "Vikalpa",
-              "Conceptual thought or divisive judgment. It arises from mental proliferation and triggers disturbing emotions and karmic actions."
-            ],
-            [
-              "Key Term",
-              "Catuṣkoṭi",
-              "The four-fold logical framework (is, is not, both, neither) used in verse 18.8 to show how Buddhas teach skillfully beyond rigid extremes."
-            ],
-            [
-              "Key Term",
-              "Tattva",
-              "Reality as it actually is. Verse 18.9 describes it as peaceful, directly realized, free from conceptual construction, and without multiplicity."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Anattā (Non-Self)",
-              "Chapter 18 deepens the early Buddhist teaching of non-self by showing that not only is there no permanent self, there is also no fixed 'non-grasper' or independent phenomenon."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Asmitā (Ego-Sense) and Citta-vṛtti-nirodha",
-              "Both Yoga and Nāgārjuna trace suffering to mistaking changing mental states for a rigid 'I' and 'mine,' though Yoga preserves an unchanging witness (puruṣa) that Nāgārjuna rejects."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Vikalpa-kṣaya (Dissolution of Conceptual Thought)",
-              "Both traditions see the quieting of divisive conceptual thought (vikalpa) as the gateway to peace, though Kashmir Shaivism frames the result as vibrant universal awareness rather than emptiness."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Examining Impressions (Phantasiai)",
-              "Stoics calm disturbing emotions by questioning the stories added to raw impressions, echoing Nāgārjuna's insight that emotions and actions stem from mental proliferation (prapañca)."
-            ]
-          ]
-        },
-        {
           "title": "From Ego-Grasping to Liberation (MMK 18.5)",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -1958,7 +1333,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6907,
-      "generatedTotalChars": 11630,
+      "generatedTotalChars": 9506,
       "pctOfOriginal": 31.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2037,67 +1412,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 11 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Time, Causal Combinations, and Becoming",
-              "Time, causal combinations, and becoming are not solid realities with inherent existence, but mutually dependent labels we use to navigate changing experience."
-            ],
-            [
-              "Key Term",
-              "Kāla (Time)",
-              "Time divided into past, present, and future. Nāgārjuna shows it is a mental label based on changing events, not a real standalone container."
-            ],
-            [
-              "Key Term",
-              "Sāmagrī (Causal Combination)",
-              "A complete gathering of causes and conditions thought to produce an effect. It works conventionally, but has no inherent power of its own."
-            ],
-            [
-              "Key Term",
-              "Sambhava and Vibhava (Becoming and Dissolution)",
-              "The arising and passing away of things. They depend on each other conceptually and cannot occur as solid, independent events."
-            ],
-            [
-              "Key Term",
-              "Saṃtati (Continuum)",
-              "An ongoing stream of existence across past, present, and future. Nāgārjuna argues it cannot be found as a real entity in any of the three times."
-            ],
-            [
-              "Key Term",
-              "Śāśvatavāda and Ucchedavāda (Eternalism and Annihilationism)",
-              "The two extreme views that real things either last forever or vanish into total nothingness. Both arise from assuming inherent existence."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Present-moment focus and impermanence (Marcus Aurelius)",
-              "Stoics view the past as gone and the future as unformed, urging attention to the present. Nāgārjuna goes further by showing that even the present has no independent reality apart from past and future."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Pariṇāma (Transformation across time in the Yoga Sūtras)",
-              "Classical Yoga explains change as real transformations of underlying nature (prakṛti) across past, present, and future. Nāgārjuna rejects any underlying real substance that endures through those three times."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Kāla-śakti (Power of time within awareness)",
-              "Kashmir Shaivism sees time as a creative contraction of one unified consciousness. Nāgārjuna instead deconstructs time completely, leaving no single cosmic substance behind it."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · Kṣaṇikavāda (Theory of momentariness in Abhidharma)",
-              "Earlier Buddhist schools broke time into tiny, real, momentary events (dharmas). Nāgārjuna dismantles this view by showing that even a brief moment cannot arise or vanish on its own."
-            ]
-          ]
-        },
-        {
           "title": "How Inherent Time and Causation Dissolve",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -2132,7 +1446,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6791,
-      "generatedTotalChars": 12192,
+      "generatedTotalChars": 9829,
       "pctOfOriginal": 31.3,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2141,7 +1455,7 @@
       "order": 12,
       "headline": "The Nature of the Tathāgata and Mental Errors",
       "sectionScope": "Chapters 22–23 (Tathāgata & Viparyaya)",
-      "content": "Having examined time, causal groups, and becoming, Nāgārjuna turns in Chapters 22 and 23 to the heart of the Buddhist path. He looks first at the awakened Buddha, called the Tathāgata (meaning \"thus-gone\" or \"thus-come\"), and then at the mental errors (viparyaya, distorted ways of seeing) that keep beings stuck in suffering. ==If anything in the universe possessed svabhāva (inherent, independent existence), one might expect it to be the Buddha or the stubborn mental habits we try to remove.== Nāgārjuna shows that both the awakened teacher and the errors of the mind are empty of independent essence, and that this very emptiness makes spiritual freedom possible.\n\nChapter 22, the Examination of the Tathāgata (Tathāgataparīkṣā), consists of sixteen verses (22.1–22.16). Verse 22.1 opens with the classic five-fold search (pañcadhā mṛgyamāṇa) comparing the Tathāgata to the five aggregates (skandhas, the changing processes of body, feeling, perception, impulses, and consciousness). Nāgārjuna states that the Tathāgata is not the aggregates, nor is he something separate from them. The aggregates are not inside him, he is not inside the aggregates, and he does not own or possess them. Verses 22.2 through 22.4 add that if the Buddha depended on the aggregates, he would lack an independent self-nature, and without a self-nature, he could not depend on anything else either.\n\nIn verses 22.5 through 22.11, Nāgārjuna examines how the Tathāgata relates to the aggregates he takes up as a living person. Just as fire cannot exist apart from its fuel, an appropriator cannot exist apart from what is appropriated (22.5–22.8). ==Because neither the appropriator nor the aggregates have inherent existence, the Tathāgata cannot be found as a solid, eternal soul (22.9–22.10).== Then verse 22.11 issues a famous warning against turning emptiness itself into a rigid belief: we should not assert that the Tathāgata is \"empty,\" \"non-empty,\" \"both,\" or \"neither.\" Those words are spoken only for practical pointing (prajñapti, conventional designation), never as a final metaphysical label.\n\nVerses 22.12 through 22.16 push this release of fixed views to its conclusion. Verses 22.12 through 22.14 reject all four-part claims about whether the Tathāgata is permanent, impermanent, finite, infinite, or still existing after death. Verse 22.15 explains that people who spin conceptual stories (prapañca, endless mental proliferation) around the Buddha miss his true nature, just as someone looking for solid shapes in a mirage misses what is happening. Verse 22.16 closes the chapter with a sweeping statement: whatever is the true nature of the Tathāgata is also the true nature of this very world; the Tathāgata is without inherent nature, and the world is without inherent nature.\n\nClassical and modern commentators highlight why this chapter matters so much. Candrakīrti, in his Prasannapadā, notes that devoted followers often turn the Buddha into a solid, cosmic substance, so Nāgārjuna's five-fold search clears away subtle idolizing without denying the Buddha's conventional presence as a teacher. Jay L. Garfield emphasizes that the Tathāgata exists conventionally in dependence on the aggregates, just like any ordinary person. Mark Siderits and Shōryū Katsura point out that Nāgārjuna uses this chapter to show that even the highest spiritual ideal cannot be rescued by substance thinking.\n\nChapter 23, the Examination of Mental Errors (Viparyāsaparīkṣā), spans twenty-five verses (23.1–23.25). Here, Nāgārjuna shifts from the awakened one to the mental afflictions (kleśas, disturbing emotions such as desire, anger, and delusion) and the inverted views (viparyaya) that fuel them. Verses 23.1 through 23.5 ask how desire, hatred, and delusion can exist if the things they react to have no inherent nature. An opponent argues that these afflictions arise from wrong thoughts about pleasant and unpleasant objects, which seem real enough in daily life.\n\nNāgārjuna responds in verses 23.6 through 23.12 by showing that \"pleasant\" (śubha) and \"unpleasant\" (aśubha) only exist in relation to each other, much like long and short or light and dark. If nothing is inherently attractive or repulsive on its own, then desire and hatred have no solid target to latch onto. In verses 23.7 through 23.12, Nāgārjuna compares the objects of mental afflictions to illusions, dreams, or magic shows: they appear vividly in experience, yet hold no independent core. Because the objects are empty, the reactions built around them also lack inherent existence.\n\nTraditional Buddhism lists four basic errors (viparyāsas): mistaking what is impermanent for permanent, suffering for happiness, impure for pure, and non-self for a solid self. In verses 23.13 and 23.14, Nāgārjuna turns this familiar teaching on its head for anyone who clings too tightly to it. If grasping the impermanent as \"permanent\" is an error, he asks in 23.13, how can it be an error when nothing inherently impermanent exists in emptiness? And in 23.14, he adds: if grasping for permanence is an error, why wouldn't grasping what is empty as inherently \"impermanent\" also be an error? Verses 23.15 through 23.18 show that the grasping mind, the act of grasping, and the object grasped cannot stand apart from one another.\n\nIn the final stretch of Chapter 23 (verses 23.19–23.25), Nāgārjuna reveals why emptiness is the very key to healing the mind. Verse 23.22 points out that the four errors and their four opposites—such as permanence and impermanence—only make sense in mutual dependence; if one side existed inherently, the other could not exist at all. ==Then verses 23.24 and 23.25 deliver the chapter's liberating point: if mental afflictions (kleśas) existed by their own inherent nature (svabhāva), how could anyone ever abandon them?== An unchangeable essence could never be removed or healed. Conversely, if they were completely nonexistent like a fictional flower in the sky, there would be nothing to let go of; only because afflictions arise dependently and lack inherent essence can they be understood and dissolved.\n\nSiderits and Katsura note that Abhidharma thinkers treated mental defilements as tiny, real building blocks (dharmas), which accidentally made them impossible to destroy under Nāgārjuna's logic. Garfield and Candrakīrti both stress that seeing errors and afflictions as empty does not excuse harmful behavior; instead, it explains why inner change actually works. In open first-person awareness, noticing thoughts come and go without identifying with them reveals that desire, anger, and confusion have no solid weight of their own. When we stop treating our mental habits as permanent facts and stop turning spiritual truths into rigid slogans, clinging naturally loosens.",
+      "content": "Having examined time, causal groups, and becoming, Nāgārjuna turns in Chapters 22 and 23 to the heart of the Buddhist path. He looks first at the awakened Buddha, called the Tathāgata (meaning \"thus-gone\" or \"thus-come\"), and then at the mental errors (viparyaya, distorted ways of seeing) that keep beings stuck in suffering. ==If anything in the universe possessed svabhāva (inherent, independent existence), one might expect it to be the Buddha or the stubborn mental habits we try to remove.== Nāgārjuna shows that both the awakened teacher and the errors of the mind are empty of independent essence, and that this very emptiness makes spiritual freedom possible.\n\nChapter 22, the Examination of the Tathāgata (Tathāgataparīkṣā), consists of sixteen verses (22.1–22.16). Verse 22.1 opens with the classic five-fold search (pañcadhā mṛgyamāṇa) comparing the Tathāgata to the five aggregates (skandhas, the changing processes of body, feeling, perception, impulses, and consciousness). Nāgārjuna states that the Tathāgata is not the aggregates, nor is he something separate from them. The aggregates are not inside him, he is not inside the aggregates, and he does not own or possess them. Verses 22.2 through 22.4 add that if the Buddha depended on the aggregates, he would lack an independent self-nature, and without a self-nature, he could not depend on anything else either.\n\nIn verses 22.5 through 22.11, Nāgārjuna examines how the Tathāgata relates to the aggregates he takes up as a living person. Just as fire cannot exist apart from its fuel, an appropriator cannot exist apart from what is appropriated (22.5–22.8). ==Because neither the appropriator nor the aggregates have inherent existence, the Tathāgata cannot be found as a solid, eternal soul (22.9–22.10).== Then verse 22.11 issues a famous warning against turning emptiness itself into a rigid belief: we should not assert that the Tathāgata is \"empty,\" \"non-empty,\" \"both,\" or \"neither.\" Those words are spoken only for practical pointing (prajñapti, conventional designation), never as a final metaphysical label.\n\nVerses 22.12 through 22.16 push this release of fixed views to its conclusion. Verses 22.12 through 22.14 reject all four-part claims about whether the Tathāgata is permanent, impermanent, finite, infinite, or still existing after death. Verse 22.15 explains that people who spin conceptual stories (prapañca, endless mental proliferation) around the Buddha miss his true nature, just as someone looking for solid shapes in a mirage misses what is happening. Verse 22.16 closes the chapter with a sweeping statement: whatever is the true nature of the Tathāgata is also the true nature of this very world; the Tathāgata is without inherent nature, and the world is without inherent nature.\n\nClassical and modern commentators highlight why this chapter matters so much. Candrakīrti, in his Prasannapadā, notes that devoted followers often turn the Buddha into a solid, cosmic substance, so Nāgārjuna's five-fold search clears away subtle idolizing without denying the Buddha's conventional presence as a teacher. Jay L. Garfield emphasizes that the Tathāgata exists conventionally in dependence on the aggregates, just like any ordinary person. Mark Siderits and Shōryū Katsura point out that Nāgārjuna uses this chapter to show that even the highest spiritual ideal cannot be rescued by substance thinking.\n\nChapter 23, the Examination of Mental Errors (Viparyāsaparīkṣā), spans twenty-five verses (23.1–23.25). Here, Nāgārjuna shifts from the awakened one to the mental afflictions (kleśas, disturbing emotions such as desire, anger, and delusion) and the inverted views (viparyaya) that fuel them. Verses 23.1 through 23.5 ask how desire, hatred, and delusion can exist if the things they react to have no inherent nature. An opponent argues that these afflictions arise from wrong thoughts about pleasant and unpleasant objects, which seem real enough in daily life.\n\nNāgārjuna responds in verses 23.6 through 23.12 by showing that \"pleasant\" (śubha) and \"unpleasant\" (aśubha) only exist in relation to each other, much like long and short or light and dark. If nothing is inherently attractive or repulsive on its own, then desire and hatred have no solid target to latch onto. In verses 23.7 through 23.12, Nāgārjuna compares the objects of mental afflictions to illusions, dreams, or magic shows: they appear vividly in experience, yet hold no independent core. Because the objects are empty, the reactions built around them also lack inherent existence.\n\nTraditional Buddhism lists four basic errors (viparyāsas): mistaking what is impermanent for permanent, suffering for happiness, impure for pure, and non-self for a solid self. In verses 23.13 and 23.14, Nāgārjuna turns this familiar teaching on its head for anyone who clings too tightly to it. If grasping the impermanent as \"permanent\" is an error, he asks in 23.13, how can it be an error when nothing inherently impermanent exists in emptiness? And in 23.14, he adds: if grasping for permanence is an error, why wouldn't grasping what is empty as inherently \"impermanent\" also be an error?\n\nVerses 23.15 through:\n- 23.18 show that the grasping mind\n- The act of grasping\n- The object grasped cannot stand apart from one another\n\nIn the final stretch of Chapter 23 (verses 23.19–23.25), Nāgārjuna reveals why emptiness is the very key to healing the mind. Verse 23.22 points out that the four errors and their four opposites—such as permanence and impermanence—only make sense in mutual dependence; if one side existed inherently, the other could not exist at all. ==Then verses 23.24 and 23.25 deliver the chapter's liberating point: if mental afflictions (kleśas) existed by their own inherent nature (svabhāva), how could anyone ever abandon them?== An unchangeable essence could never be removed or healed. Conversely, if they were completely nonexistent like a fictional flower in the sky, there would be nothing to let go of; only because afflictions arise dependently and lack inherent essence can they be understood and dissolved.\n\nSiderits and Katsura note that Abhidharma thinkers treated mental defilements as tiny, real building blocks (dharmas), which accidentally made them impossible to destroy under Nāgārjuna's logic. Garfield and Candrakīrti both stress that seeing errors and afflictions as empty does not excuse harmful behavior; instead, it explains why inner change actually works. In open first-person awareness, noticing thoughts come and go without identifying with them reveals that desire, anger, and confusion have no solid weight of their own. When we stop treating our mental habits as permanent facts and stop turning spiritual truths into rigid slogans, clinging naturally loosens.",
       "keyTerms": [
         {
           "term": "Tathāgata (The Thus-Gone One)",
@@ -2211,67 +1525,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 12 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Nature of the Tathāgata and Mental Errors",
-              "Because neither the Buddha nor our mental afflictions possess inherent existence, rigid clinging can dissolve and real inner liberation becomes possible."
-            ],
-            [
-              "Key Term",
-              "Tathāgata (The Thus-Gone One)",
-              "A traditional title for the awakened Buddha. Nāgārjuna shows that even the Buddha lacks inherent existence and exists only conventionally."
-            ],
-            [
-              "Key Term",
-              "Pañcadhā mṛgyamāṇa (Five-Fold Search)",
-              "A step-by-step test asking if a person is the same as the aggregates, separate from them, inside them, containing them, or owning them."
-            ],
-            [
-              "Key Term",
-              "Prapañca (Conceptual Proliferation)",
-              "The mind's habit of spinning endless stories, labels, and rigid theories around experience, which hides emptiness."
-            ],
-            [
-              "Key Term",
-              "Viparyaya (Mental Error or Distortion)",
-              "Inverted ways of seeing reality, specifically mistaking the impermanent, painful, impure, and selfless for their opposites."
-            ],
-            [
-              "Key Term",
-              "Kleśas (Mental Afflictions)",
-              "Disturbing emotions such as desire, hatred, and delusion. Because they lack inherent existence, they can be overcome on the path."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Cognitive impressions and value judgments (Epictetus)",
-              "Stoics teach that objects are neutral and distress comes from our false judgments about them. Nāgārjuna agrees that pleasant and unpleasant labels are mental constructions, but goes further by denying any inherent self behind the judge."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Avidyā and the four errors (Yoga Sūtras 2.5)",
-              "Patañjali defines ignorance (avidyā) using the exact same four inversions—mistaking the impermanent, impure, painful, and non-self for their opposites. Unlike Yoga, Nāgārjuna treats even the antidotes as empty concepts rather than ultimate truths."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Vikalpa (Conceptual thought-constructs)",
-              "Kashmir Shaivism sees rigid conceptual labels as contractions that hide our true open awareness. Nāgārjuna similarly critiques prapañca, though without positing a single cosmic Self."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Purifying perception of afflictions",
-              "Buddhist Tantra builds directly on Chapter 23's insight that afflictions have no solid essence, transforming desire and anger rather than treating them as permanent enemies."
-            ]
-          ]
-        },
-        {
           "title": "Inherent Essence vs. Emptiness in Chapters 22–23",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -2296,8 +1549,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6768,
-      "generatedTotalChars": 12257,
+      "generatedContentChars": 6769,
+      "generatedTotalChars": 9901,
       "pctOfOriginal": 31.2,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2378,67 +1631,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 13 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Four Noble Truths and the Two Truths",
-              "Emptiness does not destroy the Four Noble Truths or everyday morality; rather, because nothing has a fixed, independent essence, change, growth, and liberation are possible."
-            ],
-            [
-              "Key Term",
-              "Svabhāva",
-              "Inherent, independent existence. It is the mistaken idea that a thing exists completely on its own, without depending on causes or parts."
-            ],
-            [
-              "Key Term",
-              "Saṃvṛti-satya",
-              "Conventional truth. It refers to the everyday world of language, cause and effect, and practical experience."
-            ],
-            [
-              "Key Term",
-              "Paramārtha-satya",
-              "Ultimate truth. It is the direct understanding that all things are empty of fixed, independent essence."
-            ],
-            [
-              "Key Term",
-              "Pratītyasamutpāda",
-              "Dependent origination. It means every event and object arises only in dependence on causes, conditions, and parts."
-            ],
-            [
-              "Key Term",
-              "Prajñapti",
-              "Dependent designation or working label. Things exist as useful names and concepts rather than solid, standalone substances."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Interconnected Whole (Sympatheia)",
-              "Stoics see all events as woven together in one web of cause and effect, so nothing stands alone. Nāgārjuna goes further by showing that because everything depends on conditions, nothing has a fixed inner essence at all."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Fourfold Structure of Disease and Cure (Vyūha)",
-              "Classical Yoga borrows a four-part medical model—suffering, its cause, freedom, and the path—much like the Four Noble Truths. While Yoga roots suffering in confusing pure awareness (puruṣa) with nature (prakṛti), Nāgārjuna explains both suffering and liberation through emptiness."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Dynamic Manifestation (Ābhāsa)",
-              "Both traditions reject the idea of dead, static, independent objects in the world. Kashmir Shaivism sees appearances as vibrant expressions of one consciousness, while Nāgārjuna sees them as empty, dependently arisen events."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Unity of Conventional and Ultimate",
-              "Tantric traditions honor the everyday body and world as the very ground of awakening rather than something to throw away. This echoes Nāgārjuna's claim that ultimate truth cannot be realized apart from conventional reality."
-            ]
-          ]
-        },
-        {
           "title": "Svabhāva vs. Emptiness on the Path",
           "caption": "Side-by-side comparison table from this chapter.",
           "headers": [
@@ -2468,7 +1660,7 @@
       "origChars": 21667,
       "minTargetChars": 6501,
       "generatedContentChars": 6803,
-      "generatedTotalChars": 11917,
+      "generatedTotalChars": 9622,
       "pctOfOriginal": 31.4,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2477,7 +1669,7 @@
       "order": 14,
       "headline": "Nirvāṇa and the Non-Duality of Freedom",
       "sectionScope": "Chapter 25 (Nirvāṇaparīkṣā)",
-      "content": "Chapter 25, called Nirvāṇaparīkṣā (Examination of Nirvāṇa), brings Nāgārjuna's inquiry to its peak. After proving in Chapter 24 that emptiness makes the Buddhist path possible, Nāgārjuna now examines the final goal itself: nirvāṇa (liberation from suffering and rebirth). In verse 1, the critic returns with one last puzzle. If everything is empty, there is no real arising and no real ceasing. If nothing arises or ceases, what kind of defilements or clinging could ever be abandoned to reach nirvāṇa? In verse 2, Nāgārjuna flips this question around right away. If everything were *not* empty—if suffering and ignorance had fixed, independent essences—then nothing could ever arise or cease either, and nirvāṇa would be impossible. (Note that early Sanskrit commentators like Buddhapālita and Bhāviveka, followed by Siderits and Katsura, place the verse defining nirvāṇa right after this, whereas Candrakīrti and the Tibetan tradition followed by Garfield place it as verse 3.)\n\nIn that defining verse (verse 3 in Candrakīrti's ordering), Nāgārjuna states what nirvāṇa is by saying what it is not. Nirvāṇa is neither abandoned nor attained, neither wiped out nor made permanent, neither ceased nor born. ==This does not mean nirvāṇa is a mysterious blankness.== It means nirvāṇa is not a special object you manufacture, buy, or travel to. Instead, it is the quiet freedom that appears when you stop trying to grasp reality as a collection of permanent things. From this point on, verses 4 through 16 systematically test four ways people try to pin down nirvāṇa using the catuṣkoṭi (the four-cornered logic of existence, non-existence, both, or neither).\n\nFirst, in verses 4 to 6, Nāgārjuna tests the claim that nirvāṇa is bhāva (a positive, existent thing). If nirvāṇa were an existent entity, it would have to be conditioned by causes, just like every other existent thing we know. Anything conditioned by causes is subject to aging, decay, and death. ==Since nirvāṇa is defined as the end of aging and death, it cannot be an existent thing.== Moreover, an existent thing always depends on parts and conditions, whereas nirvāṇa is said to be unconditioned and free from dependence. Therefore, the first corner of the fourfold logic fails.\n\nSecond, in verses 7 and 8, Nāgārjuna tests the opposite claim: if nirvāṇa is not a thing, perhaps it is abhāva (a non-existent thing, or pure absence). Nāgārjuna points out that non-existence is never independent. You can only talk about the absence of a pot if you first have the idea of a pot. Non-existence is simply the negation of existence, which means it depends on existence to make any sense. If nirvāṇa is not an existent thing, it cannot be a non-existent thing either. In verses 9 and 10, Nāgārjuna reinforces this by noting that the Buddha taught the letting go of both becoming and non-becoming. Thus, nirvāṇa is neither existence nor non-existence.\n\nThird, in verses 11 to 14, Nāgārjuna examines the third option: could nirvāṇa be *both* existent and non-existent at the same time? He shows that this leads to immediate contradictions. Existence and non-existence are opposites, like light and darkness; they cannot occupy the same spot at the same time. Furthermore, if nirvāṇa were both, it would depend on both existence and non-existence, making it conditioned rather than free. Fourth, in verses 15 and 16, Nāgārjuna rejects the final corner: claiming that nirvāṇa is *neither* existent nor non-existent. You can only say 'neither A nor B' if A and B already make clear sense as real categories. Since both existence and non-existence fail to apply to nirvāṇa, denying both at once as a new metaphysical label still traps the mind in conceptual games.\n\nIn verses 17 and 18, Nāgārjuna connects this puzzle to the avyākṛta (the undeclared questions that the Buddha famously refused to answer). When asked whether an awakened being exists after death, does not exist, both, or neither, the Buddha stayed silent. Why? Because the question itself assumes an awakened being has a fixed, independent self that could either survive or vanish. Once you see that there is no fixed essence to begin with, all four answers lose their footing.\n\nThen come verses 19 and 20, the most celebrated lines in the chapter. Verse 19 declares that there is not the slightest difference between saṃsāra (the cycle of suffering and confused wandering) and nirvāṇa, and not the slightest difference between nirvāṇa and saṃsāra. Verse 20 adds that the limit of nirvāṇa is the limit of saṃsāra; not even the subtlest gap can be found between them. Nāgārjuna is not saying that suffering is pleasant, or that confusion and wisdom feel the same. He is saying that both saṃsāra and nirvāṇa share the exact same ultimate nature: both are empty of independent existence. Nirvāṇa is not another planet or an afterlife escape hatch. It is this very world seen clearly, without the filter of clinging.\n\nCommentators help us avoid misreading these bold verses. In his Prasannapadā, Candrakīrti explains that Nāgārjuna is not inventing a new cosmic substance that blends bondage and freedom together. Instead, Nāgārjuna is offering therapy for the mind. When all mental fabrications and fixed views cease, what remains is peace. Jay L. Garfield stresses that the difference between saṃsāra and nirvāṇa is a difference in how we relate to experience, not a difference between two separate worlds. ==Siderits and Katsura similarly point out that nirvāṇa is not a special state floating apart from dependent reality; it is the complete quieting of the habit of grasping at things as inherently real.==\n\nIn verses 21 to 24, Nāgārjuna closes the chapter by sweeping away all speculative views about beginnings, ends, permanence, and annihilation. In verses 21 to 23, he points out that views about whether the world is eternal or not, finite or infinite, or whether an awakened being exists after death all rest on the same mistake. They assume there is a solid, independent self or world to pin down in the first place. When all things are seen to be empty of fixed essence, these fourteen classical metaphysical puzzles simply dissolve. Candrakīrti compares Nāgārjuna's reasoning to a strong medicine that clears away a disease and then leaves the body without lingering as a new poison.\n\nVerse 24 delivers the final summary: true peace is the quieting of all grasping at objects and the quieting of prapañca (mental proliferation, or the mind's endless habit of spinning rigid concepts and labels). Nāgārjuna even adds that the Buddha never taught any fixed doctrine to anyone anywhere. This means the Buddha's words were never meant to be treated as eternal dogmas. They are practical tools that help open first-person awareness notice thoughts come and go without identifying with them. When the mind stops demanding solid, permanent answers to every question, freedom is already right here.",
+      "content": "Chapter 25, called Nirvāṇaparīkṣā (Examination of Nirvāṇa), brings Nāgārjuna's inquiry to its peak. After proving in Chapter 24 that emptiness makes the Buddhist path possible, Nāgārjuna now examines the final goal itself: nirvāṇa (liberation from suffering and rebirth). In verse 1, the critic returns with one last puzzle. If everything is empty, there is no real arising and no real ceasing. If nothing arises or ceases, what kind of defilements or clinging could ever be abandoned to reach nirvāṇa? In verse 2, Nāgārjuna flips this question around right away.\n\nIf everything were:\n- *not* empty—if suffering and ignorance had fixed\n- Independent essences—then nothing could ever arise or cease either\n- Nirvāṇa would be impossible\n\n(Note that early Sanskrit commentators like Buddhapālita and Bhāviveka, followed by Siderits and Katsura, place the verse defining nirvāṇa right after this, whereas Candrakīrti and the Tibetan tradition followed by Garfield place it as verse 3.)\n\nIn that defining verse (verse 3 in Candrakīrti's ordering), Nāgārjuna states what nirvāṇa is by saying what it is not. Nirvāṇa is neither abandoned nor attained, neither wiped out nor made permanent, neither ceased nor born. ==This does not mean nirvāṇa is a mysterious blankness.== It means nirvāṇa is not a special object you manufacture, buy, or travel to. Instead, it is the quiet freedom that appears when you stop trying to grasp reality as a collection of permanent things. From this point on, verses 4 through 16 systematically test four ways people try to pin down nirvāṇa using the catuṣkoṭi (the four-cornered logic of existence, non-existence, both, or neither).\n\nFirst, in verses 4 to 6, Nāgārjuna tests the claim that nirvāṇa is bhāva (a positive, existent thing). If nirvāṇa were an existent entity, it would have to be conditioned by causes, just like every other existent thing we know. Anything conditioned by causes is subject to aging, decay, and death. ==Since nirvāṇa is defined as the end of aging and death, it cannot be an existent thing.== Moreover, an existent thing always depends on parts and conditions, whereas nirvāṇa is said to be unconditioned and free from dependence. Therefore, the first corner of the fourfold logic fails.\n\nSecond, in verses 7 and 8, Nāgārjuna tests the opposite claim: if nirvāṇa is not a thing, perhaps it is abhāva (a non-existent thing, or pure absence). Nāgārjuna points out that non-existence is never independent. You can only talk about the absence of a pot if you first have the idea of a pot. Non-existence is simply the negation of existence, which means it depends on existence to make any sense. If nirvāṇa is not an existent thing, it cannot be a non-existent thing either. In verses 9 and 10, Nāgārjuna reinforces this by noting that the Buddha taught the letting go of both becoming and non-becoming. Thus, nirvāṇa is neither existence nor non-existence.\n\nThird, in verses 11 to 14, Nāgārjuna examines the third option: could nirvāṇa be *both* existent and non-existent at the same time? He shows that this leads to immediate contradictions. Existence and non-existence are opposites, like light and darkness; they cannot occupy the same spot at the same time. Furthermore, if nirvāṇa were both, it would depend on both existence and non-existence, making it conditioned rather than free. Fourth, in verses 15 and 16, Nāgārjuna rejects the final corner: claiming that nirvāṇa is *neither* existent nor non-existent. You can only say 'neither A nor B' if A and B already make clear sense as real categories. Since both existence and non-existence fail to apply to nirvāṇa, denying both at once as a new metaphysical label still traps the mind in conceptual games.\n\nIn verses 17 and 18, Nāgārjuna connects this puzzle to the avyākṛta (the undeclared questions that the Buddha famously refused to answer). When asked whether an awakened being exists after death, does not exist, both, or neither, the Buddha stayed silent. Why? Because the question itself assumes an awakened being has a fixed, independent self that could either survive or vanish. Once you see that there is no fixed essence to begin with, all four answers lose their footing.\n\nThen come verses 19 and 20, the most celebrated lines in the chapter. Verse 19 declares that there is not the slightest difference between saṃsāra (the cycle of suffering and confused wandering) and nirvāṇa, and not the slightest difference between nirvāṇa and saṃsāra. Verse 20 adds that the limit of nirvāṇa is the limit of saṃsāra; not even the subtlest gap can be found between them. Nāgārjuna is not saying that suffering is pleasant, or that confusion and wisdom feel the same. He is saying that both saṃsāra and nirvāṇa share the exact same ultimate nature: both are empty of independent existence. Nirvāṇa is not another planet or an afterlife escape hatch. It is this very world seen clearly, without the filter of clinging.\n\nCommentators help us avoid misreading these bold verses. In his Prasannapadā, Candrakīrti explains that Nāgārjuna is not inventing a new cosmic substance that blends bondage and freedom together. Instead, Nāgārjuna is offering therapy for the mind. When all mental fabrications and fixed views cease, what remains is peace. Jay L. Garfield stresses that the difference between saṃsāra and nirvāṇa is a difference in how we relate to experience, not a difference between two separate worlds. ==Siderits and Katsura similarly point out that nirvāṇa is not a special state floating apart from dependent reality; it is the complete quieting of the habit of grasping at things as inherently real.==\n\nIn verses 21 to 24, Nāgārjuna closes the chapter by sweeping away all speculative views about beginnings, ends, permanence, and annihilation. In verses 21 to 23, he points out that views about whether the world is eternal or not, finite or infinite, or whether an awakened being exists after death all rest on the same mistake. They assume there is a solid, independent self or world to pin down in the first place. When all things are seen to be empty of fixed essence, these fourteen classical metaphysical puzzles simply dissolve. Candrakīrti compares Nāgārjuna's reasoning to a strong medicine that clears away a disease and then leaves the body without lingering as a new poison.\n\nVerse 24 delivers the final summary: true peace is the quieting of all grasping at objects and the quieting of prapañca (mental proliferation, or the mind's endless habit of spinning rigid concepts and labels). Nāgārjuna even adds that the Buddha never taught any fixed doctrine to anyone anywhere. This means the Buddha's words were never meant to be treated as eternal dogmas. They are practical tools that help open first-person awareness notice thoughts come and go without identifying with them. When the mind stops demanding solid, permanent answers to every question, freedom is already right here.",
       "keyTerms": [
         {
           "term": "Nirvāṇa",
@@ -2547,67 +1739,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 14 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "Nirvāṇa and the Non-Duality of Freedom",
-              "Nirvāṇa is not a distant realm or an existent or non-existent thing; it is the quieting of rigid mental clinging right in the midst of dependent reality."
-            ],
-            [
-              "Key Term",
-              "Nirvāṇa",
-              "Liberation from suffering and rebirth. Nāgārjuna shows it is not a separate place or thing, but the quieting of clinging and rigid concepts."
-            ],
-            [
-              "Key Term",
-              "Saṃsāra",
-              "The cycle of confused wandering and suffering. It shares the same empty, dependent nature as nirvāṇa."
-            ],
-            [
-              "Key Term",
-              "Catuṣkoṭi",
-              "The four-cornered negation (existent, non-existent, both, neither). Nāgārjuna uses it to show that nirvāṇa escapes every rigid label."
-            ],
-            [
-              "Key Term",
-              "Prapañca",
-              "Conceptual proliferation. It is the mind's restless habit of spinning fixed stories, labels, and judgments over raw experience."
-            ],
-            [
-              "Key Term",
-              "Avyākṛta",
-              "The undeclared or unanswered questions. The Buddha stayed silent on them because their hidden assumptions about a fixed self were flawed."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · World as Liberation (Śivamaya)",
-              "Kashmir Shaivism teaches that liberation does not require fleeing the everyday world, because the world itself is not separate from ultimate reality. This closely parallels Nāgārjuna's claim that there is no gap between saṃsāra and nirvāṇa."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Tantra · Non-Duality of Bondage and Freedom",
-              "Tantric practice transforms ordinary desire and perception instead of rejecting them as an enemy. Like Nāgārjuna, Tantra treats bondage and freedom as two ways of experiencing the same reality."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Stillness of Mental Modifications (Citta-vṛtti-nirodha)",
-              "Yoga defines freedom as the quieting of restless mental waves, which resembles Nāgārjuna's description of peace as the quieting of prapañca (mental proliferation). However, Yoga preserves a witness self (puruṣa), while Nāgārjuna denies any fixed self."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Letting Go of Value Judgments",
-              "Stoics teach that peace comes from dropping added stories and judgments about events, seeing things as they are. This echoes Nāgārjuna's insight that suffering persists through conceptual clinging rather than external reality."
-            ]
-          ]
-        },
-        {
           "title": "The Four-Cornered Test (Catuṣkoṭi) of Nirvāṇa",
           "caption": "Tabular view of the chapter's four-part matrix.",
           "headers": [
@@ -2641,8 +1772,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 6916,
-      "generatedTotalChars": 12173,
+      "generatedContentChars": 6918,
+      "generatedTotalChars": 9904,
       "pctOfOriginal": 31.9,
       "origBasis": "calibrated_page_estimate"
     },
@@ -2651,7 +1782,7 @@
       "order": 15,
       "headline": "The Twelve Links and Letting Go of Views",
       "sectionScope": "Chapters 26–27 (Dvādaśāṅga & Dṛṣṭi, vv. 1–30)",
-      "content": "After twenty-five chapters of sharp logical critique, Nāgārjuna turns in Chapter 26 (Dvādaśāṅgaparīkṣā, verses 1–12) to the classic Buddhist map of how suffering arises. This map is the twelve-link chain of dependent origination, or pratītyasamutpāda, which means that every event arises only in dependence on conditions. Mark Siderits and Shōryū Katsura note that this chapter answers critics from rival Abhidharma schools. Those critics worried that if everything lacks an independent essence, or svabhāva, then karma and rebirth could not work. Jay Garfield, following Tsongkhapa's Ocean of Reasoning, points out that the tone here becomes calm and descriptive. Nāgārjuna shows that everyday cause and effect work precisely because the links are empty and flexible, not frozen in place.\n\n==In verses 1 and 2, the chain begins with avidyā, or basic ignorance—the habit of seeing fluid, dependent things as solid and separate.== Conditioned by this ignorance, a person forms saṃskāra, which are intentional impulses and habits of body, speech, and mind. These formative impulses then condition vijñāna, or consciousness, which enters a new stream of existence. Neither ignorance nor consciousness acts as a permanent soul that travels from life to life. Instead, one changing process simply triggers the next, like one candle lighting another.\n\nVerses 3 through 6 trace how consciousness develops into an embodied life capable of experience. Conditioned by consciousness, nāmarūpa—literally name-and-form, meaning the combined mind and body—takes shape. Depending on mind and body, the ṣaḍāyatana arise, which are the six sense faculties: sight, hearing, smell, taste, touch, and the thinking mind. When a sense faculty, an object, and consciousness meet, they produce sparśa, or sensory contact. That contact immediately gives rise to vedanā, or feeling tone, which is the simple experience of something as pleasant, unpleasant, or neutral.\n\nVerses 7 through 9 show how simple feeling turns into the tangle of suffering. Conditioned by feeling, tṛṣṇā arises, which is craving—the urge to hold onto pleasant feelings and push away unpleasant ones. Craving deepens into upādāna, or grasping, where we cling tightly to objects, ideas, and a sense of 'me' and 'mine.' Grasping drives bhava, or becoming, which sets up the conditions for jāti, or birth into a new situation or life. Once birth happens, jarāmaraṇa—old age and death—follow inevitably, bringing grief, pain, and the full mass of duḥkha, or suffering.\n\nIn verses 10 through 12, Nāgārjuna reverses the chain to show how liberation works. When ignorance ceases through jñāna, or direct liberating insight into emptiness, the formative impulses do not arise. Without those impulses, consciousness, mind-body, the six senses, contact, feeling, craving, grasping, becoming, birth, and old age and death all cease in turn. Verse 12 concludes that by stopping this root link, the entire mass of suffering comes to a complete end. ==In open first-person awareness, this means noticing how a bare sensory contact sparks a feeling, and how craving need not automatically follow when we see the process clearly.==\n\nChapter 27 (Dṛṣṭiparīkṣā, verses 1–30) closes the entire treatise by examining dṛṣṭi, meaning rigid views or speculative dogmas. Throughout Indian philosophy, thinkers argued over fourteen or sixteen classic unanswered questions about the past, the future, and the limits of the world. Earlier chapters dismantled things like motion, time, self, and nirvāṇa. Now Nāgārjuna applies those same tools to the stubborn beliefs people hold about their own origin and destiny. Candrakīrti, in his commentary the Prasannapadā, stresses that Nāgārjuna does not attack these views to win a debate or install a new dogma. He clears them away because clinging to rigid views is itself a form of grasping that fuels the twelve links.\n\nVerses 1 through 12 examine views about the past, such as 'I existed in the past,' 'I did not exist in the past,' 'both,' or 'neither.' Nāgārjuna tests whether the past self and the present self are identical or completely different. If the past self and present self were identical, then the self would be permanent and unchanging. That would mean no growth, no learning, and no real cause and effect could ever happen. On the other hand, if the past self were completely different from the present self, then one person would act and a total stranger would receive the result. Moral responsibility and memory would both collapse.\n\nIn the same section, Nāgārjuna turns to views claiming that the world is eternal, not eternal, both, or neither. He shows that these claims fail for the exact same reason. Calling the world eternal assumes there is a fixed, self-existent world-stuff that never truly changes. Calling it non-eternal assumes that things with fixed essences suddenly vanish into absolute nothingness. Because every phenomenon arises in dependence on conditions and lacks svabhāva, neither eternalism nor annihilationism fits reality.\n\nVerses 13 through 24 shift to views about the future, such as 'I will exist after death,' 'I will not exist after death,' or 'the world has an end.' Nāgārjuna uses the same fourfold test—exists, does not exist, both, and neither—to expose the flaw in each claim. All four options quietly assume there is a solid, independent 'I' or 'world' waiting to either continue forever or be destroyed. If the person is a dependently arisen stream of physical and mental events, there is no fixed essence to survive intact and no fixed essence to be wiped out. In open first-person awareness, we can notice thoughts about past and future identities come and go without identifying with them as solid facts.\n\nVerses 25 through 29 pull the whole argument together by showing where all dogmatic views come from. Rigid views arise whenever the mind projects inherent existence onto things that are actually empty. If nothing possesses svabhāva, then questions about whether a liberated person exists or does not exist after death lose their footing, just as asking about the color of a nonexistent horn makes no sense. Candrakīrti and Garfield both highlight Nāgārjuna's method of prasaṅga, which means showing the absurd consequences hidden inside an opponent's own assumptions. By letting those assumptions undo themselves, the mind is freed from having to pick a side between being and non-being.\n\nVerse 30 brings the Mūlamadhyamakakārikā to a quiet, deeply moving close. ==Nāgārjuna writes that he bows down to Gautama—the historical Buddha—who out of compassion, or anukampā, taught the true Dharma for the letting go of all views, or sarva-dṛṣṭi-prahāṇāya.== This final line mirrors the opening verses of the entire book, which praised the Buddha for teaching dependent origination free from prapañca, or conceptual proliferation. Emptiness is not a higher metaphysical theory to defend against rivals. It is a medicine meant to dissolve every rigid view until the mind rests in peace, compassion, and clarity.",
+      "content": "After twenty-five chapters of sharp logical critique, Nāgārjuna turns in Chapter 26 (Dvādaśāṅgaparīkṣā, verses 1–12) to the classic Buddhist map of how suffering arises. This map is the twelve-link chain of dependent origination, or pratītyasamutpāda, which means that every event arises only in dependence on conditions. Mark Siderits and Shōryū Katsura note that this chapter answers critics from rival Abhidharma schools. Those critics worried that if everything lacks an independent essence, or svabhāva, then karma and rebirth could not work. Jay Garfield, following Tsongkhapa's Ocean of Reasoning, points out that the tone here becomes calm and descriptive. Nāgārjuna shows that everyday cause and effect work precisely because the links are empty and flexible, not frozen in place.\n\n==In verses 1 and 2, the chain begins with avidyā, or basic ignorance—the habit of seeing fluid, dependent things as solid and separate.== Conditioned by this ignorance, a person forms saṃskāra, which are intentional impulses and habits of body, speech, and mind. These formative impulses then condition vijñāna, or consciousness, which enters a new stream of existence. Neither ignorance nor consciousness acts as a permanent soul that travels from life to life. Instead, one changing process simply triggers the next, like one candle lighting another.\n\nVerses 3 through 6 trace how consciousness develops into an embodied life capable of experience. Conditioned by consciousness, nāmarūpa—literally name-and-form, meaning the combined mind and body—takes shape.\n\nDepending on mind and body, the ṣaḍāyatana arise, which are the six sense faculties:\n- Sight\n- Hearing\n- Smell\n- Taste\n- Touch\n- The thinking mind\n\nWhen a sense faculty, an object, and consciousness meet, they produce sparśa, or sensory contact. That contact immediately gives rise to vedanā, or feeling tone, which is the simple experience of something as pleasant, unpleasant, or neutral.\n\nVerses 7 through 9 show how simple feeling turns into the tangle of suffering. Conditioned by feeling, tṛṣṇā arises, which is craving—the urge to hold onto pleasant feelings and push away unpleasant ones. Craving deepens into upādāna, or grasping, where we cling tightly to objects, ideas, and a sense of 'me' and 'mine.' Grasping drives bhava, or becoming, which sets up the conditions for jāti, or birth into a new situation or life. Once birth happens, jarāmaraṇa—old age and death—follow inevitably, bringing grief, pain, and the full mass of duḥkha, or suffering.\n\nIn verses 10 through 12, Nāgārjuna reverses the chain to show how liberation works. When ignorance ceases through jñāna, or direct liberating insight into emptiness, the formative impulses do not arise. Without those impulses, consciousness, mind-body, the six senses, contact, feeling, craving, grasping, becoming, birth, and old age and death all cease in turn. Verse 12 concludes that by stopping this root link, the entire mass of suffering comes to a complete end. ==In open first-person awareness, this means noticing how a bare sensory contact sparks a feeling, and how craving need not automatically follow when we see the process clearly.==\n\nChapter 27 (Dṛṣṭiparīkṣā, verses 1–30) closes the entire treatise by examining dṛṣṭi, meaning rigid views or speculative dogmas. Throughout Indian philosophy, thinkers argued over fourteen or sixteen classic unanswered questions about the past, the future, and the limits of the world. Earlier chapters dismantled things like motion, time, self, and nirvāṇa. Now Nāgārjuna applies those same tools to the stubborn beliefs people hold about their own origin and destiny. Candrakīrti, in his commentary the Prasannapadā, stresses that Nāgārjuna does not attack these views to win a debate or install a new dogma. He clears them away because clinging to rigid views is itself a form of grasping that fuels the twelve links.\n\nVerses 1 through 12 examine views about the past, such as 'I existed in the past,' 'I did not exist in the past,' 'both,' or 'neither.' Nāgārjuna tests whether the past self and the present self are identical or completely different. If the past self and present self were identical, then the self would be permanent and unchanging. That would mean no growth, no learning, and no real cause and effect could ever happen. On the other hand, if the past self were completely different from the present self, then one person would act and a total stranger would receive the result. Moral responsibility and memory would both collapse.\n\nIn the same section, Nāgārjuna turns to views claiming that the world is eternal, not eternal, both, or neither. He shows that these claims fail for the exact same reason. Calling the world eternal assumes there is a fixed, self-existent world-stuff that never truly changes. Calling it non-eternal assumes that things with fixed essences suddenly vanish into absolute nothingness. Because every phenomenon arises in dependence on conditions and lacks svabhāva, neither eternalism nor annihilationism fits reality.\n\nVerses 13 through 24 shift to views about the future, such as 'I will exist after death,' 'I will not exist after death,' or 'the world has an end.' Nāgārjuna uses the same fourfold test—exists, does not exist, both, and neither—to expose the flaw in each claim. All four options quietly assume there is a solid, independent 'I' or 'world' waiting to either continue forever or be destroyed. If the person is a dependently arisen stream of physical and mental events, there is no fixed essence to survive intact and no fixed essence to be wiped out. In open first-person awareness, we can notice thoughts about past and future identities come and go without identifying with them as solid facts.\n\nVerses 25 through 29 pull the whole argument together by showing where all dogmatic views come from. Rigid views arise whenever the mind projects inherent existence onto things that are actually empty. If nothing possesses svabhāva, then questions about whether a liberated person exists or does not exist after death lose their footing, just as asking about the color of a nonexistent horn makes no sense. Candrakīrti and Garfield both highlight Nāgārjuna's method of prasaṅga, which means showing the absurd consequences hidden inside an opponent's own assumptions. By letting those assumptions undo themselves, the mind is freed from having to pick a side between being and non-being.\n\nVerse 30 brings the Mūlamadhyamakakārikā to a quiet, deeply moving close. ==Nāgārjuna writes that he bows down to Gautama—the historical Buddha—who out of compassion, or anukampā, taught the true Dharma for the letting go of all views, or sarva-dṛṣṭi-prahāṇāya.== This final line mirrors the opening verses of the entire book, which praised the Buddha for teaching dependent origination free from prapañca, or conceptual proliferation. Emptiness is not a higher metaphysical theory to defend against rivals. It is a medicine meant to dissolve every rigid view until the mind rests in peace, compassion, and clarity.",
       "keyTerms": [
         {
           "term": "Dvādaśāṅga",
@@ -2729,72 +1860,6 @@
       },
       "tables": [
         {
-          "title": "Chapter 15 Summary Reference",
-          "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-          "headers": [
-            "Category",
-            "Term / Concept",
-            "Meaning & Key Point"
-          ],
-          "rows": [
-            [
-              "Core Takeaway",
-              "The Twelve Links and Letting Go of Views",
-              "Suffering runs on a dependent chain rooted in ignorance and rigid views, and wisdom means letting go of all dogmatic positions rather than replacing them with a new theory."
-            ],
-            [
-              "Key Term",
-              "Dvādaśāṅga",
-              "The twelve links of dependent origination, tracing how ignorance leads step by step to craving, birth, and suffering."
-            ],
-            [
-              "Key Term",
-              "Avidyā",
-              "Basic ignorance, meaning the habit of mistaking changing, dependent phenomena for solid and independent things."
-            ],
-            [
-              "Key Term",
-              "Dṛṣṭi",
-              "A rigid view or speculative dogma that the mind clings to as an absolute truth about the self or the world."
-            ],
-            [
-              "Key Term",
-              "Prasaṅga",
-              "A method of argument that shows the absurd results of an opponent's own assumptions without claiming a rival dogma."
-            ],
-            [
-              "Key Term",
-              "Prapañca",
-              "Conceptual proliferation, or the mind's restless habit of spinning rigid labels, theories, and stories around experience."
-            ],
-            [
-              "Key Term",
-              "Sarva-dṛṣṭi-prahāṇāya",
-              "For the letting go of all views, the phrase in verse 27.30 describing the Buddha's compassionate purpose in teaching."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Yoga · Avidyā and Kleśas (Yoga Sūtras II.3–5)",
-              "Both traditions place avidyā (ignorance) at the root of suffering, though Yoga uses it to explain mistaking pure awareness for the changing mind, whereas Nāgārjuna defines it as projecting independent essence onto empty things."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Stoicism · Suspension of Assent to Dogma",
-              "Stoics train the mind to withhold assent from unexamined impressions to avoid disturbance, similar to how Nāgārjuna dissolves rigid speculative views to bring mental peace."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Kashmir Shaivism · Vikalpa-kṣaya (Dissolving Conceptual Thought)",
-              "Both paths see rigid mental constructions as the barrier to freedom, though Kashmir Shaivism points to vibrant universal consciousness once concepts quiet, while Nāgārjuna stops at letting go of all views."
-            ],
-            [
-              "Cross-Stream Parallel",
-              "Buddhism · The Unanswered Questions (Avyākṛta)",
-              "Chapter 27 directly unpacks the early Buddhist suttas where the Buddha refused to answer whether the cosmos is eternal or whether a liberated being exists after death, showing why all four logical options fail."
-            ]
-          ]
-        },
-        {
           "title": "From the Twelve Links to Letting Go of Views",
           "caption": "Tabular view of the chapter's flow structure.",
           "headers": [
@@ -2833,8 +1898,8 @@
       ],
       "origChars": 21667,
       "minTargetChars": 6501,
-      "generatedContentChars": 7037,
-      "generatedTotalChars": 12097,
+      "generatedContentChars": 7041,
+      "generatedTotalChars": 9827,
       "pctOfOriginal": 32.5,
       "origBasis": "calibrated_page_estimate"
     }
@@ -3144,8 +2209,8 @@
       "explanation": "At the close of Chapter 17, Nāgārjuna compares the agent and their karmic action to a magical projection (nirmita) created by a master magician, or a city in the sky. Just as a magically created figure performs deeds that look real without having an enduring core, karma and its results operate conventionally without an inherently existing actor."
     }
   ],
-  "actualChars": 216778,
-  "contentChars": 104030,
+  "actualChars": 183559,
+  "contentChars": 104060,
   "pctOfOriginal": 32.0,
-  "totalPctOfOriginal": 66.7
+  "totalPctOfOriginal": 56.5
 }

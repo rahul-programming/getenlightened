@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Idempotently retrofit existing getenlightened chapters with BookAtlas rich-text features:
 1. ==highlight== emphasis for key definitional/insight sentences (never altering meaning).
-2. Convert dense inline colon/enumeration lists into clean Markdown bullets & numbered lists.
-3. Generate faithful structured summary `tables` from each chapter's own real fields.
+2. Convert dense inline colon/enumeration/comma lists (>2 items) into clean Markdown bullets.
+3. Keep structured diagram framework/comparison `tables` (removing redundant Summary Reference tables).
 4. Surface genuine step-by-step practice/meditation passages as `exercises` cards
    while preserving full `content` so every chapter stays >=30% original depth.
 """
@@ -70,8 +70,134 @@ def score_highlight_sentence(sent: str, key_terms: list[str], takeaway_words: se
     return score
 
 
+LIST_INTRO_RE = re.compile(
+    r"^(?P<head>.{12,200}\b(?:"
+    r"such as|including|includes|include|namely|for example|for instance|"
+    r"consists? of|consisting of|comprises?|divided into|grouped into|"
+    r"covers?|examines?|traces?|describes?|lists?|names?|identifies?|"
+    r"between|among|across|into|through|types of|kinds of|forms of|stages of|"
+    r"foundations of|factors of|limbs of|steps of|ways of|aspects of|layers of|"
+    r"are|were"
+    r"))\s+(?P<tail>[^:]+)$",
+    re.I,
+)
+
+CLAUSE_START_RE = re.compile(
+    r"^(?:and |or )?(?:later|then|while|which|who|when|because|where|although|though|"
+    r"he|she|they|it|we|you|this|that|these|those|but|yet|so|even|also|still|now|"
+    r"before|after|since|until|unless|if|as|how|why|here|there)\b",
+    re.I,
+)
+
+SUMMARY_REF_TITLE_RE = re.compile(r"^Chapter\s*\d*\s*Summary Reference$", re.I)
+
+
+def split_top_level_commas(text: str) -> list[str]:
+    """Split text by commas outside parentheses/brackets/quotes."""
+    parts: list[str] = []
+    buf: list[str] = []
+    depth = 0
+    for ch in text:
+        if ch in "([":
+            depth += 1
+        elif ch in ")]" and depth > 0:
+            depth -= 1
+        if ch == "," and depth == 0:
+            parts.append("".join(buf).strip())
+            buf = []
+        else:
+            buf.append(ch)
+    if buf:
+        parts.append("".join(buf).strip())
+    return [p for p in parts if p]
+
+
+def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
+    """Convert a sentence containing a genuine >2-item comma list into intro + bullets."""
+    # Never split inside highlights, quotes, or already-formatted lines
+    if "==" in sent or "\n" in sent or sent.startswith(("#", ">", "|", "-", "*", "•")):
+        return sent, 0
+    if sent.count(",") < 2:
+        return sent, 0
+
+    trailing_punct = ""
+    core = sent.strip()
+    if core.endswith((".", "!", "?")):
+        trailing_punct = core[-1]
+        core = core[:-1].strip()
+
+    # Prefer splitting at a colon first if present outside parens
+    head = ""
+    tail = ""
+    if ":" in core:
+        cidx = core.find(":")
+        before = core[:cidx]
+        if before.count("(") == before.count(")"):
+            head = core[: cidx + 1].strip()
+            tail = core[cidx + 1 :].strip()
+    if not tail:
+        m = LIST_INTRO_RE.match(core)
+        if not m:
+            return sent, 0
+        head = m.group("head").strip()
+        tail = m.group("tail").strip()
+        if not head.endswith(":"):
+            head = head + ":"
+
+    # Must have an "and" or "or" before the final item
+    if not re.search(r",\s+(?:and|or)\s+", tail, re.I):
+        return sent, 0
+
+    raw_items = split_top_level_commas(tail)
+    if not (3 <= len(raw_items) <= 10):
+        return sent, 0
+
+    # Last item must start with "and " or "or "
+    last = raw_items[-1]
+    if not re.match(r"^(?:and|or)\s+", last, re.I):
+        return sent, 0
+    raw_items[-1] = re.sub(r"^(?:and|or)\s+", "", last, flags=re.I).strip()
+
+    # Reject if final item contains a trailing independent clause (e.g., "citta) as the Buddha taught...")
+    has_paren_terms = sum(1 for it in raw_items if "(" in it and ")" in it)
+
+    cleaned_items: list[str] = []
+    for idx, it in enumerate(raw_items):
+        if not it or len(it) < 3 or len(it) > 110:
+            return sent, 0
+        if it.count("(") != it.count(")"):
+            return sent, 0
+        # Reject unbalanced quotes or embedded clause splices like "' or 'this is..."
+        if it.count('"') % 2 != 0:
+            return sent, 0
+        if re.search(r"['’]\s+(?:or|and)\s+['‘]", it, re.I):
+            return sent, 0
+        if re.search(r"\b(?:is|are|means|was|were)\b", it, re.I) and idx < len(raw_items) - 1:
+            return sent, 0
+        # Reject clauses masquerading as list items
+        if CLAUSE_START_RE.match(it):
+            return sent, 0
+        # Avoid breaking tiny adjective trios like "calm, clear, and bright"
+        # unless there are parenthetical glosses or 4+ items or a colon intro
+        if idx < len(raw_items) - 1 and len(it.split()) == 1 and len(raw_items) == 3 and has_paren_terms < 2 and not core.startswith(head[:-1] + ":"):
+            return sent, 0
+        # Capitalize first letter cleanly
+        c = it[0].upper() + it[1:] if it[0].islower() else it
+        cleaned_items.append(c)
+
+    # Require substantive list (at least 2 items with >=2 words, OR 4+ items, OR >=2 parenthetical glosses)
+    multi_word = sum(1 for it in cleaned_items if len(it.split()) >= 2)
+    if not (has_paren_terms >= 2 or len(cleaned_items) >= 4 or multi_word >= 2):
+        return sent, 0
+
+    bullets = "\n".join(f"- {it}" for it in cleaned_items)
+    # Keep trailing punctuation only out of individual items
+    _ = trailing_punct
+    return f"{head}\n{bullets}", 1
+
+
 def convert_inline_lists_in_para(para: str) -> tuple[str, int]:
-    """Convert clear inline enumerations inside a paragraph into Markdown bullets/steps."""
+    """Convert clear inline enumerations and >2-item comma lists into Markdown bullets/steps."""
     trimmed = para.strip()
     # Skip already formatted markdown blocks
     if (
@@ -115,7 +241,6 @@ def convert_inline_lists_in_para(para: str) -> tuple[str, int]:
         if 15 <= len(head) <= 220 and tail.count(";") >= 2:
             raw_parts = [p.strip() for p in tail.split(";") if p.strip()]
             if 3 <= len(raw_parts) <= 10 and all(12 <= len(p) <= 240 for p in raw_parts):
-                # Clean leading "and " / "or " on final item
                 bullets = []
                 for idx, p in enumerate(raw_parts):
                     clean_p = p
@@ -125,6 +250,26 @@ def convert_inline_lists_in_para(para: str) -> tuple[str, int]:
                         clean_p = clean_p[0].upper() + clean_p[1:]
                     bullets.append(f"- {clean_p}")
                 return head + "\n\n" + "\n".join(bullets), 1
+
+    # Pattern C: Inline comma-separated lists with >2 items (e.g., "body (kāya), feelings (vedanā), mind (citta), and dhammas.")
+    sents = split_sentences(trimmed)
+    out_blocks: list[str] = []
+    converted = 0
+    buf_prose: list[str] = []
+    for s in sents:
+        res, c = _extract_comma_list_from_sentence(s)
+        if c:
+            if buf_prose:
+                out_blocks.append(" ".join(buf_prose))
+                buf_prose = []
+            out_blocks.append(res)
+            converted += c
+        else:
+            buf_prose.append(s)
+    if buf_prose:
+        out_blocks.append(" ".join(buf_prose))
+    if converted:
+        return "\n\n".join(out_blocks), converted
 
     return para, 0
 
@@ -188,34 +333,10 @@ def retrofit_content(ch: dict) -> tuple[str, int, int]:
 
 
 def build_summary_tables(ch: dict) -> list[dict]:
-    """Build faithful structured summary tables strictly from the chapter's own real fields."""
+    """Build non-redundant structured table strictly from the chapter's diagram framework."""
     tables: list[dict] = []
-    rows: list[list[str]] = []
 
-    takeaway = (ch.get("keyTakeaway") or "").strip()
-    if takeaway:
-        rows.append(["Core Takeaway", ch.get("headline", "Main Point"), takeaway])
-
-    for kt in ch.get("keyTerms", []) or []:
-        if isinstance(kt, dict) and kt.get("term") and kt.get("meaning"):
-            rows.append(["Key Term", str(kt["term"]).strip(), str(kt["meaning"]).strip()])
-
-    for pr in ch.get("crossStreamParallels", []) or []:
-        if isinstance(pr, dict) and pr.get("stream") and pr.get("relation"):
-            label = f"{pr['stream']} · {pr.get('concept', '').strip()}".strip(" ·")
-            rows.append(["Cross-Stream Parallel", label, str(pr["relation"]).strip()])
-
-    if len(rows) >= 2:
-        tables.append(
-            {
-                "title": f"Chapter {ch.get('order', '')} Summary Reference".strip(),
-                "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-                "headers": ["Category", "Term / Concept", "Meaning & Key Point"],
-                "rows": rows,
-            }
-        )
-
-    # Second table from diagram structure when rich enough
+    # Table from diagram structure when rich enough (skip redundant Summary Reference table)
     diag = ch.get("diagram") or {}
     if isinstance(diag, dict):
         dtype = diag.get("type")
@@ -332,6 +453,7 @@ def main() -> None:
     total_hl = 0
     total_lists = 0
     total_tables_added = 0
+    total_tables_removed = 0
     total_ex_added = 0
     chapters_updated = 0
 
@@ -345,6 +467,19 @@ def main() -> None:
             total_hl += hl_add
             total_lists += list_add
             changed = True
+
+        # Remove redundant "Chapter X Summary Reference" tables
+        if isinstance(data.get("tables"), list):
+            before = len(data["tables"])
+            kept = [
+                t for t in data["tables"]
+                if not SUMMARY_REF_TITLE_RE.match(str((t or {}).get("title", "")).strip())
+            ]
+            removed = before - len(kept)
+            if removed > 0:
+                total_tables_removed += removed
+                data["tables"] = kept
+                changed = True
 
         if not data.get("tables"):
             tbls = build_summary_tables(data)
@@ -367,10 +502,11 @@ def main() -> None:
 
     print(
         f"Retrofitted {chapters_updated}/{len(ch_files)} chapters across {len(books_touched)} books:\n"
-        f"  - Emphasis highlights (==...==) added: {total_hl}\n"
-        f"  - Inline lists converted to bullets:   {total_lists}\n"
-        f"  - Structured summary tables added:     {total_tables_added}\n"
-        f"  - Practice exercise cards extracted:   {total_ex_added}"
+        f"  - Emphasis highlights (==...==) added:     {total_hl}\n"
+        f"  - Inline lists converted to bullets:       {total_lists}\n"
+        f"  - Redundant Summary Ref tables removed:    {total_tables_removed}\n"
+        f"  - Structured framework tables added:       {total_tables_added}\n"
+        f"  - Practice exercise cards extracted:       {total_ex_added}"
     )
 
 

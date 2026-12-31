@@ -73,67 +73,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 9 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "The Dart: Separating Pain from Mental Suffering",
-          "Physical pain is an unavoidable first dart, but mental anguish is an optional second dart we shoot into ourselves through resistance, craving for escape, and ignorance."
-        ],
-        [
-          "Key Term",
-          "Salla",
-          "A dart or arrow; used as a simile for painful sensation striking the body or the mind."
-        ],
-        [
-          "Key Term",
-          "Kāyikā vedanā",
-          "Bodily feeling—the unavoidable physical pain of the first dart when the body is injured or ill."
-        ],
-        [
-          "Key Term",
-          "Cetasikā vedanā",
-          "Mental feeling—the optional anguish, worry, and resistance of the second dart that we add ourselves."
-        ],
-        [
-          "Key Term",
-          "Kāmasukha",
-          "Sensual pleasure sought as a temporary escape from pain, which reinforces craving and fragility."
-        ],
-        [
-          "Key Term",
-          "Paṭigha",
-          "Aversion or mental pushing-away toward painful feelings, which drives the second dart."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Impressions vs. Value Judgments",
-          "Epictetus teaches that things themselves do not disturb us, only our judgments about them; this mirrors separating the first dart of raw sensation from the second dart of mental anguish, though Stoicism uses logical questioning while early Buddhism uses quiet observation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · MBSR and Pain Decoupling",
-          "Secular mindfulness programs draw directly on SN 36.6 and SĀ 470 to help people separate primary physical sensations from secondary emotional suffering, reducing stress without needing to eliminate all physical pain."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Duḥkha-saṃyoga-viyoga",
-          "The Yoga Sūtras state that future suffering (duḥkha) is to be avoided by ending the confusion between awareness and changing mental states; both paths stop mental reactivity, though Yoga seeks isolation of the seer while early Buddhism dissolves ownership."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Meeting Sensation Without Contraction",
-          "Tantric practices train the mind to stay open and uncontracted during intense experience rather than bracing against it; this aligns with dropping the second dart of resistance, even though Tantra may actively work with energy while early Buddhism watches feelings pass."
-        ]
-      ]
-    },
-    {
       "title": "Stopping the Second Dart (SN 36.6 / SĀ 470)",
       "caption": "Tabular view of the chapter's flow structure.",
       "headers": [

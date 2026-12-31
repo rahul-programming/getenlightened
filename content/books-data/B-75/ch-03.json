@@ -69,62 +69,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 3 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Bridging Past Recall and Present-Moment Breadth of Mind",
-          "In practice, mindfulness bridges memory and present experience as an alert, spacious gatekeeper—noticing distraction without judgment and gently remembering to return to a steady bodily anchor."
-        ],
-        [
-          "Key Term",
-          "Muṭṭhassati",
-          "A Pāli term meaning absent-mindedness or forgetfulness; it is the direct opposite of mindfulness, where a person acts on autopilot without noticing."
-        ],
-        [
-          "Key Term",
-          "Upaṭṭhāna",
-          "Presence of mind or attending closely; it describes how mindfulness places an experience clearly before awareness in the present moment."
-        ],
-        [
-          "Key Term",
-          "Breadth of Mind",
-          "Rupert Gethin's phrase for the spacious quality of sati that holds multiple aspects of a situation in view rather than narrowing into tunnel vision."
-        ],
-        [
-          "Key Term",
-          "Gatekeeper Simile (AN 7.67)",
-          "A canonical metaphor comparing mindfulness to a wise guard at a frontier town who watches the senses, welcoming wholesome states and turning away harmful ones."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Prosochē as the Inner Citadel Guard",
-          "Like the Buddhist gatekeeper simile in AN 7.67, Stoic prosochē acts as a watchful guard over impressions at the door of the mind, testing whether each thought is helpful or misleading before assenting to it."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Abhyāsa and Vairāgya (Practice and Non-Attachment)",
-          "In Yoga, steady practice brings the wandering mind back to its anchor without harshness, matching Anālayo's instruction to gently recognize distraction and return to the breath or body."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Spacious Witnessing Awareness",
-          "Both streams favor an open, unstrained breadth of awareness over rigid concentration, allowing thoughts and sensations to appear and dissolve in space without identifying with them."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Working with Subtle Obstacles",
-          "Just as tantric meditation manuals prescribe specific adjustments for dullness and agitation, Anālayo's instructions pair sleepiness with brightening posture and restlessness with widening into the body."
-        ]
-      ]
-    },
-    {
       "title": "The Practice Cycle of Mindful Remembering",
       "caption": "Tabular view of the chapter's cycle structure.",
       "headers": [

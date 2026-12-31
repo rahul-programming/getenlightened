@@ -75,67 +75,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 8 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Theravāda Buddhism: Identity, Pāli, and the Buddha's Omniscience",
-          "Theravāda Buddhism also evolved over centuries—shaping its own name, standardizing Pāli, adopting the bodhisatta vow, and adding omniscience—so claiming to hold the sole unchanged word of the Buddha is a superiority conceit."
-        ],
-        [
-          "Key Term",
-          "Theravāda",
-          "\"Teaching of the elders\"; a modern umbrella name for the Sri Lankan and Southeast Asian lineage that actually used names like Vibhajjavāda in earlier centuries."
-        ],
-        [
-          "Key Term",
-          "Mūlabhāsā",
-          "\"Root language\"; the traditional Theravāda claim that Pāli is the original natural language of all beings and the exact tongue spoken by the Buddha."
-        ],
-        [
-          "Key Term",
-          "Bodhisatta",
-          "The Pāli term for a future Buddha; in early texts it only means Gotama before his awakening, whereas later texts turned it into a multi-lifetime vow path."
-        ],
-        [
-          "Key Term",
-          "Sabbaññū",
-          "\"All-knowing\" or omniscient; a later attribute given to the Buddha that contrasts with his explicit denials of constant omniscience in MN 71 and MN 90."
-        ],
-        [
-          "Key Term",
-          "Tevijjā",
-          "The \"threefold knowledge\" claimed by the Buddha in early texts: remembering past lives, seeing rebirths by karma, and knowing the end of defilements."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Oral dialects vs. sacred scriptural language",
-          "Just as early Buddhists translated teachings into local dialects before standardizing Pāli or Chinese, Mahāyāna texts also shifted from Prakrit dialects into Buddhist Hybrid Sanskrit."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Īśvara's omniscience in Pātañjala Yoga",
-          "Yoga Sūtra 1.25 attributes the seed of omniscience to Īśvara (the special Lord), whereas early Buddhist suttas deny constant omniscience for the Buddha and focus on liberation from defilements."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Tantra · Lineage purity and secret transmission",
-          "Tantric lineages often claim unbroken oral transmission from cosmic Buddhas, similar to how Theravāda traditionalists claim unbroken preservation of the Buddha's original words."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · The Sage ideal vs. human teachers",
-          "Stoics treated the perfectly wise Sage as a rare ideal while acknowledging real teachers as fallible humans; Anālayo similarly separates the pragmatic early Buddha from later superhuman idealizations."
-        ]
-      ]
-    },
-    {
       "title": "Early Discourses vs. Later Theravāda Traditionalism",
       "caption": "Side-by-side comparison table from this chapter.",
       "headers": [

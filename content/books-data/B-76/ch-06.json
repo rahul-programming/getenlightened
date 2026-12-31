@@ -77,67 +77,6 @@
   },
   "tables": [
     {
-      "title": "Chapter 6 Summary Reference",
-      "caption": "Quick-scan table of the core takeaway, key terms, and cross-stream parallels in this chapter.",
-      "headers": [
-        "Category",
-        "Term / Concept",
-        "Meaning & Key Point"
-      ],
-      "rows": [
-        [
-          "Core Takeaway",
-          "Three Perceptions: Training How the Mind Reads Feeling",
-          "Treating impermanence, unsatisfactoriness, and non-self as active ways of perceiving feeling retrains the mind to release craving, resistance, and dullness at their root."
-        ],
-        [
-          "Key Term",
-          "Saññā (Perception)",
-          "The way the mind recognizes, labels, and reads an experience, which can be trained through mindful contemplation."
-        ],
-        [
-          "Key Term",
-          "Anicca (Impermanence)",
-          "The direct observation that all pleasant, painful, and neutral feelings are conditioned, unstable, and constantly vanishing."
-        ],
-        [
-          "Key Term",
-          "Dukkha (Unsatisfactoriness)",
-          "The subtle friction and disappointment that arise whenever we cling to changing feelings as a source of lasting security."
-        ],
-        [
-          "Key Term",
-          "Anattā (Non-self)",
-          "The recognition that feelings rise and pass on their own without obeying a personal owner or fixed self."
-        ],
-        [
-          "Key Term",
-          "Virāga (Dispassion / Fading Away)",
-          "The natural cooling of craving and aversion that happens when feelings are clearly seen through the three perceptions."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Stoicism · Premeditation and viewing things as transient (ephemeral)",
-          "Marcus Aurelius repeatedly reminds himself that all bodily pleasures and pains are brief and passing; this mirrors the perception of anicca, though early Buddhism pairs it systematically with non-self (anattā) to dissolve the ego."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Yoga · Avidyā (misperception of the transient as eternal)",
-          "Patañjali defines ignorance as mistaking the impermanent, painful, and non-self for the permanent, joyful, and self; Anālayo's three perceptions directly reverse those exact same distorted readings."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Kashmir Shaivism · Transforming limited perception (māyā) into clear recognition",
-          "Both paths recognize that suffering stems from a narrowed, habitual way of reading experience; Kashmir Shaivism expands perception into universal consciousness, while early Buddhism trains perception to see emptiness of self in every sensation."
-        ],
-        [
-          "Cross-Stream Parallel",
-          "Buddhism · Tilakkhaṇa (Three Marks) in Vipassanā",
-          "By framing anicca, dukkha, and anattā as active perceptions (saññā) rather than static dogmas, Anālayo connects SN 36.9 directly to modern vipassanā body-scan and mindfulness practices."
-        ]
-      ]
-    },
-    {
       "title": "Training Perception Through the Three Contemplations",
       "caption": "Tabular view of the chapter's cycle structure.",
       "headers": [
