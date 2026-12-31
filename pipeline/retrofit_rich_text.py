@@ -150,6 +150,7 @@ def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
         core = core[:-1].strip()
 
     # Prefer splitting at a colon first if present outside parens
+    has_colon = False
     head = ""
     tail = ""
     if ":" in core:
@@ -158,6 +159,7 @@ def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
         if before.count("(") == before.count(")"):
             head = core[: cidx + 1].strip()
             tail = core[cidx + 1 :].strip()
+            has_colon = True
     if not tail:
         m = LIST_INTRO_RE.match(core)
         if not m:
@@ -225,8 +227,9 @@ def _extract_comma_list_from_sentence(sent: str) -> tuple[str, int]:
             return sent, 0
         if re.search(r"\b(?:is|are|means|was|were)\b", it, re.I) and idx < len(raw_items) - 1:
             return sent, 0
-        # Reject clauses masquerading as list items
-        if CLAUSE_START_RE.match(it):
+        # Reject clauses masquerading as list items (allow subject pronoun on item 0 after an explicit colon,
+        # e.g. "operate on three levels: they twist X, color Y, and harden into Z.")
+        if CLAUSE_START_RE.match(it) and not (has_colon and idx == 0):
             return sent, 0
         c = it[0].upper() + it[1:] if it[0].islower() else it
         cleaned_items.append(c)
